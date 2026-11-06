@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2002-05-30"
+file_number = "020391"
+file_year = "2002"
+final_action = "2002-05-30"
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Haddington Urban Renewal Area, Unit No. 1 designated as Parcel No. 33C also sometimes identified by house number and street address as 138-146 North Frazier street and a portion of the Mantua Urban Renewal Area designated as Parcel Nos. 15, 18, 37, 39 & 44 also sometimes identified by respective house numbers and street addresses for Parcel No. 15 as 3328-3330 Wallace street, for Parcel No. 18 as 521-523 North Thi"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226407&GUID=3B709A4A-3437-4A24-9587-556F30AED14C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340093&GUID=3E84CECE-7E65-4166-953E-A9EF356748DC"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340094&GUID=BEA0FF3B-0A12-48F5-B605-0E45853993C4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340095&GUID=BA20D57F-97A9-4390-A227-DD1F7A53DB3E"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1

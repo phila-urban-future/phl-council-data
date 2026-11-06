@@ -1,0 +1,116 @@
+committee = "CITY COUNCIL"
+file_created = "2002-10-17"
+file_number = "020641"
+file_year = "2002"
+final_action = "2002-10-17"
+index_terms = ["BOARD OF REVISION OF TAXES"]
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = """Requesting the Pennsylvania General Assembly to enact legislation to provide that the Board of Revision of Taxes ("BRT") shall not certify any assessments of real property for calendar year 2002 or calendar year 2003 that exceed the prior year's assessment for any particular property by such percentage amount as Council shall ordain, provided that such maximum percentage increase shall be no less than (4%) and no greater than ten percent (10%), and to provide that Council may also ordain that such maximum percentage increase in assessments shall only apply if a property is owned by the same pe"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226657&GUID=8B4BED3B-BB15-41F3-BC7B-7C38879263A8&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2002
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341705&GUID=9081139F-91A7-4706-9D6C-9D80E71B3CDC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341776&GUID=7710C5D7-AEAE-492D-B7B6-1A3670A08DB2"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341777&GUID=46F66AF1-CB00-43CD-9D1A-C3F78FEA3D18"
+result = "Pass"
+seq = 2
+tally = "16:1"
+
+[[roll_calls]]
+date = "2002-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341777&GUID=46F66AF1-CB00-43CD-9D1A-C3F78FEA3D18"
+tally = "16:1"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Nays"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 8

@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2002-11-14"
+file_number = "020717"
+file_year = "2002"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by adding a new Section 19-1306 providing for a cap on tax increases; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226733&GUID=7123BF77-3BA8-464E-A036-DD8821AFA65B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2002
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6342261&GUID=F0A0B7F4-B2B9-4A55-90D7-2C0A98C7D206"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6342262&GUID=0E9DC064-457F-4933-B034-47A02B70D6E3"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1306 - Waste Removal Tax Credit For Condominiums and Cooperatives"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

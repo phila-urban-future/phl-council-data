@@ -1,0 +1,165 @@
+committee = "Committee on Finance"
+file_created = "2002-10-03"
+file_number = "020601"
+file_year = "2002"
+final_action = "2003-03-13"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "o_neill"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by adding a new Section 19-1801.1 providing for a cap on tax increases, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226617&GUID=B348A370-D3A7-4890-8FA1-9FA86356459A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343934&GUID=22AD3E46-D34F-4BBE-B6AE-A35CFD637F32"
+seq = 0
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343978&GUID=FE132BD0-E6B6-4839-A34D-EA574E3D8A14"
+result = "Neither"
+seq = 1
+tally = "8:8"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345633&GUID=3EE4C9A3-1D47-41FC-886E-DD3595BBCB47"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2002-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341540&GUID=84E09932-FC48-4991-A151-278E2A8547F5"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341541&GUID=FB860758-B8D1-4B3B-82F3-E8DEE3EA617D"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343206&GUID=8CF2ABFF-43CB-41E5-8A02-74077E60B9E7"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2002-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341395&GUID=3B33A1F2-7298-4EDF-8AE1-C67F6F4E9F65"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2002-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341504&GUID=122F0BDB-3C79-47BD-9CDD-48F12B75925E"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2002-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341505&GUID=BAE00383-AF9A-4E42-A900-0991D4B35873"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-10-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341376&GUID=B003033E-3495-4CC6-94B3-98D969DDDB5C"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-10-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341377&GUID=E1FA57B1-910B-470D-A99A-B70930CFAB71"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343978&GUID=FE132BD0-E6B6-4839-A34D-EA574E3D8A14"
+tally = "8:8"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Nays"
+cohen = "Nays"
+dicicco = "Ayes"
+goode = "Nays"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Nays"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Nays"
+reynolds_brown = "Nays"
+rizzo = "Ayes"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 6

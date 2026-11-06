@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2002-09-26"
+file_number = "020593"
+file_year = "2002"
+final_action = "2002-09-26"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = "Recognizing the Legacy of William Penn on the anniversary of his birth, October 24th."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226609&GUID=BBF993D8-390F-42DF-922C-685DDCD0DF76&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341244&GUID=18915791-D038-426D-8015-C19E87971CAD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341245&GUID=A7EFD088-E93A-4AFD-BBF5-30C935895084"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341246&GUID=CD6100AD-47BE-40B7-8137-E398429C8B7D"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2002-05-02"
+file_number = "020274"
+file_year = "2002"
+final_action = "2002-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Morris street, Thirty-second street, Tasker avenue, Thirtieth street, Morris street, Twenty-ninth street, New Hope street and Vare avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226290&GUID=E758C089-F09F-4C30-B424-8A3EAD433944&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2002
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2002-09-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340747&GUID=1BAE46F9-8D9E-4C12-B64A-60704E4DC2C7"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340428&GUID=35B302BB-5094-4390-8F9F-4DB3536A5381"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340531&GUID=EC2C1B47-CB98-4782-A415-25570C29606E"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340255&GUID=087671F8-FFF9-4A71-BBEC-B8B71824FA01"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340256&GUID=F0C78676-F85B-49D0-BE0C-94C6D733DB65"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340378&GUID=C3C7D8E9-DA54-42C2-9E45-947F1301A259"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2002-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339781&GUID=2FD63FBC-B4E7-4651-947B-B8A89CB286BF"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2002-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340238&GUID=3C7F8335-9BA2-4814-9648-C91130CD40C7"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340239&GUID=3AECD1F3-F8AC-4185-AFDF-60359CDD8C59"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339605&GUID=6183D4E8-24A9-46F5-AFCC-998FBCBAE9CA"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339606&GUID=9FBB946E-E114-42B6-9760-37847F99D6E2"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340531&GUID=EC2C1B47-CB98-4782-A415-25570C29606E"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

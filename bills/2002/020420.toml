@@ -1,0 +1,127 @@
+committee = "CITY COUNCIL"
+file_created = "2002-06-06"
+file_number = "020420"
+file_year = "2002"
+final_action = "2002-06-06"
+outcome = "passed"
+prime_sponsor = "ortiz"
+status = "ENACTED"
+title = "Urging the United States Senate to reject the nomination of Judge D. Brooks Smith to the Third Circuit Court of Appeals."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226436&GUID=7CD49BD3-313D-4558-B758-34A694691795&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340493&GUID=6A9057EB-30B9-48D6-A64C-8654E8FA9E9A"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340494&GUID=8D8F104B-947B-4BDE-84EE-EC91FA798ABB"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340495&GUID=A116A2F4-1BB0-4C27-B5AD-CBEA280111E7"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340493&GUID=6A9057EB-30B9-48D6-A64C-8654E8FA9E9A"
+tally = "14:3"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Nays"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 10

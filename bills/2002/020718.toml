@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2002-11-14"
+file_number = "020718"
+file_year = "2002"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by adding a new Section 19-1801.1 providing for a cap on tax increases, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226734&GUID=D24ACE28-9C8F-4300-97EE-097AEE3E611B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2002
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6342265&GUID=CABB6111-AC05-42A8-9646-333109D4A94A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6342266&GUID=AFA2C88E-6F3D-47F7-BD6B-127A4E776065"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801.1 - Cap on Tax Increases"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

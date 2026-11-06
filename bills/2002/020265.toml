@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2002-04-25"
+file_number = "020265"
+file_year = "2002"
+final_action = "2002-04-25"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Honoring Ernesta Drinker Ballard."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226281&GUID=51973C01-90E6-4B46-BA51-E5BDD21AE2EA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339463&GUID=7F4C8A17-C436-4215-8047-CEACBD68C73A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339464&GUID=321F39F7-7438-4FAF-9356-CE0165B96002"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339465&GUID=5487BCA0-5B2A-41A9-AB66-621277ED2D83"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

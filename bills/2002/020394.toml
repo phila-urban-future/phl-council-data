@@ -1,0 +1,121 @@
+committee = "CITY COUNCIL"
+file_created = "2002-05-30"
+file_number = "020394"
+file_year = "2002"
+final_action = "2002-05-30"
+outcome = "passed"
+prime_sponsor = "ortiz"
+status = "ADOPTED"
+title = "Calling on Mayor Street and Police Commissioner Johnson to oppose a new federal policy which would provide state and local law enforcement agencies with the legal authority to arrest and detain persons for violations of federal immigration laws and calling on Mayor Street to issue an Executive Order prohibiting all City departments and agencies, including the Philadelphia Police Department, from requesting information about or otherwise investigating or assisting in the investigation of the citizenship or residency status of any person unless such inquiry or investigation is required by statut"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226410&GUID=C7FB28FF-B1DC-403C-B125-43EAAEE526F8&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340098&GUID=8B94947D-55BE-493B-9F1B-F573B56B5C11"
+result = "Pass"
+seq = 0
+tally = "11:5"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340099&GUID=DD6AF800-3A35-4B72-8D30-A8EA99AFEA5F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340100&GUID=BEE268BF-7F40-41E0-930D-F9EC03D0DC96"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2002-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340098&GUID=8B94947D-55BE-493B-9F1B-F573B56B5C11"
+tally = "11:5"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+longstreth = "Nays"
+mariano = "Nays"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Absent"
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 9

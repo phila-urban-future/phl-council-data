@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2002-09-12"
+file_number = "020506"
+file_year = "2002"
+final_action = "2002-09-12"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 020225, entitled "An Ordinance amending Title 14 of The Philadelphia Code, entitled 'Zoning and Planning,' by amending Chapter 14-200 entitled 'Residential Districts' by amending Section 14-223 entitled 'RC-3' Residential District, by making certain technical amendments, under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226522&GUID=CC2D815B-F8EB-4123-8876-8B9E6ADF8F0D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2002
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340792&GUID=586C8507-1FBE-40CF-ABA5-358F15FE4AAC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340799&GUID=EE3CFCCA-B006-4878-BF04-69C6F4223073"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340800&GUID=6B766BB4-8A8E-4596-A30D-CA9B6E010952"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

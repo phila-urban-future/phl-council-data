@@ -1,0 +1,135 @@
+committee = "Committee on Rules"
+file_created = "2002-02-21"
+file_number = "020088"
+file_year = "2002"
+final_action = "2002-03-21"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps, by changing the zoning designations of certain areas of land located within an area bounded by Oregon avenue, Nineteenth street, Johnston street and Twentieth street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226104&GUID=B109A947-685D-4CF9-917D-88EC12467E05&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2002
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2002-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338751&GUID=D4E446F6-94E8-4FE1-BDD4-DB1724BF4F5B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338497&GUID=6BC472A8-15F4-4FFD-8988-3DA568BB94E5"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2002-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338749&GUID=BB5BC8C1-0F8D-49F8-8751-2CCE4132D00C"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338050&GUID=463C61A7-748D-425E-9000-0FCD8C1C38E4"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338368&GUID=614D44A1-EC3D-4749-9DBB-0C5AE874C5B6"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338369&GUID=9CB5E3C2-142C-4189-8925-20F8BB38BD82"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338455&GUID=65F1C5EB-279D-4C9F-ADB3-D2F8D453C29F"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338464&GUID=A9264890-B4B3-474C-88F4-85A511558BA2"
+seq = 7
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338466&GUID=D799A7B7-254B-4B11-BCA0-B96DE0437D7A"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338115&GUID=1528FBAA-8934-4D8F-A212-17266BDB8394"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338116&GUID=033654CD-918C-4600-95B3-4C2FE83506F2"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2002-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338749&GUID=BB5BC8C1-0F8D-49F8-8751-2CCE4132D00C"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

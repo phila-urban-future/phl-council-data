@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2002-04-25"
+file_number = "020266"
+file_year = "2002"
+final_action = "2002-04-25"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Honoring F. Eugene Dixon, Jr."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226282&GUID=687963C4-DD61-4F45-BA04-40C520DC6AB8&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339460&GUID=D4050584-CAEC-4E30-9A67-F5DF31956587"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339461&GUID=A2971AD2-03A7-4105-BDEC-58B09F260540"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339462&GUID=844308F7-7EAD-446D-8AD1-5A0A1C771006"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2002-02-28"
+file_number = "020132"
+file_year = "2002"
+final_action = "2002-02-28"
+index_terms = ["STREET RENAMING"]
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = 'Also naming that part of Monument Road from Wynnefield Avenue to North 49th Street as "Kearsley Road."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226148&GUID=C3DABA55-7929-4DE4-9550-DCD49AA7E31A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338253&GUID=A94BD5CE-9B13-4050-B184-2B1CE4C38BB5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338254&GUID=5E566787-CB0A-45DD-80E0-359A3782D5E6"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338255&GUID=6DCB6901-1316-40C0-9DDB-532941FFD296"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

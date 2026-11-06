@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2002-09-12"
+file_number = "020523"
+file_year = "2002"
+final_action = "2002-09-12"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Supporting the Order Sons of Italy in America in their efforts to secure the issuance of a commemorative stamp by the United States Post Office in honor of United States Marine Corps Sergeant John Basilone."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226539&GUID=139054B2-7F23-4FF8-8B90-F9F3FFFFC326&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340995&GUID=A33A5255-AD9F-4442-BFD7-A96FFAD30B62"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340996&GUID=C0A930FA-517D-425E-8273-EB5134B9FF0B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340997&GUID=D2357573-0D63-411B-8AEB-EE5344A79316"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

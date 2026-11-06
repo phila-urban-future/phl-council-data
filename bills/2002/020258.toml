@@ -1,0 +1,56 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2002-04-25"
+file_number = "020258"
+file_year = "2002"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by providing for an administrative fee for the issuance of a license to carry a firearm, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226274&GUID=D39083FE-80EC-4A2F-BAFF-5CD7AD8E33B2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2002
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339435&GUID=EC305537-BBEF-4E0E-9BA8-B8F4931F6709"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6339436&GUID=D7134D6C-33BE-4A75-9A9F-5E1EB2D640B1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-800 - Safety, 10-831 - Fee for Firearms License"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 3

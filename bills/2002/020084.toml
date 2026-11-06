@@ -1,0 +1,149 @@
+committee = "Committee on Law and Government"
+file_created = "2002-02-14"
+file_number = "020084"
+file_year = "2002"
+index_terms = ["REDISTRICTING"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = "Proposing an amendment to Section 2-102 of the Philadelphia Home Rule Charter, relating to the redistricting of the City to revise the boundaries of the councilmanic districts after each decennial census, and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226100&GUID=796C42EE-F124-4A68-80BC-31F339B3A183&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2002
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346384&GUID=04E5C983-59A0-443C-9D22-07EDE45EFDC5"
+seq = 0
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346540&GUID=5115A88B-A158-4ABA-8CB0-9215D7940900"
+result = "Fail"
+seq = 1
+tally = "11:5"
+
+[[actions]]
+action = "RECONSIDERED"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346630&GUID=B0B2FD1D-5780-4B28-BFCA-7E2C7F023EFE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346631&GUID=2B84AFB2-B49D-449B-88C4-439294BEC2D6"
+seq = 3
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
+body = "CITY COUNCIL"
+date = "2003-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346310&GUID=A4251F44-7402-4061-9660-130EBF0613D4"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2003-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349673&GUID=B0B0923B-AB2A-45D7-94E6-211A43DF5611"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Law and Government"
+date = "2003-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349687&GUID=DD2E5956-3045-406D-93F3-CC0F14944450"
+seq = 6
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343219&GUID=40D16133-5D9A-4028-BF53-079FCB872AD2"
+result = "Pass"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343220&GUID=2AEF66AB-16D6-43D0-A259-CF32A43196B5"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[roll_calls]]
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346540&GUID=5115A88B-A158-4ABA-8CB0-9215D7940900"
+tally = "11:5"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 6

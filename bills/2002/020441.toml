@@ -1,0 +1,68 @@
+committee = "CITY COUNCIL"
+file_created = "2002-06-13"
+file_number = "020441"
+file_year = "2002"
+final_action = "2002-06-13"
+index_terms = ["NEIGHBORHOOD TRANSFORMATION INITIATIVE"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = 'Discharging the Council Committee on Finance from further consideration of Resolution No. 020285, entitled "A Resolution approving the annual Program Statement and Budget for the expenditure of the Neighborhood Transformation Initiative (NTI) Bond Proceeds for Fiscal Year 2003."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226457&GUID=AD49A903-50E8-410A-B78C-AA21B286F301&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2002
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340640&GUID=D640B23F-D0E0-4620-BCCE-2B2DFE7A4C4E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340694&GUID=499787BF-D5F6-429D-A848-2CBC186F1EBE"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340695&GUID=CA5FEE2D-2635-429A-B8E9-5CB6D63FE60A"
+result = "Pass"
+seq = 2
+tally = "10:7"
+
+[[roll_calls]]
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340695&GUID=CA5FEE2D-2635-429A-B8E9-5CB6D63FE60A"
+tally = "10:7"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Nays"
+dicicco = "Nays"
+goode = "Ayes"
+kenney = "Nays"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Nays"
+o_neill = "Ayes"
+ortiz = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

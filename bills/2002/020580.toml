@@ -1,0 +1,89 @@
+committee = "CITY COUNCIL"
+file_created = "2002-09-19"
+file_number = "020580"
+file_year = "2002"
+final_action = "2002-09-19"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Authorizing City Council to retain counsel to file a lawsuit to compel the Administration to enforce Bill Number 010659, an ordinance duly enacted by the City Council of Philadelphia which became law on September 12, 2002."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226596&GUID=033F9B70-BC6B-46F8-A10F-58C7CAEE5335&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2002
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2002-09-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341199&GUID=C2FF5433-A27A-4AB1-9813-1F2410C38BC1"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-09-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341200&GUID=18AEC518-F9ED-4FF0-9121-9A2B48227E20"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-09-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341201&GUID=7543A162-AFC1-4410-B477-D5FCCF748AD5"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 8

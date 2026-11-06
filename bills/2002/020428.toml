@@ -1,0 +1,45 @@
+committee = "Committee on Rules"
+file_created = "2002-06-13"
+file_number = "020428"
+file_year = "2002"
+index_terms = ["SIDEWALK BEHAVIOR"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 10-600 of The Philadelphia Code, entitled "Public Places - Prohibited Conduct," by amending Section 10-611, entitled "Sidewalk Behavior," by amending the enforcement and penalties provisions; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226444&GUID=8272C63B-72BE-47FE-ADD0-7770C93FBA47&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2002
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340609&GUID=47AC2997-E4C1-4E66-A2BF-315A9C62A5E9"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340610&GUID=89389662-549A-42B3-BC7F-BCF5515E0624"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-600 - Public Places-Prohibited Conduct"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

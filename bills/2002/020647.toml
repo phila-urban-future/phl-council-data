@@ -1,0 +1,134 @@
+committee = "Committee on Finance"
+file_created = "2002-10-24"
+file_number = "020647"
+file_year = "2002"
+final_action = "2003-03-27"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ENACTED"
+title = 'Amending Section 19-1303(4) of The Philadelphia Code, entitled "Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties," by extending the exemption period for certain existing grants of exemption, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226663&GUID=E07574F9-E1D4-4B3B-88B9-AC77EDF74370&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2003-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346096&GUID=9F72EA1A-39F3-4DA8-AB81-841BFB736262"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345730&GUID=8CE31DFE-F2CA-4E4B-B6CE-0D8148B30610"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345872&GUID=55068536-0F56-4A8A-9118-1798DB57F108"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345676&GUID=AD5C4297-78E5-494C-AC4B-769167A39F0D"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345677&GUID=838A64E9-35A2-435C-A5A3-B8AA1B16F747"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345707&GUID=2835E527-B75F-42F7-86D1-F8BE16DF9B7C"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2003-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343838&GUID=E359BCA3-3F1A-4C77-BA25-52A2D2A682D5"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2003-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344049&GUID=99A70897-C5A4-4D24-9FEF-9A0775DC301F"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2003-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344050&GUID=A79F515D-713A-462B-8E0F-2181BF0EE5AF"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2002-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341812&GUID=4B296D36-AE01-487D-8549-B97CDA19DA0B"
+result = "Pass"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2002-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341817&GUID=605B55A8-A7DA-4F0B-AA20-27B9CF09AD82"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345872&GUID=55068536-0F56-4A8A-9118-1798DB57F108"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1
