@@ -6,10 +6,12 @@ listed_date = "2016-06-16"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "jones", "quinones_sanchez", "reynolds_brown", "taubenberger"]
 transcript_key = "2711419-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2711419?docType=30&FileName=ru061616.pdf"
 
 [[motions]]
 file_numbers = ["160398", "160460"]
+legistar_action_matched = ["160398", "160460"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2016-06-06"
 members_present = ["bass", "blackwell", "domb", "greenlee", "jones", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "1218696-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1218696?docType=30&FileName=li060616.pdf"
 
 [[motions]]
 file_numbers = ["160115", "160365-A"]
+legistar_action_matched = ["160115", "160365-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160115", "160249", "160303", "160365-A", "160468", "160469"]
+legistar_action_matched = ["160115", "160249", "160303", "160365-A", "160468", "160469"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2016-11-16"
 members_present = ["bass", "clarke_darrell", "greenlee", "gym", "johnson_kenyatta", "oh", "quinones_sanchez", "reynolds_brown", "taubenberger"]
 transcript_key = "2003346-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2003346?docType=30&FileName=ph111616.pdf"
 
 [[motions]]
 file_numbers = ["160052"]
+legistar_action_matched = ["160052"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160811"]
+legistar_action_matched = ["160811"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160618"]
+legistar_action_matched = ["160618"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160618"]
+legistar_action_matched = ["160618"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -328,6 +333,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160609"]
+legistar_action_matched = ["160609"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7

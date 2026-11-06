@@ -6,10 +6,12 @@ listed_date = "2016-10-24"
 members_present = ["blackwell", "domb", "green_derek", "gym", "jones", "oh", "parker", "taubenberger"]
 transcript_key = "6128002-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6128002?docType=30&FileName=ce102416.pdf"
 
 [[motions]]
 file_numbers = ["160709-A"]
+legistar_action_matched = ["160709-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

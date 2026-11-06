@@ -6,10 +6,12 @@ listed_date = "2016-02-04"
 members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "205726-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/205726?docType=30&FileName=wh020416.pdf"
 
 [[motions]]
 file_numbers = ["160035", "160036", "160037", "160038"]
+legistar_action_matched = ["160035", "160036", "160037", "160038"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

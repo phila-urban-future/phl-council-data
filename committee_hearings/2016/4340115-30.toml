@@ -6,10 +6,12 @@ listed_date = "2016-06-08"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "4340115-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4340115?docType=30&FileName=wh060816.pdf"
 
 [[motions]]
 file_numbers = ["160583", "160584", "160585", "160586", "160587", "160588"]
+legistar_action_matched = ["160583", "160584", "160585", "160586", "160587", "160588"]
 motion = "favorable"
 outcome = "unknown"
 seq = 1
@@ -103,6 +105,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160172"]
+legistar_action_matched = ["160172"]
 motion = "amend"
 outcome = "failed"
 seq = 2
@@ -196,6 +199,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160172"]
+legistar_action_matched = ["160172"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -289,6 +293,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160172"]
+legistar_action_matched = ["160172"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -382,6 +387,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160176"]
+legistar_action_matched = ["160176"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -475,6 +481,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160176"]
+legistar_action_matched = ["160176"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -568,6 +575,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160552"]
+legistar_action_matched = ["160552"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -661,6 +669,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160552"]
+legistar_action_matched = ["160552"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

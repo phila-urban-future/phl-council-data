@@ -6,10 +6,12 @@ listed_date = "2016-02-16"
 members_present = ["greenlee", "johnson_kenyatta", "oh", "squilla", "taubenberger"]
 transcript_key = "7298873-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7298873?docType=30&FileName=ss021616.pdf"
 
 [[motions]]
 file_numbers = ["160008"]
+legistar_action_matched = ["160008"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160008", "160011", "160014", "160017", "160071", "160092", "160093"]
+legistar_action_matched = ["160008", "160011", "160014", "160017", "160071", "160092", "160093"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160007"]
+legistar_action_matched = ["160007"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

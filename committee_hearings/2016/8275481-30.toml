@@ -6,10 +6,12 @@ listed_date = "2016-11-22"
 members_present = ["bass", "clarke_darrell", "green_derek", "greenlee", "gym", "henon", "johnson_kenyatta", "oh", "quinones_sanchez"]
 transcript_key = "8275481-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8275481?docType=30&FileName=lg112216.pdf"
 
 [[motions]]
 file_numbers = ["160840"]
+legistar_action_matched = ["160840"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160679", "160840"]
+legistar_action_matched = ["160679", "160840"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160971"]
+legistar_action_matched = ["160971"]
 motion = "other"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160972"]
+legistar_action_matched = ["160972"]
 motion = "other"
 outcome = "carried"
 seq = 4
@@ -222,6 +227,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160972", "160981"]
+legistar_action_matched = ["160972", "160981"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

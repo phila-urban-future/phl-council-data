@@ -6,10 +6,12 @@ listed_date = "2016-11-30"
 members_present = ["bass", "clarke_darrell", "green_derek", "greenlee", "henon", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "2066222-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2066222?docType=30&FileName=ru113016.pdf"
 
 [[motions]]
 file_numbers = ["160720", "160808", "160916", "160919", "160920", "160921", "160966", "160969"]
+legistar_action_matched = ["160720", "160808", "160916", "160919", "160920", "160921", "160966", "160969"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160720", "160808", "160916", "160919", "160920", "160921", "160947", "160951", "160966", "160969"]
+legistar_action_matched = ["160720", "160808", "160916", "160919", "160920", "160921", "160947", "160951", "160966", "160969"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160720"]
+legistar_action_matched = ["160720"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

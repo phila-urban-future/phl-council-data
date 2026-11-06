@@ -6,10 +6,12 @@ listed_date = "2016-06-16"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "oh", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "8153730-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8153730?docType=30&FileName=wh061616.pdf"
 
 [[motions]]
 file_numbers = ["160634", "160635", "160636", "160637", "160647", "160648", "160649", "160650", "160651", "160652"]
+legistar_action_matched = ["160634", "160635", "160636", "160637", "160647", "160648", "160649", "160650", "160651", "160652"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

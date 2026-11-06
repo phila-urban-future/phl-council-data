@@ -6,10 +6,12 @@ listed_date = "2016-06-07"
 members_present = ["bass", "greenlee", "henon", "johnson_kenyatta", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "1051843-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1051843?docType=30&FileName=ru060716.pdf"
 
 [[motions]]
 file_numbers = ["160223", "160272", "160276", "160299", "160300", "160330-A", "160335", "160336", "160369", "160516", "160518", "160521", "160525-A"]
+legistar_action_matched = ["160223", "160272", "160276", "160299", "160300", "160330-A", "160335", "160336", "160369", "160516", "160518", "160521", "160525-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160223", "160272", "160275", "160276", "160299", "160300", "160302-A", "160327", "160328", "160330-A", "160335", "160336", "160369", "160512", "160515", "160516", "160518", "160521", "160522", "160525-A", "160526"]
+legistar_action_matched = ["160223", "160272", "160275", "160276", "160299", "160300", "160302-A", "160327", "160328", "160330-A", "160335", "160336", "160369", "160512", "160515", "160516", "160518", "160521", "160522", "160525-A", "160526"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

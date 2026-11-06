@@ -6,10 +6,12 @@ listed_date = "2016-05-16"
 members_present = ["clarke_darrell", "green_derek", "greenlee", "gym", "oh"]
 transcript_key = "6777947-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6777947?docType=30&FileName=lg051616.pdf"
 
 [[motions]]
 file_numbers = ["160072"]
+legistar_action_matched = ["160072"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2016-11-28"
 members_present = ["domb", "henon", "oh", "parker", "quinones_sanchez"]
 transcript_key = "3796761-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3796761?docType=30&FileName=lc112816.pdf"
 
 [[motions]]
 file_numbers = ["161007"]
+legistar_action_matched = ["161007"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["161007"]
+legistar_action_matched = ["161007"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["161013"]
+legistar_action_matched = ["161013"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["161013"]
+legistar_action_matched = ["161013"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

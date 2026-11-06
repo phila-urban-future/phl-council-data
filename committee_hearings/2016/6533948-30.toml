@@ -6,10 +6,12 @@ listed_date = "2016-06-07"
 members_present = ["greenlee", "oh", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "6533948-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6533948?docType=30&FileName=ss060716.pdf"
 
 [[motions]]
 file_numbers = ["160279"]
+legistar_action_matched = ["160279"]
 motion = "other"
 outcome = "carried"
 seq = 1
@@ -75,6 +77,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160224", "160274", "160363", "160368", "160397", "160403", "160404", "160405", "160459", "160461", "160513", "160520", "160527", "160528", "160555", "160556", "160558", "160559", "160564", "160565", "160566"]
+legistar_action_matched = ["160224", "160274", "160363", "160368", "160397", "160403", "160404", "160405", "160459", "160461", "160513", "160520", "160527", "160528", "160555", "160556", "160558", "160559", "160564", "160565", "160566"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

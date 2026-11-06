@@ -6,10 +6,12 @@ listed_date = "2016-06-09"
 members_present = ["domb", "greenlee", "gym", "jones", "quinones_sanchez"]
 transcript_key = "3205736-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3205736?docType=30&FileName=li060916.pdf"
 
 [[motions]]
 file_numbers = ["160462", "160472"]
+legistar_action_matched = ["160462", "160472"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

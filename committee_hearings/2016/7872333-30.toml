@@ -6,10 +6,12 @@ listed_date = "2016-06-08"
 members_present = ["bass", "henon", "jones", "oh", "parker"]
 transcript_key = "7872333-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7872333?docType=30&FileName=pr060816.pdf"
 
 [[motions]]
 file_numbers = ["160388"]
+legistar_action_matched = ["160388"]
 motion = "other"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160301"]
+legistar_action_matched = ["160301"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160458"]
+legistar_action_matched = ["160458"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160473"]
+legistar_action_matched = ["160473"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -174,6 +179,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160557"]
+legistar_action_matched = ["160557"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -207,6 +213,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["160304"]
+legistar_action_matched = ["160304"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
