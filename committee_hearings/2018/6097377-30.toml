@@ -6,11 +6,13 @@ listed_date = "2018-12-05"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "greenlee", "henon", "oh", "parker", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "6097377-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6097377?docType=30&FileName=fi120518.pdf"
 
 [[motions]]
 file_numbers = ["171009"]
+legistar_action_matched = ["171009"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -74,6 +76,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["171009"]
+legistar_action_matched = ["171009"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -137,6 +140,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180522"]
+legistar_action_matched = ["180522"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -200,6 +204,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180909"]
+legistar_action_matched = ["180909"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -263,6 +268,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180909"]
+legistar_action_matched = ["180909"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -326,6 +332,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["108935", "180935"]
+legistar_action_matched = ["180935"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -389,6 +396,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180994"]
+legistar_action_matched = ["180994"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -452,6 +460,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["181043"]
+legistar_action_matched = ["181043"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8

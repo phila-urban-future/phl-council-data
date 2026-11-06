@@ -6,10 +6,12 @@ listed_date = "2018-11-14"
 members_present = ["domb", "johnson_kenyatta", "jones", "oh", "reynolds_brown", "taubenberger"]
 transcript_key = "8017799-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8017799?docType=30&FileName=tr111418.pdf"
 
 [[motions]]
 file_numbers = ["180974"]
+legistar_action_matched = ["180974"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180965"]
+legistar_action_matched = ["180965"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180965"]
+legistar_action_matched = ["180965"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

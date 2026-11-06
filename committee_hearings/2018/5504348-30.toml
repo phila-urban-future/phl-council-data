@@ -6,10 +6,12 @@ listed_date = "2018-11-28"
 members_present = ["domb", "greenlee", "gym", "henon", "oh"]
 transcript_key = "5504348-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5504348?docType=30&FileName=pp112818.pdf"
 
 [[motions]]
 file_numbers = ["180602", "180906", "180951"]
+legistar_action_matched = ["180602", "180906", "180951"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

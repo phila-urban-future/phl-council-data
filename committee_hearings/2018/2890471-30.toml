@@ -6,10 +6,12 @@ listed_date = "2018-10-16"
 members_present = ["blackwell", "green_derek", "greenlee", "gym", "johnson_kenyatta", "jones", "taubenberger"]
 transcript_key = "2890471-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2890471?docType=30&FileName=ps101618.pdf"
 
 [[motions]]
 file_numbers = ["180699"]
+legistar_action_matched = ["180699"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

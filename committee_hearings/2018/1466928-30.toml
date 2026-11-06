@@ -6,10 +6,12 @@ listed_date = "2018-06-04"
 members_present = ["bass", "blackwell", "domb", "gym", "henon", "oh", "parker", "taubenberger"]
 transcript_key = "1466928-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1466928?docType=30&FileName=ho060418.pdf"
 
 [[motions]]
 file_numbers = ["180430"]
+legistar_action_matched = ["180430"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

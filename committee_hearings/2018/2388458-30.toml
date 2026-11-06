@@ -6,10 +6,12 @@ listed_date = "2018-04-30"
 members_present = ["clarke_darrell", "domb", "greenlee", "henon", "jones"]
 transcript_key = "2388458-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2388458?docType=30&FileName=pp043018.pdf"
 
 [[motions]]
 file_numbers = ["171084", "180011", "180104", "180105", "180106", "180177", "180237", "180239", "180350"]
+legistar_action_matched = ["171084", "180011", "180104", "180105", "180106", "180177", "180237", "180239", "180350"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

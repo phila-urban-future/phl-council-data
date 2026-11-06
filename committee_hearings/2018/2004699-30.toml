@@ -6,10 +6,12 @@ listed_date = "2018-04-02"
 members_present = ["blackwell", "domb", "green_derek", "johnson_kenyatta", "jones", "oh", "parker", "reynolds_brown", "taubenberger"]
 transcript_key = "2004699-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2004699?docType=30&FileName=ce040218.pdf"
 
 [[motions]]
 file_numbers = ["170956"]
+legistar_action_matched = ["170956"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

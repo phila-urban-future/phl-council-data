@@ -6,10 +6,12 @@ listed_date = "2018-12-05"
 members_present = ["domb", "johnson_kenyatta", "parker", "squilla", "taubenberger"]
 transcript_key = "1422623-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1422623?docType=30&FileName=tr120518.pdf"
 
 [[motions]]
 file_numbers = ["180972"]
+legistar_action_matched = ["180972"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180972", "181007"]
+legistar_action_matched = ["180972", "181007"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

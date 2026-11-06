@@ -6,10 +6,12 @@ listed_date = "2018-12-03"
 members_present = ["blackwell", "domb", "green_derek", "greenlee", "henon", "johnson_kenyatta", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "7990213-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7990213?docType=30&FileName=li120318.pdf"
 
 [[motions]]
 file_numbers = ["180700", "180953"]
+legistar_action_matched = ["180700", "180953"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["171112", "180700", "180745", "180746", "180953", "180992-A"]
+legistar_action_matched = ["171112", "180700", "180745", "180746", "180953", "180992-A"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

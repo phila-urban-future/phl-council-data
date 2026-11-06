@@ -6,10 +6,12 @@ listed_date = "2018-06-05"
 members_present = ["bass", "green_derek", "greenlee", "gym", "henon", "jones", "oh", "o_neill", "squilla"]
 transcript_key = "1948843-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1948843?docType=30&FileName=lg060518.pdf"
 
 [[motions]]
 file_numbers = ["180240", "180241", "180249"]
+legistar_action_matched = ["180240", "180241", "180249"]
 motion = "hold"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180398"]
+legistar_action_matched = ["180398"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180412"]
+legistar_action_matched = ["180412"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180398", "180412"]
+legistar_action_matched = ["180398", "180412"]
 motion = "amend"
 outcome = "unknown"
 seq = 4
@@ -222,6 +227,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180398", "180412"]
+legistar_action_matched = ["180398", "180412"]
 motion = "amend"
 outcome = "unknown"
 seq = 5

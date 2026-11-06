@@ -6,11 +6,13 @@ listed_date = "2018-02-28"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "gym", "jones", "oh", "reynolds_brown"]
 transcript_key = "6677762-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6677762?docType=30&FileName=lg022818.pdf"
 
 [[motions]]
 file_numbers = ["180098"]
+legistar_action_matched = ["180098"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -54,6 +56,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180098"]
+legistar_action_matched = ["180098"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -97,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180112"]
+legistar_action_matched = ["180112"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -140,6 +144,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180112"]
+legistar_action_matched = ["180112"]
 motion = "amend"
 outcome = "carried"
 seq = 4

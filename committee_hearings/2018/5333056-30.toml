@@ -6,10 +6,12 @@ listed_date = "2018-05-24"
 members_present = ["blackwell", "green_derek", "gym", "quinones_sanchez", "taubenberger"]
 transcript_key = "5333056-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5333056?docType=30&FileName=en052418.pdf"
 
 [[motions]]
 file_numbers = ["180234-A"]
+legistar_action_matched = ["180234-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180234-A"]
+legistar_action_matched = ["180234-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180234-A"]
+legistar_action_matched = ["180234-A"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3

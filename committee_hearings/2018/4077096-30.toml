@@ -6,10 +6,12 @@ listed_date = "2018-06-05"
 members_present = ["bass", "greenlee", "jones", "reynolds_brown", "taubenberger"]
 transcript_key = "4077096-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4077096?docType=30&FileName=ph060518.pdf"
 
 [[motions]]
 file_numbers = ["180457"]
+legistar_action_matched = ["180457"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180457"]
+legistar_action_matched = ["180457"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180457"]
+legistar_action_matched = ["180457"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

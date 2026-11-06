@@ -6,10 +6,12 @@ listed_date = "2018-06-12"
 members_present = ["bass", "blackwell", "greenlee", "henon", "johnson_kenyatta", "jones", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "6251134-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6251134?docType=30&FileName=ru061218.pdf"
 
 [[motions]]
 file_numbers = ["180100"]
+legistar_action_matched = ["180100"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180295", "180346-A", "180423", "180424", "180451", "180463", "180496", "180498", "180507", "180510", "180511"]
+legistar_action_matched = ["180346-A", "180423", "180424", "180451", "180463", "180496", "180507", "180510", "180511"]
 motion = "amend"
 outcome = "carried"
 seq = 2

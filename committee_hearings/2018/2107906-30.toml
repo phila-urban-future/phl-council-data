@@ -6,10 +6,12 @@ listed_date = "2018-06-07"
 members_present = ["greenlee", "gym", "henon", "jones", "oh"]
 transcript_key = "2107906-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2107906?docType=30&FileName=pp060718.pdf"
 
 [[motions]]
 file_numbers = ["180367", "180453", "180455", "180456", "180462", "180508"]
+legistar_action_matched = ["180367", "180453", "180455", "180456", "180462", "180508"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

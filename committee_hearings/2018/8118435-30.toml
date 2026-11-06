@@ -6,10 +6,12 @@ listed_date = "2018-02-27"
 members_present = ["clarke_darrell", "greenlee", "henon", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "8118435-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8118435?docType=30&FileName=ru022718.pdf"
 
 [[motions]]
 file_numbers = ["171003"]
+legistar_action_matched = ["171003"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170995", "170996", "171002", "171003", "171128", "171129", "171130", "180005", "180075"]
+legistar_action_matched = ["170995", "170996", "171002", "171003", "171128", "171129", "171130", "180005", "180075"]
 motion = "amend"
 outcome = "carried"
 seq = 2

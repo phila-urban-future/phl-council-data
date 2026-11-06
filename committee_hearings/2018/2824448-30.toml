@@ -6,10 +6,12 @@ listed_date = "2018-06-11"
 members_present = ["domb", "greenlee", "jones", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "2824448-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2824448?docType=30&FileName=li061118.pdf"
 
 [[motions]]
 file_numbers = ["180348", "180464", "180521"]
+legistar_action_matched = ["180348", "180464", "180521"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

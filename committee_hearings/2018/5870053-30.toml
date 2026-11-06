@@ -6,10 +6,12 @@ listed_date = "2018-11-19"
 members_present = ["domb", "green_derek", "johnson_kenyatta", "oh", "parker", "reynolds_brown", "taubenberger"]
 transcript_key = "5870053-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5870053?docType=30&FileName=ce111918.pdf"
 
 [[motions]]
 file_numbers = ["180704", "180975"]
+legistar_action_matched = ["180704", "180975"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180704", "180975"]
+legistar_action_matched = ["180704", "180975"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

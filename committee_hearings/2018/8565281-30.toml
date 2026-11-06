@@ -6,10 +6,12 @@ listed_date = "2018-11-29"
 members_present = ["bass", "blackwell", "gym", "reynolds_brown", "taubenberger"]
 transcript_key = "8565281-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8565281?docType=30&FileName=en112918.pdf"
 
 [[motions]]
 file_numbers = ["170712"]
+legistar_action_matched = ["170712"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170712"]
+legistar_action_matched = ["170712"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

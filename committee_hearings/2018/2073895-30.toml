@@ -6,10 +6,12 @@ listed_date = "2018-02-27"
 members_present = ["blackwell", "clarke_darrell", "domb", "johnson_kenyatta"]
 transcript_key = "2073895-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2073895?docType=30&FileName=ap022718.pdf"
 
 [[motions]]
 file_numbers = ["180006"]
+legistar_action_matched = ["180006"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

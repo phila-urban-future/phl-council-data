@@ -6,10 +6,12 @@ listed_date = "2018-12-03"
 members_present = ["greenlee", "oh", "squilla", "taubenberger"]
 transcript_key = "7443475-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7443475?docType=30&FileName=ss120318.pdf"
 
 [[motions]]
 file_numbers = ["170517", "180742", "180865", "180910", "180941", "180942", "180995"]
+legistar_action_matched = ["170517", "180742", "180865", "180910", "180941", "180942", "180995"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

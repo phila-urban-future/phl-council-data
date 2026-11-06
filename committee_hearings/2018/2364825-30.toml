@@ -6,10 +6,12 @@ listed_date = "2018-05-21"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "greenlee", "gym", "henon", "johnson_kenyatta", "jones", "parker", "quinones_sanchez", "reynolds_brown", "taubenberger"]
 transcript_key = "2364825-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2364825?docType=30&FileName=wh052118.pdf"
 
 [[motions]]
 file_numbers = ["180108", "180124"]
+legistar_action_matched = ["180108", "180124"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180108"]
+legistar_action_matched = ["180108"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -156,6 +159,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180124"]
+legistar_action_matched = ["180124"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

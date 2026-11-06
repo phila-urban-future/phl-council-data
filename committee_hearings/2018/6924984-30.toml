@@ -6,10 +6,12 @@ listed_date = "2018-09-26"
 members_present = ["blackwell", "domb", "johnson_kenyatta", "oh", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "6924984-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6924984?docType=30&FileName=ap092618.pdf"
 
 [[motions]]
 file_numbers = ["180739", "180740", "180744"]
+legistar_action_matched = ["180739", "180740", "180744"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

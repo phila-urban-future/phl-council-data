@@ -6,10 +6,12 @@ listed_date = "2018-05-17"
 members_present = ["blackwell", "gym", "johnson_kenyatta", "jones", "parker", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "1090652-30"
 transcript_room_committee = "Children and Youth"
+transcript_room_committee_id = "2426369"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1090652?docType=30&FileName=cy051718.pdf"
 
 [[motions]]
 file_numbers = ["180368"]
+legistar_action_matched = ["180368"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

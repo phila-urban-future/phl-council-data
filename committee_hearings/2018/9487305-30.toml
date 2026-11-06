@@ -6,10 +6,12 @@ listed_date = "2018-04-12"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "henon", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "9487305-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9487305?docType=30&FileName=wh041218.pdf"
 
 [[motions]]
 file_numbers = ["180121", "180122", "180147"]
+legistar_action_matched = ["180121", "180122", "180147"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

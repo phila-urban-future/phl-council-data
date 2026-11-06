@@ -6,10 +6,12 @@ listed_date = "2018-11-29"
 members_present = ["blackwell", "clarke_darrell", "domb", "greenlee", "gym", "jones", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "7815555-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7815555?docType=30&FileName=wh112918.pdf"
 
 [[motions]]
 file_numbers = ["180672", "180674", "180919"]
+legistar_action_matched = ["180672", "180674", "180919"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2018-06-14"
 members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "gym", "jones", "oh", "parker", "taubenberger"]
 transcript_key = "1636395-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1636395?docType=30&FileName=wh061418.pdf"
 
 [[motions]]
 file_numbers = ["180403", "180470", "180471", "180578", "180579"]
+legistar_action_matched = ["180403", "180470", "180471", "180578", "180579"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

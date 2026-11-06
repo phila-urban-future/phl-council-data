@@ -6,10 +6,12 @@ listed_date = "2018-04-02"
 members_present = ["bass", "green_derek", "greenlee", "jones", "reynolds_brown", "taubenberger"]
 transcript_key = "4231467-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4231467?docType=30&FileName=ph040218.pdf"
 
 [[motions]]
 file_numbers = ["180215"]
+legistar_action_matched = ["180215"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
