@@ -1,0 +1,32 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr032221.pdf"
+hearing_date = "2021-03-22"
+listed_date = "2021-03-22"
+members_present = ["brooks", "domb", "green_derek", "johnson_kenyatta", "jones", "oh", "squilla"]
+transcript_key = "8138454-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8138454?docType=30&FileName=tr032221.pdf"
+
+[[motions]]
+file_numbers = ["210137"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 86
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

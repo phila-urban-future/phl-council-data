@@ -1,0 +1,62 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap020107.pdf"
+hearing_date = "2007-02-01"
+listed_date = "2007-02-01"
+members_present = ["clarke_darrell", "goode", "kelly", "krajewski", "miller", "ramos", "reynolds_brown", "rizzo", "savage"]
+transcript_key = "7270617-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7270617?docType=30&FileName=ap020107.pdf"
+
+[[motions]]
+file_numbers = ["070019"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 1
+turn = 37
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "caption"
+role = "present"

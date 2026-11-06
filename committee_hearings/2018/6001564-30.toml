@@ -1,0 +1,62 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp120618.pdf"
+hearing_date = "2018-12-06"
+listed_date = "2018-12-06"
+members_present = ["blackwell", "domb", "green_derek", "greenlee", "gym", "henon", "parker", "quinones_sanchez", "squilla"]
+transcript_key = "6001564-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6001564?docType=30&FileName=pp120618.pdf"
+
+[[motions]]
+file_numbers = ["181044", "181045"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 103
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

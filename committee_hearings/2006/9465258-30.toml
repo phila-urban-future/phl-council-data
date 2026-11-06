@@ -1,0 +1,21 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap061406.pdf"
+hearing_date = "2006-06-14"
+listed_date = "2006-06-14"
+transcript_key = "9465258-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9465258?docType=30&FileName=ap061406.pdf"
+
+[[motions]]
+file_numbers = ["060503"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 13
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,149 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi120621.pdf"
+hearing_date = "2021-12-06"
+listed_date = "2021-12-06"
+members_present = ["bass", "domb", "green_derek", "jones", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "1856850-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1856850?docType=30&FileName=fi120621.pdf"
+
+[[motions]]
+file_numbers = ["210782"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 96
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210782"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210783"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 110
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210782", "210783"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 115
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210864"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 120
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

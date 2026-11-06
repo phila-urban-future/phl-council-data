@@ -1,0 +1,34 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li061511.pdf"
+hearing_date = "2011-06-15"
+listed_date = "2011-06-15"
+transcript_key = "8388936-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8388936?docType=30&FileName=li061511.pdf"
+
+[[motions]]
+file_numbers = ["100613"]
+motion = "amend"
+outcome = "unknown"
+seq = 1
+turn = 202
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100613"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 204
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"

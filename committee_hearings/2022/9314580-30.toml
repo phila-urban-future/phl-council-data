@@ -1,0 +1,50 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap111622.pdf"
+hearing_date = "2022-11-16"
+listed_date = "2022-11-16"
+members_present = ["gilmore_richardson", "johnson_kenyatta", "jones", "oh", "o_neill", "thomas"]
+transcript_key = "9314580-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9314580?docType=30&FileName=ap111622.pdf"
+
+[[motions]]
+file_numbers = ["220869"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 195
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220866", "220867", "220868", "220869"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 201
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

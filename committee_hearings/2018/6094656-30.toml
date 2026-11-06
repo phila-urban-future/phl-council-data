@@ -1,0 +1,62 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh062118.pdf"
+hearing_date = "2018-06-21"
+listed_date = "2018-06-21"
+members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "henon", "oh", "quinones_sanchez", "reynolds_brown"]
+transcript_key = "6094656-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6094656?docType=30&FileName=wh062118.pdf"
+
+[[motions]]
+file_numbers = ["180657", "180658"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 15
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru051612.pdf"
+hearing_date = "2012-05-16"
+listed_date = "2012-05-16"
+members_present = ["bass", "goode", "green_bill", "kenney", "reynolds_brown", "tasco"]
+transcript_key = "4002601-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4002601?docType=30&FileName=ru051612.pdf"
+
+[[motions]]
+file_numbers = ["120214-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 184
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

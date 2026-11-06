@@ -1,0 +1,36 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce121112.pdf"
+hearing_date = "2012-12-11"
+listed_date = "2012-12-11"
+members_present = ["blackwell", "goode", "greenlee", "reynolds_brown"]
+transcript_key = "6764399-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6764399?docType=30&FileName=ce121112.pdf"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 3
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,275 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi061015.pdf"
+hearing_date = "2015-06-10"
+listed_date = "2015-06-10"
+members_present = ["blackwell", "goode", "greenlee", "henon", "squilla", "tasco"]
+transcript_key = "6259400-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6259400?docType=30&FileName=fi061015.pdf"
+
+[[motions]]
+file_numbers = ["150466-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150466-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 132
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150507"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 3
+turn = 136
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150509"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 4
+turn = 140
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["140607-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 153
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["140607-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 157
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["140607-AA", "150265"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 163
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

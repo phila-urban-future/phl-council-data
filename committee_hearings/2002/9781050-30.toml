@@ -1,0 +1,128 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap120502.pdf"
+hearing_date = "2002-12-05"
+listed_date = "2002-12-05"
+members_present = ["blackwell", "krajewski", "mariano", "miller", "nutter", "ortiz"]
+transcript_key = "9781050-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9781050?docType=30&FileName=ap120502.pdf"
+
+[[motions]]
+file_numbers = ["020729"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020730"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020731"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 43
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"

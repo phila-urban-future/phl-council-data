@@ -1,0 +1,37 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss120214.pdf"
+hearing_date = "2014-12-02"
+listed_date = "2014-12-02"
+members_present = ["greenlee", "neilson", "oh", "squilla"]
+transcript_key = "4198025-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4198025?docType=30&FileName=ss120214.pdf"
+
+[[motions]]
+file_numbers = ["140606", "140890", "140891", "140896", "140899", "140900", "140905", "140937", "140945", "140947"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

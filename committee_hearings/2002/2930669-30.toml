@@ -1,0 +1,37 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr013102.pdf"
+hearing_date = "2002-01-31"
+listed_date = "2002-01-31"
+members_present = ["dicicco", "goode", "mariano", "tasco"]
+transcript_key = "2930669-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2930669?docType=30&FileName=tr013102.pdf"
+
+[[motions]]
+file_numbers = ["010340"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 5
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,42 @@
+committee = "Committee on Children and Youth"
+date_source = "caption"
+file_name = "cy021716.pdf"
+hearing_date = "2016-02-17"
+listed_date = "2016-02-17"
+members_present = ["greenlee", "gym", "parker", "quinones_sanchez", "reynolds_brown"]
+transcript_key = "3864894-30"
+transcript_room_committee = "Children and Youth"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3864894?docType=30&FileName=cy021716.pdf"
+
+[[motions]]
+file_numbers = ["160009"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 18
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,65 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph113018.pdf"
+hearing_date = "2018-11-30"
+listed_date = "2018-11-30"
+members_present = ["bass", "greenlee", "reynolds_brown", "taubenberger"]
+transcript_key = "5442755-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5442755?docType=30&FileName=ph113018.pdf"
+
+[[motions]]
+file_numbers = ["180888-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 238
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180888-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 241
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "opposed"

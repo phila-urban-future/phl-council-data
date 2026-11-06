@@ -1,0 +1,92 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh021413.pdf"
+hearing_date = "2013-02-14"
+listed_date = "2013-02-14"
+members_present = ["bass", "blackwell", "clarke_darrell", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "kenney", "oh", "o_neill", "quinones_sanchez", "reynolds_brown", "squilla", "tasco"]
+transcript_key = "1942239-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1942239?docType=30&FileName=wh021413.pdf"
+
+[[motions]]
+file_numbers = ["120033", "120035", "120036", "120037", "120883", "130032", "130033", "130034", "130035", "130036", "130037", "130095"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 7
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,64 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh060723.pdf"
+hearing_date = "2023-06-07"
+listed_date = "2023-06-07"
+members_present = ["bass", "brooks", "clarke_darrell", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "lozada", "o_neill", "phillips", "squilla", "thomas", "vaughn"]
+transcript_key = "1652125-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1652125?docType=30&FileName=wh060723.pdf"
+
+[[motions]]
+file_numbers = ["230144", "230145", "230146", "230147", "230148", "230149", "230162", "230226", "230227", "230228", "230229", "230262"]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 92
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 2
+turn = 133
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"

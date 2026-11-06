@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru120810.pdf"
+hearing_date = "2010-12-08"
+listed_date = "2010-12-08"
+transcript_key = "1424343-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1424343?docType=30&FileName=ru120810.pdf"
+
+[[motions]]
+file_numbers = ["100079", "100784"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 433
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100753", "100784"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 435
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100753"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 437
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

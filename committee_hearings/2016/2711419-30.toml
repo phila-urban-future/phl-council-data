@@ -1,0 +1,52 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru061616.pdf"
+hearing_date = "2016-06-16"
+listed_date = "2016-06-16"
+members_present = ["blackwell", "clarke_darrell", "greenlee", "jones", "quinones_sanchez", "reynolds_brown", "taubenberger"]
+transcript_key = "2711419-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2711419?docType=30&FileName=ru061616.pdf"
+
+[[motions]]
+file_numbers = ["160398", "160460"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

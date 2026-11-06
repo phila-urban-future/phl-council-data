@@ -1,0 +1,65 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg111710.pdf"
+hearing_date = "2010-11-17"
+listed_date = "2010-11-17"
+members_present = ["dicicco", "goode", "greenlee", "kenney"]
+transcript_key = "7398721-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7398721?docType=30&FileName=lg111710.pdf"
+
+[[motions]]
+file_numbers = ["090588-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 22
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090588-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 26
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"

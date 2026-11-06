@@ -1,0 +1,141 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "COMMITTEE_ON_RULES_100725.pdf"
+hearing_date = "2025-10-07"
+listed_date = "2025-10-07"
+members_present = ["bass", "gauthier", "o_neill", "squilla", "thomas"]
+transcript_key = "4808417-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4808417?docType=30&FileName=COMMITTEE_ON_RULES_100725.pdf"
+
+[[motions]]
+file_numbers = ["250493-AA"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 68
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["250706"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["250719"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 77
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["250721"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 81
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

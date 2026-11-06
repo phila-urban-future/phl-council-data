@@ -1,0 +1,47 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "ho030906.pdf"
+hearing_date = "2006-03-09"
+listed_date = "2006-03-09"
+members_present = ["blackwell", "dicicco", "nutter", "ramos", "reynolds_brown", "tasco"]
+transcript_key = "2266294-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2266294?docType=30&FileName=ho030906.pdf"
+
+[[motions]]
+file_numbers = ["060139"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

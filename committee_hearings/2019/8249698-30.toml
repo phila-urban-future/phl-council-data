@@ -1,0 +1,57 @@
+committee = "Committee on Legislative Oversight"
+date_source = "caption"
+file_name = "lo012919.pdf"
+hearing_date = "2019-01-29"
+listed_date = "2019-01-29"
+members_present = ["blackwell", "domb", "green_derek", "johnson_kenyatta", "o_neill", "quinones_sanchez", "reynolds_brown", "taubenberger"]
+transcript_key = "8249698-30"
+transcript_room_committee = "Legislative Oversight"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8249698?docType=30&FileName=lo012919.pdf"
+
+[[motions]]
+file_numbers = ["170467"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 198
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

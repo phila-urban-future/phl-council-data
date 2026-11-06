@@ -1,0 +1,35 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph052121.pdf"
+hearing_date = "2021-05-21"
+listed_date = "2021-05-21"
+members_present = ["bass", "brooks", "green_derek", "gym", "henon", "oh", "thomas"]
+transcript_key = "3228449-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3228449?docType=30&FileName=ph052121.pdf"
+
+[[motions]]
+file_numbers = ["210364"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 230
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210364"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 235
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"

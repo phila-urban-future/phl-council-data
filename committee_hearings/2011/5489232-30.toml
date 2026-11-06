@@ -1,0 +1,60 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh041411.pdf"
+hearing_date = "2011-04-14"
+listed_date = "2011-04-14"
+transcript_key = "5489232-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5489232?docType=30&FileName=wh041411.pdf"
+
+[[motions]]
+file_numbers = ["110196", "110197", "110198"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 80
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["110198", "110199"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 82
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["110199", "110237"]
+motion = "favorable"
+outcome = "carried"
+seq = 3
+turn = 84
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["110237"]
+motion = "favorable"
+outcome = "carried"
+seq = 4
+turn = 86
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

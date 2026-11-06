@@ -1,0 +1,115 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi021820.pdf"
+hearing_date = "2020-02-18"
+listed_date = "2020-02-18"
+members_present = ["bass", "clarke_darrell", "domb", "green_derek", "gym", "henon", "jones", "oh", "quinones_sanchez"]
+transcript_key = "6710722-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6710722?docType=30&FileName=fi021820.pdf"
+
+[[motions]]
+file_numbers = ["200016"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 166
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["200117"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 170
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

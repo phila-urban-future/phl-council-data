@@ -1,0 +1,105 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi0603a4.pdf"
+hearing_date = "2004-06-03"
+listed_date = "2004-06-03"
+members_present = ["blackwell", "dicicco", "goode", "mariano", "o_neill", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "9581484-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9581484?docType=30&FileName=fi0603a4.pdf"
+
+[[motions]]
+file_numbers = ["040564"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["040565"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 105
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

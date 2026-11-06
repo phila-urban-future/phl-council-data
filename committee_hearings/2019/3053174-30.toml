@@ -1,0 +1,42 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr0227b9.pdf"
+hearing_date = "2019-02-27"
+listed_date = "2019-02-27"
+members_present = ["green_derek", "johnson_kenyatta", "oh", "parker", "squilla"]
+transcript_key = "3053174-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3053174?docType=30&FileName=tr0227b9.pdf"
+
+[[motions]]
+file_numbers = ["181063-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 171
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

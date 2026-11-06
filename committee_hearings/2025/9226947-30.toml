@@ -1,0 +1,75 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "COMMITTEE_ON_LAW_AND_GOVERNMENT_042525.pdf"
+hearing_date = "2025-04-25"
+listed_date = "2025-04-25"
+members_present = ["bass", "brooks", "gilmore_richardson", "landau", "phillips", "squilla"]
+transcript_key = "9226947-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9226947?docType=30&FileName=COMMITTEE_ON_LAW_AND_GOVERNMENT_042525.pdf"
+
+[[motions]]
+file_numbers = ["250065"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 175
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250065"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 179
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"

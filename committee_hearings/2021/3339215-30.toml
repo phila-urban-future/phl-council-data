@@ -1,0 +1,37 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr050721.pdf"
+hearing_date = "2021-05-07"
+listed_date = "2021-05-07"
+members_present = ["bass", "brooks", "gauthier", "quinones_sanchez", "thomas"]
+transcript_key = "3339215-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3339215?docType=30&FileName=pr050721.pdf"
+
+[[motions]]
+file_numbers = ["210360"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 146
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

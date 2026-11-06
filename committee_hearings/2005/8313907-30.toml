@@ -1,0 +1,47 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph051105.pdf"
+hearing_date = "2005-05-11"
+listed_date = "2005-05-11"
+members_present = ["goode", "miller", "o_neill", "ramos", "reynolds_brown", "tasco"]
+transcript_key = "8313907-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8313907?docType=30&FileName=ph051105.pdf"
+
+[[motions]]
+file_numbers = ["050166"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 56
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

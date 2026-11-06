@@ -1,0 +1,34 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr1126a7.pdf"
+hearing_date = "2007-11-26"
+listed_date = "2007-11-26"
+transcript_key = "5972701-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5972701?docType=30&FileName=pr1126a7.pdf"
+
+[[motions]]
+file_numbers = ["070825"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 128
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070951"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 131
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

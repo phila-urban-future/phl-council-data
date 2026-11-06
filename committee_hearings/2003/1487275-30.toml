@@ -1,0 +1,37 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi091703.pdf"
+hearing_date = "2003-09-17"
+listed_date = "2003-09-17"
+members_present = ["blackwell", "clarke_darrell", "goode", "tasco"]
+transcript_key = "1487275-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1487275?docType=30&FileName=fi091703.pdf"
+
+[[motions]]
+file_numbers = ["030487"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

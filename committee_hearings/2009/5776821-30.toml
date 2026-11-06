@@ -1,0 +1,151 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru060309.pdf"
+hearing_date = "2009-06-03"
+listed_date = "2009-06-03"
+transcript_key = "5776821-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5776821?docType=30&FileName=ru060309.pdf"
+
+[[motions]]
+file_numbers = ["090128", "090348"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 460
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090348"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 462
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090348", "090349"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 464
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090349"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 466
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090349", "090380", "090392-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 468
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090392-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 470
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090408"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 472
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090169"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 474
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090160", "090169", "090170-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 478
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090170-A"]
+motion = "amend"
+outcome = "carried"
+seq = 10
+turn = 485
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128", "090170-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 11
+turn = 487
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"

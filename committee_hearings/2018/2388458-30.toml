@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp043018.pdf"
+hearing_date = "2018-04-30"
+listed_date = "2018-04-30"
+members_present = ["clarke_darrell", "domb", "greenlee", "henon", "jones"]
+transcript_key = "2388458-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2388458?docType=30&FileName=pp043018.pdf"
+
+[[motions]]
+file_numbers = ["171084", "180011", "180104", "180105", "180106", "180177", "180237", "180239", "180350"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 137
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

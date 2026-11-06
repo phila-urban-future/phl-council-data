@@ -1,0 +1,91 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap120706.pdf"
+hearing_date = "2006-12-07"
+listed_date = "2006-12-07"
+transcript_key = "7611883-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7611883?docType=30&FileName=ap120706.pdf"
+
+[[motions]]
+file_numbers = ["060833"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 353
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["060851", "060886"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 357
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060886", "060887"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 359
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060887", "060888"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 361
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060888", "060889"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 363
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060888", "060889"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 363
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,102 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg030105.pdf"
+hearing_date = "2005-03-01"
+listed_date = "2005-03-01"
+transcript_key = "4955511-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4955511?docType=30&FileName=lg030105.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "unknown"
+seq = 1
+turn = 334
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["040772-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 514
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040771-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 540
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040772-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 546
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040818"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 555
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"

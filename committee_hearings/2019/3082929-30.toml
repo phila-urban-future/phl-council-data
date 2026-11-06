@@ -1,0 +1,32 @@
+committee = "Committee on Technology and Information Services"
+date_source = "caption"
+file_name = "te120419.pdf"
+hearing_date = "2019-12-04"
+listed_date = "2019-12-04"
+members_present = ["gym", "o_neill", "squilla"]
+transcript_key = "3082929-30"
+transcript_room_committee = "Technology"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3082929?docType=30&FileName=te120419.pdf"
+
+[[motions]]
+file_numbers = ["190912"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

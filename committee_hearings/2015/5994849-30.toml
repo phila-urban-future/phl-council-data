@@ -1,0 +1,42 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps060815.pdf"
+hearing_date = "2015-06-08"
+listed_date = "2015-06-08"
+members_present = ["blackwell", "henon", "johnson_kenyatta", "jones", "squilla"]
+transcript_key = "5994849-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5994849?docType=30&FileName=ps060815.pdf"
+
+[[motions]]
+file_numbers = ["150532"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 98
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

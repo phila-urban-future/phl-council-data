@@ -1,0 +1,47 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce022510.pdf"
+hearing_date = "2010-02-25"
+listed_date = "2010-02-25"
+members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "jones", "reynolds_brown"]
+transcript_key = "2525916-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2525916?docType=30&FileName=ce022510.pdf"
+
+[[motions]]
+file_numbers = ["100009"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 17
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

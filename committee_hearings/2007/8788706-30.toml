@@ -1,0 +1,125 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li120507.pdf"
+hearing_date = "2007-12-05"
+listed_date = "2007-12-05"
+transcript_key = "8788706-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8788706?docType=30&FileName=li120507.pdf"
+
+[[motions]]
+file_numbers = ["070390", "070556", "070944"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 367
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070556", "070944"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 369
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070679", "070870", "070944"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 377
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070870"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 379
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070870", "070876", "070944"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 383
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070876", "070944"]
+motion = "amend"
+outcome = "carried"
+seq = 6
+turn = 385
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070876", "070914"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 7
+turn = 387
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070914", "070944"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 389
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070914", "070944"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 391
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,237 @@
+committee = "Committee on Rules"
+date_source = "filename"
+file_name = "ru052902.pdf"
+hearing_date = "2002-05-29"
+listed_date = "2002-05-29"
+members_present = ["clarke_darrell", "cohen", "dicicco", "kenney", "nutter", "o_neill"]
+transcript_key = "7766141-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7766141?docType=30&FileName=ru052902.pdf"
+
+[[motions]]
+file_numbers = ["020166-A", "020183-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 372
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020183-A", "020205"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 374
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020205", "020206"]
+motion = "favorable"
+outcome = "carried"
+seq = 3
+turn = 376
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020206", "020225"]
+motion = "favorable"
+outcome = "carried"
+seq = 4
+turn = 378
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020225", "020226"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["010424", "020226", "020278", "020283-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 382
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"

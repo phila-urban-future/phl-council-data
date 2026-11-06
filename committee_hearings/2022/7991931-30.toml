@@ -1,0 +1,32 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh041822.pdf"
+hearing_date = "2022-04-18"
+listed_date = "2022-04-18"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "7991931-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7991931?docType=30&FileName=wh041822.pdf"
+
+[[motions]]
+file_numbers = ["220264", "220265", "220266", "220267", "220268", "220269", "220270", "220271", "220272"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 121
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "seconder"

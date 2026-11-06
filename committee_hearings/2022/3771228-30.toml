@@ -1,0 +1,117 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph111022.pdf"
+hearing_date = "2022-11-10"
+listed_date = "2022-11-10"
+members_present = ["bass", "brooks", "driscoll", "gym", "oh", "thomas"]
+transcript_key = "3771228-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3771228?docType=30&FileName=ph111022.pdf"
+
+[[motions]]
+file_numbers = ["220656-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 131
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220656-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 137
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220664"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 143
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220664"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 148
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220665-A"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 157
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220665-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 162
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "mover"

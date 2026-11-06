@@ -1,0 +1,42 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg051616.pdf"
+hearing_date = "2016-05-16"
+listed_date = "2016-05-16"
+members_present = ["clarke_darrell", "green_derek", "greenlee", "gym", "oh"]
+transcript_key = "6777947-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6777947?docType=30&FileName=lg051616.pdf"
+
+[[motions]]
+file_numbers = ["160072"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 47
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

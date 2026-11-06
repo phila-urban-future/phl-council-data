@@ -1,0 +1,47 @@
+committee = "Committee on Technology and Information Services"
+date_source = "caption"
+file_name = "te033022.pdf"
+hearing_date = "2022-03-30"
+listed_date = "2022-03-30"
+members_present = ["domb", "green_derek", "gym", "o_neill", "squilla"]
+transcript_key = "1410707-30"
+transcript_room_committee = "Technology"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1410707?docType=30&FileName=te033022.pdf"
+
+[[motions]]
+file_numbers = ["220225"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 49
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

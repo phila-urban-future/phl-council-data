@@ -1,0 +1,93 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "COMMITTEE_ON_COMMERCE_AND_ECONOMIC_DEVELOPMENT_110525.pdf"
+hearing_date = "2025-11-05"
+listed_date = "2025-11-05"
+members_present = ["driscoll", "gauthier", "squilla"]
+transcript_key = "8261387-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8261387?docType=30&FileName=COMMITTEE_ON_COMMERCE_AND_ECONOMIC_DEVELOPMENT_110525.pdf"
+
+[[motions]]
+file_numbers = ["250888-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250888-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 55
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250916"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 59
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

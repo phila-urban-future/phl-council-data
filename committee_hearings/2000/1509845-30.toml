@@ -1,0 +1,88 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce111400.pdf"
+hearing_date = "2000-11-14"
+listed_date = "2000-11-14"
+members_present = ["dicicco", "goode", "miller", "nutter", "ortiz", "reynolds_brown"]
+transcript_key = "1509845-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1509845?docType=30&FileName=ce111400.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 250
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 252
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,32 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru092022.pdf"
+hearing_date = "2022-09-20"
+listed_date = "2022-09-20"
+members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "oh", "o_neill", "squilla"]
+transcript_key = "202778-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/202778?docType=30&FileName=ru092022.pdf"
+
+[[motions]]
+file_numbers = ["200634", "220634"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 98
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

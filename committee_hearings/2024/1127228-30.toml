@@ -1,0 +1,35 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "Committee on Public Property and Public Works 052224.pdf"
+hearing_date = "2024-05-22"
+listed_date = "2024-05-22"
+members_present = ["brooks", "driscoll", "gauthier", "harrity", "lozada", "squilla", "young"]
+transcript_key = "1127228-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1127228?docType=30&FileName=Committee%20on%20Public%20Property%20and%20Public%20Works%20052224.pdf"
+
+[[motions]]
+file_numbers = ["240383"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 238
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240187", "240303", "240370", "240383", "240423", "240425", "240428-A", "240431", "240435"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 242
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

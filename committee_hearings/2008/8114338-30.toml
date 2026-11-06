@@ -1,0 +1,37 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr061108.pdf"
+hearing_date = "2008-06-11"
+listed_date = "2008-06-11"
+members_present = ["clarke_darrell", "jones", "quinones_sanchez", "reynolds_brown"]
+transcript_key = "8114338-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8114338?docType=30&FileName=pr061108.pdf"
+
+[[motions]]
+file_numbers = ["080427"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 128
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

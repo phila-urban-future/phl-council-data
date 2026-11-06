@@ -1,0 +1,42 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en041116.pdf"
+hearing_date = "2016-04-11"
+listed_date = "2016-04-11"
+members_present = ["bass", "green_derek", "gym", "reynolds_brown", "taubenberger"]
+transcript_key = "5706795-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5706795?docType=30&FileName=en041116.pdf"
+
+[[motions]]
+file_numbers = ["160110-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 201
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "mover"

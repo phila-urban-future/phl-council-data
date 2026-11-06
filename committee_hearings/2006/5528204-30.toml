@@ -1,0 +1,148 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru042406.pdf"
+hearing_date = "2006-04-24"
+listed_date = "2006-04-24"
+transcript_key = "5528204-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5528204?docType=30&FileName=ru042406.pdf"
+
+[[motions]]
+file_numbers = ["050341-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 115
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050341-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 117
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["051062", "060260-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 119
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060088", "060115"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060115"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 125
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "abstain"
+
+[[motions]]
+file_numbers = ["060115", "060182"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 125
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "abstain"
+
+[[motions]]
+file_numbers = ["060140", "060182"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 129
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060140", "060142"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 8
+turn = 131
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060142", "060162"]
+motion = "favorable"
+outcome = "carried"
+seq = 9
+turn = 133
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060162"]
+motion = "favorable"
+outcome = "carried"
+seq = 10
+turn = 135
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

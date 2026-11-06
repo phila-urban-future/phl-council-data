@@ -1,0 +1,37 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph060512.pdf"
+hearing_date = "2012-06-05"
+listed_date = "2012-06-05"
+members_present = ["goode", "greenlee", "o_brien", "tasco"]
+transcript_key = "9966229-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9966229?docType=30&FileName=ph060512.pdf"
+
+[[motions]]
+file_numbers = ["120049", "120222", "120493"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

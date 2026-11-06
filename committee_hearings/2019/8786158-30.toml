@@ -1,0 +1,75 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "ho111419.pdf"
+hearing_date = "2019-11-14"
+listed_date = "2019-11-14"
+members_present = ["blackwell", "domb", "green_derek", "gym", "taubenberger"]
+transcript_key = "8786158-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8786158?docType=30&FileName=ho111419.pdf"
+
+[[motions]]
+file_numbers = ["190860-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 129
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["190860-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 133
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

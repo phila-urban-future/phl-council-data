@@ -1,0 +1,147 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi060721.pdf"
+hearing_date = "2021-06-07"
+listed_date = "2021-06-07"
+members_present = ["bass", "domb", "gauthier", "green_derek", "gym", "henon", "jones", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "7826499-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7826499?docType=30&FileName=fi060721.pdf"
+
+[[motions]]
+file_numbers = ["210508-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 284
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210508-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 294
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210476"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 299
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210477"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 304
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210475"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 309
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210475"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 315
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"

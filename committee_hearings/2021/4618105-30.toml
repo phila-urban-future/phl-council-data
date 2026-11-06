@@ -1,0 +1,55 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru111521.pdf"
+hearing_date = "2021-11-15"
+listed_date = "2021-11-15"
+members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "squilla"]
+transcript_key = "4618105-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4618105?docType=30&FileName=ru111521.pdf"
+
+[[motions]]
+file_numbers = ["210633-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 278
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210633-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 283
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

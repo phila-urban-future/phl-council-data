@@ -1,0 +1,108 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi050123.pdf"
+hearing_date = "2023-05-01"
+listed_date = "2023-05-01"
+members_present = ["bass", "squilla", "thomas"]
+transcript_key = "9225312-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9225312?docType=30&FileName=fi050123.pdf"
+
+[[motions]]
+file_numbers = ["230186-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["230250"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["230251"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 52
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

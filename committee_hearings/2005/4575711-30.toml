@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru0331a5.pdf"
+hearing_date = "2005-03-31"
+listed_date = "2005-03-31"
+members_present = ["clarke_darrell", "mariano", "miller", "nutter", "reynolds_brown", "verna_anna"]
+transcript_key = "4575711-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4575711?docType=30&FileName=ru0331a5.pdf"
+
+[[motions]]
+file_numbers = ["050164"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 47
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

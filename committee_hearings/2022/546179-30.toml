@@ -1,0 +1,207 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru120622.pdf"
+hearing_date = "2022-12-06"
+listed_date = "2022-12-06"
+members_present = ["bass", "gilmore_richardson", "jones", "oh", "o_neill", "squilla"]
+transcript_key = "546179-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/546179?docType=30&FileName=ru120622.pdf"
+
+[[motions]]
+file_numbers = ["220846"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 270
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220913"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 276
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220921"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 281
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220915"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 286
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220916"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 291
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220916", "220917"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 296
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220916", "220917"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 7
+turn = 296
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220919"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 8
+turn = 306
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220923-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 9
+turn = 311
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220918-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 10
+turn = 318
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220918-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 11
+turn = 323
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"

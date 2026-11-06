@@ -1,0 +1,99 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li051908.pdf"
+hearing_date = "2008-05-19"
+listed_date = "2008-05-19"
+transcript_key = "7100224-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7100224?docType=30&FileName=li051908.pdf"
+
+[[motions]]
+file_numbers = ["080004"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 282
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080004", "080373"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 284
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080165", "080373"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 286
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080165", "080301"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 288
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080085-A", "080301"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 5
+turn = 290
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080085-A"]
+motion = "amend"
+outcome = "unknown"
+seq = 6
+turn = 292
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080085-A"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 7
+turn = 294
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

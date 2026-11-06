@@ -1,0 +1,319 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru102621.pdf"
+hearing_date = "2021-10-26"
+listed_date = "2021-10-26"
+members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "squilla"]
+transcript_key = "6224054-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6224054?docType=30&FileName=ru102621.pdf"
+
+[[motions]]
+file_numbers = ["210638"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 308
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210637"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 314
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210687"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 321
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210549"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 326
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210667"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 331
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210667"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 336
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210668"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 341
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210742"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 346
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210742"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 350
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210808"]
+motion = "amend"
+outcome = "carried"
+seq = 10
+turn = 355
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210808"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 11
+turn = 361
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210634"]
+motion = "amend"
+outcome = "carried"
+seq = 12
+turn = 366
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210634"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 13
+turn = 371
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210778-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 14
+turn = 376
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210778-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 15
+turn = 381
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

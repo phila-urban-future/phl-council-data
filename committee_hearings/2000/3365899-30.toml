@@ -1,0 +1,42 @@
+committee = "Committee on Appropriations"
+date_source = "filename"
+file_name = "ap092100.pdf"
+hearing_date = "2000-09-21"
+listed_date = "2000-09-21"
+members_present = ["clarke_darrell", "dicicco", "krajewski", "mariano", "nutter"]
+transcript_key = "3365899-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3365899?docType=30&FileName=ap092100.pdf"
+
+[[motions]]
+file_numbers = ["000539"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 18
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,85 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr061318.pdf"
+hearing_date = "2018-06-13"
+listed_date = "2018-06-13"
+members_present = ["bass", "johnson_kenyatta", "jones", "oh", "parker", "taubenberger"]
+transcript_key = "8734511-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8734511?docType=30&FileName=pr061318.pdf"
+
+[[motions]]
+file_numbers = ["180459"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 13
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["170673"]
+motion = "without_recommendation"
+outcome = "carried"
+seq = 2
+turn = 213
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

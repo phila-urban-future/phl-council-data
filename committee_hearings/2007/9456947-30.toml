@@ -1,0 +1,161 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru111307.pdf"
+hearing_date = "2007-11-13"
+listed_date = "2007-11-13"
+members_present = ["clarke_darrell", "greenlee", "kenney", "miller", "reynolds_brown", "verna_anna"]
+transcript_key = "9456947-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9456947?docType=30&FileName=ru111307.pdf"
+
+[[motions]]
+file_numbers = ["060633"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 284
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["060633"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 288
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["070819"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 292
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["070827"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 296
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

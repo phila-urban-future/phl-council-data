@@ -1,0 +1,72 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh040419.pdf"
+hearing_date = "2019-04-04"
+listed_date = "2019-04-04"
+members_present = ["blackwell", "clarke_darrell", "domb", "greenlee", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez", "reynolds_brown"]
+transcript_key = "3429448-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3429448?docType=30&FileName=wh040419.pdf"
+
+[[motions]]
+file_numbers = ["190038", "190039", "190221"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

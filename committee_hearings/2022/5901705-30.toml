@@ -1,0 +1,32 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps061622.pdf"
+hearing_date = "2022-06-16"
+listed_date = "2022-06-16"
+members_present = ["brooks", "gauthier", "gilmore_richardson", "green_derek", "gym", "jones", "thomas"]
+transcript_key = "5901705-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5901705?docType=30&FileName=ps061622.pdf"
+
+[[motions]]
+file_numbers = ["220577"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 85
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"

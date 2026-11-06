@@ -1,0 +1,93 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "Committee on Rules 050324.pdf"
+hearing_date = "2024-05-03"
+listed_date = "2024-05-03"
+members_present = ["bass", "gauthier", "gilmore_richardson", "o_neill", "squilla"]
+transcript_key = "3930056-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3930056?docType=30&FileName=Committee%20on%20Rules%20050324.pdf"
+
+[[motions]]
+file_numbers = ["240220-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 34
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240220-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 38
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240159", "240281"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 42
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,47 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph040218.pdf"
+hearing_date = "2018-04-02"
+listed_date = "2018-04-02"
+members_present = ["bass", "green_derek", "greenlee", "jones", "reynolds_brown", "taubenberger"]
+transcript_key = "4231467-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4231467?docType=30&FileName=ph040218.pdf"
+
+[[motions]]
+file_numbers = ["180215"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 122
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

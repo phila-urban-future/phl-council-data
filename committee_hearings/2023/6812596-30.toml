@@ -1,0 +1,32 @@
+committee = "Committee on Technology and Information Services"
+date_source = "caption"
+file_name = "te120623.pdf"
+hearing_date = "2023-12-06"
+listed_date = "2023-12-06"
+members_present = ["driscoll", "harrity", "o_neill", "phillips", "vaughn"]
+transcript_key = "6812596-30"
+transcript_room_committee = "Technology"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6812596?docType=30&FileName=te120623.pdf"
+
+[[motions]]
+file_numbers = ["230701"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 46
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "vaughn"
+presence_basis = "roll"
+role = "seconder"

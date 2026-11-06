@@ -1,0 +1,52 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps031611.pdf"
+hearing_date = "2011-03-16"
+listed_date = "2011-03-16"
+members_present = ["blackwell", "clarke_darrell", "greenlee", "jones", "kenney", "miller", "rizzo"]
+transcript_key = "7240581-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7240581?docType=30&FileName=ps031611.pdf"
+
+[[motions]]
+file_numbers = ["110111-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 273
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

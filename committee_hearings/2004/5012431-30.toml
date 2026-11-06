@@ -1,0 +1,99 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp060704.pdf"
+hearing_date = "2004-06-07"
+listed_date = "2004-06-07"
+members_present = ["clarke_darrell"]
+transcript_key = "5012431-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5012431?docType=30&FileName=pp060704.pdf"
+
+[[motions]]
+file_numbers = ["040553"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 67
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040555"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040556"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 78
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040558"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 83
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040570"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,85 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc112018.pdf"
+hearing_date = "2018-11-20"
+listed_date = "2018-11-20"
+members_present = ["domb", "green_derek", "gym", "o_neill", "parker", "squilla"]
+transcript_key = "5213845-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5213845?docType=30&FileName=lc112018.pdf"
+
+[[motions]]
+file_numbers = ["180846"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["180846"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 109
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,135 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru112023.pdf"
+hearing_date = "2023-11-20"
+listed_date = "2023-11-20"
+members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "jones", "o_neill", "squilla"]
+transcript_key = "4328467-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4328467?docType=30&FileName=ru112023.pdf"
+
+[[motions]]
+file_numbers = ["230698"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 118
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230698"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230714"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 128
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230716"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 133
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230744"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 138
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230745"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 143
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["230713"]
+motion = "recess"
+outcome = "carried"
+seq = 7
+turn = 148
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

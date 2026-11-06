@@ -1,0 +1,78 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "COMMITTEE_ON_PARKS_REC__CULTURAL_AFFAIRS_052925.pdf"
+hearing_date = "2025-05-29"
+listed_date = "2025-05-29"
+members_present = ["jones", "landau", "phillips", "thomas", "young"]
+transcript_key = "6915862-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6915862?docType=30&FileName=COMMITTEE_ON_PARKS_REC__CULTURAL_AFFAIRS_052925.pdf"
+
+[[motions]]
+file_numbers = ["240671"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 112
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["241082"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 116
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250379"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 122
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"

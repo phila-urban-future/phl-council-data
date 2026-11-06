@@ -1,0 +1,27 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh060520.pdf"
+hearing_date = "2020-06-05"
+listed_date = "2020-06-05"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "oh", "o_neill", "parker", "quinones_sanchez", "thomas"]
+transcript_key = "7116954-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7116954?docType=30&FileName=wh060520.pdf"
+
+[[motions]]
+file_numbers = ["200287"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"

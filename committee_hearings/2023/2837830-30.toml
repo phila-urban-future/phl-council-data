@@ -1,0 +1,75 @@
+committee = "Committee on Education"
+date_source = "caption"
+file_name = "ed113023.pdf"
+hearing_date = "2023-11-30"
+listed_date = "2023-11-30"
+members_present = ["brooks", "gauthier", "lozada", "phillips", "squilla", "thomas"]
+transcript_key = "2837830-30"
+transcript_room_committee = "Education"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2837830?docType=30&FileName=ed113023.pdf"
+
+[[motions]]
+file_numbers = ["220905"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 42
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["220905"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"

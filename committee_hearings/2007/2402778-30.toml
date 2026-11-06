@@ -1,0 +1,21 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru022107.pdf"
+hearing_date = "2007-02-21"
+listed_date = "2007-02-21"
+transcript_key = "2402778-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2402778?docType=30&FileName=ru022107.pdf"
+
+[[motions]]
+file_numbers = ["070003", "070006"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,95 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "LICENSES_AND_INSPECTIONS_100625.pdf"
+hearing_date = "2025-10-06"
+listed_date = "2025-10-06"
+members_present = ["driscoll", "gauthier", "o_rourke", "phillips", "squilla"]
+transcript_key = "6128019-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6128019?docType=30&FileName=LICENSES_AND_INSPECTIONS_100625.pdf"
+
+[[motions]]
+file_numbers = ["250774"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["250774"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"

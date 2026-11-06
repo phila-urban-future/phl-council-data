@@ -1,0 +1,95 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph030111.pdf"
+hearing_date = "2011-03-01"
+listed_date = "2011-03-01"
+members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "kenney", "reynolds_brown", "tasco"]
+transcript_key = "7180130-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7180130?docType=30&FileName=ph030111.pdf"
+
+[[motions]]
+file_numbers = ["080474-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 553
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["080474-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 557
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,149 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "COMMITTEE_ON_RULES_020326.pdf"
+hearing_date = "2026-02-03"
+listed_date = "2026-02-03"
+members_present = ["bass", "gauthier", "jones", "squilla"]
+transcript_key = "5906039-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5906039?docType=30&FileName=COMMITTEE_ON_RULES_020326.pdf"
+
+[[motions]]
+file_numbers = ["250917-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 181
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250989-A"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 185
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250989-A"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 185
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250988"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 196
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250917-A", "250988", "250989-A", "251031"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 200
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

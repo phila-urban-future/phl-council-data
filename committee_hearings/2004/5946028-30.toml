@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru0621b4.pdf"
+hearing_date = "2004-06-21"
+listed_date = "2004-06-21"
+members_present = ["cohen", "dicicco", "goode", "kelly", "o_neill", "verna_anna"]
+transcript_key = "5946028-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5946028?docType=30&FileName=ru0621b4.pdf"
+
+[[motions]]
+file_numbers = ["040666"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

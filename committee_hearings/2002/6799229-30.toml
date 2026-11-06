@@ -1,0 +1,86 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "filename"
+file_name = "pp060502.pdf"
+hearing_date = "2002-06-05"
+listed_date = "2002-06-05"
+transcript_key = "6799229-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6799229?docType=30&FileName=pp060502.pdf"
+
+[[motions]]
+file_numbers = ["020380", "020381"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 157
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020316", "020381", "020383"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 160
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020316", "020383", "020384"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 163
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020384"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 165
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020316", "020384"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 168
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020316"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 171
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

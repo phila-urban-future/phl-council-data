@@ -1,0 +1,74 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru030921.pdf"
+hearing_date = "2021-03-09"
+listed_date = "2021-03-09"
+members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "squilla"]
+transcript_key = "4216983-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4216983?docType=30&FileName=ru030921.pdf"
+
+[[motions]]
+file_numbers = ["200628"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 296
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210075"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 300
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210075"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 305
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210078-A"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 313
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210078-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 316
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

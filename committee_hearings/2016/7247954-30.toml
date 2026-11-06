@@ -1,0 +1,22 @@
+committee = "Special Committee on Criminal Justice Reform"
+date_source = "caption"
+file_name = "cj052316.pdf"
+hearing_date = "2016-05-23"
+listed_date = "2016-05-23"
+members_present = ["jones"]
+transcript_key = "7247954-30"
+transcript_room_committee = "Criminal Justice Reform"
+unresolved_labels = ["MR. BETHEL x1"]
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7247954?docType=30&FileName=cj052316.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 160
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,56 @@
+committee = "Committee on Finance"
+date_source = "filename"
+file_name = "fi092700.pdf"
+hearing_date = "2000-09-27"
+listed_date = "2000-09-27"
+members_present = ["blackwell", "cohen", "dicicco", "kenney", "nutter", "o_neill", "ortiz", "tasco"]
+transcript_key = "2980356-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2980356?docType=30&FileName=fi092700.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 206
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

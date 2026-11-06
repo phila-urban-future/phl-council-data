@@ -1,0 +1,52 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en061114.pdf"
+hearing_date = "2014-06-11"
+listed_date = "2014-06-11"
+members_present = ["blackwell", "johnson_kenyatta", "kenney", "o_brien", "oh", "reynolds_brown", "tasco"]
+transcript_key = "1292539-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1292539?docType=30&FileName=en061114.pdf"
+
+[[motions]]
+file_numbers = ["140510"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 85
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

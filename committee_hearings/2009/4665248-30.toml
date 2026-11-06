@@ -1,0 +1,42 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps100709.pdf"
+hearing_date = "2009-10-07"
+listed_date = "2009-10-07"
+members_present = ["clarke_darrell", "greenlee", "jones", "krajewski", "rizzo"]
+transcript_key = "4665248-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4665248?docType=30&FileName=ps100709.pdf"
+
+[[motions]]
+file_numbers = ["090577"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 23
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,73 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp032210.pdf"
+hearing_date = "2010-03-22"
+listed_date = "2010-03-22"
+transcript_key = "9571041-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9571041?docType=30&FileName=pp032210.pdf"
+
+[[motions]]
+file_numbers = ["100004", "100094", "100130"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 376
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100130", "100132"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 378
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090785", "100132"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100101"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 387
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100101"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 389
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"

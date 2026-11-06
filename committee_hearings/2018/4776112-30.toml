@@ -1,0 +1,47 @@
+committee = "Committee on Legislative Oversight"
+date_source = "caption"
+file_name = "lo022118.pdf"
+hearing_date = "2018-02-21"
+listed_date = "2018-02-21"
+members_present = ["domb", "green_derek", "gym", "johnson_kenyatta", "reynolds_brown", "taubenberger"]
+transcript_key = "4776112-30"
+transcript_room_committee = "Legislative Oversight"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4776112?docType=30&FileName=lo022118.pdf"
+
+[[motions]]
+file_numbers = ["171118", "171119", "171120", "171121", "171122", "171123", "171124", "171126", "171127"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 16
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

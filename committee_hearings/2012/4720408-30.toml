@@ -1,0 +1,51 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru121312.pdf"
+hearing_date = "2012-12-13"
+listed_date = "2012-12-13"
+members_present = ["goode", "green_bill", "greenlee", "henon", "o_brien", "reynolds_brown", "tasco"]
+transcript_key = "4720408-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4720408?docType=30&FileName=ru121312.pdf"
+
+[[motions]]
+motion = "amend"
+outcome = "unknown"
+seq = 1
+turn = 4
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

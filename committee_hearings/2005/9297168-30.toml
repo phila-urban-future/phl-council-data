@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru092105.pdf"
+hearing_date = "2005-09-21"
+listed_date = "2005-09-21"
+members_present = ["blackwell", "kenney", "miller", "o_neill", "reynolds_brown", "verna_anna"]
+transcript_key = "9297168-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9297168?docType=30&FileName=ru092105.pdf"
+
+[[motions]]
+file_numbers = ["050660"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 116
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

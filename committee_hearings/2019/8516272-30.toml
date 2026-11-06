@@ -1,0 +1,62 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi100819.pdf"
+hearing_date = "2019-10-08"
+listed_date = "2019-10-08"
+members_present = ["bass", "blackwell", "domb", "greenlee", "henon", "oh", "parker", "reynolds_brown", "squilla"]
+transcript_key = "8516272-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8516272?docType=30&FileName=fi100819.pdf"
+
+[[motions]]
+file_numbers = ["190509", "190706"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 130
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

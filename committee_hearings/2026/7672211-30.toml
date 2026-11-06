@@ -1,0 +1,108 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "COMMITTEE_ON_PARKS_RECREATION_AND_CULTURAL_AFFAIRS_052626.pdf"
+hearing_date = "2026-05-26"
+listed_date = "2026-05-26"
+members_present = ["bass", "jones", "landau", "phillips", "thomas"]
+transcript_key = "7672211-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7672211?docType=30&FileName=COMMITTEE_ON_PARKS_RECREATION_AND_CULTURAL_AFFAIRS_052626.pdf"
+
+[[motions]]
+file_numbers = ["260430"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 84
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260424"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260424"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 94
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"

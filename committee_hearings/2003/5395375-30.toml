@@ -1,0 +1,52 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li012903.pdf"
+hearing_date = "2003-01-29"
+listed_date = "2003-01-29"
+members_present = ["clarke_darrell", "cohen", "krajewski", "mariano", "nutter", "ortiz", "rizzo"]
+transcript_key = "5395375-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5395375?docType=30&FileName=li012903.pdf"
+
+[[motions]]
+file_numbers = ["020732"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 1
+turn = 102
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

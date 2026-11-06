@@ -1,0 +1,108 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss100918.pdf"
+hearing_date = "2018-10-09"
+listed_date = "2018-10-09"
+members_present = ["bass", "greenlee", "oh", "squilla", "taubenberger"]
+transcript_key = "4522970-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4522970?docType=30&FileName=ss100918.pdf"
+
+[[motions]]
+file_numbers = ["180691", "180729-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 270
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["160026-A", "180692"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 274
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["160026-A", "171054", "180425", "180608", "180689", "180692", "180701", "180702", "180703", "180725", "180726", "180727", "180728", "180737", "180738", "180748", "180752", "180753", "180814", "180815-A", "180816", "180817", "180819", "180823", "180824", "180825", "180826", "180839", "180840", "180843", "180845"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 278
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

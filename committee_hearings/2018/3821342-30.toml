@@ -1,0 +1,52 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc120618.pdf"
+hearing_date = "2018-12-06"
+listed_date = "2018-12-06"
+members_present = ["domb", "green_derek", "gym", "o_neill", "parker", "quinones_sanchez", "taubenberger"]
+transcript_key = "3821342-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3821342?docType=30&FileName=lc120618.pdf"
+
+[[motions]]
+file_numbers = ["180991"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 19
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

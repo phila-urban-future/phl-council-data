@@ -1,0 +1,95 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr113015.pdf"
+hearing_date = "2015-11-30"
+listed_date = "2015-11-30"
+members_present = ["bass", "blackwell", "greenlee", "henon", "johnson_kenyatta", "o_neill", "squilla"]
+transcript_key = "5356879-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5356879?docType=30&FileName=tr113015.pdf"
+
+[[motions]]
+file_numbers = ["150768"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 189
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150642-A", "150768"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 193
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

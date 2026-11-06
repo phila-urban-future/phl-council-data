@@ -1,0 +1,107 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss060716.pdf"
+hearing_date = "2016-06-07"
+listed_date = "2016-06-07"
+members_present = ["greenlee", "oh", "quinones_sanchez", "squilla", "taubenberger"]
+transcript_key = "6533948-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6533948?docType=30&FileName=ss060716.pdf"
+
+[[motions]]
+file_numbers = ["160279"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 2
+turn = 120
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["160224", "160274", "160363", "160368", "160397", "160403", "160404", "160405", "160459", "160461", "160513", "160520", "160527", "160528", "160555", "160556", "160558", "160559", "160564", "160565", "160566"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 124
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

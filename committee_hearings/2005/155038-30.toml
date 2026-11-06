@@ -1,0 +1,98 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi052305.pdf"
+hearing_date = "2005-05-23"
+listed_date = "2005-05-23"
+transcript_key = "155038-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/155038?docType=30&FileName=fi052305.pdf"
+
+[[motions]]
+file_numbers = ["050295"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["050297"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 49
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050299"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 54
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["050343"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 59
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["050343", "050416"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 59
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "seconder"

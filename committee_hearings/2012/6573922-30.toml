@@ -1,0 +1,47 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi102212.pdf"
+hearing_date = "2012-10-22"
+listed_date = "2012-10-22"
+members_present = ["blackwell", "goode", "green_bill", "greenlee", "reynolds_brown", "squilla"]
+transcript_key = "6573922-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6573922?docType=30&FileName=fi102212.pdf"
+
+[[motions]]
+file_numbers = ["120009"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 3
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

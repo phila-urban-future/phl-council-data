@@ -1,0 +1,129 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap042005.pdf"
+hearing_date = "2005-04-20"
+listed_date = "2005-04-20"
+members_present = ["clarke_darrell", "goode", "mariano"]
+transcript_key = "7879164-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7879164?docType=30&FileName=ap042005.pdf"
+
+[[motions]]
+file_numbers = ["050009"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 26
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["050010"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 30
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["050011"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 34
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["050012"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 38
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["050231"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 5
+turn = 43
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi111516.pdf"
+hearing_date = "2016-11-15"
+listed_date = "2016-11-15"
+members_present = ["bass", "blackwell", "greenlee", "henon", "squilla"]
+transcript_key = "9336763-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9336763?docType=30&FileName=fi111516.pdf"
+
+[[motions]]
+file_numbers = ["160968"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 7
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

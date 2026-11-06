@@ -1,0 +1,85 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "COMMITTEE_ON_HOUSING_NEIGHHOOD_DEV_&_THE_HOMELESS_033026.pdf"
+hearing_date = "2026-03-30"
+listed_date = "2026-03-30"
+members_present = ["bass", "driscoll", "jones", "squilla"]
+transcript_key = "4120756-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4120756?docType=30&FileName=COMMITTEE_ON_HOUSING_NEIGHHOOD_DEV_%26_THE_HOMELESS_033026.pdf"
+
+[[motions]]
+file_numbers = ["250329-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 257
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250330-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 261
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"

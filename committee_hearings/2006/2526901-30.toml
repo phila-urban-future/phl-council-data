@@ -1,0 +1,21 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "filename"
+file_name = "pp060506.pdf"
+hearing_date = "2006-06-05"
+listed_date = "2006-06-05"
+transcript_key = "2526901-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2526901?docType=30&FileName=pp060506.pdf"
+
+[[motions]]
+file_numbers = ["060338"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 835
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "mover"

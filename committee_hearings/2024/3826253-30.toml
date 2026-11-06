@@ -1,0 +1,36 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of the Whole_ _112124.pdf"
+hearing_date = "2024-11-21"
+listed_date = "2024-11-21"
+members_present = ["ahmad", "bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_rourke", "phillips", "squilla", "thomas", "young"]
+transcript_key = "3826253-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3826253?docType=30&FileName=Committee%20of%20the%20Whole_%20_112124.pdf"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 134
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

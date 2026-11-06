@@ -1,0 +1,85 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru100918.pdf"
+hearing_date = "2018-10-09"
+listed_date = "2018-10-09"
+members_present = ["blackwell", "clarke_darrell", "greenlee", "henon", "reynolds_brown", "taubenberger"]
+transcript_key = "299339-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/299339?docType=30&FileName=ru100918.pdf"
+
+[[motions]]
+file_numbers = ["180645", "180698"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 74
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180645", "180697", "180698", "180732"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 78
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

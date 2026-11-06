@@ -1,0 +1,55 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "Committee on Commerce and Economic Development051324.pdf"
+hearing_date = "2024-05-13"
+listed_date = "2024-05-13"
+members_present = ["gauthier", "gilmore_richardson", "landau"]
+transcript_key = "6130426-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6130426?docType=30&FileName=Committee%20on%20Commerce%20and%20Economic%20Development051324.pdf"
+
+[[motions]]
+file_numbers = ["240118"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 94
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["240118"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 100
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"

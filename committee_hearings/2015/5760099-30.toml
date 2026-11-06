@@ -1,0 +1,75 @@
+committee = "Committee on Global Opportunities & Creative/Innovative Economy"
+date_source = "caption"
+file_name = "go102715.pdf"
+hearing_date = "2015-10-27"
+listed_date = "2015-10-27"
+members_present = ["bass", "blackwell", "jones", "oh", "reynolds_brown"]
+transcript_key = "5760099-30"
+transcript_room_committee = "Global Opportunities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5760099?docType=30&FileName=go102715.pdf"
+
+[[motions]]
+file_numbers = ["150708"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 103
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["150708"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

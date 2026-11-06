@@ -1,0 +1,41 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg061500.pdf"
+hearing_date = "2000-06-15"
+listed_date = "2000-06-15"
+members_present = ["cohen", "mariano", "nutter", "ortiz", "rizzo"]
+transcript_key = "5263976-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5263976?docType=30&FileName=lg061500.pdf"
+
+[[motions]]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

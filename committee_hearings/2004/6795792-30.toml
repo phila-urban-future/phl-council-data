@@ -1,0 +1,47 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp042904.pdf"
+hearing_date = "2004-04-29"
+listed_date = "2004-04-29"
+members_present = ["clarke_darrell", "kelly", "krajewski", "mariano", "miller", "nutter"]
+transcript_key = "6795792-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6795792?docType=30&FileName=pp042904.pdf"
+
+[[motions]]
+file_numbers = ["040154"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"

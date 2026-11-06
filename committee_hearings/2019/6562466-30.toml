@@ -1,0 +1,85 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss120219.pdf"
+hearing_date = "2019-12-02"
+listed_date = "2019-12-02"
+members_present = ["bass", "greenlee", "johnson_kenyatta", "quinones_sanchez", "squilla", "taubenberger"]
+transcript_key = "6562466-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6562466?docType=30&FileName=ss120219.pdf"
+
+[[motions]]
+file_numbers = ["190899", "190901", "190903", "190905"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 107
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["190555", "190899", "190900", "190901", "190903", "190904", "190905", "190910", "190915", "190918", "190936", "190938", "190939", "190941"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 111
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

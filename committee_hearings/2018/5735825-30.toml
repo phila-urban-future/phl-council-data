@@ -1,0 +1,55 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr061518.pdf"
+hearing_date = "2018-06-15"
+listed_date = "2018-06-15"
+members_present = ["domb", "squilla", "taubenberger"]
+transcript_key = "5735825-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5735825?docType=30&FileName=tr061518.pdf"
+
+[[motions]]
+file_numbers = ["180554"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 55
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180554"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 58
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

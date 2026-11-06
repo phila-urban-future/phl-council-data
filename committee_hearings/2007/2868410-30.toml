@@ -1,0 +1,203 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi060407.pdf"
+hearing_date = "2007-06-04"
+listed_date = "2007-06-04"
+transcript_key = "2868410-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2868410?docType=30&FileName=fi060407.pdf"
+
+[[motions]]
+file_numbers = ["070230", "070260"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 363
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070151", "070260"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 365
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070049", "070151"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 367
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070049"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 369
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070049", "070125"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 371
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070125", "070170"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 373
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070170", "070262"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 375
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070262", "070368"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 8
+turn = 377
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070368", "070387"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 9
+turn = 379
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070387", "070388"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 10
+turn = 381
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070388", "070393"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 11
+turn = 383
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070393", "070401"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 12
+turn = 385
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070401", "070402"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 13
+turn = 387
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070402", "070405-A", "070420"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 14
+turn = 389
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070405-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 15
+turn = 391
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"

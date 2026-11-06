@@ -1,0 +1,286 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap113023.pdf"
+hearing_date = "2023-11-30"
+listed_date = "2023-11-30"
+members_present = ["gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_neill", "thomas"]
+transcript_key = "6461200-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6461200?docType=30&FileName=ap113023.pdf"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 2
+turn = 45
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 3
+turn = 69
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230765"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 93
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230765"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 99
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230766"]
+motion = "amend"
+outcome = "carried"
+seq = 6
+turn = 104
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230766"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 7
+turn = 109
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230767"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230767"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 119
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["230768"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 10
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

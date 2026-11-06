@@ -1,0 +1,52 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi062117.pdf"
+hearing_date = "2017-06-21"
+listed_date = "2017-06-21"
+members_present = ["bass", "blackwell", "domb", "greenlee", "henon", "oh", "parker"]
+transcript_key = "4592952-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4592952?docType=30&FileName=fi062117.pdf"
+
+[[motions]]
+file_numbers = ["170623"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 28
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"

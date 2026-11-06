@@ -1,0 +1,140 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap032112.pdf"
+hearing_date = "2012-03-21"
+listed_date = "2012-03-21"
+members_present = ["blackwell", "goode", "green_bill", "henon", "jones"]
+transcript_key = "9576599-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9576599?docType=30&FileName=ap032112.pdf"
+
+[[motions]]
+file_numbers = ["120169-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 526
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["120170"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 535
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+motion = "hold"
+outcome = "carried"
+seq = 3
+turn = 543
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["120172"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 549
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"

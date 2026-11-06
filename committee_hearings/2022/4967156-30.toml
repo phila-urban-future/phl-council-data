@@ -1,0 +1,55 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce052322.pdf"
+hearing_date = "2022-05-23"
+listed_date = "2022-05-23"
+members_present = ["brooks", "domb", "gilmore_richardson", "green_derek", "jones", "oh", "squilla"]
+transcript_key = "4967156-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4967156?docType=30&FileName=ce052322.pdf"
+
+[[motions]]
+file_numbers = ["220337"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 126
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220337"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 131
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"

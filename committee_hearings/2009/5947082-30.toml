@@ -1,0 +1,73 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce052109.pdf"
+hearing_date = "2009-05-21"
+listed_date = "2009-05-21"
+transcript_key = "5947082-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5947082?docType=30&FileName=ce052109.pdf"
+
+[[motions]]
+file_numbers = ["090012"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 100
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090012", "090353"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 102
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090353"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090353", "090389"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 110
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090389"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 112
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"

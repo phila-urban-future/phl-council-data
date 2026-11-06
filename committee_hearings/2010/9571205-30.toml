@@ -1,0 +1,73 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps060810.pdf"
+hearing_date = "2010-06-08"
+listed_date = "2010-06-08"
+members_present = ["clarke_darrell", "greenlee", "kenney", "miller", "rizzo"]
+transcript_key = "9571205-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9571205?docType=30&FileName=ps060810.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "unknown"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "other"
+outcome = "unknown"
+seq = 2
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

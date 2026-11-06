@@ -1,0 +1,52 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr031418.pdf"
+hearing_date = "2018-03-14"
+listed_date = "2018-03-14"
+members_present = ["blackwell", "domb", "henon", "johnson_kenyatta", "oh", "squilla", "taubenberger"]
+transcript_key = "2162567-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2162567?docType=30&FileName=tr031418.pdf"
+
+[[motions]]
+file_numbers = ["180170"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 12
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

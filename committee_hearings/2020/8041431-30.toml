@@ -1,0 +1,81 @@
+committee = "Special Committee on Gun Violence Prevention"
+date_source = "caption"
+file_name = "gv081120.pdf"
+hearing_date = "2020-08-11"
+listed_date = "2020-08-11"
+members_present = ["bass", "brooks", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "parker", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "8041431-30"
+transcript_room_committee = "Gun Violence Prevention"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8041431?docType=30&FileName=gv081120.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 165
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "seconder"

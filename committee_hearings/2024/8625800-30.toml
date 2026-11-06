@@ -1,0 +1,32 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "Committee on_Public Property_120224.pdf"
+hearing_date = "2024-12-02"
+listed_date = "2024-12-02"
+members_present = ["driscoll", "gauthier", "harrity", "lozada", "squilla"]
+transcript_key = "8625800-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8625800?docType=30&FileName=Committee%20on_Public%20Property_120224.pdf"
+
+[[motions]]
+file_numbers = ["241022", "241023", "241025", "241029", "241031", "241050", "241051", "241052", "241053"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 78
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"

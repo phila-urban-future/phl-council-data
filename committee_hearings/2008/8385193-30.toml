@@ -1,0 +1,86 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg061008.pdf"
+hearing_date = "2008-06-10"
+listed_date = "2008-06-10"
+transcript_key = "8385193-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8385193?docType=30&FileName=lg061008.pdf"
+
+[[motions]]
+file_numbers = ["080468-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 172
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080468-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 174
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080169", "080468-A", "089169"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 344
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080169", "080181", "080468-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 346
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080181"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 350
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080181", "080468-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 352
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

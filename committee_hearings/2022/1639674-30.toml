@@ -1,0 +1,116 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi051822.pdf"
+hearing_date = "2022-05-18"
+listed_date = "2022-05-18"
+members_present = ["domb", "green_derek", "gym", "jones", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "1639674-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1639674?docType=30&FileName=fi051822.pdf"
+
+[[motions]]
+file_numbers = ["220168"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 247
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220220"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 255
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220220"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 260
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220359"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 265
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

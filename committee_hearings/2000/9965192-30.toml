@@ -1,0 +1,72 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "filename"
+file_name = "pp112900.pdf"
+hearing_date = "2000-11-29"
+listed_date = "2000-11-29"
+members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "longstreth", "miller", "nutter", "reynolds_brown", "rizzo"]
+transcript_key = "9965192-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9965192?docType=30&FileName=pp112900.pdf"
+
+[[motions]]
+file_numbers = ["000553", "000585"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 241
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "longstreth"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

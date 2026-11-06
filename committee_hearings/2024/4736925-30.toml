@@ -1,0 +1,101 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of_the Whole_112024.pdf"
+hearing_date = "2024-11-20"
+listed_date = "2024-11-20"
+members_present = ["ahmad", "bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_neill", "o_rourke", "phillips", "thomas", "young"]
+transcript_key = "4736925-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4736925?docType=30&FileName=Committee%20of_the%20Whole_112024.pdf"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 289
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,201 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru052521.pdf"
+hearing_date = "2021-05-25"
+listed_date = "2021-05-25"
+members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "squilla"]
+transcript_key = "324273-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/324273?docType=30&FileName=ru052521.pdf"
+
+[[motions]]
+file_numbers = ["200713"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 164
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200713"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 169
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210425"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 173
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210204"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 178
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210204"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 183
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210362"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 188
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210081"]
+motion = "amend"
+outcome = "carried"
+seq = 7
+turn = 193
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["210081"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 8
+turn = 208
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210225"]
+motion = "recess"
+outcome = "carried"
+seq = 9
+turn = 217
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

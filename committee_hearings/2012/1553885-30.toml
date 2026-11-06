@@ -1,0 +1,47 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce091212.pdf"
+hearing_date = "2012-09-12"
+listed_date = "2012-09-12"
+members_present = ["blackwell", "goode", "o_neill", "reynolds_brown", "squilla", "tasco"]
+transcript_key = "1553885-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1553885?docType=30&FileName=ce091212.pdf"
+
+[[motions]]
+file_numbers = ["120616"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,57 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp091102.pdf"
+hearing_date = "2002-09-11"
+listed_date = "2002-09-11"
+members_present = ["blackwell", "clarke_darrell", "kenney", "krajewski", "miller", "nutter", "reynolds_brown", "rizzo"]
+transcript_key = "1864248-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1864248?docType=30&FileName=pp091102.pdf"
+
+[[motions]]
+file_numbers = ["020378"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

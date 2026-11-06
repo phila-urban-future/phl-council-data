@@ -1,0 +1,108 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp112916.pdf"
+hearing_date = "2016-11-29"
+listed_date = "2016-11-29"
+members_present = ["clarke_darrell", "greenlee", "henon", "oh", "squilla"]
+transcript_key = "8601678-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8601678?docType=30&FileName=pp112916.pdf"
+
+[[motions]]
+file_numbers = ["161005"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 80
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["160867"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 84
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["160867", "160973", "161005", "161006"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

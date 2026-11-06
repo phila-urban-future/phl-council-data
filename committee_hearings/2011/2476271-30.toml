@@ -1,0 +1,41 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss021611.pdf"
+hearing_date = "2011-02-16"
+listed_date = "2011-02-16"
+members_present = ["dicicco", "greenlee", "jones", "miller", "quinones_sanchez"]
+transcript_key = "2476271-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2476271?docType=30&FileName=ss021611.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

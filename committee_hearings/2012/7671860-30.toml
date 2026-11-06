@@ -1,0 +1,108 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss101012.pdf"
+hearing_date = "2012-10-10"
+listed_date = "2012-10-10"
+members_present = ["greenlee", "johnson_kenyatta", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "7671860-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7671860?docType=30&FileName=ss101012.pdf"
+
+[[motions]]
+file_numbers = ["120723"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 62
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["120723"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 67
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["120524", "120525", "120526", "120527", "120528", "120530", "120649", "120721", "120722", "120729"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 71
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

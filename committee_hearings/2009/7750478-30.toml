@@ -1,0 +1,67 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru050709.pdf"
+hearing_date = "2009-05-07"
+listed_date = "2009-05-07"
+members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "kelly", "kenney", "miller", "reynolds_brown", "rizzo", "verna_anna"]
+transcript_key = "7750478-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7750478?docType=30&FileName=ru050709.pdf"
+
+[[motions]]
+file_numbers = ["090294"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 438
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

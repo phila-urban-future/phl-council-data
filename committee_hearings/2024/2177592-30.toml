@@ -1,0 +1,93 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of the_Whole_121224.pdf"
+hearing_date = "2024-12-12"
+listed_date = "2024-12-12"
+members_present = ["ahmad", "bass", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_neill", "o_rourke", "phillips", "squilla", "thomas", "young"]
+transcript_key = "2177592-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2177592?docType=30&FileName=Committee%20of%20the_Whole_121224.pdf"
+
+[[motions]]
+file_numbers = ["240967"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 43
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["240967"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 54
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["240966", "240967", "240968", "240969", "240970", "240971", "240972", "240973"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 62
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

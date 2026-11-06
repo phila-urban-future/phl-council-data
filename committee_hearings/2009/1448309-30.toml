@@ -1,0 +1,21 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp030309.pdf"
+hearing_date = "2009-03-03"
+listed_date = "2009-03-03"
+transcript_key = "1448309-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1448309?docType=30&FileName=pp030309.pdf"
+
+[[motions]]
+file_numbers = ["090003"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

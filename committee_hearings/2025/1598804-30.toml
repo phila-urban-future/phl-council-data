@@ -1,0 +1,85 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "COMMITTEE_ON_PUBLIC_PROPERTY_PUBLIC_WORKS_121125.pdf"
+hearing_date = "2025-12-11"
+listed_date = "2025-12-11"
+members_present = ["driscoll", "lozada", "squilla"]
+transcript_key = "1598804-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1598804?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_PUBLIC_WORKS_121125.pdf"
+
+[[motions]]
+file_numbers = ["250807"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 17
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["250807"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"

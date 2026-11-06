@@ -1,0 +1,149 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "COMMITTEE_ON_LICENSES_AND_INSPECTIONS_042825.pdf"
+hearing_date = "2025-04-28"
+listed_date = "2025-04-28"
+members_present = ["bass", "o_rourke", "squilla"]
+transcript_key = "1368767-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1368767?docType=30&FileName=COMMITTEE_ON_LICENSES_AND_INSPECTIONS_042825.pdf"
+
+[[motions]]
+file_numbers = ["250123"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 150
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250123", "250151"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 154
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250123", "250151"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 154
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250151"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 157
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250123", "250150", "250151"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 160
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

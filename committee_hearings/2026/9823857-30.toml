@@ -1,0 +1,141 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "COMMITTEE_ON_RULES_051326.pdf"
+hearing_date = "2026-05-13"
+listed_date = "2026-05-13"
+members_present = ["gilmore_richardson", "jones", "o_neill", "squilla", "thomas"]
+transcript_key = "9823857-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9823857?docType=30&FileName=COMMITTEE_ON_RULES_051326.pdf"
+
+[[motions]]
+file_numbers = ["260238"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 110
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["260298"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["260379"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 118
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["260212", "260238", "260296", "260297", "260298", "260301", "260302-A", "260379"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 126
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

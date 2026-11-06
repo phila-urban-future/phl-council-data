@@ -1,0 +1,174 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg112213.pdf"
+hearing_date = "2013-11-22"
+listed_date = "2013-11-22"
+members_present = ["goode", "green_bill", "greenlee", "henon", "oh"]
+transcript_key = "6902135-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6902135?docType=30&FileName=lg112213.pdf"
+
+[[motions]]
+file_numbers = ["130687"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 164
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["130687"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 168
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["130701-AA"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 172
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["130715-A"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 176
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["130715-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 180
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

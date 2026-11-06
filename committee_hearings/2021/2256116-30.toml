@@ -1,0 +1,78 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg120621.pdf"
+hearing_date = "2021-12-06"
+listed_date = "2021-12-06"
+members_present = ["bass", "green_derek", "jones", "o_neill", "parker", "quinones_sanchez", "squilla"]
+transcript_key = "2256116-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2256116?docType=30&FileName=lg120621.pdf"
+
+[[motions]]
+file_numbers = ["210669"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 161
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210692"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 171
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210692"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 176
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"

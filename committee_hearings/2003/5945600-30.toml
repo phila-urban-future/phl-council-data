@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi0605a3.pdf"
+hearing_date = "2003-06-05"
+listed_date = "2003-06-05"
+members_present = ["blackwell", "dicicco", "nutter", "rizzo", "verna_anna"]
+transcript_key = "5945600-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5945600?docType=30&FileName=fi0605a3.pdf"
+
+[[motions]]
+file_numbers = ["030244"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

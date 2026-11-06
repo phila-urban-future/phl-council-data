@@ -1,0 +1,65 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "Committee on Public Health__ Human Services _111025.pdf"
+hearing_date = "2025-11-10"
+listed_date = "2025-11-10"
+members_present = ["landau", "lozada"]
+transcript_key = "7497848-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7497848?docType=30&FileName=Committee%20on%20Public%20Health__%20Human%20Services%20_111025.pdf"
+
+[[motions]]
+file_numbers = ["250849"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 126
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250849"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 130
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"

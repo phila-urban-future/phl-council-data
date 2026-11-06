@@ -1,0 +1,42 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap031115.pdf"
+hearing_date = "2015-03-11"
+listed_date = "2015-03-11"
+members_present = ["blackwell", "goode", "henon", "neilson", "squilla"]
+transcript_key = "6093129-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6093129?docType=30&FileName=ap031115.pdf"
+
+[[motions]]
+file_numbers = ["150122"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 24
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

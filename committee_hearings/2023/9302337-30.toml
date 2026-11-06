@@ -1,0 +1,65 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh101823.pdf"
+hearing_date = "2023-10-18"
+listed_date = "2023-10-18"
+members_present = ["brooks", "clarke_darrell", "driscoll", "gauthier", "gilmore_richardson", "harrity", "jones", "lozada", "o_neill", "phillips", "squilla", "vaughn"]
+transcript_key = "9302337-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9302337?docType=30&FileName=wh101823.pdf"
+
+[[motions]]
+file_numbers = ["200253-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 126
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["200253-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 130
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "seconder"

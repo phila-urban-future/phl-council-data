@@ -1,0 +1,37 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap012914.pdf"
+hearing_date = "2014-01-29"
+listed_date = "2014-01-29"
+members_present = ["blackwell", "goode", "greenlee", "jones"]
+transcript_key = "6794038-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6794038?docType=30&FileName=ap012914.pdf"
+
+[[motions]]
+file_numbers = ["130906"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 19
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"

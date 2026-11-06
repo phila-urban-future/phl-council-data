@@ -1,0 +1,93 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "Committee on Public Safety 052824.pdf"
+hearing_date = "2024-05-28"
+listed_date = "2024-05-28"
+members_present = ["gauthier", "harrity", "jones", "lozada"]
+transcript_key = "5355713-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5355713?docType=30&FileName=Committee%20on%20Public%20Safety%20052824.pdf"
+
+[[motions]]
+file_numbers = ["240280"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 160
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240330"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 170
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240330"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 174
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "mover"

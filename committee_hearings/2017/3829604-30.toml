@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg022717.pdf"
+hearing_date = "2017-02-27"
+listed_date = "2017-02-27"
+members_present = ["bass", "green_derek", "greenlee", "gym", "henon", "oh"]
+transcript_key = "3829604-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3829604?docType=30&FileName=lg022717.pdf"
+
+[[motions]]
+file_numbers = ["160844"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "mover"

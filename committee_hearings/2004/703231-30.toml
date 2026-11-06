@@ -1,0 +1,47 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr052404.pdf"
+hearing_date = "2004-05-24"
+listed_date = "2004-05-24"
+members_present = ["dicicco", "goode", "kelly", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "703231-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/703231?docType=30&FileName=pr052404.pdf"
+
+[[motions]]
+file_numbers = ["040508"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

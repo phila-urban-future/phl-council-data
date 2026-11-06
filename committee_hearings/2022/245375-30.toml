@@ -1,0 +1,26 @@
+committee = "Special Committee on Child Separation In Philadelphia"
+date_source = "caption"
+file_name = "cs060222.pdf"
+hearing_date = "2022-06-02"
+listed_date = "2022-06-02"
+members_present = ["bass", "oh"]
+transcript_key = "245375-30"
+transcript_room_committee = "Child Separation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/245375?docType=30&FileName=cs060222.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"

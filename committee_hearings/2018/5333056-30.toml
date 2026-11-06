@@ -1,0 +1,108 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en052418.pdf"
+hearing_date = "2018-05-24"
+listed_date = "2018-05-24"
+members_present = ["blackwell", "green_derek", "gym", "quinones_sanchez", "taubenberger"]
+transcript_key = "5333056-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5333056?docType=30&FileName=en052418.pdf"
+
+[[motions]]
+file_numbers = ["180234-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180234-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180234-A"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 3
+turn = 116
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

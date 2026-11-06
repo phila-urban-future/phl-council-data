@@ -1,0 +1,108 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li042712.pdf"
+hearing_date = "2012-04-27"
+listed_date = "2012-04-27"
+members_present = ["bass", "greenlee", "henon", "quinones_sanchez", "squilla"]
+transcript_key = "8457274-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8457274?docType=30&FileName=li042712.pdf"
+
+[[motions]]
+file_numbers = ["120137"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 76
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["120229-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 80
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["120229-AA"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 3
+turn = 85
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

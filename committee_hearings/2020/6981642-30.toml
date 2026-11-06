@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru111620.pdf"
+hearing_date = "2020-11-16"
+listed_date = "2020-11-16"
+members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "oh", "o_neill", "squilla"]
+transcript_key = "6981642-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6981642?docType=30&FileName=ru111620.pdf"
+
+[[motions]]
+file_numbers = ["200416"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 41
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200416"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 46
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200517"]
+motion = "recess"
+outcome = "carried"
+seq = 3
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

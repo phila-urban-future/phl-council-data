@@ -1,0 +1,52 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru091317.pdf"
+hearing_date = "2017-09-13"
+listed_date = "2017-09-13"
+members_present = ["greenlee", "henon", "jones", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
+transcript_key = "9743196-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9743196?docType=30&FileName=ru091317.pdf"
+
+[[motions]]
+file_numbers = ["170675"]
+motion = "without_recommendation"
+outcome = "carried"
+seq = 1
+turn = 364
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

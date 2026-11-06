@@ -1,0 +1,62 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh062013.pdf"
+hearing_date = "2013-06-20"
+listed_date = "2013-06-20"
+members_present = ["clarke_darrell", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez"]
+transcript_key = "385763-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/385763?docType=30&FileName=wh062013.pdf"
+
+[[motions]]
+file_numbers = ["130504", "130505", "130506", "130507", "130508", "130509", "130510"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 10
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

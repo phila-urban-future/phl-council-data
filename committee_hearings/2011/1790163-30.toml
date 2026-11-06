@@ -1,0 +1,21 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh110211.pdf"
+hearing_date = "2011-11-02"
+listed_date = "2011-11-02"
+transcript_key = "1790163-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1790163?docType=30&FileName=wh110211.pdf"
+
+[[motions]]
+file_numbers = ["110661"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,73 @@
+committee = "Committee of the Whole"
+date_source = "filename"
+file_name = "wh042502.pdf"
+hearing_date = "2002-04-25"
+listed_date = "2002-04-25"
+transcript_key = "4785662-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4785662?docType=30&FileName=wh042502.pdf"
+
+[[motions]]
+file_numbers = ["020001", "020028"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 124
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020028"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 126
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020028", "020029"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 128
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020029"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 130
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020001", "020028", "020029"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 132
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,52 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce021919.pdf"
+hearing_date = "2019-02-19"
+listed_date = "2019-02-19"
+members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "jones", "parker", "taubenberger"]
+transcript_key = "9674588-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9674588?docType=30&FileName=ce021919.pdf"
+
+[[motions]]
+file_numbers = ["180864"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

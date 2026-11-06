@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru050912.pdf"
+hearing_date = "2012-05-09"
+listed_date = "2012-05-09"
+members_present = ["henon", "jones", "kenney", "o_brien", "reynolds_brown", "tasco"]
+transcript_key = "6204244-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6204244?docType=30&FileName=ru050912.pdf"
+
+[[motions]]
+file_numbers = ["120321"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

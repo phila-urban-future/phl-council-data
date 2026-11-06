@@ -1,0 +1,32 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "Committe on Parks Recreation 041824.pdf"
+hearing_date = "2024-04-18"
+listed_date = "2024-04-18"
+members_present = ["jones", "landau", "phillips", "thomas"]
+transcript_key = "5340598-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5340598?docType=30&FileName=Committe%20on%20Parks%20Recreation%20041824.pdf"
+
+[[motions]]
+file_numbers = ["240003"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

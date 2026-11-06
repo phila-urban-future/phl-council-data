@@ -1,0 +1,55 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph061220.pdf"
+hearing_date = "2020-06-12"
+listed_date = "2020-06-12"
+members_present = ["bass", "brooks", "green_derek", "gym", "oh", "thomas"]
+transcript_key = "1121192-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1121192?docType=30&FileName=ph061220.pdf"
+
+[[motions]]
+file_numbers = ["200306"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 163
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["200306"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 168
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"

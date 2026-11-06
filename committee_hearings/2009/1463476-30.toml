@@ -1,0 +1,59 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss102909.pdf"
+hearing_date = "2009-10-29"
+listed_date = "2009-10-29"
+transcript_key = "1463476-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1463476?docType=30&FileName=ss102909.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 201
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090714-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 204
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090714-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 206
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090691"]
+motion = "favorable"
+outcome = "carried"
+seq = 4
+turn = 210
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

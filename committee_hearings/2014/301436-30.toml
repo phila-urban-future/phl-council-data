@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp021114.pdf"
+hearing_date = "2014-02-11"
+listed_date = "2014-02-11"
+members_present = ["blackwell", "greenlee", "henon", "oh", "squilla"]
+transcript_key = "301436-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/301436?docType=30&FileName=pp021114.pdf"
+
+[[motions]]
+file_numbers = ["130946", "140057", "140058"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "seconder"

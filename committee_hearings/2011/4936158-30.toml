@@ -1,0 +1,42 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap120811.pdf"
+hearing_date = "2011-12-08"
+listed_date = "2011-12-08"
+members_present = ["clarke_darrell", "goode", "rizzo", "tasco", "verna_anna"]
+transcript_key = "4936158-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4936158?docType=30&FileName=ap120811.pdf"
+
+[[motions]]
+file_numbers = ["110877"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 5
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "mover"

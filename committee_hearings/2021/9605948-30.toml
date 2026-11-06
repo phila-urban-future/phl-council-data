@@ -1,0 +1,124 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg042121.pdf"
+hearing_date = "2021-04-21"
+listed_date = "2021-04-21"
+members_present = ["bass", "green_derek", "gym", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
+transcript_key = "9605948-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9605948?docType=30&FileName=lg042121.pdf"
+
+[[motions]]
+file_numbers = ["210206"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 140
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210215"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 146
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210249"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 151
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210249"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 156
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210295"]
+motion = "recess"
+outcome = "carried"
+seq = 5
+turn = 161
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"

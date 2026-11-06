@@ -1,0 +1,62 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh112918.pdf"
+hearing_date = "2018-11-29"
+listed_date = "2018-11-29"
+members_present = ["blackwell", "clarke_darrell", "domb", "greenlee", "gym", "jones", "reynolds_brown", "squilla", "taubenberger"]
+transcript_key = "7815555-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7815555?docType=30&FileName=wh112918.pdf"
+
+[[motions]]
+file_numbers = ["180672", "180674", "180919"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 23
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

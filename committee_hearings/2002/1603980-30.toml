@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi100902.pdf"
+hearing_date = "2002-10-09"
+listed_date = "2002-10-09"
+members_present = ["blackwell", "dicicco", "kenney", "nutter", "tasco"]
+transcript_key = "1603980-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1603980?docType=30&FileName=fi100902.pdf"
+
+[[motions]]
+file_numbers = ["020601"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

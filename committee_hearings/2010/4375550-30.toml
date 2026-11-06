@@ -1,0 +1,51 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr121510.pdf"
+hearing_date = "2010-12-15"
+listed_date = "2010-12-15"
+members_present = ["blackwell", "greenlee", "jones", "kelly", "o_neill", "rizzo", "verna_anna"]
+transcript_key = "4375550-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4375550?docType=30&FileName=tr121510.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

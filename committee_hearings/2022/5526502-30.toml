@@ -1,0 +1,32 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr120122.pdf"
+hearing_date = "2022-12-01"
+listed_date = "2022-12-01"
+members_present = ["bass", "brooks", "gauthier", "jones", "thomas"]
+transcript_key = "5526502-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5526502?docType=30&FileName=pr120122.pdf"
+
+[[motions]]
+file_numbers = ["220907"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 115
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

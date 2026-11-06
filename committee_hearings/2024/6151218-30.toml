@@ -1,0 +1,107 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of the Whole042924.pdf"
+hearing_date = "2024-04-29"
+listed_date = "2024-04-29"
+members_present = ["ahmad", "bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_rourke", "phillips", "squilla", "thomas", "young"]
+transcript_key = "6151218-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6151218?docType=30&FileName=Committee%20of%20the%20Whole042924.pdf"
+
+[[motions]]
+file_numbers = ["240261"]
+motion = "other"
+outcome = "failed"
+seq = 1
+turn = 40
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["240261"]
+motion = "other"
+outcome = "unknown"
+seq = 2
+turn = 47
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 3
+turn = 521
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

@@ -1,0 +1,51 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "COMMITTEE_ON_APPROPRIATIONS_04212.pdf"
+hearing_date = "2025-04-21"
+listed_date = "2025-04-21"
+members_present = ["bass", "gauthier", "gilmore_richardson", "lozada", "o_neill", "squilla", "thomas"]
+transcript_key = "4899782-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4899782?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_04212.pdf"
+
+[[motions]]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

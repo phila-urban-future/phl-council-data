@@ -1,0 +1,27 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi102523.pdf"
+hearing_date = "2023-10-25"
+listed_date = "2023-10-25"
+members_present = ["bass", "johnson_kenyatta", "jones", "squilla", "thomas"]
+transcript_key = "3365696-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3365696?docType=30&FileName=fi102523.pdf"
+
+[[motions]]
+file_numbers = ["230654"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 59
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"

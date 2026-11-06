@@ -1,0 +1,84 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li120505.pdf"
+hearing_date = "2005-12-05"
+listed_date = "2005-12-05"
+transcript_key = "4994467-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4994467?docType=30&FileName=li120505.pdf"
+
+[[motions]]
+file_numbers = ["040604"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 225
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040604"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 225
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050749"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 229
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 233
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 233
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050127", "051027"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 6
+turn = 235
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "none"
+role = "mover"

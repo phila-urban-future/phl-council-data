@@ -1,0 +1,95 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps112018.pdf"
+hearing_date = "2018-11-20"
+listed_date = "2018-11-20"
+members_present = ["blackwell", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "parker"]
+transcript_key = "7998637-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7998637?docType=30&FileName=ps112018.pdf"
+
+[[motions]]
+file_numbers = ["180741-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 92
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["180741-A", "180978-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 96
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "mover"

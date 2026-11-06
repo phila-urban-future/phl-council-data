@@ -1,0 +1,85 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss111214.pdf"
+hearing_date = "2014-11-12"
+listed_date = "2014-11-12"
+members_present = ["blackwell", "greenlee", "neilson", "o_brien", "oh", "squilla"]
+transcript_key = "1284237-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1284237?docType=30&FileName=ss111214.pdf"
+
+[[motions]]
+file_numbers = ["140513", "140645", "140694", "140742", "140781", "140826", "140855"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 160
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["140513", "140645", "140694", "140742", "140781", "140826", "140855"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 164
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

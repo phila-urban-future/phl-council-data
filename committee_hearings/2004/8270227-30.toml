@@ -1,0 +1,47 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh120804.pdf"
+hearing_date = "2004-12-08"
+listed_date = "2004-12-08"
+transcript_key = "8270227-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8270227?docType=30&FileName=wh120804.pdf"
+
+[[motions]]
+file_numbers = ["041039"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 735
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["041039", "041040"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 735
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["041041"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 748
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

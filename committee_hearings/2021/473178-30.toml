@@ -1,0 +1,86 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc061021.pdf"
+hearing_date = "2021-06-10"
+listed_date = "2021-06-10"
+members_present = ["domb", "gilmore_richardson", "green_derek", "o_neill", "parker", "quinones_sanchez"]
+transcript_key = "473178-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/473178?docType=30&FileName=lc061021.pdf"
+
+[[motions]]
+file_numbers = ["210443", "210500"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["210443", "210500"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 119
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["210443"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["210443"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"

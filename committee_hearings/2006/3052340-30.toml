@@ -1,0 +1,46 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg120506.pdf"
+hearing_date = "2006-12-05"
+listed_date = "2006-12-05"
+transcript_key = "3052340-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3052340?docType=30&FileName=lg120506.pdf"
+
+[[motions]]
+file_numbers = ["060851", "060854"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 166
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060581"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 172
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 3
+turn = 182
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

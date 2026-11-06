@@ -1,0 +1,37 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap052114.pdf"
+hearing_date = "2014-05-21"
+listed_date = "2014-05-21"
+members_present = ["blackwell", "clarke_darrell", "goode", "jones"]
+transcript_key = "1168925-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1168925?docType=30&FileName=ap052114.pdf"
+
+[[motions]]
+file_numbers = ["140383"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"

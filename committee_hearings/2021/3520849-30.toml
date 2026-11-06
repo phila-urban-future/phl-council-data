@@ -1,0 +1,27 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en111621.pdf"
+hearing_date = "2021-11-16"
+listed_date = "2021-11-16"
+members_present = ["bass", "brooks", "gauthier", "gilmore_richardson", "gym"]
+transcript_key = "3520849-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3520849?docType=30&FileName=en111621.pdf"
+
+[[motions]]
+file_numbers = ["210862-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 57
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"

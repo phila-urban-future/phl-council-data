@@ -1,0 +1,42 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru061004.pdf"
+hearing_date = "2004-06-10"
+listed_date = "2004-06-10"
+members_present = ["mariano", "miller", "o_neill", "reynolds_brown", "verna_anna"]
+transcript_key = "2872639-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2872639?docType=30&FileName=ru061004.pdf"
+
+[[motions]]
+file_numbers = ["040496"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 11
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

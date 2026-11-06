@@ -1,0 +1,47 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss061422.pdf"
+hearing_date = "2022-06-07"
+listed_date = "2022-06-14"
+members_present = ["bass", "brooks", "gilmore_richardson", "squilla", "thomas"]
+transcript_key = "3318576-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3318576?docType=30&FileName=ss061422.pdf"
+
+[[motions]]
+file_numbers = ["210870", "220321", "220459"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,140 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li121702.pdf"
+hearing_date = "2002-12-17"
+listed_date = "2002-12-17"
+members_present = ["mariano", "nutter", "ortiz", "reynolds_brown", "rizzo"]
+transcript_key = "2601514-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2601514?docType=30&FileName=li121702.pdf"
+
+[[motions]]
+file_numbers = ["020758"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 109
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020758"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["020496-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 3
+turn = 120
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "other"
+outcome = "unknown"
+seq = 4
+turn = 127
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

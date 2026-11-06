@@ -1,0 +1,57 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce102416.pdf"
+hearing_date = "2016-10-24"
+listed_date = "2016-10-24"
+members_present = ["blackwell", "domb", "green_derek", "gym", "jones", "oh", "parker", "taubenberger"]
+transcript_key = "6128002-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6128002?docType=30&FileName=ce102416.pdf"
+
+[[motions]]
+file_numbers = ["160709-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 113
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

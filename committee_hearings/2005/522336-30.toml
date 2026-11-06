@@ -1,0 +1,75 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg030705.pdf"
+hearing_date = "2005-03-07"
+listed_date = "2005-03-07"
+members_present = ["clarke_darrell", "cohen", "goode", "mariano", "nutter"]
+transcript_key = "522336-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/522336?docType=30&FileName=lg030705.pdf"
+
+[[motions]]
+file_numbers = ["050107", "050120"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 69
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050107", "050120"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 75
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg050802.pdf"
+hearing_date = "2002-05-08"
+listed_date = "2002-05-08"
+members_present = ["blackwell", "cohen", "dicicco", "nutter", "ortiz", "rizzo"]
+transcript_key = "4090328-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4090328?docType=30&FileName=lg050802.pdf"
+
+[[motions]]
+file_numbers = ["010719"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 60
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

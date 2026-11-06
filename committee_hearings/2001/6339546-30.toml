@@ -1,0 +1,41 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps020101.pdf"
+hearing_date = "2001-02-01"
+listed_date = "2001-02-01"
+members_present = ["blackwell", "ortiz", "reynolds_brown", "rizzo", "verna_anna"]
+transcript_key = "6339546-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6339546?docType=30&FileName=ps020101.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

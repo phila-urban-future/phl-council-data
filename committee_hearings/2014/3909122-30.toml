@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh121114.pdf"
+hearing_date = "2014-12-11"
+listed_date = "2014-12-11"
+members_present = ["blackwell", "clarke_darrell", "goode", "greenlee", "kenney", "neilson", "o_brien", "reynolds_brown", "squilla", "tasco"]
+transcript_key = "3909122-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3909122?docType=30&FileName=wh121114.pdf"
+
+[[motions]]
+file_numbers = ["140998", "140999", "141000"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 10
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

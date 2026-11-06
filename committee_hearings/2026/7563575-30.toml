@@ -1,0 +1,78 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "COMMITTEE_ON_PUBLIC_PROPERTY_AND_PUBLIC_WORKS_060126.pdf"
+hearing_date = "2026-06-01"
+listed_date = "2026-06-01"
+members_present = ["driscoll", "gauthier", "harrity", "lozada", "squilla", "young"]
+transcript_key = "7563575-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7563575?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_AND_PUBLIC_WORKS_060126.pdf"
+
+[[motions]]
+file_numbers = ["260423"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 87
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260423"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 91
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["260382", "260528", "260529", "260531"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 95
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"

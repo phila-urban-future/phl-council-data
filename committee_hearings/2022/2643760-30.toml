@@ -1,0 +1,55 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh020222.pdf"
+hearing_date = "2022-02-02"
+listed_date = "2022-02-02"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "2643760-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2643760?docType=30&FileName=wh020222.pdf"
+
+[[motions]]
+file_numbers = ["220003"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 129
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220003"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 134
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"

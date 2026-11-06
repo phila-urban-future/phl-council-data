@@ -1,0 +1,541 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "COMMITTEE_ON_FINANCE_060326.pdf"
+hearing_date = "2026-06-03"
+listed_date = "2026-06-03"
+members_present = ["ahmad", "bass", "driscoll", "gilmore_richardson", "jones"]
+transcript_key = "362984-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/362984?docType=30&FileName=COMMITTEE_ON_FINANCE_060326.pdf"
+
+[[motions]]
+file_numbers = ["260564"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 330
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260510"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 334
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260508"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 338
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260508"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 342
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260513"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 346
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260513"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 350
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260507"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 7
+turn = 354
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260511"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 8
+turn = 358
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260512"]
+motion = "amend"
+outcome = "carried"
+seq = 9
+turn = 362
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260512"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 10
+turn = 366
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260299"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 11
+turn = 370
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260509"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 12
+turn = 374
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260521"]
+motion = "amend"
+outcome = "carried"
+seq = 13
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["260521"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 14
+turn = 384
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

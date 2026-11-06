@@ -1,0 +1,65 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr031423.pdf"
+hearing_date = "2023-03-14"
+listed_date = "2023-03-14"
+members_present = ["bass", "brooks", "gauthier", "harrity", "jones", "thomas"]
+transcript_key = "7718500-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7718500?docType=30&FileName=pr031423.pdf"
+
+[[motions]]
+file_numbers = ["220914"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 80
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220972"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 85
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"

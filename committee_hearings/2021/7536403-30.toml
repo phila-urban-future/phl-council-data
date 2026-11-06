@@ -1,0 +1,52 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss043021.pdf"
+hearing_date = "2021-04-30"
+listed_date = "2021-04-30"
+members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
+transcript_key = "7536403-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7536403?docType=30&FileName=ss043021.pdf"
+
+[[motions]]
+file_numbers = ["210286", "210287", "210288", "210289", "210290", "210291", "210292"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp060718.pdf"
+hearing_date = "2018-06-07"
+listed_date = "2018-06-07"
+members_present = ["greenlee", "gym", "henon", "jones", "oh"]
+transcript_key = "2107906-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2107906?docType=30&FileName=pp060718.pdf"
+
+[[motions]]
+file_numbers = ["180367", "180453", "180455", "180456", "180462", "180508"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 68
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

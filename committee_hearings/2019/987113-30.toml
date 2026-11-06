@@ -1,0 +1,42 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en1122a9.pdf"
+hearing_date = "2019-11-22"
+listed_date = "2019-11-22"
+members_present = ["blackwell", "gym", "henon", "reynolds_brown", "taubenberger"]
+transcript_key = "987113-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/987113?docType=30&FileName=en1122a9.pdf"
+
+[[motions]]
+file_numbers = ["190716"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 17
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi050919.pdf"
+hearing_date = "2019-05-09"
+listed_date = "2019-05-09"
+members_present = ["blackwell", "clarke_darrell", "greenlee", "henon", "oh"]
+transcript_key = "9088557-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9088557?docType=30&FileName=fi050919.pdf"
+
+[[motions]]
+file_numbers = ["190353"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 8
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

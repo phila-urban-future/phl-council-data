@@ -1,0 +1,52 @@
+committee = "Committee on Law and Government"
+date_source = "filename"
+file_name = "lg061201.pdf"
+hearing_date = "2001-06-12"
+listed_date = "2001-06-12"
+members_present = ["blackwell", "cohen", "nutter", "ortiz", "rizzo", "tasco", "verna_anna"]
+transcript_key = "7647593-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7647593?docType=30&FileName=lg061201.pdf"
+
+[[motions]]
+file_numbers = ["000476"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 169
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

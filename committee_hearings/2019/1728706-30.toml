@@ -1,0 +1,75 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss032019.pdf"
+hearing_date = "2019-03-20"
+listed_date = "2019-03-20"
+members_present = ["green_derek", "greenlee", "oh", "squilla", "taubenberger"]
+transcript_key = "1728706-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1728706?docType=30&FileName=ss032019.pdf"
+
+[[motions]]
+file_numbers = ["190161"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180944", "180945", "180967", "181061", "181100", "181102", "190061", "190081", "190082", "190084", "190161"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 105
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,37 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg022123.pdf"
+hearing_date = "2023-02-21"
+listed_date = "2023-02-21"
+members_present = ["gilmore_richardson", "jones", "o_neill", "phillips"]
+transcript_key = "4997224-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4997224?docType=30&FileName=lg022123.pdf"
+
+[[motions]]
+file_numbers = ["220736"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 24
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "absent_at_roll"

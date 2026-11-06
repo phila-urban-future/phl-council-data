@@ -1,0 +1,104 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg021207.pdf"
+hearing_date = "2007-02-12"
+listed_date = "2007-02-12"
+transcript_key = "2674916-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2674916?docType=30&FileName=lg021207.pdf"
+
+[[motions]]
+file_numbers = ["060576-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 377
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060576-A", "060590-A"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060590-A"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 388
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060590-A", "060849"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 390
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060849"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 405
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060861"]
+motion = "amend"
+outcome = "carried"
+seq = 6
+turn = 410
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060861"]
+motion = "amend"
+outcome = "carried"
+seq = 7
+turn = 413
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "none"
+role = "mover"

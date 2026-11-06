@@ -1,0 +1,172 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg111720.pdf"
+hearing_date = "2020-11-17"
+listed_date = "2020-11-17"
+members_present = ["bass", "green_derek", "gym", "jones", "o_neill", "parker", "quinones_sanchez", "squilla"]
+transcript_key = "1666681-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1666681?docType=30&FileName=lg111720.pdf"
+
+[[motions]]
+file_numbers = ["200588-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 227
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200588-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 238
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200589-A"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 245
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200589-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 251
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200590-A"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 257
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200590-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 263
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"

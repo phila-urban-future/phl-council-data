@@ -1,0 +1,85 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "Committee on Licenses and Inspections 022324.pdf"
+hearing_date = "2024-02-23"
+listed_date = "2024-02-23"
+members_present = ["driscoll", "gauthier", "phillips", "squilla"]
+transcript_key = "2223200-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2223200?docType=30&FileName=Committee%20on%20Licenses%20and%20Inspections%20022324.pdf"
+
+[[motions]]
+file_numbers = ["240013-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240013-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 93
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

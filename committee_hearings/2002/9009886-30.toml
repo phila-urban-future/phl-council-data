@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp121202.pdf"
+hearing_date = "2002-12-12"
+listed_date = "2002-12-12"
+members_present = ["clarke_darrell", "kenney", "nutter", "reynolds_brown", "verna_anna"]
+transcript_key = "9009886-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9009886?docType=30&FileName=pp121202.pdf"
+
+[[motions]]
+file_numbers = ["020742"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 8
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,42 @@
+committee = "Committee on Technology and Information Services"
+date_source = "caption"
+file_name = "te120910.pdf"
+hearing_date = "2010-12-09"
+listed_date = "2010-12-09"
+members_present = ["dicicco", "jones", "o_neill", "rizzo", "verna_anna"]
+transcript_key = "2068994-30"
+transcript_room_committee = "Technology"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2068994?docType=30&FileName=te120910.pdf"
+
+[[motions]]
+file_numbers = ["100843"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 32
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,65 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "Committee on Housing_ Neighborhood_Development and the Homeless_060325.pdf"
+hearing_date = "2025-06-03"
+listed_date = "2025-06-03"
+members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_rourke", "young"]
+transcript_key = "8362434-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8362434?docType=30&FileName=Committee%20on%20Housing_%20Neighborhood_Development%20and%20the%20Homeless_060325.pdf"
+
+[[motions]]
+file_numbers = ["250331"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 318
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250331"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 324
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"

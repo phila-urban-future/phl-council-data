@@ -1,0 +1,42 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li101304.pdf"
+hearing_date = "2004-10-13"
+listed_date = "2004-10-13"
+members_present = ["kelly", "mariano", "ramos", "reynolds_brown", "rizzo"]
+transcript_key = "2390821-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2390821?docType=30&FileName=li101304.pdf"
+
+[[motions]]
+file_numbers = ["040764"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 107
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

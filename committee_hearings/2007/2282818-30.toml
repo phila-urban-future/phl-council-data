@@ -1,0 +1,21 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr051007.pdf"
+hearing_date = "2007-05-10"
+listed_date = "2007-05-10"
+transcript_key = "2282818-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2282818?docType=30&FileName=pr051007.pdf"
+
+[[motions]]
+file_numbers = ["070229"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 129
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,42 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss031110.pdf"
+hearing_date = "2010-03-11"
+listed_date = "2010-03-11"
+members_present = ["clarke_darrell", "dicicco", "greenlee", "jones", "miller"]
+transcript_key = "5939076-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5939076?docType=30&FileName=ss031110.pdf"
+
+[[motions]]
+file_numbers = ["080029", "090925", "090926", "100102"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 175
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"

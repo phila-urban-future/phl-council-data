@@ -1,0 +1,45 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss032321.pdf"
+hearing_date = "2021-03-23"
+listed_date = "2021-03-23"
+members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
+transcript_key = "4272637-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4272637?docType=30&FileName=ss032321.pdf"
+
+[[motions]]
+file_numbers = ["210135-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 125
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210001", "210002", "210118", "210119", "210135-AA", "210136", "210178", "210179", "210180"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 129
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

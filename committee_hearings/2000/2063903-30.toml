@@ -1,0 +1,106 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph121100.pdf"
+hearing_date = "2000-12-11"
+listed_date = "2000-12-11"
+members_present = ["cohen", "miller", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "2063903-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2063903?docType=30&FileName=ph121100.pdf"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 480
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 484
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["000715-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 487
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

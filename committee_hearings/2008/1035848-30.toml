@@ -1,0 +1,52 @@
+committee = "Committee on People with Disabilities and Special Needs"
+date_source = "caption"
+file_name = "dh102808.pdf"
+hearing_date = "2008-10-28"
+listed_date = "2008-10-28"
+members_present = ["jones", "kenney", "miller", "o_neill", "quinones_sanchez", "reynolds_brown", "rizzo"]
+transcript_key = "1035848-30"
+transcript_room_committee = "People With Disabilities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1035848?docType=30&FileName=dh102808.pdf"
+
+[[motions]]
+file_numbers = ["080149"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 112
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

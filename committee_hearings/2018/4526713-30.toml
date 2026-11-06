@@ -1,0 +1,27 @@
+committee = "Special Committee on Regulatory Review and Reform"
+date_source = "caption"
+file_name = "rr091218.pdf"
+hearing_date = "2018-09-12"
+listed_date = "2018-09-12"
+members_present = ["green_derek", "henon"]
+transcript_key = "4526713-30"
+transcript_room_committee = "Regulatory Reform"
+unresolved_labels = ["MR. EPPS x1"]
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4526713?docType=30&FileName=rr091218.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 99
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru022117.pdf"
+hearing_date = "2017-02-21"
+listed_date = "2017-02-21"
+members_present = ["clarke_darrell", "greenlee", "henon", "johnson_kenyatta", "jones", "taubenberger"]
+transcript_key = "7134344-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7134344?docType=30&FileName=ru022117.pdf"
+
+[[motions]]
+file_numbers = ["170017"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 20
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

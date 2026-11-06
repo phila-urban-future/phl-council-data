@@ -1,0 +1,64 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg101906.pdf"
+hearing_date = "2006-10-19"
+listed_date = "2006-10-19"
+members_present = ["goode", "kelly", "kenney", "rizzo"]
+transcript_key = "9501452-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9501452?docType=30&FileName=lg101906.pdf"
+
+[[motions]]
+file_numbers = ["060629"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 153
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 2
+turn = 156
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

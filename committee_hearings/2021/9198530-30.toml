@@ -1,0 +1,147 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh061121.pdf"
+hearing_date = "2021-06-11"
+listed_date = "2021-06-11"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "thomas"]
+transcript_key = "9198530-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9198530?docType=30&FileName=wh061121.pdf"
+
+[[motions]]
+file_numbers = ["210320"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 33
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210320"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 38
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210321"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 43
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210321"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210517"]
+motion = "favorable"
+outcome = "carried"
+seq = 5
+turn = 53
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200655", "210283", "210284", "210285", "210322", "210323", "210324", "210336", "210442"]
+motion = "recess"
+outcome = "carried"
+seq = 6
+turn = 58
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"

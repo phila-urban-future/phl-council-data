@@ -1,0 +1,37 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc060816.pdf"
+hearing_date = "2016-06-08"
+listed_date = "2016-06-08"
+members_present = ["henon", "parker", "quinones_sanchez", "taubenberger"]
+transcript_key = "4065650-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4065650?docType=30&FileName=lc060816.pdf"
+
+[[motions]]
+file_numbers = ["160278"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 12
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,93 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li052004.pdf"
+hearing_date = "2004-05-20"
+listed_date = "2004-05-20"
+members_present = ["kelly", "krajewski", "mariano", "rizzo"]
+transcript_key = "3609806-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3609806?docType=30&FileName=li052004.pdf"
+
+[[motions]]
+file_numbers = ["040091"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["040398"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 52
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["040465"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 3
+turn = 56
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

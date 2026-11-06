@@ -1,0 +1,60 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc040521.pdf"
+hearing_date = "2021-04-05"
+listed_date = "2021-04-05"
+members_present = ["domb", "gilmore_richardson", "green_derek", "gym", "o_neill", "parker", "quinones_sanchez"]
+transcript_key = "7634425-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7634425?docType=30&FileName=lc040521.pdf"
+
+[[motions]]
+file_numbers = ["200625"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 81
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["200625"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 86
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"

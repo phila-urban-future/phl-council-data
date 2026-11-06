@@ -1,0 +1,146 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp061022.pdf"
+hearing_date = "2022-06-10"
+listed_date = "2022-06-10"
+members_present = ["domb", "gauthier", "gym", "jones", "oh", "squilla"]
+transcript_key = "5823469-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5823469?docType=30&FileName=pp061022.pdf"
+
+[[motions]]
+file_numbers = ["220322"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 456
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220322"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 467
+vote_basis = "roll_call"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "nay"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "aye"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "aye"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "aye"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "nay"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220496", "220521", "220524", "220525"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 497
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220522"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 505
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,37 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc102915.pdf"
+hearing_date = "2015-10-29"
+listed_date = "2015-10-29"
+members_present = ["bass", "goode", "henon", "quinones_sanchez"]
+transcript_key = "3953613-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3953613?docType=30&FileName=lc102915.pdf"
+
+[[motions]]
+file_numbers = ["150720"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

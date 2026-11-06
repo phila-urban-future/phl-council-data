@@ -1,0 +1,33 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh032309.pdf"
+hearing_date = "2009-03-23"
+listed_date = "2009-03-23"
+transcript_key = "4256861-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4256861?docType=30&FileName=wh032309.pdf"
+
+[[motions]]
+file_numbers = ["090143", "090148"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 19
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 22
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"

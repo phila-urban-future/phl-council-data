@@ -1,0 +1,37 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li061113.pdf"
+hearing_date = "2013-06-11"
+listed_date = "2013-06-11"
+members_present = ["greenlee", "henon", "o_brien", "quinones_sanchez"]
+transcript_key = "7195010-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7195010?docType=30&FileName=li061113.pdf"
+
+[[motions]]
+file_numbers = ["130418"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 10
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

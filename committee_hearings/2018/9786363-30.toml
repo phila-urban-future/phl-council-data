@@ -1,0 +1,75 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li112818.pdf"
+hearing_date = "2018-11-28"
+listed_date = "2018-11-28"
+members_present = ["greenlee", "quinones_sanchez", "taubenberger"]
+transcript_key = "9786363-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9786363?docType=30&FileName=li112818.pdf"
+
+[[motions]]
+file_numbers = ["180939-A", "180940-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 302
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180939-A", "180940-A"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 308
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

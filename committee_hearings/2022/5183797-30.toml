@@ -1,0 +1,104 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li051922.pdf"
+hearing_date = "2022-05-19"
+listed_date = "2022-05-19"
+members_present = ["domb", "gilmore_richardson", "gym", "johnson_kenyatta", "jones", "oh", "squilla"]
+transcript_key = "5183797-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5183797?docType=30&FileName=li051922.pdf"
+
+[[motions]]
+file_numbers = ["210677"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 228
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["210740-A"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 232
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["210740-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 236
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["220110"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 240
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220221-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 251
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"

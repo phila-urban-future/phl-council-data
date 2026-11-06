@@ -1,0 +1,45 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph110620.pdf"
+hearing_date = "2020-11-06"
+listed_date = "2020-11-06"
+members_present = ["bass", "brooks", "green_derek", "henon", "oh", "thomas"]
+transcript_key = "7764668-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7764668?docType=30&FileName=ph110620.pdf"
+
+[[motions]]
+file_numbers = ["200115"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["200115"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 56
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"

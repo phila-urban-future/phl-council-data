@@ -1,0 +1,34 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg030207.pdf"
+hearing_date = "2007-03-02"
+listed_date = "2007-03-02"
+transcript_key = "9124471-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9124471?docType=30&FileName=lg030207.pdf"
+
+[[motions]]
+file_numbers = ["070112"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 279
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070113"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 282
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"

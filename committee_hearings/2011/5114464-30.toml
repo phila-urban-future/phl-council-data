@@ -1,0 +1,85 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi030811.pdf"
+hearing_date = "2011-03-08"
+listed_date = "2011-03-08"
+members_present = ["blackwell", "dicicco", "goode", "greenlee", "reynolds_brown", "tasco"]
+transcript_key = "5114464-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5114464?docType=30&FileName=fi030811.pdf"
+
+[[motions]]
+file_numbers = ["110001"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 31
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["110109"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

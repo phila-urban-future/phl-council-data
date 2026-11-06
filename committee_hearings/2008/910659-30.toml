@@ -1,0 +1,52 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc032708.pdf"
+hearing_date = "2008-03-27"
+listed_date = "2008-03-27"
+members_present = ["dicicco", "goode", "green_bill", "greenlee", "jones", "kenney", "quinones_sanchez"]
+transcript_key = "910659-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/910659?docType=30&FileName=lc032708.pdf"
+
+[[motions]]
+file_numbers = ["080003"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 72
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

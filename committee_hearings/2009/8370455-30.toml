@@ -1,0 +1,47 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en050109.pdf"
+hearing_date = "2009-05-01"
+listed_date = "2009-05-01"
+transcript_key = "8370455-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8370455?docType=30&FileName=en050109.pdf"
+
+[[motions]]
+file_numbers = ["090064", "090074", "090075"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 428
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090075"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 430
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090075"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 432
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"

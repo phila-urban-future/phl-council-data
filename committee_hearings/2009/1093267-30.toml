@@ -1,0 +1,34 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru040809.pdf"
+hearing_date = "2009-04-08"
+listed_date = "2009-04-08"
+transcript_key = "1093267-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1093267?docType=30&FileName=ru040809.pdf"
+
+[[motions]]
+file_numbers = ["080901", "090128"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 722
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090128"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 724
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"

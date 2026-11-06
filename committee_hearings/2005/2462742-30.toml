@@ -1,0 +1,85 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li060705.pdf"
+hearing_date = "2005-06-07"
+listed_date = "2005-06-07"
+members_present = ["clarke_darrell", "kelly", "krajewski", "ramos", "rizzo", "tasco"]
+transcript_key = "2462742-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2462742?docType=30&FileName=li060705.pdf"
+
+[[motions]]
+file_numbers = ["050384"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 141
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["050384"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 148
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

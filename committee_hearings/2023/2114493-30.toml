@@ -1,0 +1,37 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en042423.pdf"
+hearing_date = "2023-04-24"
+listed_date = "2023-04-24"
+members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "vaughn"]
+transcript_key = "2114493-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2114493?docType=30&FileName=en042423.pdf"
+
+[[motions]]
+file_numbers = ["230127"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "vaughn"
+presence_basis = "roll"
+role = "seconder"

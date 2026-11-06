@@ -1,0 +1,56 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru092011.pdf"
+hearing_date = "2011-09-20"
+listed_date = "2011-09-20"
+members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "kenney", "miller", "reynolds_brown", "rizzo"]
+transcript_key = "5387791-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5387791?docType=30&FileName=ru092011.pdf"
+
+[[motions]]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 456
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

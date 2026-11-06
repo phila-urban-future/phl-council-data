@@ -1,0 +1,108 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "Committee on Commerce__ Economic Development_101525.pdf"
+hearing_date = "2025-10-15"
+listed_date = "2025-10-15"
+members_present = ["driscoll", "gauthier", "gilmore_richardson", "squilla", "young"]
+transcript_key = "8305487-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8305487?docType=30&FileName=Committee%20on%20Commerce__%20Economic%20Development_101525.pdf"
+
+[[motions]]
+file_numbers = ["250646-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["250646-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["250654"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 132
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "caption"
+role = "present"

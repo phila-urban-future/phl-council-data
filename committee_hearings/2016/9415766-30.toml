@@ -1,0 +1,61 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp060616.pdf"
+hearing_date = "2016-06-06"
+listed_date = "2016-06-06"
+members_present = ["clarke_darrell", "domb", "green_derek", "greenlee", "gym", "henon", "jones", "oh", "squilla"]
+transcript_key = "9415766-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9415766?docType=30&FileName=pp060616.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 311
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "COMMITTEE_ON_LAW_AND_GOVERNMENT_040626.pdf"
+hearing_date = "2026-04-06"
+listed_date = "2026-04-06"
+members_present = ["gilmore_richardson", "landau", "phillips", "squilla"]
+transcript_key = "5167763-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5167763?docType=30&FileName=COMMITTEE_ON_LAW_AND_GOVERNMENT_040626.pdf"
+
+[[motions]]
+file_numbers = ["260263"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"

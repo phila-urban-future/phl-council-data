@@ -1,0 +1,47 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp102208.pdf"
+hearing_date = "2008-10-22"
+listed_date = "2008-10-22"
+members_present = ["clarke_darrell", "dicicco", "greenlee", "kenney", "krajewski", "rizzo"]
+transcript_key = "7507101-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7507101?docType=30&FileName=pp102208.pdf"
+
+[[motions]]
+file_numbers = ["080636"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 104
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

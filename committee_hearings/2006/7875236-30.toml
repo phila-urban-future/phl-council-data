@@ -1,0 +1,75 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi021606.pdf"
+hearing_date = "2006-02-16"
+listed_date = "2006-02-16"
+members_present = ["blackwell", "goode", "o_neill", "ramos", "reynolds_brown"]
+transcript_key = "7875236-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7875236?docType=30&FileName=fi021606.pdf"
+
+[[motions]]
+file_numbers = ["050371"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["060015"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

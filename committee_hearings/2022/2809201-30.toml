@@ -1,0 +1,36 @@
+committee = "Committee on Global Opportunities & Creative/Innovative Economy"
+date_source = "caption"
+file_name = "go061622.pdf"
+hearing_date = "2022-06-16"
+listed_date = "2022-06-16"
+members_present = ["oh", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "2809201-30"
+transcript_room_committee = "Global Opportunities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2809201?docType=30&FileName=go061622.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 15
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "seconder"

@@ -1,0 +1,47 @@
+committee = "Committee on Public Safety"
+date_source = "filename"
+file_name = "ps061102.pdf"
+hearing_date = "2002-06-11"
+listed_date = "2002-06-11"
+members_present = ["clarke_darrell", "dicicco", "goode", "ortiz", "rizzo", "verna_anna"]
+transcript_key = "6612815-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6612815?docType=30&FileName=ps061102.pdf"
+
+[[motions]]
+file_numbers = ["010598"]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

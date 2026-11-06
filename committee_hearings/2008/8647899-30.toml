@@ -1,0 +1,229 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh051408.pdf"
+hearing_date = "2008-05-14"
+listed_date = "2008-05-14"
+transcript_key = "8647899-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8647899?docType=30&FileName=wh051408.pdf"
+
+[[motions]]
+file_numbers = ["080173", "080465"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 84
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080022"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 325
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080022", "080154"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 327
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080154"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 329
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080154"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 331
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080155"]
+motion = "amend"
+outcome = "carried"
+seq = 6
+turn = 333
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080155", "080156"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 7
+turn = 335
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080156"]
+motion = "amend"
+outcome = "carried"
+seq = 8
+turn = 337
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080156", "080158"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 9
+turn = 339
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080158", "080159"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 10
+turn = 341
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080159", "080160"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 11
+turn = 343
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080160", "080161"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 12
+turn = 345
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080161"]
+motion = "amend"
+outcome = "carried"
+seq = 13
+turn = 347
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080161"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 14
+turn = 349
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080168", "080173"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 15
+turn = 355
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080173"]
+motion = "amend"
+outcome = "carried"
+seq = 16
+turn = 357
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080157", "080173"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 17
+turn = 361
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"

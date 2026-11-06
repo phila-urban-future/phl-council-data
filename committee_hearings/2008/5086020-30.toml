@@ -1,0 +1,52 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi030308.pdf"
+hearing_date = "2008-03-03"
+listed_date = "2008-03-03"
+members_present = ["blackwell", "dicicco", "goode", "greenlee", "jones", "kenney", "tasco"]
+transcript_key = "5086020-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5086020?docType=30&FileName=fi030308.pdf"
+
+[[motions]]
+file_numbers = ["080136"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

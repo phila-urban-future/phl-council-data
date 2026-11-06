@@ -1,0 +1,21 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi120507.pdf"
+hearing_date = "2007-12-05"
+listed_date = "2007-12-05"
+transcript_key = "5442749-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5442749?docType=30&FileName=fi120507.pdf"
+
+[[motions]]
+file_numbers = ["071081"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 51
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,47 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr042619.pdf"
+hearing_date = "2019-04-26"
+listed_date = "2019-04-26"
+members_present = ["green_derek", "johnson_kenyatta", "jones", "oh", "taubenberger"]
+transcript_key = "135010-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/135010?docType=30&FileName=tr042619.pdf"
+
+[[motions]]
+file_numbers = ["180976"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 221
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "seconder"

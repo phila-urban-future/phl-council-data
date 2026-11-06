@@ -1,0 +1,34 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "ho060710.pdf"
+hearing_date = "2010-06-07"
+listed_date = "2010-06-07"
+transcript_key = "9310103-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9310103?docType=30&FileName=ho060710.pdf"
+
+[[motions]]
+file_numbers = ["100159"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 522
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100159", "100160", "100359"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 524
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"

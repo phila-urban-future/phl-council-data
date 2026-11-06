@@ -1,0 +1,32 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce020323.pdf"
+hearing_date = "2023-02-03"
+listed_date = "2023-02-03"
+members_present = ["brooks", "gauthier", "jones", "oh", "squilla"]
+transcript_key = "6466461-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6466461?docType=30&FileName=ce020323.pdf"
+
+[[motions]]
+file_numbers = ["220244"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 214
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,86 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr060710.pdf"
+hearing_date = "2010-06-07"
+listed_date = "2010-06-07"
+transcript_key = "8948952-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8948952?docType=30&FileName=pr060710.pdf"
+
+[[motions]]
+file_numbers = ["090708"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 132
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090708", "100361"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 134
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100361"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 138
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090708", "100361", "100363"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 140
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090708", "100361", "100363", "100372"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 142
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090708", "100361", "100372"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 6
+turn = 144
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "none"
+role = "mover"

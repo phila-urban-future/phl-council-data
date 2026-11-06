@@ -1,0 +1,42 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce060111.pdf"
+hearing_date = "2011-06-01"
+listed_date = "2011-06-01"
+members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "jones"]
+transcript_key = "2050820-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2050820?docType=30&FileName=ce060111.pdf"
+
+[[motions]]
+file_numbers = ["110370"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 7
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,62 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh121417.pdf"
+hearing_date = "2017-12-14"
+listed_date = "2017-12-14"
+members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "henon", "jones", "oh", "reynolds_brown"]
+transcript_key = "5585350-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5585350?docType=30&FileName=wh121417.pdf"
+
+[[motions]]
+file_numbers = ["171062", "171063", "171064", "171065", "171070", "171071"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

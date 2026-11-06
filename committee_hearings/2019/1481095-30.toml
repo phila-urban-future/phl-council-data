@@ -1,0 +1,42 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph120219.pdf"
+hearing_date = "2019-12-02"
+listed_date = "2019-12-02"
+members_present = ["bass", "domb", "greenlee", "gym", "quinones_sanchez"]
+transcript_key = "1481095-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1481095?docType=30&FileName=ph120219.pdf"
+
+[[motions]]
+file_numbers = ["190864"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 33
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

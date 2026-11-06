@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg022410.pdf"
+hearing_date = "2010-02-24"
+listed_date = "2010-02-24"
+members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kelly"]
+transcript_key = "8008219-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8008219?docType=30&FileName=lg022410.pdf"
+
+[[motions]]
+file_numbers = ["100063"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 40
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"

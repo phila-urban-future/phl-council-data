@@ -1,0 +1,47 @@
+committee = "Committee on Education"
+date_source = "caption"
+file_name = "ed040317.pdf"
+hearing_date = "2017-04-03"
+listed_date = "2017-04-03"
+members_present = ["bass", "blackwell", "henon", "squilla", "taubenberger"]
+transcript_key = "4974027-30"
+transcript_room_committee = "Education"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4974027?docType=30&FileName=ed040317.pdf"
+
+[[motions]]
+file_numbers = ["160077"]
+motion = "hold"
+outcome = "carried"
+seq = 1
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

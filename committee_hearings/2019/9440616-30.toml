@@ -1,0 +1,57 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi111319.pdf"
+hearing_date = "2019-11-13"
+listed_date = "2019-11-13"
+members_present = ["bass", "blackwell", "domb", "greenlee", "henon", "oh", "parker", "reynolds_brown"]
+transcript_key = "9440616-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9440616?docType=30&FileName=fi111319.pdf"
+
+[[motions]]
+file_numbers = ["190746"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 95
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

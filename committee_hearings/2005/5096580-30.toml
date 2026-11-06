@@ -1,0 +1,37 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce022405.pdf"
+hearing_date = "2005-02-24"
+listed_date = "2005-02-24"
+members_present = ["clarke_darrell", "ramos", "reynolds_brown", "tasco"]
+transcript_key = "5096580-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5096580?docType=30&FileName=ce022405.pdf"
+
+[[motions]]
+file_numbers = ["050064"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

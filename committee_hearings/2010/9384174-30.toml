@@ -1,0 +1,75 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss042210.pdf"
+hearing_date = "2010-04-22"
+listed_date = "2010-04-22"
+members_present = ["dicicco", "greenlee", "jones", "miller", "quinones_sanchez"]
+transcript_key = "9384174-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9384174?docType=30&FileName=ss042210.pdf"
+
+[[motions]]
+file_numbers = ["090905", "090908", "090924", "100100", "100157", "100220", "100227"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 88
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["100215"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 92
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

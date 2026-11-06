@@ -1,0 +1,112 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li060910.pdf"
+hearing_date = "2010-06-09"
+listed_date = "2010-06-09"
+transcript_key = "9542138-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9542138?docType=30&FileName=li060910.pdf"
+
+[[motions]]
+file_numbers = ["100162"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 260
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090910-A", "100162"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 262
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090910-A"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 264
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090910-A", "100251"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 270
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100267-AA"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 274
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100261", "100267-AA", "100282"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 276
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100282", "100308"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 7
+turn = 278
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100308"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 8
+turn = 280
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "none"
+role = "mover"

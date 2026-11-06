@@ -1,0 +1,78 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp062420.pdf"
+hearing_date = "2020-06-24"
+listed_date = "2020-06-24"
+members_present = ["domb", "gauthier", "gym", "henon", "jones", "oh", "squilla"]
+transcript_key = "2968414-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2968414?docType=30&FileName=pp062420.pdf"
+
+[[motions]]
+file_numbers = ["200188"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200345"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 49
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["200354"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 55
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

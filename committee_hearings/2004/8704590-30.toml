@@ -1,0 +1,47 @@
+committee = "Committee on Technology and Information Services"
+date_source = "caption"
+file_name = "te060804.pdf"
+hearing_date = "2004-06-08"
+listed_date = "2004-06-08"
+members_present = ["dicicco", "krajewski", "o_neill", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "8704590-30"
+transcript_room_committee = "Technology"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8704590?docType=30&FileName=te060804.pdf"
+
+[[motions]]
+file_numbers = ["040615"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 16
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,75 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps111315.pdf"
+hearing_date = "2015-11-13"
+listed_date = "2015-11-13"
+members_present = ["blackwell", "henon", "jones", "reynolds_brown", "squilla"]
+transcript_key = "5060813-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5060813?docType=30&FileName=ps111315.pdf"
+
+[[motions]]
+file_numbers = ["150659"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 62
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150659"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 67
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

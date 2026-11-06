@@ -1,0 +1,138 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss022807.pdf"
+hearing_date = "2008-02-28"
+listed_date = "2008-02-28"
+transcript_key = "4078164-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4078164?docType=30&FileName=ss022807.pdf"
+
+[[motions]]
+file_numbers = ["080131"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 85
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["080131"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 88
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["080132", "080133"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 93
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080133"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 95
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080030"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 99
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080031"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 102
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080086"]
+motion = "amend"
+outcome = "carried"
+seq = 7
+turn = 105
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080086"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 8
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080019"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 9
+turn = 111
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080081"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 10
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

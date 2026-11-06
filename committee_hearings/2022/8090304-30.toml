@@ -1,0 +1,96 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru061322.pdf"
+hearing_date = "2022-06-13"
+listed_date = "2022-06-13"
+members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez"]
+transcript_key = "8090304-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8090304?docType=30&FileName=ru061322.pdf"
+
+[[motions]]
+file_numbers = ["220120"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 109
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220365"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 114
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["220457"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 119
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["220457"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 124
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"

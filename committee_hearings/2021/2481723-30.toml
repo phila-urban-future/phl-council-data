@@ -1,0 +1,32 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp032421.pdf"
+hearing_date = "2021-03-24"
+listed_date = "2021-03-24"
+members_present = ["domb", "gauthier", "gym", "henon", "oh", "squilla"]
+transcript_key = "2481723-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2481723?docType=30&FileName=pp032421.pdf"
+
+[[motions]]
+file_numbers = ["210079"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 136
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

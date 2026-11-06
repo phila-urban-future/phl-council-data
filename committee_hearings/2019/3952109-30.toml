@@ -1,0 +1,37 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li120219.pdf"
+hearing_date = "2019-12-02"
+listed_date = "2019-12-02"
+members_present = ["clarke_darrell", "domb", "greenlee", "quinones_sanchez"]
+transcript_key = "3952109-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3952109?docType=30&FileName=li120219.pdf"
+
+[[motions]]
+file_numbers = ["190713"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

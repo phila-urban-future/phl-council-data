@@ -1,0 +1,47 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp061406.pdf"
+hearing_date = "2006-06-14"
+listed_date = "2006-06-14"
+members_present = ["clarke_darrell", "kelly", "miller", "ramos", "rizzo", "tasco"]
+transcript_key = "3107458-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3107458?docType=30&FileName=pp061406.pdf"
+
+[[motions]]
+file_numbers = ["060113"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 138
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

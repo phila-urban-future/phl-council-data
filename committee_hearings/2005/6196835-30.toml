@@ -1,0 +1,105 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp040405.pdf"
+hearing_date = "2005-04-04"
+listed_date = "2005-04-04"
+transcript_key = "6196835-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6196835?docType=30&FileName=pp040405.pdf"
+
+[[motions]]
+file_numbers = ["040180"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 437
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["041082"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 442
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 447
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["041084"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 451
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050061"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 460
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["050066"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 6
+turn = 465
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "none"
+role = "seconder"

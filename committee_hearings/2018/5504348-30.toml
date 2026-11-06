@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp112818.pdf"
+hearing_date = "2018-11-28"
+listed_date = "2018-11-28"
+members_present = ["domb", "greenlee", "gym", "henon", "oh"]
+transcript_key = "5504348-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5504348?docType=30&FileName=pp112818.pdf"
+
+[[motions]]
+file_numbers = ["180602", "180906", "180951"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 118
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

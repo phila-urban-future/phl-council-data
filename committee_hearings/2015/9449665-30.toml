@@ -1,0 +1,47 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce020415.pdf"
+hearing_date = "2015-02-04"
+listed_date = "2015-02-04"
+members_present = ["blackwell", "goode", "johnson_kenyatta", "o_neill", "reynolds_brown", "squilla"]
+transcript_key = "9449665-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9449665?docType=30&FileName=ce020415.pdf"
+
+[[motions]]
+file_numbers = ["150010"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 33
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

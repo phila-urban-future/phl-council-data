@@ -1,0 +1,47 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi091902.pdf"
+hearing_date = "2002-09-19"
+listed_date = "2002-09-19"
+members_present = ["blackwell", "clarke_darrell", "dicicco", "nutter", "tasco", "verna_anna"]
+transcript_key = "3304279-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3304279?docType=30&FileName=fi091902.pdf"
+
+[[motions]]
+file_numbers = ["020438-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

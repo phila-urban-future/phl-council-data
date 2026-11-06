@@ -1,0 +1,37 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr061417.pdf"
+hearing_date = "2017-06-14"
+listed_date = "2017-06-14"
+members_present = ["bass", "jones", "oh", "taubenberger"]
+transcript_key = "6013711-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6013711?docType=30&FileName=pr061417.pdf"
+
+[[motions]]
+file_numbers = ["170464"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 40
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

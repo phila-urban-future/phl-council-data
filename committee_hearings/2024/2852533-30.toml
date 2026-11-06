@@ -1,0 +1,141 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "Committee on_Law and Government_102924.pdf"
+hearing_date = "2024-10-29"
+listed_date = "2024-10-29"
+members_present = ["bass", "brooks", "gilmore_richardson", "landau", "phillips"]
+transcript_key = "2852533-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2852533?docType=30&FileName=Committee%20on_Law%20and%20Government_102924.pdf"
+
+[[motions]]
+file_numbers = ["240004"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 119
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["240817"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 123
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["240817"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["240834-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 4
+turn = 131
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"

@@ -1,0 +1,42 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr060503.pdf"
+hearing_date = "2003-06-05"
+listed_date = "2003-06-05"
+members_present = ["blackwell", "clarke_darrell", "reynolds_brown", "rizzo", "verna_anna"]
+transcript_key = "2552446-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2552446?docType=30&FileName=pr060503.pdf"
+
+[[motions]]
+file_numbers = ["030300"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 10
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

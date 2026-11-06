@@ -1,0 +1,47 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap0526b6.pdf"
+hearing_date = "2016-05-26"
+listed_date = "2016-05-26"
+members_present = ["blackwell", "domb", "oh", "o_neill", "parker", "quinones_sanchez"]
+transcript_key = "7580830-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7580830?docType=30&FileName=ap0526b6.pdf"
+
+[[motions]]
+file_numbers = ["160332"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 159
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,55 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "ho112520.pdf"
+hearing_date = "2020-11-25"
+listed_date = "2020-11-25"
+members_present = ["bass", "brooks", "domb", "gauthier", "gilmore_richardson", "jones", "quinones_sanchez", "squilla"]
+transcript_key = "375849-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/375849?docType=30&FileName=ho112520.pdf"
+
+[[motions]]
+file_numbers = ["200616"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 171
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["200616"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 176
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"

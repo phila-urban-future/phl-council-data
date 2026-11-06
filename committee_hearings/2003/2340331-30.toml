@@ -1,0 +1,46 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg061103.pdf"
+hearing_date = "2003-06-11"
+listed_date = "2003-06-11"
+members_present = ["blackwell", "cohen", "mariano", "ortiz", "reynolds_brown", "rizzo"]
+transcript_key = "2340331-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2340331?docType=30&FileName=lg061103.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

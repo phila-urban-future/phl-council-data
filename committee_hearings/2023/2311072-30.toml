@@ -1,0 +1,55 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss060123.pdf"
+hearing_date = "2023-06-01"
+listed_date = "2023-06-01"
+members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "squilla"]
+transcript_key = "2311072-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2311072?docType=30&FileName=ss060123.pdf"
+
+[[motions]]
+file_numbers = ["220576", "230185", "230205", "230415-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 182
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["220576", "230049", "230129", "230151", "230185", "230187", "230188", "230189", "230202", "230203", "230204", "230205", "230206", "230207", "230208", "230248", "230272", "230273", "230274", "230275", "230306", "230320", "230325", "230326", "230358", "230359", "230402", "230404", "230405", "230406", "230409", "230415-A", "230416", "230417", "230436", "230438", "230439", "230444"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 188
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"

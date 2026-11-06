@@ -1,0 +1,37 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss041213.pdf"
+hearing_date = "2013-04-12"
+listed_date = "2013-04-12"
+members_present = ["greenlee", "henon", "jones", "quinones_sanchez"]
+transcript_key = "4203213-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4203213?docType=30&FileName=ss041213.pdf"
+
+[[motions]]
+file_numbers = ["121041", "121042", "130079", "130083", "130138", "130241"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 41
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

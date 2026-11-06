@@ -1,0 +1,66 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "Committee of the Whole_(FY26 BUDGET)_041525.pdf"
+hearing_date = "2025-04-15"
+listed_date = "2025-04-15"
+members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_rourke", "young"]
+transcript_key = "1945199-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1945199?docType=30&FileName=Committee%20of%20the%20Whole_(FY26%20BUDGET)_041525.pdf"
+
+[[motions]]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 668
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

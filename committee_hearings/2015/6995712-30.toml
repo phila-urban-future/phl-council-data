@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru091515.pdf"
+hearing_date = "2015-09-15"
+listed_date = "2015-09-15"
+members_present = ["goode", "greenlee", "henon", "o_brien", "reynolds_brown", "squilla"]
+transcript_key = "6995712-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6995712?docType=30&FileName=ru091515.pdf"
+
+[[motions]]
+file_numbers = ["150374"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 53
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

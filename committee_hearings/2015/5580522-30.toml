@@ -1,0 +1,75 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce091715.pdf"
+hearing_date = "2015-09-17"
+listed_date = "2015-09-17"
+members_present = ["blackwell", "goode", "o_neill", "reynolds_brown", "squilla"]
+transcript_key = "5580522-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5580522?docType=30&FileName=ce091715.pdf"
+
+[[motions]]
+file_numbers = ["150614"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 33
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["150614"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 37
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,37 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en120511.pdf"
+hearing_date = "2011-12-05"
+listed_date = "2011-12-05"
+members_present = ["dicicco", "jones", "kenney", "reynolds_brown"]
+transcript_key = "7556631-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7556631?docType=30&FileName=en120511.pdf"
+
+[[motions]]
+file_numbers = ["110829"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 37
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

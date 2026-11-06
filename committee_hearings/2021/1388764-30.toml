@@ -1,0 +1,101 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph030221.pdf"
+hearing_date = "2021-03-02"
+listed_date = "2021-03-02"
+members_present = ["bass", "brooks", "green_derek", "gym", "henon", "oh", "thomas"]
+transcript_key = "1388764-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1388764?docType=30&FileName=ph030221.pdf"
+
+[[motions]]
+file_numbers = ["200678"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 248
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["200678"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 248
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210122-A"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 653
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["210122-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 660
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "absent_at_roll"

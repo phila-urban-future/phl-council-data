@@ -1,0 +1,47 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap060503.pdf"
+hearing_date = "2003-06-05"
+listed_date = "2003-06-05"
+members_present = ["blackwell", "clarke_darrell", "miller", "nutter", "ortiz", "verna_anna"]
+transcript_key = "9770790-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9770790?docType=30&FileName=ap060503.pdf"
+
+[[motions]]
+file_numbers = ["030423"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

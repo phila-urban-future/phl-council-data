@@ -1,0 +1,41 @@
+committee = "Committee on People with Disabilities and Special Needs"
+date_source = "caption"
+file_name = "ds022715.pdf"
+hearing_date = "2015-02-27"
+listed_date = "2015-02-27"
+members_present = ["bass", "blackwell", "o_brien", "oh", "quinones_sanchez"]
+transcript_key = "1459551-30"
+transcript_room_committee = "People With Disabilities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1459551?docType=30&FileName=ds022715.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 5
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"

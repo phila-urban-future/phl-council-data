@@ -1,0 +1,47 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "COMMITTEE_ON_STREETS__SERVICES_100526.pdf"
+hearing_date = "2026-10-05"
+listed_date = "2026-10-05"
+members_present = ["bass", "brooks", "driscoll", "harrity", "squilla", "young"]
+transcript_key = "7659440-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7659440?docType=30&FileName=COMMITTEE_ON_STREETS__SERVICES_100526.pdf"
+
+[[motions]]
+file_numbers = ["250566", "250649", "260566", "260609", "260692", "260693", "260706", "260707", "260758"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 95
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

@@ -1,0 +1,123 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "Transportation and Public Utilities Committee 060424.pdf"
+hearing_date = "2024-06-04"
+listed_date = "2024-06-04"
+members_present = ["brooks", "driscoll", "jones", "phillips", "squilla", "young"]
+transcript_key = "5634149-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5634149?docType=30&FileName=Transportation%20and%20Public%20Utilities%20Committee%20060424.pdf"
+
+[[motions]]
+file_numbers = ["240249", "240429"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 81
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240429"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 85
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240433"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 89
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"

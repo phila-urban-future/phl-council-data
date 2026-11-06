@@ -1,0 +1,42 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap030821.pdf"
+hearing_date = "2021-03-08"
+listed_date = "2021-03-08"
+members_present = ["domb", "henon", "johnson_kenyatta", "o_neill", "quinones_sanchez", "thomas"]
+transcript_key = "8621448-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8621448?docType=30&FileName=ap030821.pdf"
+
+[[motions]]
+file_numbers = ["210160"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "seconder"

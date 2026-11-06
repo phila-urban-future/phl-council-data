@@ -1,0 +1,47 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi061520.pdf"
+hearing_date = "2020-06-15"
+listed_date = "2020-06-15"
+members_present = ["bass", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "quinones_sanchez"]
+transcript_key = "797634-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/797634?docType=30&FileName=fi061520.pdf"
+
+[[motions]]
+file_numbers = ["200347"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 203
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"

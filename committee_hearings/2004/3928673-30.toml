@@ -1,0 +1,463 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh0524b4.pdf"
+hearing_date = "2004-05-24"
+listed_date = "2004-05-24"
+transcript_key = "3928673-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3928673?docType=30&FileName=wh0524b4.pdf"
+
+[[motions]]
+file_numbers = ["040009"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 1
+turn = 12
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040012"]
+motion = "amend"
+outcome = "unknown"
+seq = 2
+turn = 135
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040012"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 3
+turn = 152
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040015"]
+motion = "amend"
+outcome = "unknown"
+seq = 4
+turn = 195
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040017"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 249
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040017"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 6
+turn = 253
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040019"]
+motion = "amend"
+outcome = "carried"
+seq = 7
+turn = 289
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040019"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 8
+turn = 293
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040021"]
+motion = "amend"
+outcome = "carried"
+seq = 9
+turn = 306
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040021"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 10
+turn = 310
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040022"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 11
+turn = 315
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040022", "040255"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 12
+turn = 315
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040255"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 13
+turn = 392
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 14
+turn = 434
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040256"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 15
+turn = 441
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["040257"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 16
+turn = 511
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["040258"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 17
+turn = 522
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["040259"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 18
+turn = 527
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040260"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 19
+turn = 531
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040262"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 20
+turn = 559
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040262", "040313"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 21
+turn = 559
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040313"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 22
+turn = 566
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040397"]
+motion = "amend"
+outcome = "carried"
+seq = 23
+turn = 586
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["040397"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 24
+turn = 591
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["040421"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 25
+turn = 596
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040422"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 26
+turn = 611
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["040423"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 27
+turn = 615
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"

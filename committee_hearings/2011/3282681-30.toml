@@ -1,0 +1,85 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap051211.pdf"
+hearing_date = "2011-05-12"
+listed_date = "2011-05-12"
+members_present = ["goode", "jones", "krajewski", "miller", "o_neill", "rizzo"]
+transcript_key = "3282681-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3282681?docType=30&FileName=ap051211.pdf"
+
+[[motions]]
+file_numbers = ["110295"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 17
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["110296"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

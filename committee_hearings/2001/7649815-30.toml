@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+date_source = "filename"
+file_name = "fi121201.pdf"
+hearing_date = "2001-12-12"
+listed_date = "2001-12-12"
+transcript_key = "7649815-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7649815?docType=30&FileName=fi121201.pdf"
+
+[[motions]]
+file_numbers = ["010694"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 1190
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["010694"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 1195
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "none"
+role = "mover"

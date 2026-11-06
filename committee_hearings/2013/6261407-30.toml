@@ -1,0 +1,36 @@
+committee = "Committee on Global Opportunities & Creative/Innovative Economy"
+date_source = "caption"
+file_name = "go0617a3.pdf"
+hearing_date = "2013-06-17"
+listed_date = "2013-06-17"
+members_present = ["bass", "clarke_darrell", "oh", "o_neill"]
+transcript_key = "6261407-30"
+transcript_room_committee = "Global Opportunities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6261407?docType=30&FileName=go0617a3.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 7
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"

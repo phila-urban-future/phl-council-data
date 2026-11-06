@@ -1,0 +1,57 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp021004.pdf"
+hearing_date = "2004-02-10"
+listed_date = "2004-02-10"
+members_present = ["clarke_darrell", "kelly", "krajewski", "mariano", "miller", "ramos", "rizzo", "tasco"]
+transcript_key = "4587178-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4587178?docType=30&FileName=pp021004.pdf"
+
+[[motions]]
+file_numbers = ["040034"]
+motion = "amend"
+outcome = "unknown"
+seq = 1
+turn = 198
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

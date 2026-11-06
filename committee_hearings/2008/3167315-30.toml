@@ -1,0 +1,75 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc060208.pdf"
+hearing_date = "2008-06-02"
+listed_date = "2008-06-02"
+members_present = ["dicicco", "goode", "green_bill", "greenlee", "kenney"]
+transcript_key = "3167315-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3167315?docType=30&FileName=lc060208.pdf"
+
+[[motions]]
+file_numbers = ["080148"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080148"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"

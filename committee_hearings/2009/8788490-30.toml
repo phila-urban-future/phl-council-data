@@ -1,0 +1,190 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh051309.pdf"
+hearing_date = "2009-05-13"
+listed_date = "2009-05-13"
+transcript_key = "8788490-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8788490?docType=30&FileName=wh051309.pdf"
+
+[[motions]]
+file_numbers = ["090226"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090212", "090226"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 46
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090212"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 48
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090212", "090213"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 50
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090213"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 52
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090213", "090214"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 54
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090214"]
+motion = "amend"
+outcome = "carried"
+seq = 7
+turn = 56
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090214", "090215"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 8
+turn = 58
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090215", "090216"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 9
+turn = 60
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090216", "090217"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 10
+turn = 62
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090217", "090218", "090219", "090220"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 11
+turn = 64
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090220", "090221"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 12
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090221", "090244-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 13
+turn = 68
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090244-A", "090378", "090379"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 14
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"

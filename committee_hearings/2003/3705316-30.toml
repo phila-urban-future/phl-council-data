@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru050103.pdf"
+hearing_date = "2003-05-01"
+listed_date = "2003-05-01"
+members_present = ["clarke_darrell", "cohen", "dicicco", "kenney", "nutter", "o_neill"]
+transcript_key = "3705316-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3705316?docType=30&FileName=ru050103.pdf"
+
+[[motions]]
+file_numbers = ["030122"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 147
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"

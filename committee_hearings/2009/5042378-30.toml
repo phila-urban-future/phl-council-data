@@ -1,0 +1,75 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce100709.pdf"
+hearing_date = "2009-10-07"
+listed_date = "2009-10-07"
+members_present = ["clarke_darrell", "dicicco", "goode", "jones", "quinones_sanchez"]
+transcript_key = "5042378-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5042378?docType=30&FileName=ce100709.pdf"
+
+[[motions]]
+file_numbers = ["090579"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090579"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 112
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"

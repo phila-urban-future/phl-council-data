@@ -1,0 +1,85 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp022405.pdf"
+hearing_date = "2005-02-24"
+listed_date = "2005-02-24"
+members_present = ["clarke_darrell", "kenney", "nutter", "ramos", "rizzo", "tasco"]
+transcript_key = "5387867-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5387867?docType=30&FileName=pp022405.pdf"
+
+[[motions]]
+file_numbers = ["040071"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 30
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["041071"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

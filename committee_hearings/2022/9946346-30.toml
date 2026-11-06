@@ -1,0 +1,124 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr061522.pdf"
+hearing_date = "2022-06-15"
+listed_date = "2022-06-15"
+members_present = ["brooks", "domb", "green_derek", "johnson_kenyatta", "jones", "oh", "squilla"]
+transcript_key = "9946346-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9946346?docType=30&FileName=tr061522.pdf"
+
+[[motions]]
+file_numbers = ["220294"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 110
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220294"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 115
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220573"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 120
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220574"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 125
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220575"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 5
+turn = 130
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

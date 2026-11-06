@@ -1,0 +1,93 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "COMMITTEE_ON_STREETS_AND_SERVIES_060325.pdf"
+hearing_date = "2025-06-03"
+listed_date = "2025-06-03"
+members_present = ["harrity"]
+transcript_key = "3785683-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3785683?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVIES_060325.pdf"
+
+[[motions]]
+file_numbers = ["250328", "250532"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 191
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["250328", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 193
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["250328", "250353", "250383", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536", "256536"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 195
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"

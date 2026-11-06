@@ -1,0 +1,52 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "COMMITTEE_ON_HEALTH_AND_HUMAN_SERVICES_010826.pdf"
+hearing_date = "2025-12-08"
+listed_date = "2026-01-08"
+members_present = ["ahmad", "bass", "driscoll", "landau", "lozada", "o_rourke"]
+transcript_key = "4744891-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4744891?docType=30&FileName=COMMITTEE_ON_HEALTH_AND_HUMAN_SERVICES_010826.pdf"
+
+[[motions]]
+file_numbers = ["250990"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 132
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "absent_at_roll"

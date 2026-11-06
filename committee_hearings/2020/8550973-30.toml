@@ -1,0 +1,52 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr100220.pdf"
+hearing_date = "2020-10-02"
+listed_date = "2020-10-02"
+members_present = ["bass", "brooks", "gauthier", "henon", "o_neill", "quinones_sanchez", "thomas"]
+transcript_key = "8550973-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8550973?docType=30&FileName=pr100220.pdf"
+
+[[motions]]
+file_numbers = ["200424"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 111
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,47 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li032907.pdf"
+hearing_date = "2007-03-29"
+listed_date = "2007-03-29"
+members_present = ["clarke_darrell", "krajewski", "ramos", "reynolds_brown", "rizzo", "savage"]
+transcript_key = "3142801-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3142801?docType=30&FileName=li032907.pdf"
+
+[[motions]]
+file_numbers = ["070149-A"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 32
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "savage"
+presence_basis = "caption"
+role = "present"

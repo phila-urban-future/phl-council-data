@@ -1,0 +1,42 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps051304.pdf"
+hearing_date = "2004-05-13"
+listed_date = "2004-05-13"
+members_present = ["cohen", "krajewski", "mariano", "miller", "rizzo"]
+transcript_key = "1560198-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1560198?docType=30&FileName=ps051304.pdf"
+
+[[motions]]
+file_numbers = ["040378"]
+motion = "favorable"
+outcome = "unknown"
+seq = 1
+turn = 143
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

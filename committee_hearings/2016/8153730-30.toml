@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh061616.pdf"
+hearing_date = "2016-06-16"
+listed_date = "2016-06-16"
+members_present = ["bass", "blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "oh", "reynolds_brown", "squilla", "taubenberger"]
+transcript_key = "8153730-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8153730?docType=30&FileName=wh061616.pdf"
+
+[[motions]]
+file_numbers = ["160634", "160635", "160636", "160637", "160647", "160648", "160649", "160650", "160651", "160652"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 30
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

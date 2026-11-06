@@ -1,0 +1,67 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph0524b0.pdf"
+hearing_date = "2000-05-24"
+listed_date = "2000-05-24"
+members_present = ["clarke_darrell", "cohen", "dicicco", "goode", "miller", "nutter", "ortiz", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "6928598-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6928598?docType=30&FileName=ph0524b0.pdf"
+
+[[motions]]
+file_numbers = ["000314"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 505
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

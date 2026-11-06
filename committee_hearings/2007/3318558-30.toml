@@ -1,0 +1,47 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph012507.pdf"
+hearing_date = "2007-01-25"
+listed_date = "2007-01-25"
+members_present = ["clarke_darrell", "kenney", "miller", "ramos", "reynolds_brown", "tasco"]
+transcript_key = "3318558-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3318558?docType=30&FileName=ph012507.pdf"
+
+[[motions]]
+file_numbers = ["060958"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 184
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

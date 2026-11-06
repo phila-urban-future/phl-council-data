@@ -1,0 +1,52 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg051905.pdf"
+hearing_date = "2005-05-19"
+listed_date = "2005-05-19"
+members_present = ["cohen", "goode", "kelly", "kenney", "mariano", "nutter", "rizzo"]
+transcript_key = "9871766-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9871766?docType=30&FileName=lg051905.pdf"
+
+[[motions]]
+file_numbers = ["050428"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

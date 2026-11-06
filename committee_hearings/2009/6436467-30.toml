@@ -1,0 +1,37 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc040209.pdf"
+hearing_date = "2009-04-02"
+listed_date = "2009-04-02"
+members_present = ["dicicco", "green_bill", "greenlee", "jones"]
+transcript_key = "6436467-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6436467?docType=30&FileName=lc040209.pdf"
+
+[[motions]]
+file_numbers = ["080930"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 17
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

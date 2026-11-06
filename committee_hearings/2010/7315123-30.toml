@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg031510.pdf"
+hearing_date = "2010-03-15"
+listed_date = "2010-03-15"
+transcript_key = "7315123-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7315123?docType=30&FileName=lg031510.pdf"
+
+[[motions]]
+file_numbers = ["100121"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 721
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100121"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 723
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100139"]
+motion = "favorable"
+outcome = "unknown"
+seq = 3
+turn = 725
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "none"
+role = "mover"

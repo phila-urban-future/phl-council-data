@@ -1,0 +1,55 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+date_source = "caption"
+file_name = "Committee on Housing_ Neighborhood Development and The Homeless060524.pdf"
+hearing_date = "2024-06-05"
+listed_date = "2024-06-05"
+members_present = ["brooks", "driscoll", "gauthier", "jones", "landau", "o_rourke"]
+transcript_key = "4809875-30"
+transcript_room_committee = "Housing"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4809875?docType=30&FileName=Committee%20on%20Housing_%20Neighborhood%20Development%20and%20The%20Homeless060524.pdf"
+
+[[motions]]
+file_numbers = ["240018"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 96
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["240018"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 100
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "mover"

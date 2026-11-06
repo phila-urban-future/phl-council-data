@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp120512.pdf"
+hearing_date = "2012-12-05"
+listed_date = "2012-12-05"
+members_present = ["greenlee", "henon", "jones", "oh", "squilla"]
+transcript_key = "5537549-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5537549?docType=30&FileName=pp120512.pdf"
+
+[[motions]]
+file_numbers = ["120890", "120894", "120895", "120902", "120919", "120921"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 74
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,21 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss060711.pdf"
+hearing_date = "2011-06-07"
+listed_date = "2011-06-07"
+transcript_key = "7660160-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7660160?docType=30&FileName=ss060711.pdf"
+
+[[motions]]
+file_numbers = ["110386-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 19
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

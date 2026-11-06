@@ -1,0 +1,85 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li031020.pdf"
+hearing_date = "2020-03-10"
+listed_date = "2020-03-10"
+members_present = ["gilmore_richardson", "henon", "johnson_kenyatta", "jones", "oh", "parker"]
+transcript_key = "2614101-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2614101?docType=30&FileName=li031020.pdf"
+
+[[motions]]
+file_numbers = ["200116", "200146"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 94
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["200147"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 100
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"

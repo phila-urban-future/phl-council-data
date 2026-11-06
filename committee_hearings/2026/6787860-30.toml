@@ -1,0 +1,121 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "COMMITTE_ON_LICENSES_AND_INSPECTIONS_020426.pdf"
+hearing_date = "2026-02-04"
+listed_date = "2026-02-04"
+members_present = ["gauthier", "jones", "o_rourke"]
+transcript_key = "6787860-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6787860?docType=30&FileName=COMMITTE_ON_LICENSES_AND_INSPECTIONS_020426.pdf"
+
+[[motions]]
+file_numbers = ["251097"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 89
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["251097"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 92
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250980-A", "251097"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 95
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["250980-A", "251097"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"

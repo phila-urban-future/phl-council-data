@@ -1,0 +1,75 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph031813.pdf"
+hearing_date = "2013-03-18"
+listed_date = "2013-03-18"
+members_present = ["bass", "greenlee", "johnson_kenyatta", "kenney", "tasco"]
+transcript_key = "9615845-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9615845?docType=30&FileName=ph031813.pdf"
+
+[[motions]]
+file_numbers = ["120796"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 36
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["120796"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

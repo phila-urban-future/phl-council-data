@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "Committee on Public Property-_Public Works_042425.ptx.pdf"
+hearing_date = "2025-04-24"
+listed_date = "2025-04-24"
+members_present = ["driscoll", "harrity", "young"]
+transcript_key = "397640-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/397640?docType=30&FileName=Committee%20on%20Public%20Property-_Public%20Works_042425.ptx.pdf"
+
+[[motions]]
+file_numbers = ["240581", "240750", "250067", "250068", "250149", "250323"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 61
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

@@ -1,0 +1,75 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss021319.pdf"
+hearing_date = "2019-02-13"
+listed_date = "2019-02-13"
+members_present = ["bass", "greenlee", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "254148-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/254148?docType=30&FileName=ss021319.pdf"
+
+[[motions]]
+file_numbers = ["181099"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 108
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["180996", "181010", "181048", "181065", "181097", "181098", "181099", "181104", "190009", "190010", "190011", "190014", "190015", "190063"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 112
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

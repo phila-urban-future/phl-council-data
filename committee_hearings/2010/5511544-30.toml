@@ -1,0 +1,85 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss102010.pdf"
+hearing_date = "2010-10-20"
+listed_date = "2010-10-20"
+members_present = ["dicicco", "green_bill", "greenlee", "jones", "miller", "quinones_sanchez"]
+transcript_key = "5511544-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5511544?docType=30&FileName=ss102010.pdf"
+
+[[motions]]
+file_numbers = ["100545", "100551", "100636", "100652", "100653"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 228
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100546"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 232
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"

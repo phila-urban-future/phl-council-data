@@ -1,0 +1,42 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en022520.pdf"
+hearing_date = "2020-02-25"
+listed_date = "2020-02-25"
+members_present = ["brooks", "gilmore_richardson", "green_derek", "gym"]
+transcript_key = "1999323-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1999323?docType=30&FileName=en022520.pdf"
+
+[[motions]]
+file_numbers = ["200090"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 26
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,42 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp030817.pdf"
+hearing_date = "2017-03-08"
+listed_date = "2017-03-08"
+members_present = ["greenlee", "gym", "henon", "jones", "squilla"]
+transcript_key = "8002078-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8002078?docType=30&FileName=pp030817.pdf"
+
+[[motions]]
+file_numbers = ["170090", "170109"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 13
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

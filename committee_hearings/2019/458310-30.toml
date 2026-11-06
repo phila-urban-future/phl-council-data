@@ -1,0 +1,75 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph091719.pdf"
+hearing_date = "2019-09-17"
+listed_date = "2019-09-17"
+members_present = ["bass", "clarke_darrell", "green_derek", "greenlee", "reynolds_brown"]
+transcript_key = "458310-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/458310?docType=30&FileName=ph091719.pdf"
+
+[[motions]]
+file_numbers = ["190505"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 40
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["190505"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 46
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

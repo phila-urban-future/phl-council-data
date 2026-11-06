@@ -1,0 +1,32 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh060821.pdf"
+hearing_date = "2021-06-08"
+listed_date = "2021-06-08"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "3057648-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3057648?docType=30&FileName=wh060821.pdf"
+
+[[motions]]
+file_numbers = ["200655", "210283", "210284", "210285", "210320", "210321", "210322", "210323", "210324", "210336", "210422", "210442", "210517", "210655"]
+motion = "recess"
+outcome = "carried"
+seq = 1
+turn = 502
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "seconder"

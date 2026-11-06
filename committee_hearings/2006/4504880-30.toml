@@ -1,0 +1,57 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce100506.pdf"
+hearing_date = "2006-10-05"
+listed_date = "2006-10-05"
+members_present = ["clarke_darrell", "dicicco", "goode", "miller", "ramos", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "4504880-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4504880?docType=30&FileName=ce100506.pdf"
+
+[[motions]]
+file_numbers = ["060630"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 116
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

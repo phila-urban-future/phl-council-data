@@ -1,0 +1,21 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps061008.pdf"
+hearing_date = "2008-06-10"
+listed_date = "2008-06-10"
+transcript_key = "8404988-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8404988?docType=30&FileName=ps061008.pdf"
+
+[[motions]]
+file_numbers = ["080425"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 41
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

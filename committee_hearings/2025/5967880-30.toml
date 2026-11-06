@@ -1,0 +1,84 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "Committee on_Streets and Services_040725.pdf"
+hearing_date = "2025-04-07"
+listed_date = "2025-04-07"
+members_present = ["ahmad", "bass", "brooks", "young"]
+transcript_key = "5967880-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5967880?docType=30&FileName=Committee%20on_Streets%20and%20Services_040725.pdf"
+
+[[motions]]
+file_numbers = ["250209"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 362
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 366
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "present"

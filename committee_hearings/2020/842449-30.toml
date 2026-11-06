@@ -1,0 +1,52 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp113020.pdf"
+hearing_date = "2020-11-30"
+listed_date = "2020-11-30"
+members_present = ["domb", "gauthier", "gym", "henon", "johnson_kenyatta", "oh", "squilla"]
+transcript_key = "842449-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/842449?docType=30&FileName=pp113020.pdf"
+
+[[motions]]
+file_numbers = ["200619"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 71
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

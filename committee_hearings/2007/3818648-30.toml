@@ -1,0 +1,47 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps112707.pdf"
+hearing_date = "2007-11-27"
+listed_date = "2007-11-27"
+members_present = ["blackwell", "clarke_darrell", "greenlee", "kenney", "krajewski", "miller"]
+transcript_key = "3818648-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3818648?docType=30&FileName=ps112707.pdf"
+
+[[motions]]
+file_numbers = ["070949"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 37
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"

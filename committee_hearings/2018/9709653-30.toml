@@ -1,0 +1,85 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss051018.pdf"
+hearing_date = "2018-05-10"
+listed_date = "2018-05-10"
+members_present = ["bass", "greenlee", "oh", "quinones_sanchez", "squilla", "taubenberger"]
+transcript_key = "9709653-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9709653?docType=30&FileName=ss051018.pdf"
+
+[[motions]]
+file_numbers = ["180287", "180386"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 124
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["171114", "180171", "180285", "180287", "180288", "180289", "180290", "180291", "180292", "180294", "180369", "180386", "180394", "180422"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 128
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

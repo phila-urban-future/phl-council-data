@@ -1,0 +1,108 @@
+committee = "Committee on Law and Government"
+date_source = "filename"
+file_name = "lg051502.pdf"
+hearing_date = "2002-05-15"
+listed_date = "2002-05-15"
+members_present = ["cohen", "goode", "mariano", "nutter", "rizzo"]
+transcript_key = "3903812-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3903812?docType=30&FileName=lg051502.pdf"
+
+[[motions]]
+file_numbers = ["020255"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 48
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020255"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 54
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["020264"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 60
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

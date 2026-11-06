@@ -1,0 +1,78 @@
+committee = "Committee on People with Disabilities and Special Needs"
+date_source = "caption"
+file_name = "dh102207.pdf"
+hearing_date = "2007-10-22"
+listed_date = "2007-10-22"
+members_present = ["campbell", "miller", "ramos"]
+transcript_key = "3781671-30"
+transcript_room_committee = "People With Disabilities"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3781671?docType=30&FileName=dh102207.pdf"
+
+[[motions]]
+file_numbers = ["070154"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 176
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "campbell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070698-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 178
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "campbell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["070699-A"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 3
+turn = 180
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "campbell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"

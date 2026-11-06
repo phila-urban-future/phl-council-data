@@ -1,0 +1,108 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi030602.pdf"
+hearing_date = "2002-03-06"
+listed_date = "2002-03-06"
+members_present = ["blackwell", "dicicco", "goode", "nutter", "tasco"]
+transcript_key = "5954495-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5954495?docType=30&FileName=fi030602.pdf"
+
+[[motions]]
+file_numbers = ["020047"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 35
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020047"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 38
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020048"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 41
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

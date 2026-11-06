@@ -1,0 +1,47 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "COMMITTEE_ON_PUBLIC_PROPERTY_AND_PUBLIC_WORKS_051925.pdf"
+hearing_date = "2025-05-19"
+listed_date = "2025-05-19"
+members_present = ["driscoll", "gauthier", "harrity", "lozada", "squilla"]
+transcript_key = "4092980-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4092980?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_AND_PUBLIC_WORKS_051925.pdf"
+
+[[motions]]
+file_numbers = ["240435", "240441", "250426", "250433", "250434", "250440", "250484-A", "250485", "250486", "250492"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 127
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "absent_at_roll"

@@ -1,0 +1,21 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap060910.pdf"
+hearing_date = "2010-06-09"
+listed_date = "2010-06-09"
+transcript_key = "3051374-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3051374?docType=30&FileName=ap060910.pdf"
+
+[[motions]]
+file_numbers = ["100445"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 19
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

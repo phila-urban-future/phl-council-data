@@ -1,0 +1,75 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap030222.pdf"
+hearing_date = "2022-03-02"
+listed_date = "2022-03-02"
+members_present = ["domb", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "thomas"]
+transcript_key = "2443436-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2443436?docType=30&FileName=ap030222.pdf"
+
+[[motions]]
+file_numbers = ["220114"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["220114"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 74
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

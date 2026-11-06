@@ -1,0 +1,36 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "Committee on Appropriations032524.pdf"
+hearing_date = "2024-03-25"
+listed_date = "2024-03-25"
+members_present = ["gauthier", "gilmore_richardson", "squilla", "thomas"]
+transcript_key = "4683525-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4683525?docType=30&FileName=Committee%20on%20Appropriations032524.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,87 @@
+committee = "Committee of the Whole"
+date_source = "filename"
+file_name = "wh120501.pdf"
+hearing_date = "2001-12-05"
+listed_date = "2001-12-05"
+members_present = ["clarke_darrell", "cohen", "dicicco", "goode", "kenney", "krajewski", "mariano", "miller", "nutter", "o_neill", "ortiz", "rizzo", "tasco", "verna_anna"]
+transcript_key = "9163359-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9163359?docType=30&FileName=wh120501.pdf"
+
+[[motions]]
+file_numbers = ["010646"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 5
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "cohen"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

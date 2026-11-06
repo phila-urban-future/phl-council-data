@@ -1,0 +1,42 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc121103.pdf"
+hearing_date = "2003-12-11"
+listed_date = "2003-12-11"
+members_present = ["clarke_darrell", "dicicco", "miller", "rizzo", "verna_anna"]
+transcript_key = "7387187-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7387187?docType=30&FileName=lc121103.pdf"
+
+[[motions]]
+file_numbers = ["030827"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 18
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "seconder"

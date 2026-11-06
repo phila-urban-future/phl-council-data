@@ -1,0 +1,78 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss110921.pdf"
+hearing_date = "2021-11-09"
+listed_date = "2021-11-09"
+members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
+transcript_key = "7788240-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7788240?docType=30&FileName=ss110921.pdf"
+
+[[motions]]
+file_numbers = ["210776", "210798"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 300
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210776", "210798"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 305
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210776", "210798"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 305
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

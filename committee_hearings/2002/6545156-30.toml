@@ -1,0 +1,67 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap121202.pdf"
+hearing_date = "2002-12-12"
+listed_date = "2002-12-12"
+members_present = ["blackwell", "clarke_darrell", "goode", "krajewski", "mariano", "miller", "nutter", "o_neill", "ortiz", "rizzo"]
+transcript_key = "6545156-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6545156?docType=30&FileName=ap121202.pdf"
+
+[[motions]]
+file_numbers = ["020735"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 26
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

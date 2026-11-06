@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg022808.pdf"
+hearing_date = "2008-02-28"
+listed_date = "2008-02-28"
+transcript_key = "4487737-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4487737?docType=30&FileName=lg022808.pdf"
+
+[[motions]]
+file_numbers = ["080008", "080040"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 2
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080008", "080040"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 5
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080008"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 7
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"

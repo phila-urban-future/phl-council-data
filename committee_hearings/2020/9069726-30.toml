@@ -1,0 +1,47 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps111020.pdf"
+hearing_date = "2020-11-10"
+listed_date = "2020-11-10"
+members_present = ["brooks", "gauthier", "green_derek", "gym", "jones", "thomas"]
+transcript_key = "9069726-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9069726?docType=30&FileName=ps111020.pdf"
+
+[[motions]]
+file_numbers = ["200412"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 64
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "seconder"

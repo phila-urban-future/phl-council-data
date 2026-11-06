@@ -1,0 +1,85 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce1104b9.pdf"
+hearing_date = "2009-11-04"
+listed_date = "2009-11-04"
+members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "jones", "reynolds_brown"]
+transcript_key = "435989-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/435989?docType=30&FileName=ce1104b9.pdf"
+
+[[motions]]
+file_numbers = ["090671"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 74
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["090672-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 78
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

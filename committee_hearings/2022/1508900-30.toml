@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps101122.pdf"
+hearing_date = "2022-10-11"
+listed_date = "2022-10-11"
+members_present = ["gauthier", "gym", "jones", "thomas"]
+transcript_key = "1508900-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1508900?docType=30&FileName=ps101122.pdf"
+
+[[motions]]
+file_numbers = ["220654-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 66
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220654-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"

@@ -1,0 +1,50 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh021021.pdf"
+hearing_date = "2021-02-10"
+listed_date = "2021-02-10"
+members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
+transcript_key = "9332369-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9332369?docType=30&FileName=wh021021.pdf"
+
+[[motions]]
+file_numbers = ["200715", "200716"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 462
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210031", "210032", "210033"]
+motion = "favorable"
+outcome = "carried"
+seq = 2
+turn = 468
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "mover"

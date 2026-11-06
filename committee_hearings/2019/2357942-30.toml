@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru061819.pdf"
+hearing_date = "2019-06-18"
+listed_date = "2019-06-18"
+members_present = ["bass", "clarke_darrell", "greenlee", "johnson_kenyatta", "oh", "taubenberger"]
+transcript_key = "2357942-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2357942?docType=30&FileName=ru061819.pdf"
+
+[[motions]]
+file_numbers = ["190406"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 13
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "mover"

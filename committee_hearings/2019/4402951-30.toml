@@ -1,0 +1,75 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru041219.pdf"
+hearing_date = "2019-04-12"
+listed_date = "2019-04-12"
+members_present = ["clarke_darrell", "greenlee", "jones", "reynolds_brown", "squilla"]
+transcript_key = "4402951-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4402951?docType=30&FileName=ru041219.pdf"
+
+[[motions]]
+file_numbers = ["180998"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 55
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["180998", "190151"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 60
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"

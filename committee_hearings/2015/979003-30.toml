@@ -1,0 +1,47 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph031715.pdf"
+hearing_date = "2015-03-17"
+listed_date = "2015-03-17"
+members_present = ["bass", "greenlee", "neilson", "o_brien", "quinones_sanchez", "tasco"]
+transcript_key = "979003-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/979003?docType=30&FileName=ph031715.pdf"
+
+[[motions]]
+file_numbers = ["150090"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 38
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

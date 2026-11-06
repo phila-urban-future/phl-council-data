@@ -1,0 +1,63 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru1208b3.pdf"
+hearing_date = "2003-12-08"
+listed_date = "2003-12-08"
+members_present = ["kenney"]
+transcript_key = "5736884-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5736884?docType=30&FileName=ru1208b3.pdf"
+
+[[motions]]
+file_numbers = ["030767", "030768"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["030768"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["030768"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "mover"

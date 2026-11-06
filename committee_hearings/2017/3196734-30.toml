@@ -1,0 +1,67 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce110117.pdf"
+hearing_date = "2017-11-01"
+listed_date = "2017-11-01"
+members_present = ["blackwell", "domb", "green_derek", "johnson_kenyatta", "jones", "oh", "parker", "quinones_sanchez", "reynolds_brown", "taubenberger"]
+transcript_key = "3196734-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3196734?docType=30&FileName=ce110117.pdf"
+
+[[motions]]
+file_numbers = ["170726"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 227
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,88 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc050222.pdf"
+hearing_date = "2022-05-02"
+listed_date = "2022-05-02"
+members_present = ["domb", "gilmore_richardson", "green_derek", "gym", "o_neill", "parker", "quinones_sanchez"]
+transcript_key = "5522963-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5522963?docType=30&FileName=lc050222.pdf"
+
+[[motions]]
+file_numbers = ["220186"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 200
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220186"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 205
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["220261"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 210
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,101 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi100621.pdf"
+hearing_date = "2021-10-06"
+listed_date = "2021-10-06"
+members_present = ["bass", "domb", "green_derek", "gym", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "2041914-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2041914?docType=30&FileName=fi100621.pdf"
+
+[[motions]]
+file_numbers = ["210682"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 178
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210682"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 183
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210681"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 190
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210684"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 196
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,55 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi043021.pdf"
+hearing_date = "2021-04-30"
+listed_date = "2021-04-30"
+members_present = ["bass", "domb", "green_derek", "gym", "henon", "jones", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "3120408-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3120408?docType=30&FileName=fi043021.pdf"
+
+[[motions]]
+file_numbers = ["210203"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 227
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210203"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 232
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "roll"
+role = "seconder"

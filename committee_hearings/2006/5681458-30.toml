@@ -1,0 +1,72 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap0608b6.pdf"
+hearing_date = "2006-06-08"
+listed_date = "2006-06-08"
+members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "krajewski", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "verna_anna"]
+transcript_key = "5681458-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5681458?docType=30&FileName=ap0608b6.pdf"
+
+[[motions]]
+file_numbers = ["060475"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 12
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

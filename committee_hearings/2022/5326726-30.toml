@@ -1,0 +1,27 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps050522.pdf"
+hearing_date = "2022-05-05"
+listed_date = "2022-05-05"
+members_present = ["clarke_darrell", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "quinones_sanchez", "thomas"]
+transcript_key = "5326726-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5326726?docType=30&FileName=ps050522.pdf"
+
+[[motions]]
+file_numbers = ["210802"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 106
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gauthier"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "present"

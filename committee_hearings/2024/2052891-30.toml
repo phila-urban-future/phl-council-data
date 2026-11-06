@@ -1,0 +1,123 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "Committee on Rules 040824.pdf"
+hearing_date = "2024-04-08"
+listed_date = "2024-04-08"
+members_present = ["bass", "jones", "landau", "o_rourke", "squilla", "thomas"]
+transcript_key = "2052891-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2052891?docType=30&FileName=Committee%20on%20Rules%20040824.pdf"
+
+[[motions]]
+file_numbers = ["240012-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 212
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["240159"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 218
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["240066"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 222
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "caption"
+role = "present"

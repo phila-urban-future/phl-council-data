@@ -1,0 +1,52 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc061206.pdf"
+hearing_date = "2006-06-12"
+listed_date = "2006-06-12"
+transcript_key = "5556111-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5556111?docType=30&FileName=lc061206.pdf"
+
+[[motions]]
+file_numbers = ["060432"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 325
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "opposed"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060506"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 380
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060506"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 382
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"

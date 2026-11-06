@@ -1,0 +1,37 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc121510.pdf"
+hearing_date = "2010-12-15"
+listed_date = "2010-12-15"
+members_present = ["goode", "green_bill", "greenlee", "jones"]
+transcript_key = "3610847-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3610847?docType=30&FileName=lc121510.pdf"
+
+[[motions]]
+file_numbers = ["100780"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 73
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

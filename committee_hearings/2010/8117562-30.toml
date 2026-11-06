@@ -1,0 +1,20 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss111810.pdf"
+hearing_date = "2010-11-18"
+listed_date = "2010-11-18"
+transcript_key = "8117562-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8117562?docType=30&FileName=ss111810.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 165
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

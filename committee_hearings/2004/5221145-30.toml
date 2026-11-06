@@ -1,0 +1,57 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi1018b4.pdf"
+hearing_date = "2004-10-18"
+listed_date = "2004-10-18"
+members_present = ["blackwell", "dicicco", "goode", "mariano", "o_neill", "ramos", "reynolds_brown", "tasco"]
+transcript_key = "5221145-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5221145?docType=30&FileName=fi1018b4.pdf"
+
+[[motions]]
+file_numbers = ["040765"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 3
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,52 @@
+committee = "Committee on Education"
+date_source = "caption"
+file_name = "ed040604.pdf"
+hearing_date = "2004-04-06"
+listed_date = "2004-04-06"
+members_present = ["blackwell", "clarke_darrell", "miller", "o_neill", "ramos", "reynolds_brown", "rizzo"]
+transcript_key = "688435-30"
+transcript_room_committee = "Education"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/688435?docType=30&FileName=ed040604.pdf"
+
+[[motions]]
+file_numbers = ["040114"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 141
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,47 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps102413.pdf"
+hearing_date = "2013-10-24"
+listed_date = "2013-10-24"
+members_present = ["henon", "johnson_kenyatta", "jones", "reynolds_brown", "squilla", "tasco"]
+transcript_key = "4431361-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4431361?docType=30&FileName=ps102413.pdf"
+
+[[motions]]
+file_numbers = ["130693-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 181
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

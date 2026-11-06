@@ -1,0 +1,47 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "tr102815.pdf"
+hearing_date = "2015-10-28"
+listed_date = "2015-10-28"
+members_present = ["blackwell", "greenlee", "henon", "johnson_kenyatta", "jones", "reynolds_brown"]
+transcript_key = "8372533-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8372533?docType=30&FileName=tr102815.pdf"
+
+[[motions]]
+file_numbers = ["150642-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 194
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

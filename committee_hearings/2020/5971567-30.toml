@@ -1,0 +1,55 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss101620.pdf"
+hearing_date = "2020-10-16"
+listed_date = "2020-10-16"
+members_present = ["bass", "brooks", "domb", "gilmore_richardson", "green_derek", "oh", "squilla", "thomas"]
+transcript_key = "5971567-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5971567?docType=30&FileName=ss101620.pdf"
+
+[[motions]]
+file_numbers = ["200163", "200185", "200211", "200373", "200375", "200388", "200423", "200481", "200499"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 239
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["200093", "200158", "200162-A", "200163", "200179", "200185", "200186", "200187", "200209", "200210", "200211", "200259", "200373", "200388", "200415", "200422", "200423", "200481", "200495", "200496", "200497", "200498", "200499", "200500", "200517"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 243
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

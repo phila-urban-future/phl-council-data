@@ -1,0 +1,75 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce111717.pdf"
+hearing_date = "2017-11-17"
+listed_date = "2017-11-17"
+members_present = ["domb", "johnson_kenyatta", "jones", "oh", "reynolds_brown"]
+transcript_key = "9342386-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9342386?docType=30&FileName=ce111717.pdf"
+
+[[motions]]
+file_numbers = ["170849-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 25
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["170849-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 29
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "mover"

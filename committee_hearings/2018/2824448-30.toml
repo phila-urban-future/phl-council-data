@@ -1,0 +1,47 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li061118.pdf"
+hearing_date = "2018-06-11"
+listed_date = "2018-06-11"
+members_present = ["domb", "greenlee", "jones", "quinones_sanchez", "squilla", "taubenberger"]
+transcript_key = "2824448-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2824448?docType=30&FileName=li061118.pdf"
+
+[[motions]]
+file_numbers = ["180348", "180464", "180521"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 101
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

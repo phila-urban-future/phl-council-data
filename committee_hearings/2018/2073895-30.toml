@@ -1,0 +1,37 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap022718.pdf"
+hearing_date = "2018-02-27"
+listed_date = "2018-02-27"
+members_present = ["blackwell", "clarke_darrell", "domb", "johnson_kenyatta"]
+transcript_key = "2073895-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2073895?docType=30&FileName=ap022718.pdf"
+
+[[motions]]
+file_numbers = ["180006"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 14
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"

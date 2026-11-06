@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+date_source = "caption"
+file_name = "ru121922.pdf"
+hearing_date = "2022-12-19"
+listed_date = "2022-12-19"
+members_present = ["bass", "gilmore_richardson", "jones", "o_neill", "squilla"]
+transcript_key = "174822-30"
+transcript_room_committee = "Rules"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/174822?docType=30&FileName=ru121922.pdf"
+
+[[motions]]
+file_numbers = ["220770"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 39
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220942"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 44
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["220942"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 49
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "seconder"

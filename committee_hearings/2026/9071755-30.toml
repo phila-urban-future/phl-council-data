@@ -1,0 +1,105 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "COMMITTEE_ON_LABOR_AND_CIVIL_SERVICE_031626.pdf"
+hearing_date = "2026-03-16"
+listed_date = "2026-03-16"
+members_present = ["ahmad", "gilmore_richardson", "harrity", "phillips"]
+transcript_key = "9071755-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9071755?docType=30&FileName=COMMITTEE_ON_LABOR_AND_CIVIL_SERVICE_031626.pdf"
+
+[[motions]]
+file_numbers = ["251099"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 135
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["251099"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 139
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "gilmore_richardson"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "harrity"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "mover"

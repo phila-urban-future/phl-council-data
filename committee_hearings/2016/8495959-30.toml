@@ -1,0 +1,22 @@
+committee = "Special Committee on Criminal Justice Reform"
+date_source = "caption"
+file_name = "cj111416.pdf"
+hearing_date = "2016-11-14"
+listed_date = "2016-11-14"
+members_present = ["jones"]
+transcript_key = "8495959-30"
+transcript_room_committee = "Criminal Justice Reform"
+unresolved_labels = ["MS. BRADFORD-GREY x1"]
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8495959?docType=30&FileName=cj111416.pdf"
+
+[[motions]]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 207
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"

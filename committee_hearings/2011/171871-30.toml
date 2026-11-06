@@ -1,0 +1,65 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg040711.pdf"
+hearing_date = "2011-04-07"
+listed_date = "2011-04-07"
+members_present = ["goode", "green_bill", "greenlee", "kelly"]
+transcript_key = "171871-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/171871?docType=30&FileName=lg040711.pdf"
+
+[[motions]]
+file_numbers = ["110210-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 59
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "mover"
+
+[[motions]]
+file_numbers = ["110210-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 63
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_bill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "caption"
+role = "mover"

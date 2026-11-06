@@ -1,0 +1,95 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "Committee on Public_Health _ Human Services _051625.pdf"
+hearing_date = "2025-05-16"
+listed_date = "2025-05-16"
+members_present = ["ahmad", "bass", "driscoll", "landau", "lozada", "o_rourke", "thomas"]
+transcript_key = "4853517-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4853517?docType=30&FileName=Committee%20on%20Public_Health%20_%20Human%20Services%20_051625.pdf"
+
+[[motions]]
+file_numbers = ["250213-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 71
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"
+
+[[motions]]
+file_numbers = ["250213-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 77
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "ahmad"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "landau"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "lozada"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_rourke"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "thomas"
+presence_basis = "roll"
+role = "present"

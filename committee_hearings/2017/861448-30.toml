@@ -1,0 +1,42 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li041717.pdf"
+hearing_date = "2017-04-17"
+listed_date = "2017-04-17"
+members_present = ["clarke_darrell", "domb", "greenlee", "quinones_sanchez", "squilla"]
+transcript_key = "861448-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/861448?docType=30&FileName=li041717.pdf"
+
+[[motions]]
+file_numbers = ["160768"]
+motion = "hold"
+outcome = "unknown"
+seq = 1
+turn = 90
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

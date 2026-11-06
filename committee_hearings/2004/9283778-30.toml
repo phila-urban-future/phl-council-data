@@ -1,0 +1,65 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi060804.pdf"
+hearing_date = "2004-06-08"
+listed_date = "2004-06-08"
+members_present = ["blackwell", "goode", "mariano", "reynolds_brown"]
+transcript_key = "9283778-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9283778?docType=30&FileName=fi060804.pdf"
+
+[[motions]]
+file_numbers = ["040023-A"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 18
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["040023-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 24
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"

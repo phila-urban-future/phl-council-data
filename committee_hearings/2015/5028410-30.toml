@@ -1,0 +1,65 @@
+committee = "Committee on Commerce & Economic Development"
+date_source = "caption"
+file_name = "ce060415.pdf"
+hearing_date = "2015-06-04"
+listed_date = "2015-06-04"
+members_present = ["goode", "johnson_kenyatta", "jones", "o_neill"]
+transcript_key = "5028410-30"
+transcript_room_committee = "Commerce"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5028410?docType=30&FileName=ce060415.pdf"
+
+[[motions]]
+file_numbers = ["150093"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 3
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["150093"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 8
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "opposed"

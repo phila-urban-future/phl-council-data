@@ -1,0 +1,34 @@
+committee = "Committee on the Environment"
+date_source = "caption"
+file_name = "en061009.pdf"
+hearing_date = "2009-06-10"
+listed_date = "2009-06-10"
+transcript_key = "4257740-30"
+transcript_room_committee = "The Environment"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4257740?docType=30&FileName=en061009.pdf"
+
+[[motions]]
+file_numbers = ["090074"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 383
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090074"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 387
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "none"
+role = "mover"

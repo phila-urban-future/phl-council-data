@@ -1,0 +1,57 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi042600.pdf"
+hearing_date = "2000-04-26"
+listed_date = "2000-04-26"
+members_present = ["blackwell", "dicicco", "goode", "kenney", "nutter", "o_neill", "reynolds_brown", "tasco"]
+transcript_key = "2985434-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2985434?docType=30&FileName=fi042600.pdf"
+
+[[motions]]
+file_numbers = ["000165"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 178
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "mover"

@@ -1,0 +1,85 @@
+committee = "Committee on Labor and Civil Service"
+date_source = "caption"
+file_name = "lc092816.pdf"
+hearing_date = "2016-09-28"
+listed_date = "2016-09-28"
+members_present = ["domb", "green_derek", "gym", "o_neill", "parker", "quinones_sanchez"]
+transcript_key = "6873579-30"
+transcript_room_committee = "Labor and Civil Service"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6873579?docType=30&FileName=lc092816.pdf"
+
+[[motions]]
+file_numbers = ["160713"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 67
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions]]
+file_numbers = ["160713"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 71
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "parker"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

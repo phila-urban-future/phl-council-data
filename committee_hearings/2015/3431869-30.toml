@@ -1,0 +1,75 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss030415.pdf"
+hearing_date = "2015-03-04"
+listed_date = "2015-03-04"
+members_present = ["bass", "greenlee", "neilson", "oh", "squilla"]
+transcript_key = "3431869-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3431869?docType=30&FileName=ss030415.pdf"
+
+[[motions]]
+file_numbers = ["140907", "150123"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 61
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["140907", "150006", "150055", "150074", "150089", "150121", "150123"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 65
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

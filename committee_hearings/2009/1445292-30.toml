@@ -1,0 +1,21 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh061009.pdf"
+hearing_date = "2009-06-10"
+listed_date = "2009-06-10"
+transcript_key = "1445292-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1445292?docType=30&FileName=wh061009.pdf"
+
+[[motions]]
+file_numbers = ["090465"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 27
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "none"
+role = "mover"

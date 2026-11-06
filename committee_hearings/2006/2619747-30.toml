@@ -1,0 +1,47 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps120506.pdf"
+hearing_date = "2006-12-05"
+listed_date = "2006-12-05"
+transcript_key = "2619747-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2619747?docType=30&FileName=ps120506.pdf"
+
+[[motions]]
+file_numbers = ["060804"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 273
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060441"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 277
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060700", "060856"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 3
+turn = 279
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "none"
+role = "mover"

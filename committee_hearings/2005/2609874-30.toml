@@ -1,0 +1,48 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh051905.pdf"
+hearing_date = "2005-05-19"
+listed_date = "2005-05-19"
+transcript_key = "2609874-30"
+transcript_room_committee = "Whole Council"
+unresolved_labels = ["COUNCILMAN CLARKEE x1"]
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2609874?docType=30&FileName=wh051905.pdf"
+
+[[motions]]
+file_numbers = ["040767"]
+motion = "amend"
+outcome = "unknown"
+seq = 1
+turn = 708
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050236"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 800
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["050190"]
+motion = "favorable"
+outcome = "carried"
+seq = 4
+turn = 812
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,132 @@
+committee = "Committee on Law and Government"
+date_source = "caption"
+file_name = "lg061206.pdf"
+hearing_date = "2006-06-12"
+listed_date = "2006-06-12"
+transcript_key = "4431395-30"
+transcript_room_committee = "Law and Government"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4431395?docType=30&FileName=lg061206.pdf"
+
+[[motions]]
+file_numbers = ["060448"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 199
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["060433-A"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 205
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["060518"]
+motion = "amend"
+outcome = "carried"
+seq = 3
+turn = 211
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060507", "060518"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 4
+turn = 214
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060507"]
+motion = "amend"
+outcome = "carried"
+seq = 5
+turn = 216
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060295", "060507"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 6
+turn = 218
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["060295"]
+motion = "favorable"
+outcome = "carried"
+seq = 7
+turn = 220
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "opposed"
+
+[[motions]]
+file_numbers = ["060287"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 8
+turn = 225
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "none"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kelly"
+presence_basis = "none"
+role = "opposed"

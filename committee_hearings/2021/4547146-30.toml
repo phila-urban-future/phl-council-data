@@ -1,0 +1,65 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li110521.pdf"
+hearing_date = "2021-11-05"
+listed_date = "2021-11-05"
+members_present = ["domb", "gilmore_richardson", "henon", "oh", "squilla"]
+transcript_key = "4547146-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4547146?docType=30&FileName=li110521.pdf"
+
+[[motions]]
+file_numbers = ["210674"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 221
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions]]
+file_numbers = ["210685-AA"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 2
+turn = 225
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "domb"
+presence_basis = "roll"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "absent_at_roll"

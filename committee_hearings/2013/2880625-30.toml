@@ -1,0 +1,47 @@
+committee = "Committee on Appropriations"
+date_source = "caption"
+file_name = "ap103113.pdf"
+hearing_date = "2013-10-31"
+listed_date = "2013-10-31"
+members_present = ["blackwell", "goode", "henon", "jones", "o_neill", "quinones_sanchez"]
+transcript_key = "2880625-30"
+transcript_room_committee = "Appropriations"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2880625?docType=30&FileName=ap103113.pdf"
+
+[[motions]]
+file_numbers = ["130745"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 45
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "o_neill"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"

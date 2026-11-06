@@ -1,0 +1,45 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph060821.pdf"
+hearing_date = "2021-06-08"
+listed_date = "2021-06-08"
+members_present = ["bass", "brooks", "green_derek", "gym", "henon", "thomas"]
+transcript_key = "7376932-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7376932?docType=30&FileName=ph060821.pdf"
+
+[[motions]]
+file_numbers = ["210510"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 70
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["210511"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 75
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "roll"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "roll"
+role = "mover"

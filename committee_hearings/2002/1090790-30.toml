@@ -1,0 +1,65 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "filename"
+file_name = "pp051502.pdf"
+hearing_date = "2002-05-15"
+listed_date = "2002-05-15"
+transcript_key = "1090790-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1090790?docType=30&FileName=pp051502.pdf"
+
+[[motions]]
+file_numbers = ["010631", "020094"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 18
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "none"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020094", "020202"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 21
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["020202", "020203"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 3
+turn = 26
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["010631", "020094", "020202", "020203"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 4
+turn = 29
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "none"
+role = "mover"

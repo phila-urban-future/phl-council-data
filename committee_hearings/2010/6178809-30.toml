@@ -1,0 +1,34 @@
+committee = "Committee on Licenses and Inspections"
+date_source = "caption"
+file_name = "li120810.pdf"
+hearing_date = "2010-12-08"
+listed_date = "2010-12-08"
+transcript_key = "6178809-30"
+transcript_room_committee = "Licenses and Inspections"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6178809?docType=30&FileName=li120810.pdf"
+
+[[motions]]
+file_numbers = ["100749"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 52
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["100749"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 54
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

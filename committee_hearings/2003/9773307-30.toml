@@ -1,0 +1,57 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh100203.pdf"
+hearing_date = "2003-10-02"
+listed_date = "2003-10-02"
+members_present = ["blackwell", "dicicco", "goode", "krajewski", "miller", "ortiz", "reynolds_brown", "verna_anna"]
+transcript_key = "9773307-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9773307?docType=30&FileName=wh100203.pdf"
+
+[[motions]]
+file_numbers = ["030510", "030520"]
+motion = "other"
+outcome = "carried"
+seq = 1
+turn = 12
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ortiz"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"

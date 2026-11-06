@@ -1,0 +1,47 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss113015.pdf"
+hearing_date = "2015-11-30"
+listed_date = "2015-11-30"
+members_present = ["bass", "clarke_darrell", "greenlee", "oh", "quinones_sanchez", "squilla"]
+transcript_key = "4036102-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4036102?docType=30&FileName=ss113015.pdf"
+
+[[motions]]
+file_numbers = ["150346", "150511", "150656", "150670", "150748", "150765", "150788-A", "150860", "150893"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 248
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "quinones_sanchez"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "present"

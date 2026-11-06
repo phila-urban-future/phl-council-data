@@ -1,0 +1,85 @@
+committee = "Committee on Transportation and Public Utilities"
+date_source = "caption"
+file_name = "COMMITTEE_ON_TRANSPORTATION_AND_PUBLIC_UTILITIES_042326.pdf"
+hearing_date = "2026-04-23"
+listed_date = "2026-04-23"
+members_present = ["driscoll", "phillips", "squilla", "young"]
+transcript_key = "1499376-30"
+transcript_room_committee = "Transportation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1499376?docType=30&FileName=COMMITTEE_ON_TRANSPORTATION_AND_PUBLIC_UTILITIES_042326.pdf"
+
+[[motions]]
+file_numbers = ["260265"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 64
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"
+
+[[motions]]
+file_numbers = ["260266"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 2
+turn = 68
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "brooks"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "driscoll"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "roll"
+role = "absent_at_roll"
+
+[[motions.participants]]
+member_id = "phillips"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "roll"
+role = "present"
+
+[[motions.participants]]
+member_id = "young"
+presence_basis = "roll"
+role = "mover"

@@ -1,0 +1,85 @@
+committee = "Committee on Public Health and Human Services"
+date_source = "caption"
+file_name = "ph020315.pdf"
+hearing_date = "2015-02-03"
+listed_date = "2015-02-03"
+members_present = ["bass", "greenlee", "johnson_kenyatta", "neilson", "o_brien", "tasco"]
+transcript_key = "2415784-30"
+transcript_room_committee = "Public Health"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2415784?docType=30&FileName=ph020315.pdf"
+
+[[motions]]
+file_numbers = ["141026"]
+motion = "amend"
+outcome = "carried"
+seq = 1
+turn = 315
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"
+
+[[motions]]
+file_numbers = ["141026"]
+motion = "favorable_as_amended"
+outcome = "unknown"
+seq = 2
+turn = 319
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "bass"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "neilson"
+presence_basis = "caption"
+role = "seconder"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

@@ -1,0 +1,72 @@
+committee = "Committee of the Whole"
+date_source = "caption"
+file_name = "wh042414.pdf"
+hearing_date = "2014-04-24"
+listed_date = "2014-04-24"
+members_present = ["clarke_darrell", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "o_brien", "oh", "reynolds_brown", "squilla", "tasco"]
+transcript_key = "2368432-30"
+transcript_room_committee = "Whole Council"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2368432?docType=30&FileName=wh042414.pdf"
+
+[[motions]]
+file_numbers = ["140245", "140246", "140247", "140248", "140249", "140250", "140251", "140252", "140253", "140254", "140255", "140327", "140328"]
+motion = "favorable"
+outcome = "carried"
+seq = 1
+turn = 10
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "henon"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "o_brien"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "oh"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "squilla"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "present"

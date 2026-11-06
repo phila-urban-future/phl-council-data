@@ -1,0 +1,52 @@
+committee = "Committee on Public Safety"
+date_source = "caption"
+file_name = "ps101618.pdf"
+hearing_date = "2018-10-16"
+listed_date = "2018-10-16"
+members_present = ["blackwell", "green_derek", "greenlee", "gym", "johnson_kenyatta", "jones", "taubenberger"]
+transcript_key = "2890471-30"
+transcript_room_committee = "Public Safety"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2890471?docType=30&FileName=ps101618.pdf"
+
+[[motions]]
+file_numbers = ["180699"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 30
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "green_derek"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "gym"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "johnson_kenyatta"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "jones"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "taubenberger"
+presence_basis = "caption"
+role = "present"

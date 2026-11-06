@@ -1,0 +1,72 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss032409.pdf"
+hearing_date = "2009-03-24"
+listed_date = "2009-03-24"
+transcript_key = "2094883-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2094883?docType=30&FileName=ss032409.pdf"
+
+[[motions]]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 1
+turn = 616
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080645-A"]
+motion = "amend"
+outcome = "carried"
+seq = 2
+turn = 618
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["080645-A"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 3
+turn = 620
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090014"]
+motion = "amend"
+outcome = "carried"
+seq = 4
+turn = 622
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"
+
+[[motions]]
+file_numbers = ["090014"]
+motion = "favorable_as_amended"
+outcome = "carried"
+seq = 5
+turn = 624
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "greenlee"
+presence_basis = "none"
+role = "mover"

@@ -1,0 +1,47 @@
+committee = "Committee on Parks, Recreation and Cultural Affairs"
+date_source = "caption"
+file_name = "pr120607.pdf"
+hearing_date = "2007-12-06"
+listed_date = "2007-12-06"
+members_present = ["clarke_darrell", "dicicco", "goode", "reynolds_brown", "rizzo", "tasco"]
+transcript_key = "5397308-30"
+transcript_room_committee = "Parks and Recreation"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5397308?docType=30&FileName=pr120607.pdf"
+
+[[motions]]
+file_numbers = ["071085"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 122
+vote_basis = "voice_dissent_recorded"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "tasco"
+presence_basis = "caption"
+role = "opposed"

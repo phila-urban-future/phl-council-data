@@ -1,0 +1,41 @@
+committee = "Committee on Public Property and Public Works"
+date_source = "caption"
+file_name = "pp051800.pdf"
+hearing_date = "2000-05-18"
+listed_date = "2000-05-18"
+members_present = ["blackwell", "kenney", "nutter", "reynolds_brown", "rizzo"]
+transcript_key = "3934856-30"
+transcript_room_committee = "Public Property"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3934856?docType=30&FileName=pp051800.pdf"
+
+[[motions]]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 47
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "kenney"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "nutter"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "reynolds_brown"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

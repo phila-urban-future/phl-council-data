@@ -1,0 +1,47 @@
+committee = "Committee on Streets and Services"
+date_source = "caption"
+file_name = "ss060806.pdf"
+hearing_date = "2006-06-08"
+listed_date = "2006-06-08"
+members_present = ["clarke_darrell", "dicicco", "krajewski", "miller", "ramos", "rizzo"]
+transcript_key = "3634612-30"
+transcript_room_committee = "Streets and Services"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3634612?docType=30&FileName=ss060806.pdf"
+
+[[motions]]
+file_numbers = ["060500"]
+motion = "favorable_rule_suspension"
+outcome = "unknown"
+seq = 1
+turn = 6
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "clarke_darrell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "krajewski"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "miller"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "ramos"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "rizzo"
+presence_basis = "caption"
+role = "present"

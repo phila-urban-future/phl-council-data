@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+date_source = "caption"
+file_name = "fi041405.pdf"
+hearing_date = "2005-04-14"
+listed_date = "2005-04-14"
+members_present = ["blackwell", "dicicco", "goode", "mariano", "verna_anna"]
+transcript_key = "8889299-30"
+transcript_room_committee = "Finance"
+url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8889299?docType=30&FileName=fi041405.pdf"
+
+[[motions]]
+file_numbers = ["041079"]
+motion = "favorable_rule_suspension"
+outcome = "carried"
+seq = 1
+turn = 9
+vote_basis = "voice_unanimous"
+
+[[motions.participants]]
+member_id = "blackwell"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "dicicco"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "goode"
+presence_basis = "caption"
+role = "mover"
+
+[[motions.participants]]
+member_id = "mariano"
+presence_basis = "caption"
+role = "present"
+
+[[motions.participants]]
+member_id = "verna_anna"
+presence_basis = "caption"
+role = "present"
