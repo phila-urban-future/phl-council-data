@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "191000"
+file_year = "2019"
+final_action = "2019-12-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of George Ginder to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274086&GUID=DEAFFB8C-6189-4FEB-9183-20ECE7CE6C9C&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103550&GUID=139CFB83-92CF-417B-8D86-6A75319A7A66"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

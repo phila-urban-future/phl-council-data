@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-28"
+file_number = "190242"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Condemning the Trump administration’s proposal to eliminate funding for the Special Olympics."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3904017&GUID=8328777E-F16D-4511-9D7F-A68C43941CA5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-28"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 4

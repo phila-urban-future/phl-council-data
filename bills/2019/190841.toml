@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2019-10-24"
+file_number = "190841"
+file_year = "2019"
+final_action = "2019-10-31"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging the United States of America’s federal government to enter the Treaty on the Prohibition of Nuclear Weapons, which calls for the abolition of nuclear weapons among all United Nations member states, to prevent the threat of nuclear war and devastating humanitarian consequences to Philadelphia and our international neighbors."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4205056&GUID=D6BD8AA3-B989-4E01-BFD6-495C8AD97A8D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-31"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-24"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

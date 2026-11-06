@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190971"
+file_year = "2019"
+final_action = "2019-12-05"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Rules to hold public hearings to investigate how City departments coordinate with each other and with utilities to prepare and conduct street closures for street resurfacing and reconstruction projects."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274057&GUID=0C586DC6-7550-466C-826A-305AEDDFDD02&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

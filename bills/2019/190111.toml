@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2019-02-14"
+file_number = "190111"
+file_year = "2019"
+final_action = "2019-02-14"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring Linda Norris for her dedication and service to the East Falls Community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3862130&GUID=5CFA4D85-FC44-4BC1-B3D6-49DDAD38B752&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5

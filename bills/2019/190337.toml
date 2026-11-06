@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-25"
+file_number = "190337"
+file_year = "2019"
+final_action = "2019-04-25"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Recognizing and honoring the members of Delta Sigma Theta Sorority, Incorporated’s Philadelphia Alumnae, Quaker City Alumnae, and Valley Forge Alumnae Chapters on the occasion of Delta Youth Day at Philadelphia City Council."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929795&GUID=88EB4A9B-BEB0-4021-88FB-298A6A9C7D51&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-01-31"
+file_number = "190075"
+file_year = "2019"
+final_action = "2019-01-31"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Honoring the Port Authority Transit Corporation (PATCO) on the occasion of their 50th Anniversary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3850517&GUID=8554D1EA-9BBE-46A3-AAB4-B0750D06438C&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-01-31"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-01-31"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

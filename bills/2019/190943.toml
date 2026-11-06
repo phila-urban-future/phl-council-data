@@ -1,0 +1,112 @@
+committee = "Committee of the Whole"
+file_created = "2019-11-21"
+file_number = "190943"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["HOMESTEAD EXCLUSION"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "POCKET VETOED"
+title = "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4249522&GUID=EC610FD2-13FA-481F-AB3E-00254E3A1303&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "NO ACTION TAKEN - POCKET VETO"
+body = "MAYOR"
+date = "2019-12-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19204019&GUID=9E73C804-3AA9-4EFF-89C5-3DAF5BC34BAC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103553&GUID=B62109BF-AED1-4040-9F04-A9136C8DEC31"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-12-03"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-12-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103553&GUID=B62109BF-AED1-4040-9F04-A9136C8DEC31"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2

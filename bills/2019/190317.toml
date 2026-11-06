@@ -1,0 +1,165 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-25"
+file_number = "190317"
+file_year = "2019"
+final_action = "2019-06-13"
+index_terms = ["HOMESTEAD EXCLUSION"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929775&GUID=2E66BA79-2FD0-4887-89F4-E3DEE483F65F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17997475&GUID=4018826B-9400-45C7-BC63-CB06E597F75C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935388&GUID=79839A4B-76E4-4E38-9B49-484E3BBCCBAB"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-06-03"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-06-03"
+seq = 7
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2019-06-03"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-1301 - Real Estate Taxes, 19-1301.1 - Homestead Exclusion"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935388&GUID=79839A4B-76E4-4E38-9B49-484E3BBCCBAB"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 10

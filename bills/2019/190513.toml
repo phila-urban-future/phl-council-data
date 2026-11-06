@@ -1,0 +1,43 @@
+committee = "CITY COUNCIL"
+file_created = "2019-06-06"
+file_number = "190513"
+file_year = "2019"
+final_action = "2019-06-13"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1901-09 N. 33rd Street and 1911-15 N. 33rd Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3974626&GUID=E5691C8D-9288-4A3A-9C86-AA7AC4D1F4A6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17934947&GUID=57E71BE1-4D80-4C9E-9367-27ECAC839759"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

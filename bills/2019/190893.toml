@@ -1,0 +1,100 @@
+committee = "Committee on Rules"
+file_created = "2019-11-14"
+file_number = "190893"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ogden Street, 40th Street, Parrish Street, and Preston Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4231238&GUID=86C34EFD-B856-4BE6-A5AE-28C19AE1F5FC&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19261725&GUID=019F72D8-9207-4994-A65A-8ACC95A79656"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103561&GUID=A4E1CBC8-72A3-4A07-932E-87FA488C440F"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103561&GUID=A4E1CBC8-72A3-4A07-932E-87FA488C440F"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

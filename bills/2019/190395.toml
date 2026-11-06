@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-09"
+file_number = "190395"
+file_year = "2019"
+final_action = "2019-05-16"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the creation of a Zoning Code Review Commission as an agency of City Council, to evaluate, and recommend improvements to, Philadelphia’s Zoning Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3943679&GUID=EE5F3F38-4060-4CA9-8135-04EC43CC9610&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-09"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2019-01-24"
+file_number = "190029"
+file_year = "2019"
+final_action = "2019-01-24"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Recognizing the Philadelphia Alumni Chapter on the Occasion of the 108th Annual Founders’ Day of Kappa Alpha Psi Fraternity, Inc."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3847170&GUID=172B047B-5493-4CF0-9ADB-60C1ED1C1815&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2019-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17170306&GUID=1D3ADB21-8E8D-46AE-A933-DA6FB7981AF3"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17171023&GUID=406AA724-25AB-4C24-A4AB-5615F70D6523"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

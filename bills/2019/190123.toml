@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-02-21"
+file_number = "190123"
+file_year = "2019"
+final_action = "2019-02-28"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Calling on the Administration to commit to increasing funding for FY20 to grow the number of youth employed during the summer months."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3867543&GUID=B8D1E1C7-8189-411D-B9CB-5D165D82C797&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-28"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-21"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+committee = "Committee on Finance"
+file_created = "2019-09-26"
+file_number = "190747"
+file_year = "2019"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "taubenberger"
+status = "LAPSED"
+title = "Amending Sections 19-1303(2), 19-1303(3) and 19-1303(4) of The Philadelphia Code, related to Exemption from Real Estate Taxes on Improvements and New Construction of Real Estate, by requiring construction work be performed by licensed contractors and requiring accurate reporting of wage taxes by prohibiting improper classification of employees as independent contractors, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4147916&GUID=50DAE6B9-1306-40E5-99F9-BC524EC0D5D5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-26"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1303(2) - Authorization to Offer Exemption from Real Estate Taxes on Improvements to Residential Properties, 19-1303(3) - Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties, 19-1303(4) - Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

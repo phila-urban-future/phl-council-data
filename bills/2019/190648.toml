@@ -1,0 +1,95 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190648"
+file_year = "2019"
+final_action = "2019-10-10"
+index_terms = ["PARKING REGULATIONS"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Establishing parking regulations in the vicinity of: Wynnewood road and Malvern street; N. 52nd street and Overbrook avenue; Market street and N. 57th street; Oxford street and N. 59th street; Edgewood street and Market street; Frazier street and Market street; Salford street and Market street; N. 63rd street and Arch street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133861&GUID=CC7F3543-3B76-4523-83A5-ADC546AC340E&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18829110&GUID=CC0E43E8-1B9B-4243-B9A7-E763DC3CE202"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18604689&GUID=4176A28F-3495-4C44-AE29-E72DDAC6DD48"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 8
+
+[[roll_calls]]
+date = "2019-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18604689&GUID=4176A28F-3495-4C44-AE29-E72DDAC6DD48"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

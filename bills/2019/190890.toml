@@ -1,0 +1,105 @@
+committee = "Committee on Rules"
+file_created = "2019-11-14"
+file_number = "190890"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Chestnut Street, 45th Street, Ludlow Street, and 46th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4231170&GUID=3569C24A-86D9-46C2-A43C-8B0BD2733CA1&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19176477&GUID=7ED8290D-27B0-4057-8D2B-90D64E93D7D6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103559&GUID=A29D39D2-746B-4806-AEDC-EFDEA802B4C7"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-14"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103559&GUID=A29D39D2-746B-4806-AEDC-EFDEA802B4C7"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,84 @@
+committee = "Committee on Rules"
+file_created = "2019-04-25"
+file_number = "190306"
+file_year = "2019"
+final_action = "2019-06-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Venango Street, 11th Street, Erie Avenue, and Marvine Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929730&GUID=87445D48-8568-4F4F-9CC2-991F9249F34F&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-07-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18209522&GUID=78129566-67DC-4AA3-8CFB-306D6AD69DD0"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983455&GUID=CD0E961E-8415-4EF3-9B75-587522FFA565"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983483&GUID=41A6C9E8-E1D0-4C21-8D6A-AED0CDBA9EEE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983512&GUID=9877C99A-540E-4FA5-80BD-48202173EB46"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

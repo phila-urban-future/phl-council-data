@@ -1,0 +1,29 @@
+committee = "Committee of the Whole"
+file_created = "2019-05-16"
+file_number = "190418"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Approving the reappointment of Rasheia Johnson to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3950169&GUID=0F6DEBDC-1440-45E0-8362-39392B8FBC9B&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

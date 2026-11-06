@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-21"
+file_number = "190218"
+file_year = "2019"
+final_action = "2019-03-21"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Congratulating and honoring the Crispin Cheerleading Team on the occasion of their successful season, culminating in a win at the 2019 National Cheerleading Competition."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3895951&GUID=9F595FB8-DF71-4328-8099-218BB3551C1E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-21"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-21"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190991"
+file_year = "2019"
+final_action = "2019-12-05"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Honoring and recognizing Taylor Frome for her 27 years of exemplary leadership and service in the youth development field in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274077&GUID=80D1DF9B-BC9B-4016-B573-58E20D2517B8&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

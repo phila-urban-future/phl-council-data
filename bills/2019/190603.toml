@@ -1,0 +1,35 @@
+committee = "Committee on Public Safety"
+file_created = "2019-06-20"
+file_number = "190603"
+file_year = "2019"
+index_terms = ["GUNS", "SAFETY"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” by adding a new section to make police interactions with gun owners safer by including duties and penalties for individuals stopped by law enforcement officers who are licensed or exempted to carry a concealed firearm and are in possession of a firearm; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3991749&GUID=F6C24CB9-D61E-4254-B015-CB3CAB964D76&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-800 - Safety"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

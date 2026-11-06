@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-07"
+file_number = "190163"
+file_year = "2019"
+final_action = "2019-03-14"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of certain properties located in the Fifth Councilmanic District, which will be transferred by the City to the Authority, by conveyance of such properties to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3879714&GUID=BDB12C67-C715-48A1-8F6D-F9A2CF23BF03&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-14"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-07"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

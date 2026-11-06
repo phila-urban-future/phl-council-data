@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-02"
+file_number = "190370"
+file_year = "2019"
+final_action = "2019-05-09"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of 3217 Shelbourne Street located in the Seventh Councilmanic District, which will be transferred by the City to the Philadelphia Redevelopment Authority, by conveyance of such property to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3936274&GUID=9C5A6F71-0356-4931-88EE-404783E03FE8&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-09"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

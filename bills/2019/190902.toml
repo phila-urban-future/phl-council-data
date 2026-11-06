@@ -1,0 +1,111 @@
+committee = "Committee on Rules"
+file_created = "2019-11-14"
+file_number = "190902"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 22nd Street, Market Street, 21st Street, and Ludlow Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4231612&GUID=622A6E0A-95E8-4E06-99A5-1AE9D0D8B343&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19261900&GUID=1C25AC13-F734-4B44-8EA9-72431F22D3E2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103565&GUID=EB3151AD-D8E9-4C8F-A832-68087823605E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-14"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103565&GUID=EB3151AD-D8E9-4C8F-A832-68087823605E"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

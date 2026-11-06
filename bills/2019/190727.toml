@@ -1,0 +1,54 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-19"
+file_number = "190727"
+file_year = "2019"
+final_action = "2019-09-19"
+index_terms = ["WATER DEPARTMENT"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Committee on Law and Government to conduct hearings about how “TAP,” the nation’s first income-based water bill program, will allow low-income Philadelphians to earn forgiveness of past debts upon timely payments to the Philadelphia Water Department."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4142522&GUID=B00E51FA-E94E-41B2-9ECA-C3F3AA3832DB&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-19"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

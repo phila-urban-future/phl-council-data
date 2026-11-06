@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-01-31"
+file_number = "190076"
+file_year = "2019"
+final_action = "2019-02-07"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 5423-27 Lena Street located in the Eighth Councilmanic District to the Philadelphia Redevelopment Authority in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3850518&GUID=40C76859-CAAE-4E89-8136-86C879A3CB02&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-07"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-01-31"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

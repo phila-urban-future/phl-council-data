@@ -1,0 +1,83 @@
+committee = "Committee on Rules"
+file_created = "2019-01-31"
+file_number = "190058"
+file_year = "2019"
+final_action = "2019-03-07"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Berks Street, Memphis Street, Wilt Street, and Tulip Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3850319&GUID=6AC085BA-60BC-456F-8A93-04918D16F51F&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17461952&GUID=1EAADEE4-C675-4F70-9260-43DA1F74E656"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-07"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-28"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-28"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-28"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-02-26"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-02-26"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-02-26"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-02-26"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-01-31"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

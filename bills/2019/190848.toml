@@ -1,0 +1,106 @@
+committee = "Committee on Finance"
+file_created = "2019-10-31"
+file_number = "190848"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["KEYSTONE OPPORTUNITY ZONE"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "Amending Chapter 19-3200 of The Philadelphia Code, entitled “Keystone Opportunity Zone, Economic Development District, and Strategic Development Area,” to provide for additional extensions of certain benefits, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4211487&GUID=0FA77209-E40D-4F20-AD39-C690555D1812&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19260760&GUID=C656090B-1A1C-46EA-B17B-E5D6A632A96E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103569&GUID=C10979C7-3759-4233-8E8A-C65198924EAE"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-31"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-3200 - Keystone Opportunity Zone"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103569&GUID=C10979C7-3759-4233-8E8A-C65198924EAE"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Nays"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

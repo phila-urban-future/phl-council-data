@@ -1,0 +1,100 @@
+committee = "Committee on Rules"
+file_created = "2019-11-14"
+file_number = "190916"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "squilla"
+status = "POCKET VETOED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Walnut Street, Front Street, South Street, and 8th Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4231774&GUID=E3E918B4-CECD-42DB-9A43-61DACEE19225&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "NO ACTION TAKEN - POCKET VETO"
+body = "MAYOR"
+date = "2019-12-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19204021&GUID=F176C18D-D5E0-4277-831F-C21B735C4C82"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103567&GUID=3BE30136-0A51-4BEE-8902-1E646EEDBBCF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103567&GUID=3BE30136-0A51-4BEE-8902-1E646EEDBBCF"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

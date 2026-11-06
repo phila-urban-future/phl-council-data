@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+file_created = "2019-03-07"
+file_number = "190151"
+file_year = "2019"
+final_action = "2019-05-02"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 21st Street, Oxford Street, 20th Street, Jefferson Street, and Ridge Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3879560&GUID=FAA53E31-BA3B-449B-BDDE-79457F627A2C&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17767035&GUID=9A1C5652-1072-49B5-8843-957A0EED48AD"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-04-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-04-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-04-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-07"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

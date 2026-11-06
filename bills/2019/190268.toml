@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-04"
+file_number = "190268"
+file_year = "2019"
+final_action = "2019-04-11"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3411 N. 7th Street, 3247 Tampa Street, 3133 Hurley Street, 2727 Waterloo Street, and 2518 N. Hope Street located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3910681&GUID=5659608D-3F8B-4421-BF87-22A1A9FC9814&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-11"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-04"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

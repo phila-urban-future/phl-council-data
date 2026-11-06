@@ -1,0 +1,62 @@
+committee = "CITY COUNCIL"
+file_created = "2019-02-14"
+file_number = "190114"
+file_year = "2019"
+index_terms = ["RECYCLING"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Streets & Services to hold hearings regarding the City of Philadelphia’s commitment to its recycling program."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3862145&GUID=D0B40E57-AF0E-4404-8326-09A74F45ABF6&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-03-20"
+seq = 0
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-03-20"
+seq = 1
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-03-20"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3

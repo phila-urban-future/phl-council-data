@@ -1,0 +1,35 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2019-10-31"
+file_number = "190863"
+file_year = "2019"
+index_terms = ["HEALTH CODE"]
+outcome = "died"
+prime_sponsor = "domb"
+status = "LAPSED"
+title = "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” to require the distribution of certain educational material related to opioid prescriptions and substance use disorder treatment, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4211518&GUID=26488AEF-32C7-41EB-85BB-1C5665893812&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-31"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 6 (inferred from title)"
+src = "inferred"
+title_num = "6"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

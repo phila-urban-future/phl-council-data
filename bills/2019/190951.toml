@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-11-21"
+file_number = "190951"
+file_year = "2019"
+final_action = "2019-11-21"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Housing, Neighborhood Development and the Homeless to hold public hearings to explore the best ways to preserve the physical, cultural and social integrity of the Strawberry Mansion neighborhood, including but not limited to the possible creation of a “Strawberry Mansion Preservation District” that would contain guidelines regarding future development."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4249569&GUID=54111A23-C8D1-4738-A539-435D7E3E7DD2&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,106 @@
+committee = "Committee on Streets and Services"
+file_created = "2019-03-14"
+file_number = "190185"
+file_year = "2019"
+final_action = "2019-06-13"
+index_terms = ["BICYCLES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 12-701 of The Philadelphia Code, entitled “Bicycle Lanes,” by authorizing the Department of Streets to designate a bicycle lane and to remove a travel lane on Market Street and on John F. Kennedy Boulevard, all between North 15th Street and North 20th Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3889659&GUID=0B090589-B23D-4872-AD4D-A61A146BD455&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18074109&GUID=87334D02-300F-45CF-8DD8-0B3CB4124B1E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935398&GUID=3FB50D84-0D68-4003-91F7-08A36CBF0EFD"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-701 - Bicycle Lanes"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935398&GUID=3FB50D84-0D68-4003-91F7-08A36CBF0EFD"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

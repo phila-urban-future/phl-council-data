@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190650"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "parker"
+status = "LAPSED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2020 from the Grants Revenue Fund, the Director of Finance - Provision for Other Grants to the General Fund, the Director of Commerce."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133863&GUID=A615C6CF-2CF7-4BE6-AF22-1A50862FA420&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 5

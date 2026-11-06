@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-11"
+file_number = "190297"
+file_year = "2019"
+final_action = "2019-04-11"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Recognizing and congratulating the University of Virginia Cavaliers and Philadelphia native De’Andre Hunter for winning the 2019 NCAA Division I Men’s Basketball Championship."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3917772&GUID=453E454F-C5BB-454A-93F2-1BB03B7E8066&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-11"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-11"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

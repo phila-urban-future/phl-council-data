@@ -1,0 +1,50 @@
+committee = "CITY COUNCIL"
+file_created = "2019-02-14"
+file_number = "190109"
+file_year = "2019"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Authorizing Council’s Committee on Public Safety to hold hearings to examine the state of Philadelphia’s EMS system and the areas where additional support is needed to ensure that the Philadelphia Fire Department is equipped with the necessary tools to perform their job."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3862128&GUID=98D812E2-4314-4679-AD8B-559D289609AA&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2019-12-09"
+seq = 0
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2019-12-09"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

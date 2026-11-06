@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-28"
+file_number = "190238"
+file_year = "2019"
+final_action = "2019-05-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Condemning Pennsylvania State Representative Stephanie Borowicz’s religious invocation on the day of the swearing-in of the first Muslim woman to ever serve in the General Assembly as Islamophobic and inappropriate."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3903989&GUID=BD33C2AF-DE5F-488E-AC3D-0CD4C315A9B3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-28"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4

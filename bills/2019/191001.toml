@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "191001"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Anthony Boyle to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274087&GUID=96ACE359-5F5B-47F4-A35F-90C69F70780E&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103551&GUID=2D489C17-9CF3-4CCA-BCBF-69B6B0E07772"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

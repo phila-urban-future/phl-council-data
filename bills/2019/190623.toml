@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2019-06-20"
+file_number = "190623"
+file_year = "2019"
+final_action = "2019-06-20"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Honoring the Friends, Peace, and Sanctuary project for its work in providing Philadelphia-based Iraqi and Syrian residents a space to explore and share their experiences of migration, resilience, and refuge through the arts."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3992086&GUID=3831CBD0-4095-412C-A6FE-F96D67646A92&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4

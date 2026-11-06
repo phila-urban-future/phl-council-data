@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+file_created = "2019-05-16"
+file_number = "190415"
+file_year = "2019"
+final_action = "2019-06-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tasker Street, 4th Street, Porter Street, and 9th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3950166&GUID=EE996BE2-C2A6-4A45-9B56-7D70551038FC&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-07-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18215369&GUID=33A47CE7-FA33-4A83-85EC-584B12F6C636"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983503&GUID=D7CFFD90-E74E-46B1-BDBB-AE1D842F9F5E"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983504&GUID=CEE2C39E-4CAE-4766-A83D-B51BE3CF5A03"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983525&GUID=7A0C7F3E-76D6-4088-9F23-D7DC1BACE488"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

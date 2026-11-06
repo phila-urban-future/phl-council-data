@@ -1,0 +1,29 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190661"
+file_year = "2019"
+index_terms = ["VOTING MACHINE LANGUAGES REQUIREMENT"]
+outcome = "died"
+prime_sponsor = "oh"
+status = "LAPSED"
+title = "Amending Title 21 of The Philadelphia Code, entitled “Miscellaneous,” by adding a new Chapter 21-3100, entitled “Voting Machine Languages Requirement;” all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133874&GUID=E96E2E7D-E80F-46CC-99CB-D30628ECCAC5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0

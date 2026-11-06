@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2019-10-03"
+file_number = "190776"
+file_year = "2019"
+final_action = "2019-10-03"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Honoring the 135th Anniversary of The Daily Pennsylvanian, the award-winning student newspaper of the University of Pennsylvania, and the retirement of its general manager, Eric Jacobs, who guided the newspaper with diligence and foresight through the past four decades."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4154267&GUID=B70D7839-C393-4233-A92A-FC5A4D5FBD11&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3

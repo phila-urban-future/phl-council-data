@@ -1,0 +1,35 @@
+committee = "Committee on Public Safety"
+file_created = "2019-05-23"
+file_number = "190454"
+file_year = "2019"
+index_terms = ["FIREARMS", "THREE-DIMENSIONAL PRINTERS"]
+outcome = "died"
+prime_sponsor = "johnson_kenyatta"
+status = "LAPSED"
+title = "Amending Chapter 10-2000 of The Philadelphia Code, entitled “Use of Three-Dimensional Printer to Manufacture Firearms,” to change the Chapter title, add definitions, and add additional prohibitions on use of three-dimensional printers and prohibitions relating to the purchase or sale of components for, and unlicensed manufacture of, firearms; under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3955906&GUID=F4311F3E-2383-468C-BED8-B80A43E88169&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-2000 - Use of Three-Dimensional Printer to Manufacture Firearms"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

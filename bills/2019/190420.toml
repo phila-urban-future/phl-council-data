@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-16"
+file_number = "190420"
+file_year = "2019"
+final_action = "2019-05-23"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Supporting the creation of a citizens’ commission for legislative and congressional redistricting."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3950171&GUID=C45EB6DC-CE54-413E-A0A1-08CF191B900F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 5

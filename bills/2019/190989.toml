@@ -1,0 +1,49 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190989"
+file_year = "2019"
+final_action = "2019-12-12"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon the Occupational Safety and Health Administration to recognize Secondary Traumatic Stress as a workplace hazard, recommend steps to address mental health injury as a psychological hazard in the workplace as they do with physical injury, and create a standard for Secondary Traumatic Stress."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274075&GUID=B7A6504B-533C-4581-B81B-2EDB9B10E44F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103544&GUID=9C8B973C-FABB-48E1-9BAC-D89D89B4B809"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

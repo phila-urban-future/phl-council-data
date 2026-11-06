@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2019-06-20"
+file_number = "190629"
+file_year = "2019"
+final_action = "2019-09-12"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Amending Resolution 190096-A, designating the office within City Council that currently serves the needs of veterans and their families as the Office of Veterans Affairs; confirming the continuing responsibility of the Veterans Advisory Commission to provide assistance to that Office; and amending and restating Resolution No. 060059 (as amended by Resolution No. 070094) to further provide for the powers and duties of the Veterans Advisory Commission and the method of appointing its commissioners."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3992125&GUID=FBDCF557-DDB2-4F8B-9CC2-6490DA9FC380&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

@@ -1,0 +1,50 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2019-02-21"
+file_number = "190120"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = "Amending Section 16-103 of The Philadelphia Code, entitled “Aesthetic Ornamentation of City Structures,” to modify the City’s “Percent for Art” requirement, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3867464&GUID=D05C57EC-9D19-4307-89D4-F3F3C8E41835&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "Committee on Public Property and Public Works"
+date = "2019-03-11"
+seq = 0
+
+[[actions]]
+body = "Committee on Public Property and Public Works"
+date = "2019-03-11"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-21"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-103 - Aesthetic Ornamentation of City Structures"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

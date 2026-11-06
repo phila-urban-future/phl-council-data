@@ -1,0 +1,49 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190654"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "squilla"
+status = "LAPSED"
+title = "Amending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode A (The Philadelphia Administrative Code), by increasing the fine for conducting certain construction related activities without a permit, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133867&GUID=2DEFA9F0-5484-493F-A61D-DE3055040CB1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2019-12-02"
+seq = 0
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2019-12-02"
+seq = 1
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2019-12-02"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

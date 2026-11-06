@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190998"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of George Perez to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274084&GUID=89DC279D-E46A-4BF0-81F7-C1E8E1916C98&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103548&GUID=FD0A47E7-931F-41E4-9A94-3CAE4D132E5E"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

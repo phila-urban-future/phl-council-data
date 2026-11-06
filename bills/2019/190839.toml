@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2019-10-24"
+file_number = "190839"
+file_year = "2019"
+final_action = "2019-10-31"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Calling on the General Assembly to adopt House Bill 590, which amends the Public School Code to add curriculum requirements for Health classes across Pennsylvania to educate students in an age-appropriate manner about mental health, physical disabilities, and developmental disabilities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4205054&GUID=2609449A-D7D7-47AC-B886-FBA63E0C2FF3&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-31"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-24"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3

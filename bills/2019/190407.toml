@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+file_created = "2019-05-16"
+file_number = "190407"
+file_year = "2019"
+final_action = "2019-06-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 56th Street, Poplar Street, 55th Street, and Cambridge Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3950158&GUID=BFC2B919-BDB4-4B44-8CA0-8AB7542DE452&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-07-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18210408&GUID=5AEF34A2-68A6-4046-B80A-187DD25F7FB8"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983465&GUID=C6E5EF15-77B0-469E-B017-7825427328C2"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983493&GUID=9FAF29E4-2966-4932-9FCC-C9414FB9BA1B"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983522&GUID=028DCD55-2C35-4E61-995D-6D9CF0414319"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

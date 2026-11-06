@@ -1,0 +1,105 @@
+committee = "Committee on Rules"
+file_created = "2019-10-03"
+file_number = "190766"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Market Street, 22nd Street, Ludlow Street, 24th Street, Chestnut Street, and the Schuylkill River."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4154188&GUID=25F54346-8FE3-4324-A117-59E6D45CDCB5&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19243088&GUID=125CA7A2-9066-4E19-B311-DF0BBA02B3D6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103379&GUID=A150011E-2D2D-4535-8387-E32A005FF200"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-11-19"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-11-19"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-11-19"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-11-19"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103379&GUID=A150011E-2D2D-4535-8387-E32A005FF200"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

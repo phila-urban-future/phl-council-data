@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190996"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Lloyd Remick to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274082&GUID=E83B59B4-FD79-4CEC-983B-74C76AEE3D52&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103546&GUID=DFED35F1-27A9-4A5C-90A6-1D9C182FA764"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

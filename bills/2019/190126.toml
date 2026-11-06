@@ -1,0 +1,35 @@
+committee = "Committee on Law and Government"
+file_created = "2019-02-21"
+file_number = "190126"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "domb"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter to provide for a limitation of Councilmembers’ terms in office to no more than three terms; and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3867597&GUID=22B9F487-7F99-4D1D-A24C-B15E6205B0FB&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-21"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

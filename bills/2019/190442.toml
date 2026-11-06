@@ -1,0 +1,78 @@
+committee = "Committee on Finance"
+file_created = "2019-05-23"
+file_number = "190442"
+file_year = "2019"
+final_action = "2019-06-20"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into a Provider Agreement with U.S. Bank, National Association for the provision of custodial banking services to the City of Philadelphia, Office of the City Treasurer, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3955894&GUID=D682A77E-EBDF-4EC5-82D4-7E6E2D41CA56&Options=Advanced&Search="
+work_kind = "contract"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18068005&GUID=6E525FC0-03D7-416B-9162-6E57236EB4E7"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18023951&GUID=65DEC44A-8D64-4C0D-BAE7-54F82A4FB6E5"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18023964&GUID=B5CDA4A7-0378-45D5-89B9-1C51D9E88669"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18023978&GUID=40FBAD39-1062-40EB-A01B-A91F926F8AB2"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-06-10"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-06-10"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-06-10"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

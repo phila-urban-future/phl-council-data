@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190683"
+file_year = "2019"
+final_action = "2019-09-12"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing and Congratulating the Port Richmond Savings Bank on the occasion of their 100th Anniversary serving the community banking needs of Port Richmond and the surrounding communities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4134075&GUID=953EC8B7-6685-4C38-93A2-22EE96FFDBDE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

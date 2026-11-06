@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-04"
+file_number = "190274"
+file_year = "2019"
+final_action = "2019-04-04"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Remembering the 10th Anniversary of the 2009 L'Aquila earthquake which occurred in the Abruzzo Region of central Italy."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3910687&GUID=117B4C4F-2F5E-4DB9-8BF1-18173EF1BC1C&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

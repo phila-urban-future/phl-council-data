@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+file_created = "2019-04-25"
+file_number = "190312"
+file_year = "2019"
+final_action = "2019-06-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by South Street, the Schuylkill River, Spruce Street (extended), and Broad Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929759&GUID=8C324B33-E3C7-448B-964D-A304AD4C07FE&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-07-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18148136&GUID=C6ABAA45-9D1C-45D1-8782-6B99AE64494C"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983457&GUID=D487D27F-52E9-4C52-B3BE-22A01F24AD60"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983485&GUID=72839506-B353-4BFC-B459-DE225C44EBC7"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983514&GUID=CECC1995-5030-419E-83B1-DDDCFE8A59AB"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

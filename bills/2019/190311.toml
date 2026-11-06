@@ -1,0 +1,83 @@
+committee = "Committee on Rules"
+file_created = "2019-04-25"
+file_number = "190311"
+file_year = "2019"
+final_action = "2019-06-20"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 14-506 of The Philadelphia Code, entitled “/NCP, North Central Philadelphia Overlay District,” by prohibiting two-family buildings; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929758&GUID=AC848161-E522-40C7-B94E-95D54A6DC8A5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2019-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18490963&GUID=44DB28AD-38F7-49F0-94E3-93B538FF466B"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983456&GUID=2F09A8EC-B38D-4FF3-A742-3B6C58A6FD59"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983484&GUID=E283AF79-D8E9-4495-B575-09CAF92A32AE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983513&GUID=E28E6177-6A36-4B75-9C0A-CC91B12E493B"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

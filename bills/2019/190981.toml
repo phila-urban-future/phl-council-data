@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190981"
+file_year = "2019"
+final_action = "2019-12-12"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1703, 1707, and 1711 N. 55th Street located in the Fourth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274067&GUID=510A198E-BB5B-4619-81C1-BF1595F287AA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103538&GUID=A488FBDD-8FF3-4730-87B4-152211A0D70D"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

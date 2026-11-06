@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-14"
+file_number = "190195"
+file_year = "2019"
+index_terms = ["HOUSING TRUST FUND"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Confirming Council’s agreement with a proposed budget for expenditures from the Non-Recording Fee Sub-Fund of the Housing Trust Fund, relating to affordable housing."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3890573&GUID=C6385922-65C0-4254-B1EC-719D575F6C40&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-14"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

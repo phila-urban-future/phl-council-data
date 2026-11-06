@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-09"
+file_number = "190389"
+file_year = "2019"
+final_action = "2019-06-13"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Dissolving the Headquarter Hotel Tax Increment Financing District, being the area generally bounded by South Penn Square on the north, Broad Street on the east, 15th Street on the west, and Chestnut Street on the south, pursuant to the provisions of the Tax Increment Financing Act, as amended; and authorizing the Director of Finance and other officers of the City to execute documents and do all things necessary to carry out the intent of this Resolution."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3943571&GUID=2819CA0D-042A-47EE-9FE3-6F209BEB3B69&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17934945&GUID=38830C3B-387F-4860-9CF5-DC392705FCA2"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-09"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

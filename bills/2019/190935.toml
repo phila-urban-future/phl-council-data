@@ -1,0 +1,101 @@
+committee = "Committee on Finance"
+file_created = "2019-11-21"
+file_number = "190935"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["BONDS", "SINKING FUND COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the issuance from time to time of one or more series of general obligation bonds to provide funds to refund certain outstanding general obligation bonds of The City of Philadelphia; authorizing the Mayor, City Controller and City Solicitor or a majority of them to sell the bonds at public or private negotiated sale; setting forth the purposes for which the proceeds of the bonds will be expended; providing for the maturities and for other terms and conditions and for the form of the bonds; providing that bonds may be redeemable prior to maturity; providing sinking funds for the bond"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4249487&GUID=236386C0-9BE4-4766-B74C-66F3780A7C60&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19159858&GUID=963D3AE3-92D5-4B69-A1D3-6CD882DC7A01"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103572&GUID=E520881C-95A4-43DE-9825-D0F05FB321C8"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 8
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103572&GUID=E520881C-95A4-43DE-9825-D0F05FB321C8"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

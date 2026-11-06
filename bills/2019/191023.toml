@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-12"
+file_number = "191023"
+file_year = "2019"
+final_action = "2019-12-12"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Alliance of Black School Educators’ 2019 Principal of the Year Award."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4280682&GUID=B16972C2-DA2D-45BA-8F60-B31A1BBD9721&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19461832&GUID=962C0BEE-8C48-48B5-9673-D961B76FF654"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19462260&GUID=6627B9B2-0165-498E-8736-69992BA1173D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-04"
+file_number = "190269"
+file_year = "2019"
+final_action = "2019-04-04"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Recognizing April 2019 as Autism Awareness Month in the City of Philadelphia, and honoring Kambel Smith, accomplished artist and cofounder of the Autisarian Network."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3910682&GUID=BD0F3190-886D-4253-B3B8-46052CEBF64D&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

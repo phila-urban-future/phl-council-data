@@ -1,0 +1,49 @@
+committee = "Committee on Finance"
+file_created = "2019-09-26"
+file_number = "190750"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "oh"
+status = "LAPSED"
+title = "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” Chapter 19-1300, entitled “Real Estate Taxes,” by adding a new Section 19-1310, entitled “Providing for a Tax Credit for Lead Paint and Other Hazards Remediation;” all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4147925&GUID=0F8AE7B6-CBED-49B3-A0AE-A2D88D15593F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 0
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 1
+
+[[actions]]
+body = "Committee on Finance"
+date = "2019-12-03"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-26"
+seq = 3
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

@@ -1,0 +1,101 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190657"
+file_year = "2019"
+final_action = "2019-10-10"
+index_terms = ["PARKING REGULATIONS"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "Establishing parking regulations in the vicinity of: Reed street and S. 3rd street; Federal street and S. 5th street; Cross street and 6th street; Mountain street and S. 5th street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133870&GUID=0D4C91C7-DCBE-4729-B1DD-75B1A778DC50&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18829303&GUID=BBC1F46F-216C-43FF-9C0A-5E74AEC53A77"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18604691&GUID=1822E028-2DA1-43A9-B51B-486E3D8E11BE"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-03"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-09-30"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 8
+
+[[roll_calls]]
+date = "2019-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18604691&GUID=1822E028-2DA1-43A9-B51B-486E3D8E11BE"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

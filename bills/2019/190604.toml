@@ -1,0 +1,35 @@
+committee = "Committee on Public Safety"
+file_created = "2019-06-20"
+file_number = "190604"
+file_year = "2019"
+index_terms = ["AMMUNITION", "FIREARMS", "GUNS", "WEAPONS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending various sections of Title 9, entitled “Regulation of Businesses, Trades and Professions,” and Title 10, entitled “Regulation of Individual Conduct and Activity,” of The Philadelphia Code relating to duties of individuals and their weapons, firearms, ammunition and other related items that involve weapons and firearms by making these sections effective immediately; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3991750&GUID=F7F19957-B1A5-49B9-A0E9-CE4A015450FA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

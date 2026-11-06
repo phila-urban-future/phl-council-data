@@ -1,0 +1,106 @@
+committee = "Committee on Streets and Services"
+file_created = "2019-05-23"
+file_number = "190445"
+file_year = "2019"
+final_action = "2019-06-13"
+index_terms = ["BICYCLES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize bicycle lanes on Germantown Avenue, from North 2nd Street to Master Street; and making associated changes to parking regulations and establishing one-way traffic regulations within the same limits; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3955897&GUID=6107DE70-DA8F-4227-BF02-927E436026B9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18082087&GUID=C1CAEB80-2BC7-4F32-A8ED-4A6EB35012C1"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935421&GUID=7A817290-2F7C-453F-BEDB-33EB1E79636F"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-06"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-06-05"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-701 - Bicycle Lanes"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935421&GUID=7A817290-2F7C-453F-BEDB-33EB1E79636F"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

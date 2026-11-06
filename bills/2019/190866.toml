@@ -1,0 +1,104 @@
+committee = "Committee on Rules"
+file_created = "2019-10-31"
+file_number = "190866"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = 'Amending Subcode A of Title 4 of The Philadelphia Code, entitled "The Philadelphia Administrative Code," and Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to revise certain provisions concerning building permits in the /NCO, Neighborhood Conservation Overlay District, and making related changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4211521&GUID=2DC37066-D750-4DB0-B477-C5D7A90D339B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19261084&GUID=A3A740FA-9AAC-4CD5-BDA2-81DD1897A0AA"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103557&GUID=5A981FF4-ED8C-4C52-8D70-44FDD3D1FA8B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-12-04"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-10-31"
+seq = 8
+
+[[code_sections]]
+section_ref = 'SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103557&GUID=5A981FF4-ED8C-4C52-8D70-44FDD3D1FA8B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

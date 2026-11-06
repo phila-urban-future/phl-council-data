@@ -1,0 +1,101 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190645"
+file_year = "2019"
+final_action = "2019-12-12"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing James Herman, DBA KFN Holdings LLC, to construct, own, and maintain a proposed exterior stairway at 1248-50 North Front Street, Philadelphia, PA 19122, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4133858&GUID=16B68E8F-8DFF-477C-85D9-F2C04FB3BAAC&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-12-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19237754&GUID=6258624C-0CAD-4BD9-A573-275182A1E816"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103580&GUID=CAEF1BF6-8A42-42D0-9438-C08E12C1CD5E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-11-21"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-11-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2019-11-21"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 8
+
+[[roll_calls]]
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103580&GUID=CAEF1BF6-8A42-42D0-9438-C08E12C1CD5E"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

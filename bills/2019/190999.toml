@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "190999"
+file_year = "2019"
+final_action = "2019-12-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Jose Melendez to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274085&GUID=1A4DFA08-E07C-4238-A8C1-4AF4C9BE7119&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19103549&GUID=9DA00BC5-2869-44D7-98D8-54AC1C47C5F4"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

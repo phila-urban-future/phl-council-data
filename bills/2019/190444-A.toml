@@ -1,0 +1,98 @@
+committee = "Committee on Rules"
+file_created = "2019-05-23"
+file_number = "190444-A"
+file_year = "2019"
+final_action = "2019-06-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Race Street, 17th Street, Vine Street, and 18th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3955896&GUID=0B14EC69-E375-487D-876D-19E862C546BE&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-07-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18215827&GUID=36B46AB5-8CD1-40D8-81B6-4B31E0FE35DE"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983472&GUID=87C88056-AE08-4C78-9E44-8E880D05ABE7"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983500&GUID=833E10F3-51A1-4479-AEB2-8F9FFA06967E"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983529&GUID=DE738D45-5F1E-4DD2-91E1-2FADEB2CCA3F"
+seq = 3
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983532&GUID=182C517D-A123-4487-AC71-11A082BB6F5F"
+seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983533&GUID=749D2B3C-2A15-4ECC-A170-5557DE12FB3F"
+seq = 5
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 8
+
+[[actions]]
+body = "Committee on Rules"
+date = "2019-06-12"
+seq = 9
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-23"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

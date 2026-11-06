@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-07"
+file_number = "190168"
+file_year = "2019"
+outcome = "died"
+prime_sponsor = "jones"
+status = "PLACED ON FILE"
+type = "COMMUNICATION"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3885985&GUID=F9169AC2-0E71-4F15-9729-46AC7955F89D&Options=Advanced&Search="
+work_kind = "communication"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-07"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2

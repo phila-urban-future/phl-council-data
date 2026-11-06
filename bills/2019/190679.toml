@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190679"
+file_year = "2019"
+final_action = "2019-09-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Requesting the Mayor to return to Council Bill No. 190232, entitled “To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Kensington Avenue, Hilton Street, Jasper Street, and Madison Street,” for the purpose of reconsideration by the Council of the vote by which said bill passed Council."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4134071&GUID=15B7058B-01B3-4B72-B374-975275C9B17A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

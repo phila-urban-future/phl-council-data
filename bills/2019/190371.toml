@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-02"
+file_number = "190371"
+file_year = "2019"
+final_action = "2019-05-09"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Commending various private, not-for-profit, and governmental entities for adopting the “Accessible Icon”, and calling on the City of Philadelphia to utilize this logo for all new public works projects."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3936275&GUID=63337E79-B978-4063-AC2E-CB058DD6B8A1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-09"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3

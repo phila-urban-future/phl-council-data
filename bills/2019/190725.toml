@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-19"
+file_number = "190725"
+file_year = "2019"
+final_action = "2019-09-19"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring Assiah’s Liver Fund for its extraordinary work in educating communities of color about organ donation and transplantation, as well spreading joy and awareness through children’s books."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4142471&GUID=FA4B6904-622D-483E-83C6-67393F5D88D6&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-19"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6

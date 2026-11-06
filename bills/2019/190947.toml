@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-11-21"
+file_number = "190947"
+file_year = "2019"
+final_action = "2019-12-05"
+index_terms = ["PHILADELPHIA LAND BANK", "PHILADELPHIA REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of certain properties located in the Third Councilmanic District, which will be transferred by the City to the Philadelphia Redevelopment Authority, by conveyance of such properties to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4249565&GUID=C2D42A2D-C550-4097-B44B-B1EA87D85038&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-11-21"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

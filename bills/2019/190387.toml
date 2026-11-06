@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-09"
+file_number = "190387"
+file_year = "2019"
+final_action = "2019-05-16"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 805 N. 40th Street and 818 N. 40th Street located in the Third Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3943569&GUID=37E74BE8-DB1D-4FBA-B2CB-7FB731CF40B9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-16"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-09"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

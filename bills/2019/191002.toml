@@ -1,0 +1,30 @@
+committee = "CITY COUNCIL"
+file_created = "2019-12-05"
+file_number = "191002"
+file_year = "2019"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Approving the reappointment of Andre McCoy to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4274088&GUID=90FB2995-B5C9-4184-81BD-94672B824032&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-12-05"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

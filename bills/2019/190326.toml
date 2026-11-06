@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2019-04-25"
+file_number = "190326"
+file_year = "2019"
+final_action = "2019-05-02"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Also naming the 1100 block of Custis Place as John L. Bivens Place, honoring the memory, life, and legacy of a Yorktown hero."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3929784&GUID=8B31355D-AFFE-4E57-A030-9B27A1D59BC0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-04-25"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

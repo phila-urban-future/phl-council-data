@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2019-01-24"
+file_number = "190025"
+file_year = "2019"
+final_action = "2019-01-24"
+index_terms = ["DEPARTMENT OF PLANNING AND DEVELOPMENT", "PHILADELPHIA HOME RULE CHARTER"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling for the City Council Committee on Legislative Oversight to hold public hearings on the implementation of Charter-change legislation establishing the Department of Planning and Development, and its subordinate divisions of Planning, Zoning, Licenses and Inspection and Housing."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3847166&GUID=04184C71-F674-456B-97A9-DE4EEBC73D98&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2019-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17170298&GUID=E15C50BC-A2E3-4819-B008-0B235301BE6A"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2019-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17171021&GUID=503121DE-74CA-4D4C-8A7F-B18B170BDA31"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

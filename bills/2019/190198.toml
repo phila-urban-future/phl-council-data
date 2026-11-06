@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2019-03-14"
+file_number = "190198"
+file_year = "2019"
+final_action = "2019-03-21"
+index_terms = ["PENNSYLVANIA CHARTER APPEAL BOARD"]
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging Governor Wolf to make appointments to the Pennsylvania Charter Appeal Board, and calling for a moratorium on its proceedings until all board members are duly appointed and confirmed by the Pennsylvania Senate to serve in four-year unexpired terms."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3889795&GUID=3D3BF5D9-692F-4DAA-8D23-29C41E326A6D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-21"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-14"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2

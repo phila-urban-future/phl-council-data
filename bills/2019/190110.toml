@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-02-14"
+file_number = "190110"
+file_year = "2019"
+final_action = "2019-02-14"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Authorizing the Committee on Education to hold hearings to determine the feasibility for implementing a program in the School District of Philadelphia which provides exposure to CPR training as a part of the high school curriculum, prior to a student’s graduation."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3862129&GUID=C8212F8F-092D-46FD-8E95-52983A31BABB&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-02-14"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

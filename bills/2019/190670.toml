@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2019-09-12"
+file_number = "190670"
+file_year = "2019"
+final_action = "2019-09-12"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring Lucy Noland on her successes in Philadelphia and with Fox29 News."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4134062&GUID=1ACFC264-4D5C-4E2B-B394-D7312E0F8120&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-09-12"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

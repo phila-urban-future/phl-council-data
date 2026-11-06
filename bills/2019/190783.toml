@@ -1,0 +1,37 @@
+committee = "Committee on Rules"
+file_created = "2019-10-10"
+file_number = "190783"
+file_year = "2019"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "johnson_kenyatta"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Morris Street, 26th Street, Moore Street, and 27th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4162764&GUID=6137A1F9-0554-4A83-AF82-4642DF921026&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2019
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2019-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18760124&GUID=8BE727A7-FC95-4EED-8C5F-D57A85D6F7DE"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

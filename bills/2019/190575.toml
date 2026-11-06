@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2019-06-13"
+file_number = "190575"
+file_year = "2019"
+final_action = "2019-06-20"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Co-Chairs to the Special Committee on Poverty Reduction and Prevention, established pursuant to Resolution No. 190239 and authorized to hold hearings to propose and implement actionable policies and programs that substantively prevent and alleviate poverty in every Philadelphia neighborhood."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3983741&GUID=85BBD8CA-2CA9-4591-A8FD-C789CF7A2DEA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18015929&GUID=EF42EC6A-3CF0-4E3F-9A03-1C68C4E3C227"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

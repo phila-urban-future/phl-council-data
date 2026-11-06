@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2019-05-02"
+file_number = "190368"
+file_year = "2019"
+final_action = "2019-05-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring Joanne Dahme for her many years of service as the General Manager of the Public Affairs Division for the Philadelphia Water Department."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3936251&GUID=98F108A7-BD92-4FD1-A28B-395B3789DC27&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2019
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-05-02"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 6
