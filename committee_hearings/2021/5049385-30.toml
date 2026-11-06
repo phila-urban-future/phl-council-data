@@ -6,10 +6,12 @@ listed_date = "2021-02-22"
 members_present = ["domb", "henon", "johnson_kenyatta", "quinones_sanchez", "thomas"]
 transcript_key = "5049385-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5049385?docType=30&FileName=ap022221.pdf"
 
 [[motions]]
 file_numbers = ["210120"]
+legistar_action_matched = ["210120"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210120"]
+legistar_action_matched = ["210120"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -61,6 +64,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210120"]
+legistar_action_matched = ["210120"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -84,6 +88,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210077"]
+legistar_action_matched = ["210077"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -107,6 +112,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210121"]
+legistar_action_matched = ["210121"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

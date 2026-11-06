@@ -6,10 +6,12 @@ listed_date = "2021-11-30"
 members_present = ["brooks", "domb", "gauthier", "gilmore_richardson", "jones", "squilla"]
 transcript_key = "8679610-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8679610?docType=30&FileName=ce113021.pdf"
 
 [[motions]]
 file_numbers = ["210670"]
+legistar_action_matched = ["210670"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210670"]
+legistar_action_matched = ["210670"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210670", "210672"]
+legistar_action_matched = ["210670", "210672"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210672"]
+legistar_action_matched = ["210672"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210917-A"]
+legistar_action_matched = ["210917-A"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -245,6 +251,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210917-A"]
+legistar_action_matched = ["210917-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

@@ -6,10 +6,12 @@ listed_date = "2021-05-14"
 members_present = ["bass", "brooks", "green_derek", "gym", "oh", "thomas"]
 transcript_key = "7227385-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7227385?docType=30&FileName=ph051421.pdf"
 
 [[motions]]
 file_numbers = ["210331"]
+legistar_action_matched = ["210331"]
 motion = "amend"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2021-12-01"
 members_present = ["brooks", "domb", "johnson_kenyatta", "jones", "squilla"]
 transcript_key = "320829-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/320829?docType=30&FileName=tr120121.pdf"
 
 [[motions]]
 file_numbers = ["210924"]
+legistar_action_matched = ["210924"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210925"]
+legistar_action_matched = ["210925"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

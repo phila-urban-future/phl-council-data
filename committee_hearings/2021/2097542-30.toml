@@ -6,10 +6,12 @@ listed_date = "2021-04-12"
 members_present = ["domb", "henon", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "thomas"]
 transcript_key = "2097542-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2097542?docType=30&FileName=ap041221.pdf"
 
 [[motions]]
 file_numbers = ["210226"]
+legistar_action_matched = ["210226"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210226"]
+legistar_action_matched = ["210226"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

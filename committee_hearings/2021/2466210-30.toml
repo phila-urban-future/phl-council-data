@@ -6,10 +6,12 @@ listed_date = "2021-06-14"
 members_present = ["brooks", "gauthier", "green_derek", "gym", "thomas"]
 transcript_key = "2466210-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2466210?docType=30&FileName=ps061421.pdf"
 
 [[motions]]
 file_numbers = ["210503"]
+legistar_action_matched = ["210503"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

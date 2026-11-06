@@ -6,10 +6,12 @@ listed_date = "2021-11-05"
 members_present = ["domb", "gilmore_richardson", "henon", "oh", "squilla"]
 transcript_key = "4547146-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4547146?docType=30&FileName=li110521.pdf"
 
 [[motions]]
 file_numbers = ["210674"]
+legistar_action_matched = ["210674"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210685-AA"]
+legistar_action_matched = ["210685-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

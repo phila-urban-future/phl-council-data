@@ -6,10 +6,12 @@ listed_date = "2021-05-21"
 members_present = ["domb", "henon", "oh", "o_neill", "quinones_sanchez", "thomas"]
 transcript_key = "5930975-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5930975?docType=30&FileName=ap052121.pdf"
 
 [[motions]]
 file_numbers = ["210328"]
+legistar_action_matched = ["210328"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

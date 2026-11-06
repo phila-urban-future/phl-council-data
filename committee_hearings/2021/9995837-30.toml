@@ -6,10 +6,12 @@ listed_date = "2021-10-25"
 members_present = ["brooks", "domb", "gauthier", "gilmore_richardson", "green_derek", "johnson_kenyatta", "jones", "oh", "squilla"]
 transcript_key = "9995837-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9995837?docType=30&FileName=ce102521.pdf"
 
 [[motions]]
 file_numbers = ["102521", "210671-A"]
+legistar_action_matched = ["210671-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210632", "210671-A"]
+legistar_action_matched = ["210632", "210671-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

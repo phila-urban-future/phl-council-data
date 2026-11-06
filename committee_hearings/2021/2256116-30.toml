@@ -6,10 +6,12 @@ listed_date = "2021-12-06"
 members_present = ["bass", "green_derek", "jones", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "2256116-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2256116?docType=30&FileName=lg120621.pdf"
 
 [[motions]]
 file_numbers = ["210669"]
+legistar_action_matched = ["210669"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210692"]
+legistar_action_matched = ["210692"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210692"]
+legistar_action_matched = ["210692"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

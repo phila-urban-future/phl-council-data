@@ -6,10 +6,12 @@ listed_date = "2021-11-12"
 members_present = ["domb", "gilmore_richardson", "gym", "o_neill", "parker"]
 transcript_key = "7327140-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7327140?docType=30&FileName=lc111221.pdf"
 
 [[motions]]
 file_numbers = ["210772"]
+legistar_action_matched = ["210772"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

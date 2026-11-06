@@ -6,10 +6,12 @@ listed_date = "2021-06-07"
 members_present = ["bass", "domb", "gauthier", "green_derek", "gym", "henon", "jones", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "7826499-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7826499?docType=30&FileName=fi060721.pdf"
 
 [[motions]]
 file_numbers = ["210508-A"]
+legistar_action_matched = ["210508-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210508-A"]
+legistar_action_matched = ["210508-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210476"]
+legistar_action_matched = ["210476"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -79,6 +83,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210477"]
+legistar_action_matched = ["210477"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -102,6 +107,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210475"]
+legistar_action_matched = ["210475"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -125,6 +131,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["210475"]
+legistar_action_matched = ["210475"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

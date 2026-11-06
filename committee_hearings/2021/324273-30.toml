@@ -6,10 +6,12 @@ listed_date = "2021-05-25"
 members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "oh", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "324273-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/324273?docType=30&FileName=ru052521.pdf"
 
 [[motions]]
 file_numbers = ["200713"]
+legistar_action_matched = ["200713"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200713"]
+legistar_action_matched = ["200713"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210425"]
+legistar_action_matched = ["210425"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -79,6 +83,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210204"]
+legistar_action_matched = ["210204"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -102,6 +107,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210204"]
+legistar_action_matched = ["210204"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -120,6 +126,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210362"]
+legistar_action_matched = ["210362"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -138,6 +145,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210081"]
+legistar_action_matched = ["210081"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -166,6 +174,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210081"]
+legistar_action_matched = ["210081"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -184,6 +193,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210225"]
+legistar_action_matched = ["210225"]
 motion = "recess"
 outcome = "carried"
 seq = 9

@@ -6,10 +6,12 @@ listed_date = "2021-06-17"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "4041559-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4041559?docType=30&FileName=wh061721.pdf"
 
 [[motions]]
 file_numbers = ["210283", "210284", "210285", "210322", "210323", "210324", "210336"]
+legistar_action_matched = ["210283", "210284", "210285", "210322", "210323", "210324", "210336"]
 motion = "recess"
 outcome = "carried"
 seq = 1
@@ -103,6 +105,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210284"]
+legistar_action_matched = ["210284"]
 motion = "amend"
 outcome = "unknown"
 seq = 2
@@ -171,6 +174,7 @@ role = "aye"
 
 [[motions]]
 file_numbers = ["210322"]
+legistar_action_matched = ["210322"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -264,6 +268,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210322"]
+legistar_action_matched = ["210322"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -357,6 +362,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["210324"]
+legistar_action_matched = ["210324"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

@@ -6,10 +6,12 @@ listed_date = "2021-06-08"
 members_present = ["bass", "brooks", "green_derek", "gym", "henon", "thomas"]
 transcript_key = "7376932-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7376932?docType=30&FileName=ph060821.pdf"
 
 [[motions]]
 file_numbers = ["210510"]
+legistar_action_matched = ["210510"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210511"]
+legistar_action_matched = ["210511"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

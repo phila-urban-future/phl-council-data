@@ -6,10 +6,12 @@ listed_date = "2021-11-16"
 members_present = ["bass", "brooks", "gauthier", "gilmore_richardson", "gym"]
 transcript_key = "3520849-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3520849?docType=30&FileName=en111621.pdf"
 
 [[motions]]
 file_numbers = ["210862-A"]
+legistar_action_matched = ["210862-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

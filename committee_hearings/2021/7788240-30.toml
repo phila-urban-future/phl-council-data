@@ -6,10 +6,12 @@ listed_date = "2021-11-09"
 members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
 transcript_key = "7788240-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7788240?docType=30&FileName=ss110921.pdf"
 
 [[motions]]
 file_numbers = ["210776", "210798"]
+legistar_action_matched = ["210776", "210798"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210776", "210798"]
+legistar_action_matched = ["210776", "210798"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210776", "210798"]
+legistar_action_matched = ["210776", "210798"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
