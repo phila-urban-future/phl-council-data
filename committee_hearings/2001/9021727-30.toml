@@ -6,10 +6,12 @@ listed_date = "2001-05-31"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "mariano", "nutter", "o_neill", "ortiz", "tasco", "verna_anna"]
 transcript_key = "9021727-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9021727?docType=30&FileName=fi053101.pdf"
 
 [[motions]]
 file_numbers = ["010348"]
+legistar_action_matched = ["010348"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

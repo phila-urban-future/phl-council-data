@@ -6,10 +6,12 @@ listed_date = "2001-10-18"
 members_present = ["clarke_darrell", "goode", "krajewski", "mariano", "miller", "nutter", "o_neill", "ortiz"]
 transcript_key = "5835365-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5835365?docType=30&FileName=ap101801.pdf"
 
 [[motions]]
 file_numbers = ["010542"]
+legistar_action_matched = ["010542"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010542"]
+legistar_action_matched = ["010542"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010569"]
+legistar_action_matched = ["010569"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

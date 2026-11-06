@@ -6,10 +6,12 @@ listed_date = "2001-05-24"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "miller", "nutter", "ortiz"]
 transcript_key = "4343755-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4343755?docType=30&FileName=ss052401.pdf"
 
 [[motions]]
 file_numbers = ["000720"]
+legistar_action_matched = ["000720"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010150"]
+legistar_action_matched = ["010150"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010168"]
+legistar_action_matched = ["010168"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010193"]
+legistar_action_matched = ["010193"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010194"]
+legistar_action_matched = ["010194"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010212"]
+legistar_action_matched = ["010212"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010229"]
+legistar_action_matched = ["010229"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -311,6 +319,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010232"]
+legistar_action_matched = ["010232"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -354,6 +363,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010263"]
+legistar_action_matched = ["010263"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -397,6 +407,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010264"]
+legistar_action_matched = ["010264"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -440,6 +451,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010270"]
+legistar_action_matched = ["010270"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -483,6 +495,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010271"]
+legistar_action_matched = ["010271"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12
@@ -526,6 +539,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010272"]
+legistar_action_matched = ["010272"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 13
@@ -569,6 +583,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010301"]
+legistar_action_matched = ["010301"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 14
@@ -612,6 +627,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["000720", "010150", "010168", "010193", "010194", "010212", "010229", "010232", "010263", "010264", "010270", "010271", "010272", "010301", "010304"]
+legistar_action_matched = ["000720", "010150", "010168", "010193", "010194", "010212", "010229", "010232", "010263", "010264", "010270", "010271", "010272", "010301", "010304"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 15

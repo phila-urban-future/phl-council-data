@@ -6,10 +6,12 @@ listed_date = "2001-03-14"
 members_present = ["blackwell", "kenney", "krajewski", "miller", "nutter", "reynolds_brown", "rizzo"]
 transcript_key = "5096316-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5096316?docType=30&FileName=pp031401.pdf"
 
 [[motions]]
 file_numbers = ["000714"]
+legistar_action_matched = ["000714"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000718"]
+legistar_action_matched = ["000718"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010127"]
+legistar_action_matched = ["010127"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010123"]
+legistar_action_matched = ["010123"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010124"]
+legistar_action_matched = ["010124"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

@@ -6,10 +6,12 @@ listed_date = "2001-03-28"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "longstreth", "mariano", "miller", "nutter", "reynolds_brown", "verna_anna"]
 transcript_key = "8173600-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8173600?docType=30&FileName=wh032801.pdf"
 
 [[motions]]
 file_numbers = ["010179"]
+legistar_action_matched = ["010179"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,11 +6,13 @@ listed_date = "2001-06-13"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "kenney", "krajewski", "miller", "nutter", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "754125-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 unresolved_labels = ["COUNCILWOMAN CLARK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/754125?docType=30&FileName=wh061301.pdf"
 
 [[motions]]
 file_numbers = ["010457", "010458"]
+legistar_action_matched = ["010457", "010458"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -79,6 +81,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000458", "010458", "010459"]
+legistar_action_matched = ["010458", "010459"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -147,6 +150,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010459", "010460"]
+legistar_action_matched = ["010459", "010460"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -215,6 +219,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010460", "010461"]
+legistar_action_matched = ["010460", "010461"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -283,6 +288,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010461", "010462"]
+legistar_action_matched = ["010461", "010462"]
 motion = "favorable"
 outcome = "carried"
 seq = 5
@@ -351,6 +357,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010462", "010463"]
+legistar_action_matched = ["010462", "010463"]
 motion = "favorable"
 outcome = "carried"
 seq = 6
@@ -419,6 +426,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010463", "010464"]
+legistar_action_matched = ["010463", "010464"]
 motion = "favorable"
 outcome = "carried"
 seq = 7
@@ -487,6 +495,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010464", "010465"]
+legistar_action_matched = ["010464", "010465"]
 motion = "favorable"
 outcome = "carried"
 seq = 8
@@ -555,6 +564,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010465"]
+legistar_action_matched = ["010465"]
 motion = "favorable"
 outcome = "carried"
 seq = 9
@@ -623,6 +633,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010466", "010467"]
+legistar_action_matched = ["010466", "010467"]
 motion = "favorable"
 outcome = "carried"
 seq = 10
@@ -691,6 +702,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010457", "010467"]
+legistar_action_matched = ["010457", "010467"]
 motion = "favorable"
 outcome = "carried"
 seq = 11

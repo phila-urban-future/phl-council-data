@@ -6,10 +6,12 @@ listed_date = "2001-05-08"
 members_present = ["clarke_darrell", "dicicco", "krajewski", "mariano", "nutter", "ortiz", "reynolds_brown"]
 transcript_key = "1309547-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1309547?docType=30&FileName=li050801.pdf"
 
 [[motions]]
 file_numbers = ["010010"]
+legistar_action_matched = ["010010"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010010"]
+legistar_action_matched = ["010010"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010010"]
+legistar_action_matched = ["010010"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

@@ -6,10 +6,12 @@ listed_date = "2001-10-24"
 members_present = ["blackwell", "cohen", "dicicco", "goode", "kenney", "o_neill", "rizzo", "tasco", "verna_anna"]
 transcript_key = "6690091-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6690091?docType=30&FileName=fi102401.pdf"
 
 [[motions]]
 file_numbers = ["010492"]
+legistar_action_matched = ["010492"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010508"]
+legistar_action_matched = ["010508"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010508"]
+legistar_action_matched = ["010508"]
 motion = "amend"
 outcome = "unknown"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010508", "010541"]
+legistar_action_matched = ["010508", "010541"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -222,6 +227,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010492", "010508", "010541"]
+legistar_action_matched = ["010492", "010508", "010541"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

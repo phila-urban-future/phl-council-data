@@ -6,10 +6,12 @@ listed_date = "2001-02-28"
 members_present = ["dicicco", "goode", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "3522423-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3522423?docType=30&FileName=ph022801.pdf"
 
 [[motions]]
 file_numbers = ["000063"]
+legistar_action_matched = ["000063"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

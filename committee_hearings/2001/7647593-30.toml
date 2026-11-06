@@ -6,10 +6,12 @@ listed_date = "2001-06-12"
 members_present = ["blackwell", "cohen", "nutter", "ortiz", "rizzo", "tasco", "verna_anna"]
 transcript_key = "7647593-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7647593?docType=30&FileName=lg061201.pdf"
 
 [[motions]]
 file_numbers = ["000476"]
+legistar_action_matched = ["000476"]
 motion = "other"
 outcome = "carried"
 seq = 1

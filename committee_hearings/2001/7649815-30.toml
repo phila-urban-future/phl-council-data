@@ -5,10 +5,12 @@ hearing_date = "2001-12-12"
 listed_date = "2001-12-12"
 transcript_key = "7649815-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7649815?docType=30&FileName=fi121201.pdf"
 
 [[motions]]
 file_numbers = ["010694"]
+legistar_action_matched = ["010694"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010694"]
+legistar_action_matched = ["010694"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

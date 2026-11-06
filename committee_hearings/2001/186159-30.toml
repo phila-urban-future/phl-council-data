@@ -6,10 +6,12 @@ listed_date = "2001-06-06"
 members_present = ["blackwell", "cohen", "kenney", "miller", "nutter", "reynolds_brown", "tasco"]
 transcript_key = "186159-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/186159?docType=30&FileName=fi060601.pdf"
 
 [[motions]]
 file_numbers = ["010373"]
+legistar_action_matched = ["010373"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

@@ -5,10 +5,12 @@ hearing_date = "2001-12-12"
 listed_date = "2001-12-12"
 transcript_key = "8332001-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8332001?docType=30&FileName=ss121201.pdf"
 
 [[motions]]
 file_numbers = ["010335"]
+legistar_action_matched = ["010335"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010496"]
+legistar_action_matched = ["010496"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010559"]
+legistar_action_matched = ["010559"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010603"]
+legistar_action_matched = ["010603"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010606"]
+legistar_action_matched = ["010606"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010616"]
+legistar_action_matched = ["010616"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010618"]
+legistar_action_matched = ["010618"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010619"]
+legistar_action_matched = ["010619"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010620"]
+legistar_action_matched = ["010620"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010661"]
+legistar_action_matched = ["010661"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -139,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010667"]
+legistar_action_matched = ["010667"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -152,6 +164,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010335", "010341", "010496", "010559", "010603", "010606", "010616", "010618", "010619", "010620", "010659", "010661"]
+legistar_action_matched = ["010335", "010341", "010496", "010559", "010603", "010606", "010616", "010618", "010619", "010620", "010659", "010661"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12

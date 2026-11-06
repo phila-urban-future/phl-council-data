@@ -6,10 +6,12 @@ listed_date = "2001-02-15"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "krajewski", "longstreth", "mariano", "nutter", "o_neill", "ortiz", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "4003394-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4003394?docType=30&FileName=wh021501.pdf"
 
 [[motions]]
 file_numbers = ["010092"]
+legistar_action_matched = ["010092"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -98,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010092"]
+legistar_action_matched = ["010092"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

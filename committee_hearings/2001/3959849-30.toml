@@ -6,10 +6,12 @@ listed_date = "2001-03-12"
 members_present = ["clarke_darrell", "cohen", "dicicco", "mariano", "ortiz", "rizzo", "verna_anna"]
 transcript_key = "3959849-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3959849?docType=30&FileName=ss031201.pdf"
 
 [[motions]]
 file_numbers = ["000766", "000770", "000776"]
+legistar_action_matched = ["000766", "000770"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000770", "010109"]
+legistar_action_matched = ["000770", "010109"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000766", "000770", "010109"]
+legistar_action_matched = ["000766", "000770", "010109"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

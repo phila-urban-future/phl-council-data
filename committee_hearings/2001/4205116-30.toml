@@ -6,10 +6,12 @@ listed_date = "2001-05-23"
 members_present = ["blackwell", "clarke_darrell", "kenney", "miller", "nutter", "reynolds_brown", "rizzo"]
 transcript_key = "4205116-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4205116?docType=30&FileName=pp052301.pdf"
 
 [[motions]]
 file_numbers = ["010303"]
+legistar_action_matched = ["010303"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010228", "010303"]
+legistar_action_matched = ["010228", "010303"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

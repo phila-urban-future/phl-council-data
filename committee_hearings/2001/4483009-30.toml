@@ -6,10 +6,12 @@ listed_date = "2001-03-13"
 members_present = ["clarke_darrell", "krajewski", "miller", "nutter", "ortiz"]
 transcript_key = "4483009-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4483009?docType=30&FileName=ap031301.pdf"
 
 [[motions]]
 file_numbers = ["010006"]
+legistar_action_matched = ["010006"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010007"]
+legistar_action_matched = ["010007"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010062"]
+legistar_action_matched = ["010062"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

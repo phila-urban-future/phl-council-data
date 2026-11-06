@@ -6,10 +6,12 @@ listed_date = "2001-01-24"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "kenney", "nutter", "verna_anna"]
 transcript_key = "1505557-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1505557?docType=30&FileName=ru012401.pdf"
 
 [[motions]]
 file_numbers = ["000643-A"]
+legistar_action_matched = ["000643-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000643-A"]
+legistar_action_matched = ["000643-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000710"]
+legistar_action_matched = ["000710"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000711", "999711"]
+legistar_action_matched = ["000711"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000789", "000796"]
+legistar_action_matched = ["000789", "000796"]
 motion = "favorable"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000789"]
+legistar_action_matched = ["000789"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000794"]
+legistar_action_matched = ["000794"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -276,6 +284,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000795"]
+legistar_action_matched = ["000795"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -314,6 +323,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000643-A", "000795", "000796"]
+legistar_action_matched = ["000643-A", "000795", "000796"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
