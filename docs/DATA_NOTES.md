@@ -93,6 +93,6 @@ bill reprints. `sections_cited` lists sections only named in prose.
 
 ## Not included (yet)
 
-- BPN's issue-area rollup of index terms, which is still under review.
+- An issue-area rollup of the index terms (housing, transportation, etc.), which is still under review.
 - Zoning remapping geometry.
 - The harvester itself.

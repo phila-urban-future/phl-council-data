@@ -4,7 +4,7 @@ A simple lift score uses an independence null: E[c_ab] = N * p(a) * p(b). That
 ignores ITEM SIZE. A 16-name proclamation contributes to 120 pairs, a 2-name
 bill to one. If light signers concentrate their few signatures on the big
 items, independence understates their expected co-occurrence and their lift
-spikes for no political reason. (In the 2024- Council, lift correlated -0.70
+spikes for no political reason. (In the 2024- Council, lift correlated about -0.7
 with how often a pair signs anything at all.)
 
 The fix is the standard bipartite null: randomise the sponsorship matrix while

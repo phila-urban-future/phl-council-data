@@ -12,7 +12,7 @@ per member and one per enacted bill text. It writes NDJSON and never TOML;
 gitsheets owns serialization, canonical form and validation.
 
 Deliberately left out of the public records:
-  * issue_bucket / issue_source: BPN's subject rollup is still under review.
+  * issue_bucket / issue_source: the issue-area rollup is still under review.
   * first_seen / last_seen / content_hash: harvester bookkeeping that would
     rewrite every record every week. Git history is the change log here.
 """
