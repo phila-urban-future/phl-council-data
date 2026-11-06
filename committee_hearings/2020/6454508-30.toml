@@ -6,10 +6,12 @@ listed_date = "2020-02-05"
 members_present = ["bass", "gilmore_richardson", "green_derek", "gym", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "6454508-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6454508?docType=30&FileName=lg020520.pdf"
 
 [[motions]]
 file_numbers = ["200006-AA"]
+legistar_action_matched = ["200006-AA"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200040-A"]
+legistar_action_matched = ["200040-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

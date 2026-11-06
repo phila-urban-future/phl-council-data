@@ -6,10 +6,12 @@ listed_date = "2020-06-08"
 members_present = ["bass", "domb", "gauthier", "green_derek", "gym", "henon", "quinones_sanchez", "squilla"]
 transcript_key = "9797618-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9797618?docType=30&FileName=fi060820.pdf"
 
 [[motions]]
 file_numbers = ["200296-A"]
+legistar_action_matched = ["200296-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200298"]
+legistar_action_matched = ["200298"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -51,6 +54,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200299"]
+legistar_action_matched = ["200299"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -74,6 +78,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200299"]
+legistar_action_matched = ["200299"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -97,6 +102,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200300"]
+legistar_action_matched = ["200300"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -120,6 +126,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200329-A"]
+legistar_action_matched = ["200329-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -143,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200330"]
+legistar_action_matched = ["200330"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7

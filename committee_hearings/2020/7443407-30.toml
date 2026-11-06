@@ -6,10 +6,12 @@ listed_date = "2020-12-01"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "7443407-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7443407?docType=30&FileName=wh120120.pdf"
 
 [[motions]]
 file_numbers = ["200653"]
+legistar_action_matched = ["200653"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -98,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200653"]
+legistar_action_matched = ["200653"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -186,6 +189,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200556"]
+legistar_action_matched = ["200556"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -274,6 +278,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200556"]
+legistar_action_matched = ["200556"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 4
@@ -362,6 +367,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200366"]
+legistar_action_matched = ["200366"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 5

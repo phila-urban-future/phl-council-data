@@ -6,10 +6,12 @@ listed_date = "2020-11-09"
 members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
 transcript_key = "2440452-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2440452?docType=30&FileName=ss110920.pdf"
 
 [[motions]]
 file_numbers = ["200182", "200561", "200591"]
+legistar_action_matched = ["200182", "200561", "200591"]
 motion = "amend"
 outcome = "carried"
 seq = 1

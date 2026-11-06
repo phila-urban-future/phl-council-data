@@ -6,10 +6,12 @@ listed_date = "2020-10-19"
 members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "1385865-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1385865?docType=30&FileName=ru101920.pdf"
 
 [[motions]]
 file_numbers = ["200389"]
+legistar_action_matched = ["200389"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200417"]
+legistar_action_matched = ["200417"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200417"]
+legistar_action_matched = ["200417"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

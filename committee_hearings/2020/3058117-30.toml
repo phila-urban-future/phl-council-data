@@ -6,10 +6,12 @@ listed_date = "2020-06-23"
 members_present = ["gilmore_richardson", "henon", "johnson_kenyatta", "jones", "oh", "squilla"]
 transcript_key = "3058117-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3058117?docType=30&FileName=li062320.pdf"
 
 [[motions]]
 file_numbers = ["200365"]
+legistar_action_matched = ["200365"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200356", "200365"]
+legistar_action_matched = ["200365"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

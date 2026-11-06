@@ -6,10 +6,12 @@ listed_date = "2020-02-25"
 members_present = ["brooks", "gilmore_richardson", "green_derek", "gym"]
 transcript_key = "1999323-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1999323?docType=30&FileName=en022520.pdf"
 
 [[motions]]
 file_numbers = ["200090"]
+legistar_action_matched = ["200090"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

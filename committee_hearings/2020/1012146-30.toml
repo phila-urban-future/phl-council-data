@@ -6,10 +6,12 @@ listed_date = "2020-06-16"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "1012146-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1012146?docType=30&FileName=wh061620.pdf"
 
 [[motions]]
 file_numbers = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
+legistar_action_matched = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
 motion = "recess"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
+legistar_action_matched = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
 motion = "recess"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
+legistar_action_matched = ["200285", "200286", "200287", "200288", "200289", "200290", "200291", "200292", "200307", "200331"]
 motion = "recess"
 outcome = "carried"
 seq = 3

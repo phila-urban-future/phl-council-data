@@ -6,10 +6,12 @@ listed_date = "2020-10-02"
 members_present = ["bass", "brooks", "gauthier", "henon", "o_neill", "quinones_sanchez", "thomas"]
 transcript_key = "8550973-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8550973?docType=30&FileName=pr100220.pdf"
 
 [[motions]]
 file_numbers = ["200424"]
+legistar_action_matched = ["200424"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

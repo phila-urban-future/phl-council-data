@@ -6,10 +6,12 @@ listed_date = "2020-11-23"
 members_present = ["brooks", "gauthier", "green_derek", "gym", "jones", "thomas"]
 transcript_key = "9494199-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9494199?docType=30&FileName=ps112320.pdf"
 
 [[motions]]
 file_numbers = ["200479", "200593"]
+legistar_action_matched = ["200479", "200593"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200479"]
+legistar_action_matched = ["200479"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200479"]
+legistar_action_matched = ["200479"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

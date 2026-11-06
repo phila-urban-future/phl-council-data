@@ -6,10 +6,12 @@ listed_date = "2020-11-17"
 members_present = ["bass", "green_derek", "gym", "jones", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "1666681-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1666681?docType=30&FileName=lg111720.pdf"
 
 [[motions]]
 file_numbers = ["200588-A"]
+legistar_action_matched = ["200588-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200588-A"]
+legistar_action_matched = ["200588-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200589-A"]
+legistar_action_matched = ["200589-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200589-A"]
+legistar_action_matched = ["200589-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -122,6 +127,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200590-A"]
+legistar_action_matched = ["200590-A"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -145,6 +151,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200590-A"]
+legistar_action_matched = ["200590-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

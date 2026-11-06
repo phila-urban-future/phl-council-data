@@ -6,10 +6,12 @@ listed_date = "2020-09-22"
 members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "5451976-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5451976?docType=30&FileName=ru092220.pdf"
 
 [[motions]]
 file_numbers = ["200018"]
+legistar_action_matched = ["200018"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200094"]
+legistar_action_matched = ["200094"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200095"]
+legistar_action_matched = ["200095"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -79,6 +83,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200095"]
+legistar_action_matched = ["200095"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -102,6 +107,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200144"]
+legistar_action_matched = ["200144"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -125,6 +131,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200144"]
+legistar_action_matched = ["200144"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -148,6 +155,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200160"]
+legistar_action_matched = ["200160"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -171,6 +179,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200160"]
+legistar_action_matched = ["200160"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -189,6 +198,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200161"]
+legistar_action_matched = ["200161"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -207,6 +217,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200260"]
+legistar_action_matched = ["200260"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -225,6 +236,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200260"]
+legistar_action_matched = ["200260"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11

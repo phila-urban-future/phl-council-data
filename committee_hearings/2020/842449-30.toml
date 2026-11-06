@@ -6,10 +6,12 @@ listed_date = "2020-11-30"
 members_present = ["domb", "gauthier", "gym", "henon", "johnson_kenyatta", "oh", "squilla"]
 transcript_key = "842449-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/842449?docType=30&FileName=pp113020.pdf"
 
 [[motions]]
 file_numbers = ["200619"]
+legistar_action_matched = ["200619"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

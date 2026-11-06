@@ -6,10 +6,12 @@ listed_date = "2020-11-06"
 members_present = ["bass", "brooks", "domb", "gauthier", "gilmore_richardson", "jones", "quinones_sanchez", "squilla"]
 transcript_key = "7257272-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7257272?docType=30&FileName=ho110620.pdf"
 
 [[motions]]
 file_numbers = ["200420"]
+legistar_action_matched = ["200420"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200420"]
+legistar_action_matched = ["200420"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200421"]
+legistar_action_matched = ["200421"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200421"]
+legistar_action_matched = ["200421"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

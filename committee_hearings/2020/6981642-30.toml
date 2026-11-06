@@ -6,10 +6,12 @@ listed_date = "2020-11-16"
 members_present = ["bass", "gilmore_richardson", "henon", "johnson_kenyatta", "oh", "o_neill", "squilla"]
 transcript_key = "6981642-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6981642?docType=30&FileName=ru111620.pdf"
 
 [[motions]]
 file_numbers = ["200416"]
+legistar_action_matched = ["200416"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200416"]
+legistar_action_matched = ["200416"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

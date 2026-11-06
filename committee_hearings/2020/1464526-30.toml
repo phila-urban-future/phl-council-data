@@ -6,10 +6,12 @@ listed_date = "2020-10-27"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "1464526-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1464526?docType=30&FileName=wh102720.pdf"
 
 [[motions]]
 file_numbers = ["200369"]
+legistar_action_matched = ["200369"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["200419"]
+legistar_action_matched = ["200419"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

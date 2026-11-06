@@ -6,10 +6,12 @@ listed_date = "2020-06-12"
 members_present = ["bass", "brooks", "green_derek", "gym", "oh", "thomas"]
 transcript_key = "1121192-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1121192?docType=30&FileName=ph061220.pdf"
 
 [[motions]]
 file_numbers = ["200306"]
+legistar_action_matched = ["200306"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200306"]
+legistar_action_matched = ["200306"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

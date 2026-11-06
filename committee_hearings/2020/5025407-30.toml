@@ -6,10 +6,12 @@ listed_date = "2020-03-09"
 members_present = ["bass", "brooks", "gym", "henon", "johnson_kenyatta", "jones", "oh", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "5025407-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5025407?docType=30&FileName=ph030920.pdf"
 
 [[motions]]
 file_numbers = ["200189"]
+legistar_action_matched = ["200189"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["200189"]
+legistar_action_matched = ["200189"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

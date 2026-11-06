@@ -6,10 +6,12 @@ listed_date = "2020-11-18"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla", "thomas"]
 transcript_key = "1937182-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1937182?docType=30&FileName=wh111820.pdf"
 
 [[motions]]
 file_numbers = ["200132", "200133", "200134", "200135", "200271", "200272", "200567"]
+legistar_action_matched = ["200132", "200133", "200134", "200135", "200271", "200272", "200567"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

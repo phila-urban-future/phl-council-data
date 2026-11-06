@@ -6,10 +6,12 @@ listed_date = "2020-10-19"
 members_present = ["bass", "green_derek", "gym", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "9814948-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9814948?docType=30&FileName=lg101920.pdf"
 
 [[motions]]
 file_numbers = ["200252"]
+legistar_action_matched = ["200252"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200159"]
+legistar_action_matched = ["200159"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
