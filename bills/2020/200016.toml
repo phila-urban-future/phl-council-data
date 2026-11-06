@@ -1,0 +1,152 @@
+committee = "Committee on Finance"
+file_created = "2020-01-23"
+file_number = "200016"
+file_year = "2020"
+final_action = "2020-02-27"
+index_terms = ["REFUNDS AND FORGIVENESS FOR POVERTY INCOME"]
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ENACTED"
+title = "Amending Section 19-1508 of The Philadelphia Code, entitled “Refunds and Forgiveness for Poverty Income,” to revise the tax rate, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314033&GUID=C1246253-66A2-40FE-99A0-C4CF6007E626&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2020-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19675624&GUID=A044C284-CA74-43E9-A41F-FD129FD79B71"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19518127&GUID=98DF9DEB-49E7-4AE2-8E8E-C65D3C7FCD49"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-02-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329122&GUID=F27B71A7-EE17-4864-A4DE-7B93C06F9D5D"
+seq = 2
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-02-18"
+seq = 3
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-02-18"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+seq = 5
+
+[[code_sections]]
+section_ref = "19-1508 - Refunds and Forgiveness For Poverty Income"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19518127&GUID=98DF9DEB-49E7-4AE2-8E8E-C65D3C7FCD49"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 11

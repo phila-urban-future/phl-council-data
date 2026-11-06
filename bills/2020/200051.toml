@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200051"
+file_year = "2020"
+final_action = "2020-01-23"
+index_terms = ["PICA"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Finance to hold hearings regarding the scheduled termination of the Pennsylvania Intergovernmental Cooperation Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314068&GUID=89987966-1F01-4F2D-A694-F7E3D3A6D518&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329113&GUID=A11AFA8E-4106-44E3-B30F-E5017AA379F0"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19385422&GUID=3C05109D-A11B-447D-9F97-00D2421E9052"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

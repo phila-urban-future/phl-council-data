@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-10"
+file_number = "200718"
+file_year = "2020"
+final_action = "2020-12-10"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Recognizing, honoring and celebrating the extraordinary career of W. Wilson Goode, Jr., distinguished four-term member of Philadelphia City Council from 2000-2016."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4730238&GUID=DB39E469-7C03-4E6D-9C36-F01AAE1FB14F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,106 @@
+committee = "Committee on Rules"
+file_created = "2020-06-04"
+file_number = "200346"
+file_year = "2020"
+final_action = "2020-06-25"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 56th Street, Arch Street, Conestoga Street, and Market Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4553728&GUID=23F6D122-0A05-4565-836A-F7003AA33DF9&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-09-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20732062&GUID=54F21371-FD8D-4D4F-8779-75169A0260E7"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354627&GUID=CF532D17-C0FF-42C9-9487-159FCF8A976B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361236&GUID=4B6D9BF1-4D11-462E-9529-4A1BCC2D790F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361538&GUID=E11A811B-E7BD-4BCC-B773-CBAA8DA14BE9"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361862&GUID=7A19908E-FFD3-495C-9BF7-A74CEA02BA6F"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-06-17"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-06-17"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-06-17"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-06-04"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354627&GUID=CF532D17-C0FF-42C9-9487-159FCF8A976B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

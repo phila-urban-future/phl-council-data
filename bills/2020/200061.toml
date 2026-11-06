@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200061"
+file_year = "2020"
+final_action = "2020-01-30"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Supporting the inclusion of Mifflin Square Park and the 7th Street Corridor in the Pennsylvania Council on the Arts Creative Communities Pilot Initiative, as proposed by the Southeast Asian Mutual Assistance Associations Coalition."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314078&GUID=FA461866-8EFF-44EA-B7C1-0ADD70079F0E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19342929&GUID=CC0A3684-5D73-40EC-82F4-848B65A8BCA0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329131&GUID=B7DB8D1F-7AB4-4A6E-878C-5E1CD1967ECB"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

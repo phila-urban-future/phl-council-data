@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-10"
+file_number = "200460"
+file_year = "2020"
+final_action = "2020-09-17"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Appointing 15 Individuals to the Philadelphia Fashion and Garment Industry Task Force."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638911&GUID=E6F1EAD0-0553-484A-A8B8-85DD806EBE23&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754831&GUID=45D7A3E7-A8F9-45D8-AF89-B48E30DF2DCC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759933&GUID=D13C0142-6C18-4146-8540-15A6D9898FBE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0

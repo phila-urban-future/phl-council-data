@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2020-02-20"
+file_number = "200174"
+file_year = "2020"
+final_action = "2020-02-27"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Also naming East Passyunk Avenue between South Street and Bainbridge Street, as “Avenue of The Roots”."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4339873&GUID=10A70891-4E6B-4EF0-93A9-78E316AF367B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19482740&GUID=9C6834DF-473E-4AD0-8724-6C9E564E6700"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19478927&GUID=0D0A5A5C-5840-4FA3-9B04-58324C5590F8"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

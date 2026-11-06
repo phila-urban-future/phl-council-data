@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2020-02-13"
+file_number = "200151"
+file_year = "2020"
+final_action = "2020-05-01"
+index_terms = ["SEPTA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Deborah Mahler to the Board of the Southeastern Pennsylvania Transportation Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4332745&GUID=524229E4-4A91-479C-9A94-E14BB0306D06&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19448878&GUID=331CE444-2E65-476E-A124-E1B7FDE7F771"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 2
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 3
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-02-13"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

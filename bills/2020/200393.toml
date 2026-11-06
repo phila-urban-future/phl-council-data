@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2020-06-25"
+file_number = "200393"
+file_year = "2020"
+final_action = "2020-09-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to enter into a lease with Avenue North Renaissance, as tenant, for certain properties located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4580173&GUID=489B5F45-D011-4824-88DE-CF371D536E2B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20790567&GUID=5E1CCC53-940C-4C02-9DD5-E92FE22C0270"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20400502&GUID=BD78805D-F4DD-4F4C-9C60-DD0B19A0B654"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

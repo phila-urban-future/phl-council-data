@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-10"
+file_number = "200442"
+file_year = "2020"
+final_action = "2020-09-10"
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ADOPTED"
+title = "Authorizing the Committee on Public Safety to hold a hearing examining the ongoing safety and noise issues with the use of ATV and other unauthorized vehicles on City streets and the possibility of creating a space for safely riding in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638837&GUID=3217CE0E-8C06-4B91-96EA-573FAB20BB74&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759909&GUID=A169C374-D585-4619-A32C-C98F272030DB"
+seq = 0
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20833849&GUID=60C86BE7-E98C-472D-8EA6-D81604A5DDE7"
+seq = 1
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-10-07"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4

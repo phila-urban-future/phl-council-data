@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+file_created = "2020-01-30"
+file_number = "200078"
+file_year = "2020"
+index_terms = ["TERM LIMITS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Title 2 of The Philadelphia Code, entitled “City-County Consolidation,” by amending Section 2-112, entitled “City Commissioners,” to provide for a limitation on City Commissioners’ terms of office; by adding a new Section 2-114, entitled “Sheriff,” to provide for a limitation on the Sheriff’s terms in office; and providing for submission of such amendments for the approval or disapproval of the qualified electors of the City of Philadelphia; fixing the date of a special election for such purpose; prescribing the form of ballot question to be voted on; and authorizing the appropriate o"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4319983&GUID=2D95A4C5-7520-4651-A86F-8AEEC9EF97C1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394905&GUID=45C64BA9-02A5-4A38-84B6-08FF50C85B9D"
+seq = 0
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-02-05"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

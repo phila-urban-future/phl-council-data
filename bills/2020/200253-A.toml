@@ -1,0 +1,136 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-12"
+file_number = "200253-A"
+file_year = "2020"
+final_action = "2023-11-02"
+index_terms = ["COMPENSATION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 20-303 of The Philadelphia Code, entitled “Salaries of Specified Officers,” to establish salaries based on an Annual Compensation Plan, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4393796&GUID=922BFDC8-351E-4287-AD0B-C2102C932C9F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29235923&GUID=72171030-CBE4-4CB5-BBAD-8037DD354F2C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083694&GUID=661F0AB9-97E2-4445-9767-A6A7470F083E"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29042331&GUID=79700D98-9BD0-4194-AA17-CD66D4B5B813"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097127&GUID=C6E938DF-A5BF-4D5B-AB5A-EE9509F6BFC6"
+seq = 3
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29081146&GUID=C1A1875A-5015-4F54-8C77-A790119D2A63"
+seq = 4
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070691&GUID=7838F042-D3D5-4B66-B4B6-095B15987DAA"
+seq = 5
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070903&GUID=BF0BBF9A-A2C0-4164-967C-E716D1051ABD"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070956&GUID=B2D0DF2E-7543-45B0-A325-B3E230B2B936"
+seq = 7
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2023-10-18"
+seq = 8
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2023-10-18"
+seq = 9
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2023-10-18"
+seq = 10
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2023-10-18"
+seq = 11
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 12
+
+[[code_sections]]
+section_ref = "20-303 - Salaries of Specified Officers"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083694&GUID=661F0AB9-97E2-4445-9767-A6A7470F083E"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

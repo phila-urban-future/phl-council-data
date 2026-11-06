@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200064"
+file_year = "2020"
+final_action = "2020-01-30"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing requests to the Law Department to represent City Council in appeals from decisions of the Philadelphia Zoning Board of Adjustment and, if the Law Department declines to render such services to City Council, authorizing the retention of outside counsel to provide such services."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314081&GUID=9770A60D-8EE0-4061-AFA2-F97628F77184&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19342932&GUID=1C06D79C-EEA6-4028-B09A-59D85EFF2E48"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329134&GUID=C2BDAE5C-17AB-4EDF-929E-201D8C9DA598"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

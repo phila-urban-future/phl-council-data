@@ -1,0 +1,42 @@
+committee = "Committee on Law and Government"
+file_created = "2020-01-30"
+file_number = "200077"
+file_year = "2020"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER", "TERM LIMITS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to the Philadelphia Home Rule Charter to provide that City elected officials may become candidates for nomination or election to public office without first resigning from their City office, and to provide for a limitation on Councilmembers’ and the City Controller’s terms in office; and authorizing the appropriate officers to publish notice and to make arrangements for the special election."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4319982&GUID=D66037EC-7D82-47C9-B1FC-F7D7E9FA0ABA&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2020
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394904&GUID=3C201C99-8B1E-46DD-9FFF-C9D5C782FA97"
+seq = 0
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-02-05"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

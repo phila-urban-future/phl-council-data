@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-03"
+file_number = "200681"
+file_year = "2020"
+final_action = "2020-12-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Licenses and Inspections to hold hearings to evaluate current permitting procedures and to identify ways to safely simplify the construction permitting process, with the ultimate goal of accelerating the timely completion of commercial and residential projects."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4710960&GUID=5AE80BAA-6F85-45F9-A2FF-7B08A1C85207&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266048&GUID=C0444DD5-C9A7-45CC-A10A-95857DC1769D"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266131&GUID=887BA787-8EA6-430D-9F14-2709A33C6B1D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

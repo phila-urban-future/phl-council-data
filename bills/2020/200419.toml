@@ -1,0 +1,122 @@
+committee = "Committee of the Whole"
+file_created = "2020-09-10"
+file_number = "200419"
+file_year = "2020"
+final_action = "2020-11-12"
+index_terms = ["APPROPRIATIONS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2021 from the General Fund, the Council to the General Fund, the Director of Finance."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638772&GUID=70A7A708-AEBA-4AEB-AE68-8A228712D470&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21194069&GUID=C83CDE65-8E7C-4311-AEC8-55B58E57219E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21034643&GUID=B60B9727-D7B5-481B-88E2-272B68505FF4"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040278&GUID=60607F1A-647B-4A0D-ACCB-1DE9F29191AE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040566&GUID=8FDAF30F-E282-4E27-BA59-DC76420C493A"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040569&GUID=48890804-AAC2-44F2-B076-ACFDB9F00E9C"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20957233&GUID=8FE31390-B1A8-419B-9034-76AD36847639"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759906&GUID=EF492192-630B-4767-8373-4262C96749A5"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2020-10-16"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+seq = 9
+
+[[roll_calls]]
+date = "2020-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21034643&GUID=B60B9727-D7B5-481B-88E2-272B68505FF4"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

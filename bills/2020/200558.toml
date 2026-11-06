@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-15"
+file_number = "200558"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = "Amending Section 19-1303.4 of The Philadelphia Code, entitled “Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties,” by modifying the start date of certain changes to tax abatements with respect to new construction of residential properties, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4668777&GUID=651F4DED-C13B-4D4E-B21D-A985617DC501&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[code_sections]]
+section_ref = "19-1303(4) - Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

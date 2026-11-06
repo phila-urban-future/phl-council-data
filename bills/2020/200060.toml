@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200060"
+file_year = "2020"
+final_action = "2020-01-23"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Commemorating the 20th Anniversary of the Woodland String Band’s first trip to march in the Saint Patrick’s Day Parade in Macroom, County Cork, Ireland."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314077&GUID=FEF67DC5-14C5-4AF0-87F6-4270A8D2BEFE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329130&GUID=0DFDAB1C-E6B9-4DC5-8CFA-AB3138CDBDC9"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19385428&GUID=C1D4830E-8E0A-4752-8D98-FAD6AB0FB5BC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

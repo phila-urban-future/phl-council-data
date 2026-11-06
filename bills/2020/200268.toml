@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2020-03-12"
+file_number = "200268"
+file_year = "2020"
+final_action = "2020-03-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Recognizing Bringing Hope Home for providing years of emotional and financial support to local families with cancer."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4394185&GUID=57463459-A51E-4DD6-B31F-F7DE9F7EF2C1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

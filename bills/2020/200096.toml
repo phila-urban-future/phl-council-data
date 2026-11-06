@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-30"
+file_number = "200096"
+file_year = "2020"
+final_action = "2020-02-06"
+index_terms = ["NORTH BROAD RENAISSANCE"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Initiating action to establish a neighborhood improvement district in an area that generally includes both sides of North Broad Street from the north side of Spring Garden Street to the south side of Indiana Avenue (excluding the 2700-2900 blocks on the west side of the street), beginning with 510 North Broad Street and continuing to 2929 North Broad Street, and certain blocks of streets that intersect portions of these streets; designating North Broad Renaissance (the legal name of which is Avenue North Renaissance, Inc.), which has organized itself as a Pennsylvania non-profit corporation, a"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4320237&GUID=7575BA09-5095-4432-B852-CB8B9976F94B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19374159&GUID=083C2A3C-9688-4BDC-B27D-90EC0A9D92A9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394910&GUID=7251DD03-1595-4E3E-B23A-A2955B5AADCE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

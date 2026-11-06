@@ -1,0 +1,73 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-03"
+file_number = "200705"
+file_year = "2020"
+final_action = "2020-12-10"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing December 9, 2020 through December 13, 2020 as Army Week in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4711104&GUID=27473DE0-3A34-4AB2-B3F3-1BCF1C2A2EC3&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266074&GUID=02D0B2C3-E714-439A-835D-C75B1110B2CC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 7

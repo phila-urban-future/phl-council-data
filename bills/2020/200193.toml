@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2020-02-27"
+file_number = "200193"
+file_year = "2020"
+final_action = "2020-02-27"
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ADOPTED"
+title = "Honoring Barry Bessler, on the occasion of his retirement as Director of Policy and Compliance for the Department of Philadelphia Parks and Recreation and recognizing his 40 years of service to the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4345804&GUID=E834E548-754B-41BB-9E0F-AAD253A0EACF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19519655&GUID=45261859-30FB-46C9-85F3-2AB835D8BC4F"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19519664&GUID=2715E20E-5050-4DE6-9C30-75E563BD4545"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

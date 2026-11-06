@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-10"
+file_number = "200714"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "brooks"
+status = "LAPSED"
+title = "Amending Chapter 9-4100 of The Philadelphia Code, entitled “Promoting Healthy Families and Workplaces,” to revise provisions concerning leave time for public health emergencies, and make technical changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4730234&GUID=124A6304-FEF3-4657-9E04-3436E0770242&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 5

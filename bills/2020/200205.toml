@@ -1,0 +1,37 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-05"
+file_number = "200205"
+file_year = "2020"
+index_terms = ["BUSINESS INCOME AND RECEIPTS TAXES"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” by revising certain tax rates, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4388070&GUID=DC670081-73F2-4940-ABBC-8E471F1A6880&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19631624&GUID=BC5B5604-FD29-4B27-AB5A-9358F02BE8D3"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

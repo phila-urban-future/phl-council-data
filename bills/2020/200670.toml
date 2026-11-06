@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-11-19"
+file_number = "200670"
+file_year = "2020"
+final_action = "2020-12-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and congratulating Ed Hurtt for his work with youth in the community and for being awarded the 76ers Jr. NBA Coach of the Year Award."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4700104&GUID=5C7915EA-E1A8-4E29-B316-A1D0A3B4947F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21148463&GUID=632E39CE-718E-4FA6-87B3-FC910ACCFD80"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21180514&GUID=5026FE00-14B1-438E-B3E9-2A353B5C8149"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

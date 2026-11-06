@@ -1,0 +1,37 @@
+committee = "Committee on Finance"
+file_created = "2020-06-25"
+file_number = "200391"
+file_year = "2020"
+index_terms = ["WATER AND SEWER", "WATER RATES"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Chapter 13-100 of The Philadelphia Code, entitled “Water, Sewer and Storm Water Rates,” to provide a discount on water rates and charges for landlord-properties rented to low-income tenants, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4580167&GUID=5E7E74FF-E3FE-4185-A994-8B6CAC7CC2E4&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20400511&GUID=9190C785-B0DE-47E5-B470-35133712EC7C"
+seq = 0
+
+[[code_sections]]
+section_ref = "13-100 - Water Rates"
+src = "legistar"
+title_num = "13"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

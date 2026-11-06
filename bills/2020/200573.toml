@@ -1,0 +1,88 @@
+committee = "Committee on Finance"
+file_created = "2020-10-22"
+file_number = "200573"
+file_year = "2020"
+final_action = "2020-12-10"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by clarifying definitions and process regarding qualification for certain tax abatements based on tax delinquency, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4675070&GUID=6BBED7C9-875E-4E2E-B4FC-6AA0E3B70410&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-01-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21473999&GUID=9CF3B205-E42C-433C-B4A6-44BCE96D0EFC"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21265834&GUID=B2ED6B31-2E8D-4DAF-8764-74B0AD400A07"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21265881&GUID=03E30824-CBDE-4416-A08E-9CEAEB9F12E7"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266010&GUID=51179C03-C9B5-4525-8212-871C6EA5DB95"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21154978&GUID=2F9070B8-5586-4607-88E6-DEC2D896F206"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2020-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21185817&GUID=2C52E2D5-FD85-4FE1-BC8F-198203891A36"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2020-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21185818&GUID=0F3D4FEF-A4BD-49E1-9E8C-4629CC720289"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2020-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20997037&GUID=4472A1C0-44CE-4DD8-9B43-913839F8F545"
+result = "Pass"
+seq = 7
+tally = "6:3"
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-10-22"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2020-02-06"
+file_number = "200131"
+file_year = "2020"
+final_action = "2020-02-06"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Honoring and celebrating Philadelphia's future Black History in its young people and in particular: Mikayla Newkirk, Ramier Jones and Aviannah Mitchell as living examples of the future’s promise in the Philadelphia area, as part of the commemoration of Black History Month."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4326470&GUID=732A88E8-B118-4DF9-88C1-7282ED54A270&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19413887&GUID=BBD2D9A2-06C2-42C5-BF4B-2611349B1A95"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19414143&GUID=9E0EEE0C-9490-41E3-A44E-4F8BF2932F34"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3

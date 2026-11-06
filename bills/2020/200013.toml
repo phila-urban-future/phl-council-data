@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2020-01-23"
+file_number = "200013"
+file_year = "2020"
+final_action = "2020-03-05"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Morris Street, 26th Street, Moore Street, and 27th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314030&GUID=AC081202-F33A-41FF-9C94-26070FBEA416&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19676419&GUID=F2059681-D4F7-49D7-AB3A-8F59D013AA41"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520271&GUID=CF7E0B7B-5D14-46FE-8402-A449844794B0"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520880&GUID=6F7F2E95-1134-4D65-9D7C-7C953F696403"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520954&GUID=EA502B3A-A2AC-432A-B0AF-20B3A0581420"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520976&GUID=2BF616EE-65DA-4E32-92BE-131E982A1D04"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329101&GUID=612232B2-BE13-4C6C-B370-571F53AD6055"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-02-26"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-02-26"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520271&GUID=CF7E0B7B-5D14-46FE-8402-A449844794B0"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

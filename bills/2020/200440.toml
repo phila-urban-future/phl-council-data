@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-10"
+file_number = "200440"
+file_year = "2020"
+final_action = "2020-09-17"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Point Breeze Urban Renewal Area, identified by house numbers and street addresses as 1308-1314 South Capitol street, 1318 South Capitol street, 1336-1344 South Capitol street, 2025-2029 Reed street, 2031 Reed street, 2033-2035 Reed street, 2038 Reed street, 1400 South Taylor street, 1402 South Taylor street, 1410 South Taylor street, 1413 South Taylor street, 1415 South Taylor street, 1419 South Taylor street, 1421 South Taylor street, 1426 South Taylor s"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638831&GUID=CD9E78F7-6FDB-422C-818E-6065E97D40AC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754811&GUID=CBADB407-7600-4C1E-B8C2-9839E303157D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759905&GUID=E44E26AC-7C70-4F90-B0C3-5B71650BA66C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

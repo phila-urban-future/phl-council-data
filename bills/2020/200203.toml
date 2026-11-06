@@ -1,0 +1,32 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-05"
+file_number = "200203"
+file_year = "2020"
+index_terms = ["CAPITAL BUDGET"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To adopt a Fiscal 2021 Capital Budget."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4388068&GUID=6978A12A-5F70-447C-9BB9-D7D4C26CFC4C&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19631622&GUID=459E87C3-ED55-4DAB-9A4A-72A28CE4066D"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-17"
+file_number = "200492"
+file_year = "2020"
+final_action = "2020-09-24"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Calling on the Pennsylvania Department of Labor and Industry to resolve ongoing complications within the State’s unemployment system to ensure all eligible Pennsylvanians receive their entitled compensation in a timely manner."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4645850&GUID=9F8F9E76-EC0F-47F8-8A0D-461801A98577&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20790574&GUID=737E1681-802B-4D9C-8A72-0B4CB84608E8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20797855&GUID=390C6276-4E55-4AC3-AAEB-339DE62E5BB1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

@@ -1,0 +1,66 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-12"
+file_number = "200271"
+file_year = "2020"
+final_action = "2020-12-03"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Jack Soloff to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4394188&GUID=DB5625BB-D755-496E-8C39-2850FA460FC4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21148570&GUID=EC92014C-153D-4EA9-8968-8DC16753D7B5"
+seq = 0
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
+body = "CITY COUNCIL"
+date = "2020-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21185810&GUID=E394C97D-4D6E-48EE-9916-A62F64AA2935"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2020-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21087911&GUID=938FCDF0-D68F-42AD-A275-7EB2E95CBF66"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2020-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21133866&GUID=30FE9FB6-9329-4FD1-86C2-362BDE6D5281"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2020-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21133867&GUID=2C5C3EAE-195D-4FD7-B680-F2E62D5BBEBB"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

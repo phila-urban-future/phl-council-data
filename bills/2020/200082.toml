@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+file_created = "2020-01-30"
+file_number = "200082"
+file_year = "2020"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Section 14-303 of The Philadelphia Code, entitled “Common Procedures and Requirements,” by providing for additional requirements with respect to the granting of variances by the Zoning Board of Adjustment; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4319930&GUID=AE80993C-0693-4195-B4F4-487D8CEB919F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394906&GUID=013FCDCE-2306-4C3B-A433-C8F7665EF800"
+seq = 0
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-03-18"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

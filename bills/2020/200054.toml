@@ -1,0 +1,60 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200054"
+file_year = "2020"
+final_action = "2020-01-23"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Finance to hold hearings regarding public banking."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314071&GUID=0810EB1A-4D93-44FC-B24E-735326FC4C3A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329118&GUID=EBACFA15-6006-48AB-B267-CE4B631F1E18"
+seq = 0
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19385425&GUID=2222DF2F-11A6-4E8F-8623-B8F3A78A027E"
+seq = 1
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-10-05"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2

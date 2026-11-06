@@ -1,0 +1,54 @@
+committee = "CITY COUNCIL"
+file_created = "2020-06-18"
+file_number = "200383-A"
+file_year = "2020"
+final_action = "2020-06-25"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Ratifying the Mayor’s Declaration of Emergency Related to the COVID-19 health emergency."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4574801&GUID=628C12B3-88FE-499A-B19D-B89FB4327F9B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354611&GUID=4C8F8893-D974-435E-B088-35F1F9B49B87"
+seq = 0
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20400537&GUID=6FA92AA3-C4E9-4C39-BB8B-3876B1A979BD"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20400538&GUID=530E6D49-89F3-4086-95C8-B6C09F95B0A3"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361044&GUID=4F66EC82-0A04-40C9-AEC0-9D3F60CD0A2A"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

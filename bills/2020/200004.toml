@@ -1,0 +1,99 @@
+committee = "Committee on Streets and Services"
+file_created = "2020-01-23"
+file_number = "200004"
+file_year = "2020"
+final_action = "2020-03-05"
+index_terms = ["CITY PLAN, REVISION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the striking from City Plan No. 120 and abandonment of a certain right-of-way reserved for various public utility purposes extending from Twentieth Street to Twenty-First Street, south of Oxford Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4313948&GUID=7C607F7D-77B9-4373-A621-F29E068E3DA1&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19676288&GUID=E65B28DE-5A88-4631-9527-36428ADAA381"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520273&GUID=E39FF7AC-4DF7-4CE6-AF6C-521BEE5B0FC9"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520937&GUID=BDC3C6D2-4879-4A32-9E38-143258033DAE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520956&GUID=E37ACF0E-DDE9-47F3-AD52-6F5B1CF770F2"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520980&GUID=E0AD0B2A-672F-449B-B24F-D87F438C5609"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2020-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329073&GUID=6979E825-E580-4D84-A8BC-BC0B55D72052"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+seq = 6
+
+[[roll_calls]]
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520273&GUID=E39FF7AC-4DF7-4CE6-AF6C-521BEE5B0FC9"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

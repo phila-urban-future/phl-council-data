@@ -1,0 +1,43 @@
+committee = "CITY COUNCIL"
+file_created = "2020-03-12"
+file_number = "200262"
+file_year = "2020"
+final_action = "2020-06-25"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1421 Letterly Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 and Chapter 16-404 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4394179&GUID=AC073FFB-A7E7-4BB9-B87B-9E2D49A2CB69&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354588&GUID=C4C0B1F1-93D4-454C-A1D5-4152DCA15DD6"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-404 - The Vacant Property Review Committee, 16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

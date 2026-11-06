@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2020-05-01"
+file_number = "200312"
+file_year = "2020"
+final_action = "2020-05-21"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Urging the President, Senate, and House of Representatives to amend the CARES Act to provide that U.S citizens with immigrant spouses who file joint taxes are eligible to receive economic stimulus payments for both adults and any dependent children, even if the immigrant spouse does not have a Social Security number."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4432845&GUID=B722E284-2784-4713-A583-4D069891F247&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-21"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5

@@ -1,0 +1,36 @@
+committee = "Committee on Finance"
+file_created = "2020-06-25"
+file_number = "200390"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing that if a taxpayer enters into an installment payment agreement authorized by Section 19-1305, the City shall not place a lien on such property unless and until the taxpayer has fallen into material non-compliance with the agreement; and further providing for the removal of any lien that has been placed on such property in connection with an installment payment agreement, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4580162&GUID=3D9EB1D6-463E-4F2E-BDDD-E117FCB965BF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20400510&GUID=1D7FBF80-A459-4511-B493-28CEC297ACAE"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1305 - Authorization for Installment Payment Agreements, Waiving Additions to Tax and Abating Interest and Penalties Otherwise Due Pursuant to Section 19-1303"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

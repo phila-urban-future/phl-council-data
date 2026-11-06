@@ -1,0 +1,118 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2020-02-13"
+file_number = "200147"
+file_year = "2020"
+final_action = "2020-06-25"
+index_terms = ["FIRE CODE"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Subcode F of Title 4 of The Philadelphia Code, entitled “The Philadelphia Fire Code,” to establish limitations on the use of hydrogen fluoride and hydrofluoric acid, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4332741&GUID=C85E2A9B-B6A4-4A46-AFD5-060A7C3F06C2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-07-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20455864&GUID=699A15A0-E807-4D3D-BC5D-03E38B47DD56"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354592&GUID=0A22D4A5-27FB-4863-A621-454553AE77DF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19448877&GUID=B8A95239-A889-4A82-80F5-9FA4738057AA"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 4
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2020-03-10"
+seq = 5
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2020-03-10"
+seq = 6
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2020-03-10"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-02-13"
+seq = 8
+
+[[code_sections]]
+section_ref = 'SUBCODE "F" - (THE PHILADELPHIA FIRE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354592&GUID=0A22D4A5-27FB-4863-A621-454553AE77DF"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

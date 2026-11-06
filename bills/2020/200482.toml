@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-17"
+file_number = "200482"
+file_year = "2020"
+final_action = "2020-09-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1906 N. 24th Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4645833&GUID=51E9AD98-9E9F-4C08-976E-55197E129D87&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20790568&GUID=8A118F78-FF92-42DE-9C22-5577F0DB81D1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20797842&GUID=DDC0232A-754A-41C2-BB05-76136848C5B6"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

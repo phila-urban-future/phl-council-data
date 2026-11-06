@@ -1,0 +1,98 @@
+committee = "Committee of the Whole"
+file_created = "2020-11-19"
+file_number = "200653"
+file_year = "2020"
+final_action = "2020-12-10"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by modifying the amount of certain tax abatements, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4700015&GUID=6B468B36-0AE1-4BD8-9DBF-E75C12F57D7A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21510562&GUID=B3E972F0-C08D-4CE8-B6A7-2D33981AC482"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21265823&GUID=7D4E0C0D-F735-4C65-8268-A0993F2A77B8"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21265870&GUID=4535D72D-10EF-4B63-B259-C148FC05F2C2"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266000&GUID=BBA0B4E6-B5FF-4092-8BE1-51491D34C5F2"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21154905&GUID=DF6D9E27-F19E-456F-8173-CB13C4CD3493"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21195347&GUID=72108773-4B8E-453E-9A38-2EF27C35A023"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21195348&GUID=05868BB7-925B-41EF-A45D-FC55DC57E380"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21195580&GUID=021ABBC8-F4E3-4EA3-900B-7121287F67F1"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21180501&GUID=649D1662-A5A0-47E7-B040-4CF7D9090DA6"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-11-19"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

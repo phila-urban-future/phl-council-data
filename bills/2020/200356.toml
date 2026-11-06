@@ -1,0 +1,49 @@
+committee = "CITY COUNCIL"
+file_created = "2020-06-04"
+file_number = "200356"
+file_year = "2020"
+final_action = "2020-06-11"
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ADOPTED"
+title = "Encouraging the City of Philadelphia to support local business and shorten the supply chain by locally sourcing COVID-19 related equipment, supplies, and services from local businesses and suppliers in response to the COVID-19 pandemic emergency."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4553808&GUID=A36423C7-9665-453F-9EFF-46D6E1BA8658&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20267525&GUID=4D98176A-C7CE-446F-84C6-1D1A9B5AC60A"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-06-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

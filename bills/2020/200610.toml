@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-29"
+file_number = "200610"
+file_year = "2020"
+final_action = "2020-11-12"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Honoring and congratulating the Northeast High School Field Hockey team, on their successful 2019 season and conference 10-0 record in the Philadelphia Public League."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4681921&GUID=D8DDF969-21E2-478F-A2CF-116E74AA9198&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21034402&GUID=FE3A0A49-CD3E-45EB-9EDC-274C9670C804"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040748&GUID=6DBCBBC9-6C4C-44F2-99E5-37984464D466"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5

@@ -1,0 +1,31 @@
+committee = "Committee of the Whole"
+file_created = "2020-09-10"
+file_number = "200452"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Confirming the reappointment of Michael H. Reed, Esq., as a member of the Board of Ethics, to serve in the term ending November 16, 2025."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638896&GUID=3B871458-FD31-4A16-ABF9-1314A745BA70&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759920&GUID=34DD4D15-F58B-4EDB-B5FE-B2A41ADB4F16"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

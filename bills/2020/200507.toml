@@ -1,0 +1,68 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-24"
+file_number = "200507"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "thomas"
+status = "WITHDRAWN"
+title = "Authorizing the creation of the Philadelphia Arts and Culture Task Force."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4650129&GUID=531FB26D-8076-4B20-9628-0409095E09B0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823845&GUID=386A8F2F-A5EF-44A7-B103-6C6EE0A5B92F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837430&GUID=6AC35F0D-F2AE-43C2-9D1E-5B4026EF6A95"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 6

@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-10"
+file_number = "200436"
+file_year = "2020"
+final_action = "2020-09-10"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Public Safety and the Special Committee on Gun Violence Prevention to hold hearings to review and examine the perpetrators of the last 100 shootings in Philadelphia, as well exploring the source of the guns used to commit violent crimes and the role of the criminal justice system in the offender’s life."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638827&GUID=1CFC2F17-0E13-4D9C-9FC6-2352A268C443&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759899&GUID=3ED29174-5A57-437F-B549-31ADE8F83214"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20835029&GUID=C5D09BDB-0CC8-4BC1-A5D7-88A6CD08FEB2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-08"
+file_number = "200547"
+file_year = "2020"
+final_action = "2020-10-15"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situated in the Second Councilmanic District of the City of Philadelphia pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4662614&GUID=CF6B3475-4AF2-424A-B019-3E7F75F0C6A7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20909136&GUID=BAFCA57D-344D-4FAC-BB75-500BB6054427"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20957255&GUID=AD5D4D1E-3871-4918-B73F-A409F6F92BB2"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

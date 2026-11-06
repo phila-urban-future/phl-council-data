@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2020-02-27"
+file_number = "200194"
+file_year = "2020"
+final_action = "2020-02-27"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Honoring and Celebrating the Life of James “Pointman” Abram for his selfless dedication to his Country, his fellow Veterans, his community, and his loving family."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4345805&GUID=1A7CC302-49C3-41E8-8F6F-A078156C41F8&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19519660&GUID=B543BCEC-D328-4A67-90BE-EC63507DD97C"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19519665&GUID=0EE8C916-7F50-4E85-8E2C-4997EF60B553"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

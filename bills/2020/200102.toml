@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-30"
+file_number = "200102"
+file_year = "2020"
+final_action = "2020-01-30"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Declaring January 30, 2020 Fred Korematsu Day of Civil Liberties and the Constitution in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4320254&GUID=6F6C1285-E51A-4B04-835D-DC285F763800&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394917&GUID=E70E5910-38E1-4B4D-9468-A774D1087AEF"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19403540&GUID=82225277-B290-4310-B635-273ECC92B627"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2

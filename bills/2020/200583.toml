@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-22"
+file_number = "200583"
+file_year = "2020"
+final_action = "2020-10-29"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Honoring and congratulating the Frankford High School Baseball team, on their successful 2019 season and conference 11-3 record in the Philadelphia Public League."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4675124&GUID=7ECAE3E8-A90A-486A-8E12-429ADA3133AA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20992864&GUID=EA9D2AA9-4518-49C6-8AD8-A7F246465235"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20997045&GUID=BA5ACB12-FB95-4FDF-ABEF-F63B5ADD9AD9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2

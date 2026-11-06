@@ -1,0 +1,88 @@
+committee = "CITY COUNCIL"
+file_created = "2020-02-27"
+file_number = "200195"
+file_year = "2020"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Condemning the lack of transparency and community participation in the implementation of supervised heroin injection sites and urging the Mayor and Safehouse to stop further development of supervised injection sites so that the impacted residents, businesses and institutions can be informed and heard."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4345806&GUID=D3E5E264-F15D-4188-992E-34AA57928B2D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520268&GUID=4733F140-8414-4BE7-955F-CA889803FC02"
+result = "Pass"
+seq = 0
+tally = "15:2"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19519661&GUID=31CDFF90-AF08-4B0C-8329-D9306627D926"
+seq = 1
+
+[[roll_calls]]
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19520268&GUID=4733F140-8414-4BE7-955F-CA889803FC02"
+tally = "15:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Nays"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Nays"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 5

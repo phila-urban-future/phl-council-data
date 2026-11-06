@@ -1,0 +1,115 @@
+committee = "Committee of the Whole"
+file_created = "2020-06-11"
+file_number = "200369"
+file_year = "2020"
+final_action = "2020-11-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing City Officials to file Articles of Incorporation to establish a Non-Profit Corporation that shall be called The Philadelphia Poverty Action Fund for the purpose of reducing poverty in Philadelphia."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568648&GUID=14D16C56-BC77-4364-A11D-A283CBE55B9C&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21194063&GUID=4E6D6E1F-45CA-4AB6-AF37-FACF0576BFB5"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21034642&GUID=B4E47696-76E9-46EF-856D-DB46C4759C62"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040277&GUID=655CC1FF-A307-408D-85AD-68E6C2E4677D"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040567&GUID=0568068D-B00C-49C8-AC67-855D3CAE4245"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21040568&GUID=A6BD5192-D908-4C74-BEF2-9E6DA54A899A"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20957232&GUID=AB9B3ED6-3FDC-4461-B65D-E7FC3A7E0169"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336454&GUID=02944121-53E7-4B9E-B7F1-E873DF3803BF"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-10-27"
+seq = 7
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2020-10-16"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 9
+
+[[roll_calls]]
+date = "2020-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21034642&GUID=B4E47696-76E9-46EF-856D-DB46C4759C62"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

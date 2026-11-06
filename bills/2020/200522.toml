@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-01"
+file_number = "200522"
+file_year = "2020"
+final_action = "2020-10-08"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Recognizing October 2020 as Manufacturing Month, and further honoring Oat Foundry for their innovation and dedication to the Manufacturing Industry in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4656626&GUID=3F2BE982-928F-4D7E-9CE2-B2D48AC07910&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20871175&GUID=721EA909-79F8-4796-983D-D0D3869B46A0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20881012&GUID=E3C77503-430C-433A-8C52-1AB60F343605"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4

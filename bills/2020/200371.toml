@@ -1,0 +1,36 @@
+committee = "Committee on Finance"
+file_created = "2020-06-11"
+file_number = "200371"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "brooks"
+status = "LAPSED"
+title = "Amending Chapter 19-1100 of The Philadelphia Code (“Personal Property Taxes”) to impose an annual tax on certain intangible personal property, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568649&GUID=77A24F0C-670C-42A9-837E-405F6215AC10&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336457&GUID=3F07057D-1450-4563-8607-C4E1FCC00DE8"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1100 - Personal Property Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1

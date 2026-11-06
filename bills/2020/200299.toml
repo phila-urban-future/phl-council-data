@@ -1,0 +1,112 @@
+committee = "Committee on Finance"
+file_created = "2020-05-01"
+file_number = "200299"
+file_year = "2020"
+final_action = "2020-06-18"
+index_terms = ["AGREEMENTS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment agreement with Citizens Bank of Pennsylvania for provision of payroll banking services to the City, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4432735&GUID=ADE12B33-C79D-41B8-AA21-85F58EA564B5&Options=Advanced&Search="
+work_kind = "contract"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20385749&GUID=61D3C1EA-D28B-4973-A370-F00B90BB462C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20323809&GUID=9DE3CD12-9D68-49AC-BCAC-D266F4C88F14"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336473&GUID=1F8F66C5-E3B1-407F-9161-49BAAE13ED6F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336485&GUID=D96A397D-4593-43F0-BEB9-49F89D232557"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336499&GUID=051C5A52-7FD9-4CCF-B80E-3B54195EC892"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 7
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 9
+
+[[roll_calls]]
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20323809&GUID=9DE3CD12-9D68-49AC-BCAC-D266F4C88F14"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

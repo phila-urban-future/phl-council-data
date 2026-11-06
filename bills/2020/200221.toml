@@ -1,0 +1,32 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-05"
+file_number = "200221"
+file_year = "2020"
+index_terms = ["BOARD OF EDUCATION"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Confirming the reappointment of Dr. Chris McGinley to the Board of Education."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4388576&GUID=6B7EDA8F-369B-43F9-B42D-D9E24C9002D6&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19631637&GUID=42E1CEDE-8004-414F-8F3C-C36505C26FEA"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200041"
+file_year = "2020"
+final_action = "2020-01-30"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging the Social Security Administration (SSA) to withdraw its proposed rule to review disability benefit eligibility every two years, which would put thousands of people in danger of losing their benefits over the next ten years in the City of Philadelphia, and millions of people at risk across the United States, and expressing opposition to the proposed rule as inhumane and contrary to public health."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314058&GUID=8EDB5600-223B-4097-924E-E22C464F1710&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19342927&GUID=B91202F3-93ED-48B0-AD8C-F0D80EFA0FB9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329083&GUID=A0B48F13-E9EF-4C4D-A0EE-4AD6162BA76A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5

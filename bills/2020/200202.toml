@@ -1,0 +1,32 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-05"
+file_number = "200202"
+file_year = "2020"
+index_terms = ["CAPITAL PROGRAM"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To adopt a Capital Program for the six Fiscal Years 2021-2026 inclusive."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4387970&GUID=6A2A09A8-7666-4C8A-AB30-10D258BA7734&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19631621&GUID=C0288515-CF4C-4A53-BA3D-E334EFB56338"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

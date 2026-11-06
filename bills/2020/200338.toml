@@ -1,0 +1,74 @@
+committee = "CITY COUNCIL"
+file_created = "2020-05-21"
+file_number = "200338"
+file_year = "2020"
+final_action = "2020-05-21"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Authorizing City Council’s Committee on Public Health & Human Services to hold hearings regarding the disproportionate numbers of seniors in congregate care settings who have passed away as a result of the COVID-19 pandemic."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4543190&GUID=E1CA14D0-F876-4D16-806F-2FB05B07FCE1&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Health and Human Services"
+date = "2020-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21043898&GUID=00A97FCE-703D-408D-B913-DAB43D46CACA"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Health and Human Services"
+date = "2020-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21115079&GUID=16B12BFF-0BD5-4F0C-B98B-E6DFC84A8847"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Health and Human Services"
+date = "2020-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21115080&GUID=8106289A-92E6-4545-A8F0-8CC1B676745A"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-21"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-21"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4

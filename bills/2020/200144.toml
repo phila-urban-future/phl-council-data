@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2020-02-13"
+file_number = "200144"
+file_year = "2020"
+final_action = "2020-10-01"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain portions of land located within an area bounded by Oxford Street, 19th Street, Poplar Street and 27th Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4332548&GUID=20D13EB1-C553-49E1-A1BB-97EED5305AA4&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20937279&GUID=D84425FE-070A-4C52-8CA8-CCFD0F3D9520"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823854&GUID=726997E7-D081-4017-9526-D4D8C7735500"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837467&GUID=35F8BA11-6084-47F1-B856-E9E15C4848CD"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837474&GUID=721465DB-63EB-4544-B661-1D939755F06B"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837481&GUID=CF938128-6817-4893-9477-E6FEA092B624"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19448872&GUID=D8BF6BE6-ACB1-42FB-97AF-740C866254FA"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 8
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-03-18"
+seq = 9
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-03-18"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-02-13"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823854&GUID=726997E7-D081-4017-9526-D4D8C7735500"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

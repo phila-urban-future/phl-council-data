@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2020-02-20"
+file_number = "200161"
+file_year = "2020"
+final_action = "2020-10-01"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Main Street, Ridge Avenue, Wissahickon Creek, the Schuylkill River, and Osborn Street (extended)."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4339773&GUID=92C05EDB-AC81-41E9-8CDC-C247A017C549&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20937363&GUID=936E8FF2-A770-4C46-9F71-5EA644CD8A1D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823856&GUID=E651E54E-8A39-46F6-B109-5730405549FD"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837469&GUID=2589FC78-E4E1-4D4E-A39C-B91B67DBCAA4"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837476&GUID=C48CB898-6C48-43F3-9CF6-ABFEDC3DAB85"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837483&GUID=7E3EE01C-51BB-45E4-878D-015404A9EE7F"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19478918&GUID=E7A9528D-22E1-4176-A8C1-C358B670EFF5"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-02-20"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823856&GUID=E651E54E-8A39-46F6-B109-5730405549FD"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

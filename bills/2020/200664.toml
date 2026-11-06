@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2020-11-19"
+file_number = "200664"
+file_year = "2020"
+final_action = "2020-12-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Recognizing and honoring the dedicated and loyal service of Marcel S. Pratt, Esquire."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4700098&GUID=3A2A2DCA-8392-4D11-8214-84B1E95A6E30&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21148457&GUID=F9AAE976-FB54-4CA7-91BA-91D4259FBFB2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21180504&GUID=EC368B5A-5DEA-4430-BE12-F6C7EE55950E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

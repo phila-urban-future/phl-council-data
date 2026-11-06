@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-23"
+file_number = "200057"
+file_year = "2020"
+outcome = "passed"
+prime_sponsor = "brooks"
+status = "ADOPTED"
+title = "Authorizing the Committee on Housing, Neighborhood Development, and the Homeless to hold public hearings to explore rent control in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4314074&GUID=8F9006DB-3063-45B9-945B-747EB08F25D5&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2023-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27516701&GUID=EE8BAF68-8FF2-417F-8C6B-2FE087B2C9E2"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2023-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27609202&GUID=3E304FC1-90D1-4A59-8CE8-51AD7E7A3624"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2023-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27609203&GUID=E55E793E-70D1-408B-A16F-8268D00B87FE"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19329121&GUID=37F2C44E-0633-4DF0-9FDA-35669B9F0382"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19385426&GUID=5A008E0C-3D5F-4CDE-87C4-3D1736B4DAC6"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1

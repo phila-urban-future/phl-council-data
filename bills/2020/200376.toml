@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2020-06-11"
+file_number = "200376"
+file_year = "2020"
+final_action = "2020-06-11"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia City Council Committee on Legislative Oversight to hold public hearings examining issues that arose from the primary election mail-in ballot process, and recommendations for necessary procedures to improve voter education and voter processes for the upcoming general election, including potential funding and staffing needs of the Philadelphia City Commissioners Office."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568654&GUID=31766081-EF8B-41F4-9CDE-6D073C2D4046&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+body = "Committee on Legislative Oversight"
+date = "2020-07-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336450&GUID=89DFD2A7-C047-4673-9E33-2B71CC64A504"
+seq = 0
+
+[[actions]]
+body = "Committee on Legislative Oversight"
+date = "2020-07-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336508&GUID=31D9E4BE-529D-45A7-BA58-381802BB7D18"
+seq = 1
+
+[[actions]]
+body = "Committee on Legislative Oversight"
+date = "2020-07-21"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

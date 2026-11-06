@@ -1,0 +1,179 @@
+committee = "Committee on Public Safety"
+file_created = "2020-06-11"
+file_number = "200364-A"
+file_year = "2020"
+final_action = "2020-09-17"
+index_terms = ["FRATERNAL ORDER OF POLICE"]
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ENACTED"
+title = "Amending Title 17 of The Philadelphia Code, entitled “Contracts and Procurement,” by adding a new Chapter 17-2300, entitled “Public Hearing Required Prior to Execution of a Labor Agreement with City Workers Represented by the Fraternal Order Of Police With Respect To The Workers’ Terms And Conditions Of Employment,” by establishing certain definitions; and requiring a public hearing within thirty (30) days prior to the City entering into or amending a labor agreement with City workers represented by the Fraternal Order of Police, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568644&GUID=E07AE461-B008-4B74-B301-FEECB9EDF61E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20849406&GUID=A4403274-387F-4BCC-B34D-11590BEF7356"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754833&GUID=A1F19DE0-C18C-416B-8DA5-85AB6365F934"
+result = "Pass"
+seq = 1
+tally = "15:2"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20387753&GUID=9E6E7A05-AEA4-4AE0-8639-255363FA61F9"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20758021&GUID=9FD1009D-986E-420D-9816-23E772A93835"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20758103&GUID=D657B681-F955-429B-81E7-2B20AD25177F"
+seq = 4
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336446&GUID=F0225753-4567-4ED4-A1C0-6571EE87303B"
+seq = 5
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 6
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 7
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
+src = "legistar"
+title_num = "17"
+
+[[roll_calls]]
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754833&GUID=A1F19DE0-C18C-416B-8DA5-85AB6365F934"
+tally = "15:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Nays"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 11

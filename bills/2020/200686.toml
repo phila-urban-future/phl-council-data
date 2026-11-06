@@ -1,0 +1,73 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-03"
+file_number = "200686"
+file_year = "2020"
+final_action = "2020-12-10"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring the life and legacy of Philadelphia labor leader James Moran."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4711018&GUID=8206EEC8-1D95-4515-A50B-D7CA772A89B9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21266053&GUID=5E72E951-CB77-4121-9D53-7599522626ED"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-12-03"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7

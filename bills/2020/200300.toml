@@ -1,0 +1,101 @@
+committee = "Committee on Finance"
+file_created = "2020-05-01"
+file_number = "200300"
+file_year = "2020"
+final_action = "2020-06-18"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ENACTED"
+title = "Approving the Fiscal Year 2021 Capital Budget providing for expenditures for the capital purposes of the Philadelphia Gas Works (including the supplying of funds in connection therewith) subject to certain constraints and conditions, and acknowledging receipt of the Revised Forecast of Capital Budgets for Fiscal Years 2022 through 2026."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4432736&GUID=A16496A6-30CB-4CD3-AF35-9E427FE6FBAB&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20385833&GUID=335E84CD-335C-4EBF-BE1D-E1334ECE6B22"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20323810&GUID=A57878BA-0F6D-40E5-AE79-6ECA27C0A7F0"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336474&GUID=F5DA86BF-216D-406F-8CD0-94EC07CC1B02"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336486&GUID=09B14976-3AF7-4C8C-9DD2-66796DFCA507"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336500&GUID=389CD4BD-1C86-448D-A914-5FCA123085F1"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2020-06-08"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 8
+
+[[roll_calls]]
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20323810&GUID=A57878BA-0F6D-40E5-AE79-6ECA27C0A7F0"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0

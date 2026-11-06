@@ -1,0 +1,42 @@
+committee = "Committee on Finance"
+file_created = "2020-06-11"
+file_number = "200372"
+file_year = "2020"
+outcome = "died"
+prime_sponsor = "brooks"
+status = "LAPSED"
+title = "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” by providing for the termination of real estate tax abatements for certain improvements to, or construction of, certain residential, commercial, industrial or other business properties; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568650&GUID=1489B104-4DB1-42E2-9D37-F64F833301CE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336458&GUID=C17E4655-AF95-4CB0-82AD-416C6A3CB2F5"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2

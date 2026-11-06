@@ -1,0 +1,78 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-10"
+file_number = "200431"
+file_year = "2020"
+final_action = "2020-09-10"
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ADOPTED"
+title = "Authorizing the Committee on the Environment to conduct hearings to investigate challenges and solutions to street litter and waste disposal systems in the wake of COVID-19 in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4638820&GUID=281C05A1-224D-4C2D-95AE-359DF3559DB3&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2020-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20759891&GUID=16D1497C-C1BC-402F-98C7-0632EFDC9A75"
+seq = 0
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2020-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20835027&GUID=DE9AAC13-4467-4B50-9E0A-2DE71F4768E5"
+seq = 1
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2020-10-15"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 5

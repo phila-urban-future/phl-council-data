@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2020-12-10"
+file_number = "200719"
+file_year = "2020"
+final_action = "2021-01-28"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Congratulating and honoring Joseph A. Lukaitis, Sr. on the occasion of his retirement from the Philadelphia Police Department after 24 years of dedicated service to the residents of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4730239&GUID=C894DBEB-3BF1-45FB-87B0-52AEAFB2FDCA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4

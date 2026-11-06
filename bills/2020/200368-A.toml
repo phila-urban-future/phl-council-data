@@ -1,0 +1,172 @@
+committee = "Committee on Public Safety"
+file_created = "2020-06-11"
+file_number = "200368-A"
+file_year = "2020"
+final_action = "2020-09-17"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” by adding a new Chapter 10-2500, entitled “Prohibited Physical Contact by Peace Officers,” to prevent unnecessary death or injury via asphyxiation by prohibiting certain physical contact by peace officers, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4568647&GUID=C2750C51-4603-41A9-9F6F-E6478C82D585&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20849666&GUID=37323CD8-60B1-4CEF-8881-0BE309EDD4E8"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754834&GUID=59F429CF-1846-450C-AF44-52560DEC7F8B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20387754&GUID=302138CE-1403-4529-92A7-D64041DA39B5"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20758104&GUID=7AC21CF3-9753-4571-8ACB-4677C240FF4C"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20758105&GUID=72504527-19FD-4670-A058-B54105327EDC"
+seq = 4
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336452&GUID=C6E30E1F-55D9-4441-B36A-4EA6144EFF20"
+seq = 5
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 6
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 7
+
+[[actions]]
+body = "Committee on Public Safety"
+date = "2020-06-23"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2020-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20754834&GUID=59F429CF-1846-450C-AF44-52560DEC7F8B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 10

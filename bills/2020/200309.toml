@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2020-05-01"
+file_number = "200309"
+file_year = "2020"
+final_action = "2020-05-01"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Public Safety to hold public hearings evaluating lessons learned from the City’s COVID-19 pandemic response."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4432819&GUID=97EB080A-99FA-4767-BD82-6B417CBC2DD4&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 6

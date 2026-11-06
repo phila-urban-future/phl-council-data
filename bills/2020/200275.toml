@@ -1,0 +1,54 @@
+committee = "CITY COUNCIL"
+file_created = "2020-03-12"
+file_number = "200275"
+file_year = "2020"
+final_action = "2020-05-01"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Urging the School District of Philadelphia and the State Board of Education to temporarily suspend the requirement to provide a doctor’s note after 3 days of absence during the coronavirus outbreak."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4394192&GUID=7FA25774-D356-4BB9-951C-4BC40FC62DDD&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-03-12"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

@@ -1,0 +1,61 @@
+committee = "Committee of the Whole"
+file_created = "2020-12-10"
+file_number = "200716"
+file_year = "2020"
+final_action = "2021-02-18"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Diana P. Cortes, Esq., as the City Solicitor."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4730236&GUID=CAFBEB16-D747-43D2-BBF8-CA430727D4EA&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21552431&GUID=83A52A10-FF02-4900-962A-06291A1E4215"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612483&GUID=559DC7AA-9329-457D-BDBF-F779DBFDC501"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2021-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612484&GUID=0120083A-3EA5-4D04-9A2C-23207AEB4F65"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-12-10"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

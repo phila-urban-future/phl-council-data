@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2020-03-05"
+file_number = "200222"
+file_year = "2020"
+final_action = "2020-05-01"
+index_terms = ["BOARD OF EDUCATION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the reappointment of Angela McIver to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4388577&GUID=E926C6EC-1B3B-46C5-B3A3-BA2BF46AA6C2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19631638&GUID=76E23851-D284-4223-89EC-BDB7739F233D"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-05-01"
+seq = 2
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 3
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2020-05-01"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-03-05"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

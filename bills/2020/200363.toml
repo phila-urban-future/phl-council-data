@@ -1,0 +1,198 @@
+committee = "Committee on Law and Government"
+file_created = "2020-06-11"
+file_number = "200363"
+file_year = "2020"
+final_action = "2020-06-25"
+index_terms = ["RESIDENCY REQUIREMENTS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 20-101 of The Philadelphia Code, entitled “Residence Requirements,” by restoring the requirement that no person shall be appointed as an employee in the civil service, including but not limited to police officers, unless he or she has been a bona fide resident of the City for at least one year prior to appointment."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4566275&GUID=918BC633-9463-435A-905B-B65332D00DBD&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2020
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2020-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20732063&GUID=D81EA378-91EC-49A6-AC68-F1D1B37CDE4C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354635&GUID=48917412-639A-4AB3-A3E4-9068ED3EEF61"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361251&GUID=DF005D9C-0901-40F2-9EE9-CBC62C2B52A5"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361546&GUID=1D131EE6-7784-4F81-88B2-C999F6A58D6F"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20361870&GUID=4D89130E-E0F4-4B71-8CAE-CFB0A5527BD0"
+seq = 4
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20336445&GUID=1058C55D-19F8-4C5F-90BD-9E7DB72563EB"
+seq = 5
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-06-17"
+seq = 6
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2020-06-17"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-06-11"
+seq = 8
+
+[[code_sections]]
+section_ref = "20-101 - Residence Requirements"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2020-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20354635&GUID=48917412-639A-4AB3-A3E4-9068ED3EEF61"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 14
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 15

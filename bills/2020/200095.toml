@@ -1,0 +1,123 @@
+committee = "Committee on Rules"
+file_created = "2020-01-30"
+file_number = "200095"
+file_year = "2020"
+final_action = "2020-10-01"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Walnut Street, Front Street, South Street, and 8th Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4319998&GUID=E19AFD6C-130B-4A9A-AB71-BE8DF51A28C4&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2020
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2020-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20937278&GUID=9FC15410-2599-4C12-B1B2-B9A42145F243"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823853&GUID=974C36E2-E739-4347-B492-C45B1E30841A"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837466&GUID=F88EF0FA-F08B-4F24-8DB1-963A0278A003"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837473&GUID=EA30A557-6710-4846-91B8-9599D8C81780"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837480&GUID=C3D9BFF9-BCB6-4655-BABE-D71BBC2A6B4C"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19394938&GUID=4CB05E2B-017C-4DCB-AFC4-73F8C5ED33F8"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-09-22"
+seq = 8
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-02-26"
+seq = 9
+
+[[actions]]
+body = "Committee on Rules"
+date = "2020-02-26"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2020-01-30"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823853&GUID=974C36E2-E739-4347-B492-C45B1E30841A"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

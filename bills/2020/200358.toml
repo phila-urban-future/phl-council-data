@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2020-06-04"
+file_number = "200358"
+file_year = "2020"
+final_action = "2020-06-04"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing May 2020 as Asian American and Pacific Islander (AAPI) Heritage Month in Philadelphia to commemorate the proud heritage of Asian Americans and Pacific Islanders and their vital contributions that continue to enhance the City’s culture, economy, and the founding ideals of independence and democracy."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4553825&GUID=C900C005-16C8-4D70-B08F-7D51E751AA3E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-06-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2020-06-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3

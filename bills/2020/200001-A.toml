@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2020-01-06"
+file_number = "200001-A"
+file_year = "2020"
+final_action = "2020-01-23"
+index_terms = ["CITY COUNCIL"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "To provide Rules for the Government of the Council of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4295867&GUID=A5D68903-7D1C-48A3-B6A6-572C9232E1C2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2020
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19293931&GUID=B9BE2D98-F64F-46B5-A744-3E4CEAF3658D"
+seq = 0
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19328307&GUID=9A735F00-4969-4281-9A08-BBC7BDB5DE26"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19328416&GUID=F2724AA2-C56C-4913-A56D-D0EC9695819A"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-01-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=19302108&GUID=80B97F73-72F2-4211-90AC-96AFAFF1C62F"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

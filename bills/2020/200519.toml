@@ -1,0 +1,75 @@
+committee = "CITY COUNCIL"
+file_created = "2020-10-01"
+file_number = "200519"
+file_year = "2020"
+final_action = "2020-10-08"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Recognizing and celebrating the re-opening of the historic Philip Jaisohn Memorial House on October 10, 2020, which honors the legacy of Philadelphian Philip Jaisohn, a Korean American pioneer for democracy, political and religious freedom, and Korean independence."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4656623&GUID=6A14FAA3-B5CA-45AA-8103-40320D646C96&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20871172&GUID=8F1420DC-245A-4D54-8FA3-DC2714C7A726"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20881009&GUID=5B932BB9-2279-490F-8988-9A34720B4FDA"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7

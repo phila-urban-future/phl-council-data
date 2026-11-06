@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2020-09-24"
+file_number = "200512"
+file_year = "2020"
+final_action = "2020-10-01"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing and honoring WHO?MAG Distribution and founder Rob Schwartz on the occasion of its 10-year Anniversary in music distribution."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4650148&GUID=0C196039-48A3-4485-8C64-6DE33B4997B7&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2020
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2020-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20823850&GUID=AD931C58-13E2-4DAE-B1B3-0840F08C7733"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2020-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=20837436&GUID=4F11D03B-55D9-4F2C-AF2C-0CF77E3E262B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
