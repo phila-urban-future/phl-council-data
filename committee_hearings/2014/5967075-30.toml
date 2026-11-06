@@ -6,10 +6,12 @@ listed_date = "2014-11-19"
 members_present = ["blackwell", "goode", "henon", "kenney"]
 transcript_key = "5967075-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5967075?docType=30&FileName=ap111914.pdf"
 
 [[motions]]
 file_numbers = ["140861"]
+legistar_action_matched = ["140861"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["140862"]
+legistar_action_matched = ["140862"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["140862"]
+legistar_action_matched = ["140862"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["140863"]
+legistar_action_matched = ["140863"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

@@ -6,10 +6,12 @@ listed_date = "2014-10-22"
 members_present = ["blackwell", "clarke_darrell", "goode", "jones", "kenney", "o_neill", "quinones_sanchez"]
 transcript_key = "280795-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/280795?docType=30&FileName=ap102214.pdf"
 
 [[motions]]
 file_numbers = ["140695"]
+legistar_action_matched = ["140695"]
 motion = "amend"
 outcome = "carried"
 seq = 1

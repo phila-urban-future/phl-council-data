@@ -6,10 +6,12 @@ listed_date = "2014-01-23"
 members_present = ["bass", "blackwell", "clarke_darrell", "goode", "greenlee", "henon", "jones", "kenney", "o_brien", "oh", "squilla"]
 transcript_key = "4064030-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4064030?docType=30&FileName=wh0123b4.pdf"
 
 [[motions]]
 file_numbers = ["130685", "130688-A", "130691-A", "130698-A", "130847-A"]
+legistar_action_matched = ["130685", "130691-A", "130698-A", "130847-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

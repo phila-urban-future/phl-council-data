@@ -6,10 +6,12 @@ listed_date = "2014-01-29"
 members_present = ["blackwell", "goode", "greenlee", "jones"]
 transcript_key = "6794038-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6794038?docType=30&FileName=ap012914.pdf"
 
 [[motions]]
 file_numbers = ["130906"]
+legistar_action_matched = ["130906"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

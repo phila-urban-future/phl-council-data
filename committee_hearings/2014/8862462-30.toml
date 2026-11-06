@@ -6,10 +6,12 @@ listed_date = "2014-12-02"
 members_present = ["bass", "greenlee", "henon", "johnson_kenyatta", "neilson", "reynolds_brown", "squilla"]
 transcript_key = "8862462-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8862462?docType=30&FileName=tr120214.pdf"
 
 [[motions]]
 file_numbers = ["140898"]
+legistar_action_matched = ["140898"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

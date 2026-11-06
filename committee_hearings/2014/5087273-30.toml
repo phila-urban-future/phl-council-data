@@ -6,10 +6,12 @@ listed_date = "2014-10-01"
 members_present = ["blackwell", "goode", "greenlee", "henon", "o_brien"]
 transcript_key = "5087273-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5087273?docType=30&FileName=fi100114.pdf"
 
 [[motions]]
 file_numbers = ["140715"]
+legistar_action_matched = ["140715"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2014-02-12"
 members_present = ["bass", "goode", "greenlee", "henon", "kenney", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "7988934-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7988934?docType=30&FileName=ru021214.pdf"
 
 [[motions]]
 file_numbers = ["130955"]
+legistar_action_matched = ["130955"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130920"]
+legistar_action_matched = ["130920"]
 motion = "recess"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130908-A"]
+legistar_action_matched = ["130908-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130908-A"]
+legistar_action_matched = ["130908-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

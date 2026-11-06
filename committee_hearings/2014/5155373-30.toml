@@ -6,10 +6,12 @@ listed_date = "2014-04-28"
 members_present = ["greenlee", "henon", "jones", "o_brien", "reynolds_brown"]
 transcript_key = "5155373-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5155373?docType=30&FileName=lg042814.pdf"
 
 [[motions]]
 file_numbers = ["140131"]
+legistar_action_matched = ["140131"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140131"]
+legistar_action_matched = ["140131"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140014"]
+legistar_action_matched = ["140014"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140014"]
+legistar_action_matched = ["140014"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140015"]
+legistar_action_matched = ["140015"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140015"]
+legistar_action_matched = ["140015"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -208,6 +215,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130878"]
+legistar_action_matched = ["130878"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -241,6 +249,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130878"]
+legistar_action_matched = ["130878"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -274,6 +283,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140035"]
+legistar_action_matched = ["140035"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -307,6 +317,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140035"]
+legistar_action_matched = ["140035"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10
@@ -340,6 +351,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130884"]
+legistar_action_matched = ["130884"]
 motion = "amend"
 outcome = "carried"
 seq = 11
@@ -373,6 +385,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130884"]
+legistar_action_matched = ["130884"]
 motion = "amend"
 outcome = "carried"
 seq = 12

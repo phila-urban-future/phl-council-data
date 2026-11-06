@@ -6,10 +6,12 @@ listed_date = "2014-11-19"
 members_present = ["blackwell", "goode", "johnson_kenyatta", "jones", "reynolds_brown"]
 transcript_key = "8137173-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8137173?docType=30&FileName=ce111914.pdf"
 
 [[motions]]
 file_numbers = ["140860"]
+legistar_action_matched = ["140860"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["140860"]
+legistar_action_matched = ["140860"]
 motion = "amend"
 outcome = "carried"
 seq = 2

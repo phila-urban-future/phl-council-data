@@ -6,10 +6,12 @@ listed_date = "2014-06-18"
 members_present = ["blackwell", "goode", "greenlee", "henon", "jones", "kenney", "o_brien", "tasco"]
 transcript_key = "8801797-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8801797?docType=30&FileName=lg061814.pdf"
 
 [[motions]]
 file_numbers = ["140514-A"]
+legistar_action_matched = ["140514-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140514-A"]
+legistar_action_matched = ["140514-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140527"]
+legistar_action_matched = ["140527"]
 motion = "other"
 outcome = "carried"
 seq = 3

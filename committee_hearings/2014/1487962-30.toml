@@ -6,10 +6,12 @@ listed_date = "2014-04-10"
 members_present = ["blackwell", "greenlee", "henon", "oh"]
 transcript_key = "1487962-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1487962?docType=30&FileName=pp041014.pdf"
 
 [[motions]]
 file_numbers = ["130948"]
+legistar_action_matched = ["130948"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2014-05-01"
 members_present = ["bass", "henon", "jones", "oh", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "2443880-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2443880?docType=30&FileName=pr050114.pdf"
 
 [[motions]]
 file_numbers = ["140224"]
+legistar_action_matched = ["140224"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140180"]
+legistar_action_matched = ["140180"]
 motion = "without_recommendation"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140180"]
+legistar_action_matched = ["140180"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

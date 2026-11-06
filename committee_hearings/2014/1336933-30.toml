@@ -6,10 +6,12 @@ listed_date = "2014-03-13"
 members_present = ["bass", "greenlee", "johnson_kenyatta", "o_brien", "quinones_sanchez", "reynolds_brown", "tasco"]
 transcript_key = "1336933-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1336933?docType=30&FileName=ph031314.pdf"
 
 [[motions]]
 file_numbers = ["140095"]
+legistar_action_matched = ["140095"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140095"]
+legistar_action_matched = ["140095"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140096"]
+legistar_action_matched = ["140096"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

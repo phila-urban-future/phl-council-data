@@ -6,10 +6,12 @@ listed_date = "2014-06-09"
 members_present = ["bass", "blackwell", "greenlee", "quinones_sanchez", "squilla"]
 transcript_key = "3210073-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3210073?docType=30&FileName=ho060914.pdf"
 
 [[motions]]
 file_numbers = ["140274"]
+legistar_action_matched = ["140274"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140274"]
+legistar_action_matched = ["140274"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

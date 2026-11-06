@@ -6,10 +6,12 @@ listed_date = "2014-01-29"
 members_present = ["goode", "johnson_kenyatta", "jones", "o_neill", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "292387-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/292387?docType=30&FileName=ce012914.pdf"
 
 [[motions]]
 file_numbers = ["130744-A"]
+legistar_action_matched = ["130744-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130853"]
+legistar_action_matched = ["130853"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

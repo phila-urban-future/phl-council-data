@@ -6,10 +6,12 @@ listed_date = "2014-10-29"
 members_present = ["goode", "kenney", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "985467-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/985467?docType=30&FileName=lc102914.pdf"
 
 [[motions]]
 file_numbers = ["140741"]
+legistar_action_matched = ["140741"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140743"]
+legistar_action_matched = ["140743"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140743"]
+legistar_action_matched = ["140743"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

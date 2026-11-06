@@ -6,10 +6,12 @@ listed_date = "2014-04-30"
 members_present = ["blackwell", "goode", "johnson_kenyatta", "jones", "reynolds_brown"]
 transcript_key = "1498047-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1498047?docType=30&FileName=ce043014.pdf"
 
 [[motions]]
 file_numbers = ["140312"]
+legistar_action_matched = ["140312"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2014-03-05"
 members_present = ["blackwell", "goode", "henon", "jones", "quinones_sanchez", "squilla"]
 transcript_key = "8959844-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8959844?docType=30&FileName=ap030514.pdf"
 
 [[motions]]
 file_numbers = ["140017"]
+legistar_action_matched = ["140017"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140017"]
+legistar_action_matched = ["140017"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140079"]
+legistar_action_matched = ["140079"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140079"]
+legistar_action_matched = ["140079"]
 motion = "amend"
 outcome = "carried"
 seq = 4

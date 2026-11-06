@@ -6,10 +6,12 @@ listed_date = "2014-03-10"
 members_present = ["goode", "greenlee", "henon", "jones", "kenney", "o_brien"]
 transcript_key = "6172053-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6172053?docType=30&FileName=lg031014.pdf"
 
 [[motions]]
 file_numbers = ["140001-A"]
+legistar_action_matched = ["140001-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

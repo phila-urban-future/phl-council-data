@@ -6,10 +6,12 @@ listed_date = "2014-05-14"
 members_present = ["bass", "goode", "greenlee", "henon", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "4389759-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4389759?docType=30&FileName=ru051414.pdf"
 
 [[motions]]
 file_numbers = ["140341-A"]
+legistar_action_matched = ["140341-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2014-06-10"
 members_present = ["blackwell", "goode", "johnson_kenyatta", "o_neill"]
 transcript_key = "9534079-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9534079?docType=30&FileName=ce061014.pdf"
 
 [[motions]]
 file_numbers = ["140448"]
+legistar_action_matched = ["140448"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140448"]
+legistar_action_matched = ["140448"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140488"]
+legistar_action_matched = ["140488"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140488"]
+legistar_action_matched = ["140488"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

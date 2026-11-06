@@ -6,10 +6,12 @@ listed_date = "2014-04-21"
 members_present = ["bass", "goode", "greenlee", "henon", "kenney", "o_brien", "reynolds_brown", "tasco"]
 transcript_key = "5723856-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5723856?docType=30&FileName=ru042114.pdf"
 
 [[motions]]
 file_numbers = ["140098"]
+legistar_action_matched = ["140098"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140098"]
+legistar_action_matched = ["140098"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140149"]
+legistar_action_matched = ["140149"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140149"]
+legistar_action_matched = ["140149"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140233"]
+legistar_action_matched = ["140233"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -250,6 +256,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140234"]
+legistar_action_matched = ["140234"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

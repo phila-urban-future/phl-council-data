@@ -6,10 +6,12 @@ listed_date = "2014-12-11"
 members_present = ["blackwell", "clarke_darrell", "goode", "greenlee", "kenney", "neilson", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "3909122-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3909122?docType=30&FileName=wh121114.pdf"
 
 [[motions]]
 file_numbers = ["140998", "140999", "141000"]
+legistar_action_matched = ["140998", "140999", "141000"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

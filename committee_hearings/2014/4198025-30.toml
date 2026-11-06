@@ -6,10 +6,12 @@ listed_date = "2014-12-02"
 members_present = ["greenlee", "neilson", "oh", "squilla"]
 transcript_key = "4198025-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4198025?docType=30&FileName=ss120214.pdf"
 
 [[motions]]
 file_numbers = ["140606", "140890", "140891", "140896", "140899", "140900", "140905", "140937", "140945", "140947"]
+legistar_action_matched = ["140606", "140890", "140891", "140896", "140899", "140900", "140905", "140937", "140945", "140947"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

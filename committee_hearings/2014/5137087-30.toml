@@ -6,11 +6,13 @@ listed_date = "2014-12-03"
 members_present = ["bass", "greenlee", "henon", "neilson", "o_brien", "oh", "quinones_sanchez"]
 transcript_key = "5137087-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5137087?docType=30&FileName=li120314.pdf"
 
 [[motions]]
 file_numbers = ["140893"]
+legistar_action_matched = ["140893"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -54,6 +56,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130628", "140142", "140750", "140856", "140892-A", "140893", "140894", "140939"]
+legistar_action_matched = ["130628", "140142", "140750", "140856", "140892-A", "140893", "140894", "140939"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -97,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130628", "140142", "140750", "140856", "140892-A", "140894", "140939"]
+legistar_action_matched = ["130628", "140142", "140750", "140856", "140892-A", "140894", "140939"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3

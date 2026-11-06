@@ -6,10 +6,12 @@ listed_date = "2014-06-02"
 members_present = ["bass", "blackwell", "clarke_darrell", "greenlee"]
 transcript_key = "4074294-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4074294?docType=30&FileName=ho060214.pdf"
 
 [[motions]]
 file_numbers = ["140274"]
+legistar_action_matched = ["140274"]
 motion = "recess"
 outcome = "carried"
 seq = 1

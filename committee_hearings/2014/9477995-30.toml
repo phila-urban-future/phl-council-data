@@ -6,10 +6,12 @@ listed_date = "2014-01-23"
 members_present = ["blackwell", "clarke_darrell", "goode", "green_bill", "greenlee", "henon", "johnson_kenyatta", "jones", "kenney", "o_brien", "oh", "tasco"]
 transcript_key = "9477995-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9477995?docType=30&FileName=wh0123a4.pdf"
 
 [[motions]]
 file_numbers = ["130958"]
+legistar_action_matched = ["130958"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
