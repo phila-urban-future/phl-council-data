@@ -6,10 +6,12 @@ listed_date = "2025-06-03"
 members_present = ["harrity"]
 transcript_key = "3785683-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3785683?docType=30&FileName=COMMITTEE_ON_STREETS_AND_SERVIES_060325.pdf"
 
 [[motions]]
 file_numbers = ["250328", "250532"]
+legistar_action_matched = ["250328", "250532"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250328", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536"]
+legistar_action_matched = ["250328", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250328", "250353", "250383", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536", "256536"]
+legistar_action_matched = ["250328", "250383", "250384", "250425", "250427", "250430", "250437", "250439", "250488", "250489", "250490", "250494", "250532", "250535", "250536"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

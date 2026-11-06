@@ -6,10 +6,12 @@ listed_date = "2025-10-06"
 members_present = ["driscoll", "gauthier", "o_rourke", "phillips", "squilla"]
 transcript_key = "6128019-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6128019?docType=30&FileName=LICENSES_AND_INSPECTIONS_100625.pdf"
 
 [[motions]]
 file_numbers = ["250774"]
+legistar_action_matched = ["250774"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250774"]
+legistar_action_matched = ["250774"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

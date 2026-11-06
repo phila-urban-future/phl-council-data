@@ -6,10 +6,12 @@ listed_date = "2025-12-11"
 members_present = ["driscoll", "lozada", "squilla"]
 transcript_key = "1598804-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1598804?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_PUBLIC_WORKS_121125.pdf"
 
 [[motions]]
 file_numbers = ["250807"]
+legistar_action_matched = ["250807"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250807"]
+legistar_action_matched = ["250807"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

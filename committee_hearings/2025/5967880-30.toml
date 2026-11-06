@@ -6,10 +6,12 @@ listed_date = "2025-04-07"
 members_present = ["ahmad", "bass", "brooks", "young"]
 transcript_key = "5967880-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5967880?docType=30&FileName=Committee%20on_Streets%20and%20Services_040725.pdf"
 
 [[motions]]
 file_numbers = ["250209"]
+legistar_action_matched = ["250209"]
 motion = "amend"
 outcome = "carried"
 seq = 1

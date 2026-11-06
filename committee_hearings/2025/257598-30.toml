@@ -6,10 +6,12 @@ listed_date = "2025-05-21"
 members_present = ["brooks", "driscoll", "jones", "phillips", "squilla", "young"]
 transcript_key = "257598-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/257598?docType=30&FileName=COMMITTEE_ON_TRANSPORTATION_052125.pdf"
 
 [[motions]]
 file_numbers = ["250001"]
+legistar_action_matched = ["250001"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250487"]
+legistar_action_matched = ["250487"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

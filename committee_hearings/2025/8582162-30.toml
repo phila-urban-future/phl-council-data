@@ -6,10 +6,12 @@ listed_date = "2025-05-30"
 members_present = ["driscoll", "gauthier", "lozada", "squilla"]
 transcript_key = "8582162-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8582162?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_AND_PUBLIC_WORKS_053025.pdf"
 
 [[motions]]
 file_numbers = ["250483"]
+legistar_action_matched = ["250483"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250526"]
+legistar_action_matched = ["250526"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250526"]
+legistar_action_matched = ["250526"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250537"]
+legistar_action_matched = ["250537"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250537"]
+legistar_action_matched = ["250537"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250538"]
+legistar_action_matched = ["250538"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250538"]
+legistar_action_matched = ["250538"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

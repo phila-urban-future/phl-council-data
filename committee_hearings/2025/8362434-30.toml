@@ -6,10 +6,12 @@ listed_date = "2025-06-03"
 members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_rourke", "young"]
 transcript_key = "8362434-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8362434?docType=30&FileName=Committee%20on%20Housing_%20Neighborhood_Development%20and%20the%20Homeless_060325.pdf"
 
 [[motions]]
 file_numbers = ["250331"]
+legistar_action_matched = ["250331"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250331"]
+legistar_action_matched = ["250331"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

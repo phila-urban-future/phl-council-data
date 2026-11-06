@@ -6,10 +6,12 @@ listed_date = "2025-11-05"
 members_present = ["driscoll", "gauthier", "squilla"]
 transcript_key = "8261387-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8261387?docType=30&FileName=COMMITTEE_ON_COMMERCE_AND_ECONOMIC_DEVELOPMENT_110525.pdf"
 
 [[motions]]
 file_numbers = ["250888-A"]
+legistar_action_matched = ["250888-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250888-A"]
+legistar_action_matched = ["250888-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250916"]
+legistar_action_matched = ["250916"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

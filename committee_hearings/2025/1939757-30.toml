@@ -6,10 +6,12 @@ listed_date = "2025-05-14"
 members_present = ["ahmad", "bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_rourke", "phillips", "squilla", "thomas", "young"]
 transcript_key = "1939757-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1939757?docType=30&FileName=Committee%20Of_The%20Whole_051425.pdf"
 
 [[motions]]
 file_numbers = ["250403", "250404", "250405", "250406", "250407"]
+legistar_action_matched = ["250403", "250404", "250405", "250406", "250407"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

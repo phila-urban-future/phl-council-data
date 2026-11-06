@@ -6,10 +6,12 @@ listed_date = "2025-06-12"
 members_present = ["bass", "gauthier", "gilmore_richardson", "o_neill", "thomas"]
 transcript_key = "7927176-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7927176?docType=30&FileName=Committee%20on_Rules%20_061225.pdf"
 
 [[motions]]
 file_numbers = ["250333"]
+legistar_action_matched = ["250333"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2025-12-10"
 members_present = ["ahmad", "bass", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_neill", "o_rourke", "phillips", "squilla", "thomas"]
 transcript_key = "8042293-30"
 transcript_room_committee = "Fiscal Stability"
+transcript_room_committee_id = "4022261"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8042293?docType=30&FileName=COMMITTEE_ON_FISCAL_STABILITY-_INTERGOVERNMENTAL_COOPERATION_121025.pdf"
 
 [[motions]]
 file_numbers = ["251065"]
+legistar_action_matched = ["251065"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

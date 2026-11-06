@@ -6,10 +6,12 @@ listed_date = "2025-12-03"
 members_present = ["ahmad", "bass", "driscoll", "gilmore_richardson", "jones"]
 transcript_key = "5143170-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5143170?docType=30&FileName=COMMITTEE_ON_FINANCE_120325.pdf"
 
 [[motions]]
 file_numbers = ["250574"]
+legistar_action_matched = ["250574"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["251018"]
+legistar_action_matched = ["251018"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250954"]
+legistar_action_matched = ["250954"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250953"]
+legistar_action_matched = ["250953"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250981"]
+legistar_action_matched = ["250981"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["251019"]
+legistar_action_matched = ["251019"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -208,6 +215,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250951"]
+legistar_action_matched = ["250951"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -241,6 +249,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250951"]
+legistar_action_matched = ["250951"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

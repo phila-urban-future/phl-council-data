@@ -6,10 +6,12 @@ listed_date = "2025-10-21"
 members_present = ["bass", "gauthier", "gilmore_richardson", "jones", "squilla", "thomas"]
 transcript_key = "3163466-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3163466?docType=30&FileName=Committee%20on_Rules%20_102125.pdf"
 
 [[motions]]
 file_numbers = ["250767"]
+legistar_action_matched = ["250767"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250804-A"]
+legistar_action_matched = ["250804-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250808"]
+legistar_action_matched = ["250808"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250811"]
+legistar_action_matched = ["250811"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250534", "250572", "250577", "250648", "250767", "250800", "250802", "250803", "250804-A", "250808", "250810", "250811"]
+legistar_action_matched = ["250534", "250572", "250577", "250648", "250767", "250800", "250802", "250803", "250804-A", "250808", "250810", "250811"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

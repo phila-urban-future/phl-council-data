@@ -6,10 +6,12 @@ listed_date = "2025-05-27"
 members_present = ["bass", "driscoll", "gauthier", "jones", "landau", "squilla"]
 transcript_key = "1740352-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1740352?docType=30&FileName=COMMITTEE_ON_HOUSING_052725.pdf"
 
 [[motions]]
 file_numbers = ["250043"]
+legistar_action_matched = ["250043"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250044-A"]
+legistar_action_matched = ["250044-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250045"]
+legistar_action_matched = ["250045"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250043"]
+legistar_action_matched = ["250043"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250044-A"]
+legistar_action_matched = ["250044-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["250045"]
+legistar_action_matched = ["250045"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
