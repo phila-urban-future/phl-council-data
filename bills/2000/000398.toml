@@ -1,0 +1,34 @@
+committee = "Committee of the Whole"
+file_created = "2000-06-01"
+file_number = "000398"
+file_year = "2000"
+index_terms = ["CRIMINAL JUSTICE CENTER"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Designating the Criminal Justice Center located at 1301 Filbert Street as the "Edgar C. Campbell, Sr. Justice Center."'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224836&GUID=4EDE7D0B-82A5-401F-AA48-9D24E9A7F147&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329859&GUID=91AF5C26-2647-439C-91DC-9E7BD6FD07BA"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329860&GUID=29814D44-BD63-42B7-84AE-FF74619F48CE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

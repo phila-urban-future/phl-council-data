@@ -1,0 +1,140 @@
+committee = "Committee on Rules"
+file_created = "2000-05-18"
+file_number = "000347"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["TATOOING"]
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ENACTED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Section 14-1605, entitled "Regulated Uses," by expanding the list of regulated uses to include tattoo parlors and body piercing shops, as defined, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224784&GUID=3B2EC8F3-2763-493E-9739-C671C3399EFE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-08-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330679&GUID=5766B2BD-399C-47E5-B27E-73B42C88371A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330388&GUID=5945E838-7E34-46EC-85DF-59405ED1DE9A"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330606&GUID=00404BA0-F683-4E5E-BDFA-65A128617485"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330173&GUID=DC52AB35-25EC-4167-94E1-058863B53B75"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330174&GUID=C383DFEF-7979-4CDC-8C0E-40E52C45FCB8"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330303&GUID=63EFA6E9-3F0C-4D9F-8A95-F179DFD2C4C3"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329570&GUID=E8EBFB9B-2331-485B-8517-DDC01865FFA1"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330098&GUID=E1BDF943-153C-4701-8AC3-5FEA2C524577"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329623&GUID=870E00A8-A6CE-4C1D-B8C7-B19694E32B6A"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329624&GUID=D5D4A259-EF6E-47EB-9986-D3E73868E3D8"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "14-1600 - Miscellaneous, 14-1605 - Regulated Uses"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330606&GUID=00404BA0-F683-4E5E-BDFA-65A128617485"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Longstreth"
+member_id = "longstreth"
+role = "co"
+seq = 3

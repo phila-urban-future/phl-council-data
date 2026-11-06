@@ -1,0 +1,134 @@
+committee = "Committee of the Whole"
+file_created = "2000-05-18"
+file_number = "000336"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by adding the definition of "information technology company" and by excluding from the definition of receipts, any receipts from the specific business conducted by an information technology company, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224820&GUID=B4BA4A39-D4E1-45A7-B4F4-069BCC48798B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330726&GUID=56FABD0E-C35B-4441-875B-7584D8905377"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330381&GUID=67CFC90B-5A37-418B-9117-B5FB99260867"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330601&GUID=EA7F2661-4945-4555-8E88-8B933168F011"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330170&GUID=30C6117C-6E11-4100-A07F-4663F3DDDB54"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330171&GUID=7A3E6253-C9EC-42C6-A417-654B6014D823"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330308&GUID=59C6D00C-E8A9-4BA2-9633-EBD487D5C007"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329644&GUID=BDD36814-49F6-4285-ACCC-0E24C237E789"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2000-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330137&GUID=047209D9-AC52-4C25-83C0-FAD121EDE6E3"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329585&GUID=3F8DABEC-E76F-40DF-8D07-50C89532F07E"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329586&GUID=B4B7D28D-008E-4140-BA29-4ADDE7D7D471"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax, 19-2601 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330601&GUID=EA7F2661-4945-4555-8E88-8B933168F011"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 2

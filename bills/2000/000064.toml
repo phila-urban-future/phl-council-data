@@ -1,0 +1,127 @@
+committee = "Committee on Finance"
+file_created = "2000-02-10"
+file_number = "000064"
+file_year = "2000"
+final_action = "2000-10-12"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Section 19-1303(4) of The Philadelphia Code, entitled "Authorization to offer Exemption from Real Estate Taxes on New Construction of Residential Properties," by eliminating the owner-occupied requirement for exemption, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224500&GUID=DBB1D1DB-A0F8-4E27-9C3F-C2CD9B4140D1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331279&GUID=38587E64-7443-4272-BAEA-1AC206CF624E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331013&GUID=D1DFC150-3159-4189-81A2-613231A41E2B"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331114&GUID=3B3B987F-F104-44EF-9AE4-91B3A5E39E12"
+result = "Pass"
+seq = 2
+tally = "12:4"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330930&GUID=D62F25B5-5702-4874-9C0F-F3FB42B288E9"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330931&GUID=634DA0AC-5691-4D3F-A4B5-F01D78838254"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330932&GUID=5A4DB66F-E057-4B30-B78D-0B859F1510DD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2000-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330908&GUID=EF3C6416-F5B1-42B5-B6CF-B4F42EEE746F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330909&GUID=6F73B671-3231-4416-993D-671182D2F951"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327783&GUID=40BE35FC-85CC-473C-A189-5C169B9D4411"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327784&GUID=41BD982C-2A1D-4C0E-8052-9E673F4BB851"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-1303(4) - Authorization to Offer Exemption from Real Estate Taxes on New Construction of Residential Properties"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331114&GUID=3B3B987F-F104-44EF-9AE4-91B3A5E39E12"
+tally = "12:4"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-08"
+file_number = "000457"
+file_year = "2000"
+final_action = "2000-06-08"
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ENACTED"
+title = "Honoring the Frankford High School Varsity Baseball Team and Coach Bob Peffle for winning the Public League Baseball Championship."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224895&GUID=768FD98C-8C6B-4DE4-939D-69D9CDA855C1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330124&GUID=FCDCFC59-F26C-405F-B34F-14A041729DE7"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330125&GUID=B8554CD1-1439-4B21-AACB-4E5AB22D35EC"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330126&GUID=0E4004C5-D8F9-46DC-967F-7FF756352CBF"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1

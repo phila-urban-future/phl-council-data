@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-15"
+file_number = "000470"
+file_year = "2000"
+final_action = "2000-06-15"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the revision to the "RC-6" Residential Planned Development District Master Plan for the former U.S. Naval Home.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224908&GUID=2D321160-E1A2-45A9-BA14-62A9D53469F1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330466&GUID=5C782E02-47F2-48FE-BCA7-A6B19F757E56"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330467&GUID=5F070B06-FDD9-44A1-8347-93C7703D3818"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330468&GUID=2BCEF069-9464-47DC-98A9-76B3D8CEB9FE"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

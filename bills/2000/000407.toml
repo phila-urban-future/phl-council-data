@@ -1,0 +1,52 @@
+committee = "Committee of the Whole"
+file_created = "2000-06-01"
+file_number = "000407"
+file_year = "2000"
+index_terms = ["CRIMINAL JUSTICE CENTER"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Designating the Criminal Justice Center located at 1301 Filbert street as "The Justice Juanita Kidd Stout Center for Criminal Justice."'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224845&GUID=7620FA47-FDF2-41D0-B6C3-41FFFC24C5A9&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329890&GUID=F5FA2528-DC66-4A1D-AC55-5571DD8C24D6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329912&GUID=B262D162-406D-4024-A905-84A2EEAD8456"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

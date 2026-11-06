@@ -1,0 +1,132 @@
+committee = "Committee on Streets and Services"
+file_created = "2000-11-02"
+file_number = "000673"
+file_year = "2000"
+final_action = "2000-12-14"
+index_terms = ["TOWING", "TRAFFIC CODE"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Title 12 of The Philadelphia Code, entitled "Traffic Code," to provide for the towing of vehicles illegally parked on sidewalks, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225111&GUID=87D75F55-F1D5-4FC1-A0BE-E946023DF80D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332626&GUID=96FC84AC-B734-4C9D-842F-2E926F3D7BC6"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332392&GUID=24DD904E-F918-4134-93BD-09D08422312D"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332531&GUID=9B181758-22F7-46BB-BBDD-69EF8060E725"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332280&GUID=3ED0DB98-3DB4-41B3-959E-959A9CD56103"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332281&GUID=ABB53E0E-DDC5-4BD7-8427-FB710735EE06"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332299&GUID=E69DA8F1-2AC9-455D-9C9E-C09EFB4943D9"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2000-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331851&GUID=2A8B3039-6B28-4203-86A5-9B40BF9115AB"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2000-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332094&GUID=947C767C-E205-4E4A-B33C-611C77D14152"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331341&GUID=D59CDEC0-4C43-490E-92F7-2EFBBB761804"
+result = "Pass"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331348&GUID=6ADEDF67-61F4-46EB-A169-1E8C1D85A10E"
+seq = 9
+
+[[code_sections]]
+section_ref = "12-2400 - Towing and Immobilizing of Parked or Abandoned Vehicles, 12-2405 - Removal or Immobilization of Parked Vehicles"
+src = "legistar"
+title_num = "12"
+
+[[code_sections]]
+section_ref = "Notice, Title 12 - TRAFFIC CODE"
+src = "legistar"
+
+[[roll_calls]]
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332531&GUID=9B181758-22F7-46BB-BBDD-69EF8060E725"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

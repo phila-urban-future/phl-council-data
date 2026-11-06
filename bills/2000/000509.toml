@@ -1,0 +1,51 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2000-06-22"
+file_number = "000509"
+file_year = "2000"
+index_terms = ["CONTRACTS AND PROCUREMENT"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 17 of The Philadelphia Code, entitled "Contracts and Procurement," by adding a new Chapter 17-900, entitled "Local Preference for Contracting and Procurement," by adding a preference for businesses that are owned and operate in the City of Philadelphia in City, City Agency and City-Related Agency contracts and procurement, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224947&GUID=DF07964E-C5F5-47F3-BE56-76C7984C8BD1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330545&GUID=C125163C-2DC7-4D0B-AF80-FA6A74A1F7BF"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330546&GUID=1CD579CB-32B5-4A05-B926-7F8687200120"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 17 (inferred from title)"
+src = "inferred"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 2

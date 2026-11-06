@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+file_created = "2000-02-17"
+file_number = "000086"
+file_year = "2000"
+index_terms = ["HAND HELD TELEPHONES"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'An Ordinance amending Title 12 of The Philadelphia Code, entitled "Traffic Code," to restrict the use of hand-held mobile telephones while driving, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224523&GUID=47DA8EAB-82ED-4193-821D-C6C80FED9094&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327804&GUID=E8D0CCC5-8A32-4374-8409-17B692E04D26"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327913&GUID=F1F52981-C985-4B6C-BA8C-EA70D9CF4822"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-1100 - Miscellaneous Regulations and Penalties, 12-1131 - Use of Handheld Mobile Telephones While Operating Motor Vehicles, Title 12 - TRAFFIC CODE"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1

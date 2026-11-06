@@ -1,0 +1,145 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2000-06-01"
+file_number = "000404"
+file_year = "2000"
+final_action = "2000-10-12"
+index_terms = ["VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ENACTED"
+title = 'Amending Subcode "PM" of Title 4 of The Philadelphia Code, entitled "The Philadelphia Property Maintenance Code," by amending Section PM-306.0, which requires owners of vacant buildings to prevent unauthorized entry to the building by securing or sealing doors, windows, or other entrances and openings to the building, by providing that a separate penalty may be imposed for each such entrance or opening that the owner has failed to secure after notice has been issued; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224842&GUID=4889BF80-038B-4DC9-AC07-E5B76235B5D9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331280&GUID=A8446172-528B-4491-A373-D4998040A763"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331016&GUID=B3556566-AB76-4137-B1B9-0B5419261E07"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331121&GUID=971D47F1-CA10-4D5E-BE9D-ED995352D727"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331001&GUID=0B2EDD91-3D80-46B2-BB04-E43A81BE1DE2"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331002&GUID=90CC48DC-B11E-4C4F-9CC2-08272EECF588"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331005&GUID=B27212C0-64F1-415F-BA9A-A4B934A70287"
+seq = 5
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Licenses and Inspections"
+date = "2000-10-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330848&GUID=0AB27136-F34F-4A1F-A80D-2AFECDA5AF3F"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2000-10-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330943&GUID=4C0F68A5-4361-424E-82E0-41EE54A2DCA4"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2000-10-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330989&GUID=BC1A54C0-D5CA-42BB-9BBD-E803F33952F6"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329905&GUID=7232A04B-1AE3-48F5-B15E-9F55BE95DA03"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329906&GUID=FE6C1F1C-A436-4FB7-89D7-00C5EFFB8334"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "PM-306.0 - VACANT PREMISES, Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+
+[[roll_calls]]
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331121&GUID=971D47F1-CA10-4D5E-BE9D-ED995352D727"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 3

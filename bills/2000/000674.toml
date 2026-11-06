@@ -1,0 +1,65 @@
+committee = "Committee on Public Safety"
+file_created = "2000-11-02"
+file_number = "000674"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by prohibiting the inhalation of nitrous oxide for non-medical purposes, and by prohibiting the purchase, possession, sale, offering for sale, or other distribution of nitrous oxide for prohibited purposes; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225112&GUID=B918B5BC-1100-4692-9791-9877C656BDD9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2001-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333928&GUID=00E8442C-C8D0-4E1F-9267-287DAE972F68"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2001-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334035&GUID=C193CF03-F5C6-431F-AD31-0FD955530B5F"
+seq = 1
+
+[[actions]]
+action = "WITHDRAWN"
+body = "Committee on Public Safety"
+date = "2001-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334036&GUID=8B0C05E4-C644-4DF8-AC3F-FF51A04482CA"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331346&GUID=203DBC28-754E-4B6B-8BD8-52C71FDF74A9"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331347&GUID=92D6CF5A-99E9-4E07-BDA2-E3EEE6A19B96"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "10-800 - Safety, 10-807 - Nitrus Oxide"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

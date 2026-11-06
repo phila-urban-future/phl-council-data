@@ -1,0 +1,138 @@
+committee = "Committee on Finance"
+file_created = "2000-04-27"
+file_number = "000258"
+file_year = "2000"
+final_action = "2000-06-08"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds-Deposits, Investments, Disbursements," by amending Section 19-201, entitled "City Depositories," by authorizing the City Treasurer to deposit funds in Sovereign Bank, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224695&GUID=88073E9F-0C34-4D4A-B1E1-1D196F95A0AD&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330439&GUID=1E1C3518-203E-4A39-B72C-9C1A5EF83B41"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329879&GUID=F730D90F-032F-4343-9234-3A39007D7039"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330010&GUID=6551CE7C-6086-4176-94D0-A8FB93A98C02"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329730&GUID=49606743-2AB9-42A0-A596-1DC1E2DD1D12"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329732&GUID=A0647FC7-C5FC-40AA-BEBF-F33D4B377210"
+result = "Pass"
+seq = 4
+tally = "7:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329820&GUID=E88455EB-29AB-4909-973F-C501BE57576D"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329821&GUID=178F07CA-4EEE-4EF3-B13E-D3F0314A3CBA"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329839&GUID=C46A6D02-8279-4F30-A827-3BE0BDBA59B8"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329212&GUID=BE11A4E3-1048-40D2-B757-B5FDABA62B4A"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329213&GUID=465952AF-915A-4BB0-83CE-6B0400A97FD7"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements, 19-201 - City Depositories"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329732&GUID=A0647FC7-C5FC-40AA-BEBF-F33D4B377210"
+tally = "7:0"
+
+[roll_calls.votes]
+blackwell = "Present"
+cohen = "Present"
+dicicco = "Present"
+kenney = "Present"
+nutter = "Present"
+o_neill = "Present"
+tasco = "Present"
+
+[[roll_calls]]
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330010&GUID=6551CE7C-6086-4176-94D0-A8FB93A98C02"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

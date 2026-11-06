@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-11-02"
+file_number = "000686"
+file_year = "2000"
+final_action = "2000-11-02"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Parkside National Register Historic District Urban Renewal Area, designated as Parcel Nos. 1, 2, 3, 4 & 5 also sometimes identified by house numbers and street addresses for Parcel No. 1 as 4108-4110 Parkside avenue, for Parcel No. 2 as 4112 Parkside avenue, for Parcel No. 3 as 4114 Parkside avenue, for Parcel No. 4 as 4120 Parkside avenue and for Parcel No. 5 as 4109-4111 Viola street and authorizing the Redevelopment Authority to execute"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225124&GUID=0056E532-2EF5-4CDE-89D0-2836289C5DE8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331773&GUID=1A1C588C-2A21-4ADE-9862-CFA26952C773"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331774&GUID=EA5F8BDA-09C6-4E51-8FA5-B5E0CCD1B2B7"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331775&GUID=9549D15C-09FB-4717-9760-C8AEAAF54237"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

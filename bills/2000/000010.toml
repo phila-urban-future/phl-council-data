@@ -1,0 +1,151 @@
+committee = "Committee of the Whole"
+file_created = "2000-02-03"
+file_number = "000010"
+file_year = "2000"
+final_action = "2000-03-30"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by decreasing the rates of the tax based upon gross receipts.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224447&GUID=7AE063E5-6844-454B-B29D-E362244604E0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328999&GUID=3047DFD3-5F80-4522-88FD-BF4485C5CBF9"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328757&GUID=6EC1F38B-CC67-4E5A-978C-7A4AD71A920E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328758&GUID=DF2B2B42-2913-4CCF-AEB6-C7768BC95529"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328518&GUID=A82DE5C2-C4E6-4EA1-88AF-E5FC2E54AE97"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328676&GUID=DD7F8CEA-214F-42E4-989E-8974511766F2"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328699&GUID=9C314AF3-DB3D-4A48-80D6-26190AF72386"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328617&GUID=8CD18C4D-91B7-46AF-BA37-C70767AED0D3"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2000-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328627&GUID=394DE440-93D0-455D-A74E-AF3EC2935868"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328092&GUID=9C2C10AA-91A6-41D1-84D2-A67BD2C6A5B0"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328455&GUID=CDBA51B5-F5F8-4DAF-ABEF-01C59A999247"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-02-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327795&GUID=775BA864-6D4D-468E-8C69-B412F67E24FF"
+seq = 10
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-02-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328061&GUID=C1EB6005-5FD8-4EDD-B5D0-FFC864000FA0"
+seq = 11
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327447&GUID=BEE53183-46D9-4B7D-8AED-2254BF07258C"
+result = "Pass"
+seq = 12
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327642&GUID=85A07356-91B4-4CF1-A84B-AE92190D2048"
+seq = 13
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax, 19-2604 - Tax Rates, Credits, and Alternative Tax Computation"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328757&GUID=6EC1F38B-CC67-4E5A-978C-7A4AD71A920E"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

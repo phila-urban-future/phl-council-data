@@ -1,0 +1,123 @@
+committee = "Committee on Rules"
+file_created = "2000-02-24"
+file_number = "000110"
+file_year = "2000"
+final_action = "2000-04-27"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Frankford avenue, the Poquessing Creek, Woodhaven road, Knights road, Academy road, Byberry road, Waldemire drive, Red Lion road and Knights road."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224547&GUID=3DE6FEC3-01FF-4A5E-B9B8-7FEB90D4BF36&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329411&GUID=85F83BE5-ADCE-4353-83A3-F963387041E6"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329162&GUID=DD664CC9-455F-4C2F-8F43-2990D139C915"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329243&GUID=062CCCE4-9247-4CDD-A336-5C61F30B3A4E"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329139&GUID=7DEDD603-E01A-4330-8B8A-8D7884907FB5"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329140&GUID=7E8F7DD0-D98C-45A5-9F9A-FA8764DF3B95"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329147&GUID=BA53C5E5-145A-437C-8A51-7274041972DB"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2000-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328469&GUID=EC1F8E0B-78AB-4775-9968-58328A899F25"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328990&GUID=13A8F265-13A2-43CB-A015-641503ED5C15"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327944&GUID=90C9D7AA-802E-4ADB-8ECF-FB9BD7F57397"
+result = "Pass"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328046&GUID=5CA393FE-A7F9-47CC-B99B-92C6ADA2467F"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329243&GUID=062CCCE4-9247-4CDD-A336-5C61F30B3A4E"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

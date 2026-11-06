@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-11-02"
+file_number = "000685"
+file_year = "2000"
+final_action = "2000-11-02"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the West Philadelphia Redevelopment Area, designated as Parcel Nos. 500 through 512 also sometimes identified by house numbers and street addresses for Parcel No. 500 as 4150 Lancaster avenue, for Parcel No. 501 as 4154 Lancaster avenue, for Parcel No. 502 as 4113 Warren street, for Parcel No. 503 as 4115 Warren street, for Parcel No. 504 as 4119 Warren street, for Parcel No. 505 as 4121 Warren street, for Parcel No."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225123&GUID=D03D9CC5-1BE7-4A5B-9F64-78C8709EF883&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331765&GUID=E5A49F69-28F0-4330-8089-EE153D353F74"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331766&GUID=FE846713-65C3-4514-B81C-071661EE963C"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331776&GUID=A264A78B-351D-45E4-834C-1828571202CE"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

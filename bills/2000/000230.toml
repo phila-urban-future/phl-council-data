@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2000-04-13"
+file_number = "000230"
+file_year = "2000"
+final_action = "2000-06-01"
+index_terms = ["CITY SOLICITOR"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Confirming the appointment of Kenneth I. Trujillo, Esquire, as City Solicitor."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224667&GUID=0C31ED7D-69EF-41CE-BAD1-678183045440&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329806&GUID=9607432A-9BB2-434C-9297-08ECF7DA1B96"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329311&GUID=A6D10DB5-AC60-4693-9793-3921D948FAFE"
+seq = 1
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2000-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329312&GUID=A8302604-9028-4D57-9A45-572C17473023"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329083&GUID=B08A5102-B237-42E1-981E-624FE1CE2258"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329084&GUID=5DDA5E85-6512-47B3-8737-9C8B5A44691D"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

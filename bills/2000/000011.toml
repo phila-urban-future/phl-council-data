@@ -1,0 +1,39 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2000-02-03"
+file_number = "000011"
+file_year = "2000"
+index_terms = ["MINORS"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," to prohibit the attendance of children under the age of six years old at certain movies shown at movie theatre establishments after 7:00 P.M., under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224448&GUID=1128A1A4-1D68-4555-A704-B4CC2796F459&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327448&GUID=21C9DEF5-2B2C-4B7F-88A7-084F51DC0FF7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327643&GUID=81B94A45-4AA2-4612-AEE6-33AB55FD491D"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-300 - Minors, 10-308 - Prohibition on Attendance of Children at Movies Shown After 7:00 P.M."
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

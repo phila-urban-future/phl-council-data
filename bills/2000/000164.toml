@@ -1,0 +1,147 @@
+committee = "Committee on Public Safety"
+file_created = "2000-03-23"
+file_number = "000164"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["CONCEALED IDENTITIES"]
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ENACTED"
+title = 'Amending Title 10 of the Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," prohibiting concealed identities in certain instances.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224601&GUID=D88483FF-520E-4F91-83C0-1B5EF7D03CFE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330667&GUID=61BF5F3A-D2DA-49DA-9DA6-9C758E40FFC9"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330366&GUID=7D249824-AC28-410A-BC1A-685B0B5A9731"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330659&GUID=9DEEDD55-28F3-44CE-9FE9-AE276766C8E6"
+result = "Pass"
+seq = 2
+tally = "11:5"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330291&GUID=A6EE3BCF-63DE-41B7-984B-7C1FE5ED2CBC"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330292&GUID=51D872C7-5976-4230-AC13-B0BA3920EF3B"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330355&GUID=DC1519BF-7598-41B6-9326-8780A5831FE7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2000-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329739&GUID=CB2B15B4-9312-48B2-B84D-756F1122E9A9"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Public Safety"
+date = "2000-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330078&GUID=D7998DDC-AEE2-4B30-B2E5-5F2AAF153F52"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Safety"
+date = "2000-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330079&GUID=8044A31C-C7A2-410D-BB04-96D5FF488721"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328635&GUID=2F5CFF8D-94B0-4219-AEC0-220219012B79"
+result = "Pass"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328636&GUID=D323EBCC-A477-4C2B-9B6F-833C32475502"
+seq = 10
+
+[[code_sections]]
+section_ref = "10-600 - Public Places-Prohibited Conduct, 10-612 - Concealed Identities, Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330659&GUID=9DEEDD55-28F3-44CE-9FE9-AE276766C8E6"
+tally = "11:5"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+cohen = "Nays"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Nays"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Nays"
+o_neill = "Ayes"
+ortiz = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3

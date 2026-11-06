@@ -1,0 +1,171 @@
+committee = "Committee on Finance"
+file_created = "2000-02-03"
+file_number = "000015"
+file_year = "2000"
+final_action = "2000-03-30"
+index_terms = ["PAYROLL DEDUCTIONS"]
+outcome = "passed"
+prime_sponsor = "krajewski"
+status = "ENACTED"
+title = 'Amending Section 19-203 of The Philadelphia Code, entitled "Payroll Deductions" by adding a new provision to allow for payroll deductions by Philadelphia Firefighters for insurance premiums paid to the Hartford Life Insurance Company.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224452&GUID=1191BDAB-03A9-4BA3-8C3C-490A7DF41836&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329002&GUID=C2080C2C-A466-4C49-99CA-F327BA158D65"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328755&GUID=2747104E-22F0-48A6-AAD1-E4C71EDDF5FE"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328756&GUID=F0D338C8-20AA-43BA-9EC6-662E33306C28"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328677&GUID=EF9D9052-AB98-4DDE-9B02-D52559BA6168"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328678&GUID=54A0E865-B8D5-4977-B16E-B953CE35E21F"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328702&GUID=A480688E-87A7-431F-88C6-2BB140A4DF26"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2000-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328398&GUID=E47F6D72-C032-4458-A14C-3433B8D36F33"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328474&GUID=92084355-B379-410C-93FE-954DF91F5CED"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327450&GUID=B49D2699-2083-4DBD-8806-3DAB85A90FBB"
+result = "Pass"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327645&GUID=1D6D5B6A-9CBB-4E19-8B9A-6AD30DFC181B"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-203 - Payroll Deductions"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328755&GUID=2747104E-22F0-48A6-AAD1-E4C71EDDF5FE"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 8

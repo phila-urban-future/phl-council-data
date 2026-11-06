@@ -1,0 +1,79 @@
+committee = "Committee of the Whole"
+file_created = "2000-03-23"
+file_number = "000167"
+file_year = "2000"
+index_terms = ["ABANDONED CARS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Section 12-1120 of The Philadelphia Code, entitled "Abandoned Vehicles" by amending the time that an abandoned automobile may remain on the street prior to removal and allowing notice of removal to be made by means of a sticker in the event the abandoned automobile is not properly registered or has no identifiable vehicle identification number, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224604&GUID=5FE9E682-1AC8-4BFB-9DF2-0CD3682026FE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329493&GUID=558DBA87-635E-422C-8C94-51907FDEA556"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329500&GUID=E9428BB3-2C36-41CE-9AAD-585F785AF913"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329054&GUID=91503C1F-1927-4B0B-A475-CD4A9EDB59FB"
+seq = 2
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329423&GUID=18941C58-0525-4DAB-89E0-39558502F98F"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328641&GUID=007AB5A0-4275-4D7E-9CD1-CD1A5EE0AAD1"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328642&GUID=728EE45B-DAAF-43FF-8BB8-58FCE88B8F32"
+seq = 5
+
+[[code_sections]]
+section_ref = "12-1120 - Abandoned Vehicles"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 2

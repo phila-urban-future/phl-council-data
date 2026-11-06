@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2000-05-18"
+file_number = "000337"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["ZONING", "ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Title 14 of The Philadelphia Code, relating to "Zoning and Planning," by amending Chapter 14-100, entitled "General Provisions," by amending Chapter 14-300, entitled "Commercial Districts," by amending Chapter 14-500, entitled "Industrial Districts" and by amending Chapter 16-1600, entitled "Miscellaneous," all by amending various provisions related to penal and correctional institutions, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224774&GUID=E911928C-070F-4A08-983B-0961918969FA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330711&GUID=D816D62A-8742-48BA-B16A-AA36E56C3AFB"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330382&GUID=403AAB64-F6EB-424D-BA2F-C75EECB7615F"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330605&GUID=0A02ABC5-53C7-4EEF-BD37-AE5C8591FB60"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330176&GUID=BACB0E87-1860-44CE-81C9-31668C9F1A86"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330177&GUID=97E553A9-10BF-4E71-9ADD-2C7A87FF06B9"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330304&GUID=A1CDC2EB-5BA4-4FE7-AC87-7CF83DF2C937"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329569&GUID=5A7D476E-F40B-452D-9F25-2A292FB204A0"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330049&GUID=5F4C3B2F-E772-424B-9C11-8C7F973AD331"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329583&GUID=BE5B52AA-4E25-4003-953D-97521E07324B"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329584&GUID=61607B64-7B83-410C-9931-79AF72A98BA1"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = '14-100 - General Provisions, 14-102 - Definitions, 14-303 - "C-2" Commercial District, 14-304 - "C-3" Commercial District, 14-500 - Industrial Districts, 14-508 - "G-2" General Industrial District, Title 14 - ZONING AND PLANNING'
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330605&GUID=0A02ABC5-53C7-4EEF-BD37-AE5C8591FB60"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

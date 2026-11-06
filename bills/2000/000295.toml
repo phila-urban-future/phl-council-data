@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-05-04"
+file_number = "000295"
+file_year = "2000"
+final_action = "2000-05-04"
+index_terms = ["PAID", "TIFD - SCHMIDTS PLAZA"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = """Agreeing to participate in the "Schmidts Plaza Tax Increment Financing District," if it should be created by the Council of the City of Philadelphia in accordance with the Tax Increment Financing Act of July 11, 1990, (P.L. 465, No. 113), as amended, in the North Philadelphia Redevelopment Area, in an area generally bounded by Second street on the west, Girard avenue on the north, Laurel street on the south, and Hope street on the east; and designating the Mayor or his designee as the City's representative for purposes of meeting with the Philadelphia Authority for Industrial Development, purs"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224732&GUID=F59E9993-3635-408C-9852-A57F2E655576&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329365&GUID=7EC646FF-0B3B-4BBF-A704-54016DF4BFAC"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329366&GUID=BE28ED00-7AC6-42E7-BC34-146A4DDF18DD"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329367&GUID=2789DCD1-1D70-42AA-B453-FFF7666FB8AA"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

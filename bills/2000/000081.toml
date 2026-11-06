@@ -1,0 +1,135 @@
+committee = "Committee on Rules"
+file_created = "2000-02-17"
+file_number = "000081"
+file_year = "2000"
+final_action = "2000-06-08"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Chapter 14-200 entitled Residential Districts by amending Section 14-226 entitled "RC-6" Residential District, and adding new requirements to allow for the preservation of historically significant buildings and structures and for the establishment and amendment of the district under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224518&GUID=71F307EA-95CB-4E4F-BA07-BD0A7C1EEEE8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330430&GUID=904C9E97-5643-43EB-B537-1E59B2546240"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329874&GUID=53129738-400A-4609-BFC7-96538EF3DA47"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330005&GUID=DD25DC74-A476-413B-A6F2-88DFD06E51D2"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329816&GUID=46D1660D-7B2F-49D6-9FA1-9F96255830E3"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329817&GUID=0164471F-8416-4D8E-A3F2-BC9738EAE85C"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329840&GUID=51052B6C-2675-428B-A5E5-FF2B823366AF"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329407&GUID=70A1A7EB-1378-4B9E-833A-DB458F3CB8D6"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329675&GUID=67BD4FE4-D8C9-4186-B4B6-0ADBAD7BFFCA"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329676&GUID=57DB5F00-BAC1-40E8-8240-9F83C9495191"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327799&GUID=A82C2764-CF27-4D07-95B9-AA13250CA756"
+result = "Pass"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327908&GUID=33601C4C-459C-4DA4-A9A8-F3DF5CB65CD5"
+seq = 10
+
+[[code_sections]]
+section_ref = '14-200 - Residential Districts, 14-226 - "RC-6" Residential District, Title 14 - ZONING AND PLANNING'
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330005&GUID=DD25DC74-A476-413B-A6F2-88DFD06E51D2"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

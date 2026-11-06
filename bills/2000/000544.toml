@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2000-09-14"
+file_number = "000544"
+file_year = "2000"
+final_action = "2000-11-16"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lancaster avenue, Fifty-sixth street, Haddington street and Fifty-seventh street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224982&GUID=30F05C10-63D6-4BF2-8E95-22B0954F5274&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332169&GUID=F3DDBC4E-9A6D-4447-AA53-C814636B4371"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331368&GUID=BA15A6D1-5FD6-430B-87BB-7DD08127A89D"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331841&GUID=EFCCBC06-B133-46BC-81C3-3BBBFC174490"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331303&GUID=3E0FAE9F-F859-4C52-8476-0356484A7626"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331304&GUID=C202F74F-C7DE-47D8-8FD5-EB059C77269C"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331322&GUID=5BC67636-DF20-49AA-A654-FFFF88D6790E"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2000-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331011&GUID=53807F22-CD62-48C5-A5F5-D5B56A75735B"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331236&GUID=D8236800-28ED-43AA-B94E-BB8CB09CFA62"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330755&GUID=0D53B87E-DE9D-4A7F-A9B8-68F0C594C742"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330756&GUID=215466F9-A2F3-4043-BCF7-E266BCF7028F"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331841&GUID=EFCCBC06-B133-46BC-81C3-3BBBFC174490"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

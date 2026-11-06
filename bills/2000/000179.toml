@@ -1,0 +1,134 @@
+committee = "Committee of the Whole"
+file_created = "2000-03-30"
+file_number = "000179"
+file_year = "2000"
+final_action = "2000-06-08"
+index_terms = ["PARKING REGULATIONS", "TRAFFIC CODE"]
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ENACTED"
+title = "Amending Section 12-2809 of The Philadelphia Code, which prescribes the civil penalties and costs for violations of the Philadelphia Traffic Code, by increasing the civil penalty for violations of Section 12-1120, which prohibits a person from leaving parked any vehicle not capable of being moved under its own power, or with deflated tires, or without current license tags, and by increasing the civil penalty for violations of Section 12-916, which prohibits a person from parking a vehicle if the person is not licensed, if the vehicle is not registered or does not display a registration plate,"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224616&GUID=6D911049-A216-4C03-9005-D5D2B9109317&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330435&GUID=23CD270D-DEE7-4D50-AEE0-3D6D26F730BE"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329875&GUID=3C0ACA6A-7C9F-4118-BDC0-104F26D7A0E0"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330006&GUID=F114FEB3-608D-42B5-A862-5B11C7D37D56"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329802&GUID=1D1631FD-175A-4F79-B7D9-6532C7F4B05D"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329818&GUID=412F3590-871A-4A04-A6B6-D548D6F42887"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329841&GUID=CBE5E3FD-A59F-4A36-B862-E5B43BCF3989"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329244&GUID=C0FB4A5C-A408-4B53-BB2D-B82DD453BF7A"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329722&GUID=1D772AD5-93E0-4B45-B9DE-ED27525C005D"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328773&GUID=A26DF520-0263-441A-B027-6E346A08DE97"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328774&GUID=81959D7C-84F9-4A7F-B6EF-AA0059BB1E5F"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "12-2809 - Civil Penalties and Costs"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329875&GUID=3C0ACA6A-7C9F-4118-BDC0-104F26D7A0E0"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 2

@@ -1,0 +1,44 @@
+committee = "Committee on Rules"
+file_created = "2000-06-01"
+file_number = "000412"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by providing for the issuance of licenses permitting temporary advertising to cover scaffolding erected in connection with the repair, reconstruction or maintenance of a building; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224850&GUID=E4405AE7-2BE8-48A0-A74A-057D4BE348C3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329919&GUID=A4336732-9CF6-4BB2-B094-C4EC1C908ABE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329920&GUID=68F3C5AB-8D7C-4166-98D3-0DC69E60A50A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1600 - Miscellaneous, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

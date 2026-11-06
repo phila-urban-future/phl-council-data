@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-15"
+file_number = "000492"
+file_year = "2000"
+final_action = "2000-06-15"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 865 North Uber street and authorizing the Redevelopment Authority to execute the redevelopment contract with Herman V. Gardener, III and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224930&GUID=09EB15C4-0C6E-4E3E-AD92-FC2159A5A5CE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330508&GUID=04BC489C-8C2C-48B5-8AC1-4D987ED11FFD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330509&GUID=C21E6F95-770F-4D08-912C-C55B7CECDB3C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330510&GUID=37B2FA79-558A-45F9-872B-6D4EC0F428D6"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

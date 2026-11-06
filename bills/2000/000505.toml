@@ -1,0 +1,138 @@
+committee = "Committee of the Whole"
+file_created = "2000-06-22"
+file_number = "000505"
+file_year = "2000"
+index_terms = ["CAMPAIGN FINANCE"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code entitled "Officers and Employees" by adding a new Chapter 20-800 entitled "Campaign Finance" providing for the limitations of contributions to municipal election campaigns, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224943&GUID=5E085938-090B-4D04-8F3A-20F6C3107437&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337504&GUID=E5672FB8-52BB-45AD-B84F-0CDB1F3A7B45"
+seq = 0
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337561&GUID=A993FA28-FA0D-449D-A87B-E6C9C00445C6"
+result = "Fail"
+seq = 1
+tally = "7:10"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332606&GUID=AEF4866F-6CC6-4940-9A59-3C4F938D578F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332510&GUID=D14F03AF-1D55-48B0-88B2-D3528D83234D"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331858&GUID=580FCE91-2488-41ED-A929-979FD199886B"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2000-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332451&GUID=DA423ABA-B919-4634-9748-237F1F3396B2"
+seq = 5
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330539&GUID=AA2CD303-2DD9-41D9-AF55-2541A3AF998A"
+seq = 6
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330540&GUID=A404E037-4F6E-4A95-A21C-C03BD22B9E0F"
+result = "Pass"
+seq = 7
+
+[[code_sections]]
+section_ref = "20-800 - CAMPAIGN FINANCE, 20-801 - Definitions, 20-802 - Campaign Contribution Limitations, 20-803 - Campaign Accounts, 20-804 - Penalties, 20-805 - Injunctive Relief"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337561&GUID=A993FA28-FA0D-449D-A87B-E6C9C00445C6"
+tally = "7:10"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Nays"
+kenney = "Ayes"
+krajewski = "Nays"
+longstreth = "Nays"
+mariano = "Nays"
+miller = "Nays"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Nays"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 5

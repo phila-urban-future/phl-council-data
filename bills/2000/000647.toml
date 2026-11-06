@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2000-10-12"
+file_number = "000647"
+file_year = "2000"
+final_action = "2000-10-12"
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ADOPTED"
+title = "To provide for the publication in a Spanish language newspapers of notices of bills, notices of public hearings on bills and other legal notices of Council."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225085&GUID=58C81B92-3FC1-4E59-9094-9E23C0C79764&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331101&GUID=5C68D86C-8571-4662-B966-CC446B34EB0D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331102&GUID=DD1A9175-9B32-42F0-A496-26031C52A10D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331103&GUID=B84AB1A6-EC60-4886-AC3E-DFC73E3D5A05"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1

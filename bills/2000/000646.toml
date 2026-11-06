@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2000-10-12"
+file_number = "000646"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "cohen"
+status = "LAPSED"
+title = "Urging the Mayor of Philadelphia to direct the School Board to repeal its imposition of a contract, return to the bargaining table to actively negotiate a new contract between the School District and the PFT, and until the commencement date of such new contract, adhere to the terms of the previously negotiated contract which expired August 31, 2000."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225084&GUID=81054DE7-3E4F-4F2B-8E09-5B026EDD100C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2000
+
+[[actions]]
+action = "TABLED"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331104&GUID=883E3814-5D2D-4186-963B-5A90AB9370AD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331105&GUID=73397708-F0F0-4040-AF91-63E97F6E1C5D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331106&GUID=DBE5A743-DCCE-48C4-8C8E-63FD1F487EE3"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 4

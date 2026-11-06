@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-15"
+file_number = "000473"
+file_year = "2000"
+final_action = "2000-06-15"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract(s) and disposition supplement(s) of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the New Kensington - Fishtown Urban Renewal Area pursuant to a pilot program of the Redevelopment Authority which provides for the sale and development of vacant lots for residential and related reuses to community residents; authorizing the disposition of twenty three properties designated as Parcel Nos. 15, 16, 18, 19, 20, 22 through 31, 33, 34, 36, 37, 38, 40, 41, 43 also sometimes identified by house number"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224911&GUID=AB6F68F6-6D81-4E1F-8A33-EF00F125D32F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330458&GUID=1DA33E03-9901-49C1-872F-427F62EBC693"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330459&GUID=46392435-59A3-40D4-85D3-16CAE9748666"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330478&GUID=1BBF6CAC-A4E3-481D-8052-2B42F6AD89F0"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

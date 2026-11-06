@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2000-05-18"
+file_number = "000343"
+file_year = "2000"
+index_terms = ["REALTY TRANSFER TAX", "TAXES"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code ("Finance, Taxes and Collections"), by amending Chapter 19-1400 ("Realty Transfer Tax") to clarify that the definition of value in Section 19-1402(14)(b) includes a deed in lieu of foreclosure as well as the foreclosure of a mortgage by a judicial officer.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224780&GUID=BAB3883E-C4A0-4D74-85BD-F626DA37122D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329617&GUID=3AA91CFF-3279-4205-903D-E87DDC4EF631"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329618&GUID=700A95FA-D45E-4ACA-BACC-288FFC610D15"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1400 - Realty Transfer Tax, 19-1402 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,39 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2000-09-14"
+file_number = "000552"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Authorizing City Council's Public Property Committee to hold public hearings on the Philadelphia Gas Works with regard to its rates, finances, management, governance, and practices."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224990&GUID=3A9A68F3-E740-4BB3-AA93-4FF1092CFD50&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330790&GUID=4EAC4235-26B1-4F1D-A909-EDD4E6ED0565"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330791&GUID=3FD93D3F-D22B-4058-AE05-69E6A3E93907"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

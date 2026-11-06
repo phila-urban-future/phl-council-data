@@ -1,0 +1,64 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2000-09-14"
+file_number = "000551"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Authorizing City Council's Legislative Oversight Committee to hold public hearings on strategies to increase foreign immigration to Philadelphia and to improve the immigrant experience within Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224989&GUID=9570F0B3-A531-4F0A-9EC8-5CB73FB32B1D&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2000
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Legislative Oversight"
+date = "2000-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331131&GUID=33115703-81C9-4EAA-A184-5E44635A71AF"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330792&GUID=62A137DB-9AE4-45E7-8CE2-C454A8F0C2D6"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330793&GUID=11ADBC7A-2B0B-4AE5-A903-893171FD112F"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 4

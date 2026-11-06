@@ -1,0 +1,65 @@
+committee = "Committee on Public Safety"
+file_created = "2000-09-14"
+file_number = "000565"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Authorizing the Committee on Public Safety to hold hearings and investigate ways to monitor and coordinate programs for offenders adjudicated to court mandated community service."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225003&GUID=78F9AD29-3437-49A8-8B5F-517D363A633F&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2000
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2000-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331069&GUID=13C96585-322F-4CED-8576-DF3AEF19DB71"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Safety"
+date = "2000-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331245&GUID=6196CEDF-6F8C-4BE3-ADDD-9F6624BAC581"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330830&GUID=DB9D1FCA-45F9-47C0-93C4-C5D0677AD1E0"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330831&GUID=2DA4FD19-BFA9-4D2A-B215-81D777B39553"
+result = "Pass"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 3

@@ -1,0 +1,139 @@
+committee = "Committee of the Whole"
+file_created = "2000-02-03"
+file_number = "000005"
+file_year = "2000"
+final_action = "2000-03-30"
+index_terms = ["OPERATING BUDGET"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "Adopting the Operating Budget for Fiscal Year 2001."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224442&GUID=555555A8-9416-4D59-A8F0-A214FAAE8AF3&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328994&GUID=F2E05466-5803-4DCA-BAF9-892CE44AF040"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328734&GUID=44E57358-38E9-4E96-B738-18D75D5609C2"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328735&GUID=ADDF3B63-08FB-426F-A9FB-02530DA2ECBD"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328514&GUID=2E01FF26-64BC-43AB-B07A-B3D6D5E1E657"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328670&GUID=A432CFDB-3CD9-4D5A-A726-A7AFE0543F22"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328694&GUID=CE177FF4-8A15-41C0-BD16-964ED4833052"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328613&GUID=D1391953-430C-4F06-ADB8-B7F1F6952F0E"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328087&GUID=4C4A19A0-A7B4-494C-AC4C-2DBC7BC185EE"
+seq = 7
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328454&GUID=8A601753-917A-4ED3-B445-A12D3B8B205C"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328064&GUID=60E63C4D-4C4A-43D6-8F0D-21F900A16B10"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327236&GUID=6DA55A26-22E1-4FEB-9449-5A72B7387DB1"
+seq = 10
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327626&GUID=E9655936-53F9-419F-A8A7-46BF34FE1994"
+result = "Pass"
+seq = 11
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327637&GUID=C0FB90BA-AF86-4CF0-A322-99038144F0E1"
+seq = 12
+
+[[roll_calls]]
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328734&GUID=44E57358-38E9-4E96-B738-18D75D5609C2"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

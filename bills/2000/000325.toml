@@ -1,0 +1,84 @@
+committee = "Committee of the Whole"
+file_created = "2000-05-11"
+file_number = "000325"
+file_year = "2000"
+index_terms = ["STADIUMS"]
+outcome = "died"
+prime_sponsor = "cohen"
+status = "LAPSED"
+title = "Calling upon the Law & Government Committee to hold hearings on the question of public financing of new stadiums."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224762&GUID=677FF4E6-15C6-4401-93F1-23E040E86E90&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2000
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2000-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329565&GUID=D5499F72-D3ED-4C9B-93D6-ECA6E03A2909"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330434&GUID=6812D189-6E97-4746-8551-BFE6709EA7D5"
+seq = 1
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329473&GUID=1373EABD-347D-465B-8E7B-4050E0336BFA"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329474&GUID=C9F6EAE6-FA6A-4A6D-8079-EE3BFD72AD5C"
+result = "Pass"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 6

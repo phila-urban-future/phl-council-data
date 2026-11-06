@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-05-04"
+file_number = "000296"
+file_year = "2000"
+final_action = "2000-05-04"
+index_terms = ["PAID", "TIFD - SILVER CITY"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = """Agreeing to participate in the "Silver City Tax Increment Financing District," if it should be created by the Council of the City of Philadelphia in accordance with the Tax Increment Financing Act of July 11, 1990, (P.L. 465, No. 113), as amended, in the South Central Redevelopment Area, in an area generally bounded by Broad Street on the west, Carpenter Street on the north, Washington Avenue on the south, and Thirteenth Street on the east; and designating the Mayor or his designee as the City's representative for purposes of meeting with the Philadelphia Authority for Industrial Development,"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224733&GUID=4BFEEDE8-BA1F-4CB9-8CB7-DA4BBE3458BB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329332&GUID=529946C2-B33C-4CA6-979F-E5058F36E108"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329363&GUID=6F8056EE-0659-40CE-8067-C1D050371F43"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329364&GUID=5CCABFC3-1479-471E-AE01-2B33FBD90025"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

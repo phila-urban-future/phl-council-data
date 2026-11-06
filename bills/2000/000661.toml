@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2000-10-19"
+file_number = "000661"
+file_year = "2000"
+final_action = "2000-10-19"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel E-17A, in the Eastwick Urban Renewal Area - Stage "A" Industrial, containing approximately one-half acre to JLD, Inc.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225099&GUID=3443D8AA-F7B0-4674-BEED-E5438C55C63A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331253&GUID=6B2C34A4-91CB-4038-BBE1-9CB19F4F0F44"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331254&GUID=039C6B46-B68D-44D9-A6DA-4762DA305323"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331255&GUID=808E71F7-339A-4E06-BC53-F0E54E5DECB5"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

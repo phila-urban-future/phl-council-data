@@ -1,0 +1,116 @@
+committee = "Committee on Finance"
+file_created = "2000-03-02"
+file_number = "000122"
+file_year = "2000"
+final_action = "2000-03-30"
+index_terms = ["RETIREMENT CODE"]
+outcome = "passed"
+prime_sponsor = "rizzo"
+status = "ENACTED"
+title = 'Amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," by amending Section 22-1303, entitled "Exemption from Attachment," to add the German American Police Association to the list of designated payees to whom a member may direct deductions from benefits payments, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224559&GUID=4BC3940F-3610-4EBD-9ABF-B3F1B576C1E3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329006&GUID=33A17716-EBCF-4638-8D95-EAEDC8BFBAC2"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328753&GUID=286E8B4C-9EBF-43B8-AD7F-9959B4A06315"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328754&GUID=2863DD75-5939-4F74-9F0E-FECBA54CF7CA"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328679&GUID=0F3BC74A-1D0A-4E3A-A7A9-7C0A7497AF43"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328680&GUID=D10778CF-79F5-4146-BE07-4ACF4ED1AE37"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328703&GUID=29E9C581-97A8-4BCF-B6F0-5115F53F0574"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2000-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328399&GUID=1C2C9998-E4EA-44F7-908B-8C78C8926174"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328475&GUID=361F183E-D634-4606-92E3-0DE2EF753771"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328102&GUID=FFF96F5E-2568-43D8-9AC3-D078EB80F867"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "22-1303 - Exemption From Attachment, Title 22 - PUBLIC EMPLOYEES RETIREMENT CODE"
+src = "legistar"
+title_num = "22"
+
+[[roll_calls]]
+date = "2000-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328753&GUID=286E8B4C-9EBF-43B8-AD7F-9959B4A06315"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "prime"
+seq = 0

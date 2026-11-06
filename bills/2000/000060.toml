@@ -1,0 +1,33 @@
+committee = "Committee on Appropriations"
+file_created = "2000-02-10"
+file_number = "000060"
+file_year = "2000"
+index_terms = ["GENERAL FUND"]
+outcome = "died"
+prime_sponsor = "mariano"
+status = "LAPSED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2000 within the General Fund from certain or all city offices, departments, boards, and commissions to certain or all city offices, departments, boards and commissions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224496&GUID=F2D1CAF6-B640-46F3-A9FF-D3458373473E&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327698&GUID=18A8BF1D-F6F4-4662-AB3A-1A8F1DA0679D"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327779&GUID=D6127069-B4DB-4183-9D61-2C9934BBA150"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0

@@ -1,0 +1,45 @@
+committee = "Committee on Rules"
+file_created = "2000-04-27"
+file_number = "000257"
+file_year = "2000"
+index_terms = ["MOTOR VEHICLE REGISTRATION"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending the provisions of Title 21 of The Philadelphia Code, entitled "Miscellaneous," by adding a new Chapter entitled "Vehicle Registration" providing for the placement of motor vehicle registration stickers, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224694&GUID=34F26B5E-C98E-44D5-93C4-074BD3EC66E5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329214&GUID=8F709C2E-218E-43C7-A9F3-331AAE0AFFB0"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329215&GUID=B2798EF1-2046-46E7-A841-1AFE9048A66F"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "21-1500 - Motor Vehicle Registration, 21-1501 - Motor Vehicle Registration Stickers"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

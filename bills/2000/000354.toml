@@ -1,0 +1,141 @@
+committee = "Committee of the Whole"
+file_created = "2000-05-18"
+file_number = "000354"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["WAGE AND NET PROFITS TAX"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Chapter 19-1500 of The Philadelphia Code, entitled "Wage and Net Profits Tax," by exempting certain stock options from the tax, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224791&GUID=340609E5-C6F8-474F-89A1-023324D54DFF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330727&GUID=CE293137-86F0-4D63-A510-F3BFD862719C"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330394&GUID=04AF67E0-FE2C-4E41-B66F-50FA4ADB67A2"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330602&GUID=1315BDB2-AC71-4E61-A0E6-8DC35F9B116D"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330168&GUID=159B60A0-03FE-4426-BD87-2B033C46F00A"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330169&GUID=C2AAEFDD-8AFB-42ED-9D7F-F732E1DACB55"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330307&GUID=49509042-71F7-40D2-A67D-CD98B7E88F1E"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2000-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329645&GUID=E9B1B25D-A515-4C3C-ACDE-CABFCAB13766"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2000-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330138&GUID=0E63F261-0D2D-44E4-8044-21805B3F4DCB"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2000-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330139&GUID=850E3B5A-856C-4DF4-AA21-1FF257CCB933"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329631&GUID=EC3D333B-90B1-4FD0-80D7-C2C8854B6C8A"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329632&GUID=D7F027E2-E117-4986-9992-D1AC39F589DA"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "19-1500 - Wage and Net Profits Tax, 19-1501 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330602&GUID=1315BDB2-AC71-4E61-A0E6-8DC35F9B116D"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

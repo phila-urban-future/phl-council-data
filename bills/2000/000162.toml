@@ -1,0 +1,128 @@
+committee = "Committee on Streets and Services"
+file_created = "2000-03-23"
+file_number = "000162"
+file_year = "2000"
+final_action = "2000-05-04"
+index_terms = ["SIDEWALK SALES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Section 9-205 of The Philadelphia Code, entitled "Sidewalk Sales" by prohibiting sidewalk sales at various locations within the area bounded by Reed street, Twenty-first street, Morris street, and Twenty-fifth street, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224599&GUID=D0FA7700-0E4A-4A75-8B46-37095AF5D399&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329514&GUID=300F92DC-078B-4C15-8B7F-3308C8584BDA"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329288&GUID=ED9BD7EB-0232-4DBD-A259-59DD6F6ECA41"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329393&GUID=4E8D74C2-21FE-4867-AB71-1E2C6F2FCE80"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329218&GUID=2E6C8351-3894-470B-B80C-91F2ED586E18"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329219&GUID=A876C125-72B4-4AFA-A75C-EFFB04DDD822"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329236&GUID=16F5F7E1-4F00-4CFE-9AC2-6A0DF9738DB1"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2000-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328977&GUID=816E7EE2-A380-4BAD-924A-44295F50B40C"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2000-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329190&GUID=B4C16F5C-857F-4875-AAB3-9E3C0A915CCC"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328631&GUID=7590499F-C3D5-4261-8073-A17A9053C496"
+result = "Pass"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328632&GUID=BA343E6A-E0AB-4BA9-82BD-AC7D2F416B7D"
+seq = 9
+
+[[code_sections]]
+section_ref = "9-205 - Sidewalk Sales"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329393&GUID=4E8D74C2-21FE-4867-AB71-1E2C6F2FCE80"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

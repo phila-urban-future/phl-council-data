@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2000-05-18"
+file_number = "000371"
+file_year = "2000"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'To amend the Philadelphia Zoning Maps, by changing the zoning designation of a certain area of land located in the 8th Ward and within the area bounded by Spruce street, South Fifteenth street, Latimer street, and a line parallel to and one-hundred ten feet west of South Fifteenth street from Class "C-4" Commercial to Class "C-5" Commercial and exempting this area of land from certain provisions of Section 14-305 of The Philadelphia Code entitled "C-4" and "C-5" Commercial in order to permit the construction of a parking garage adjacent to the new Regional Performing Arts Center and to facilit'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224808&GUID=8237535E-2022-4C8B-B195-BCC709D40CAA&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329702&GUID=6B6783CA-E990-4CC7-87F4-2C7C38680A9F"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329703&GUID=8701E8B7-E048-475D-ABA7-63EE78161C71"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

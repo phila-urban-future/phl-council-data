@@ -1,0 +1,59 @@
+committee = "Committee on Public Safety"
+file_created = "2000-05-11"
+file_number = "000313"
+file_year = "2000"
+index_terms = ["MINORS"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," by amending Chapter 10-300, entitled "Minors," by amending Section 10-303 entitled "Unlawful Conduct of Minors" and Section 10-304, entitled "Unlawful Conduct of Parents," by amending the hours of curfew, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224750&GUID=53B909CC-0F53-40CB-A315-907175F96742&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2000-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331243&GUID=0A4F1581-7B18-4B19-89AF-0D1D5CD0AD85"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Safety"
+date = "2000-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331244&GUID=73B3DC57-BF1D-4918-8A47-FB2AB29AACA1"
+seq = 1
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329440&GUID=99432920-34E9-464F-8482-9D1B85198C47"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329441&GUID=517775AB-A080-4213-8B66-A0D97A9507DD"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "10-300 - Minors, 10-303 - Unlawful Conduct of Minors, 10-304 - Unlawful Conduct of Parents"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

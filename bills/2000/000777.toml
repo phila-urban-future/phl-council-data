@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2000-12-07"
+file_number = "000777"
+file_year = "2000"
+final_action = "2000-12-07"
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving a change to the Institutional Development Plan for the Divinity School Institutional Development District bounded by Locust street, Forty-second street, Spruce street and Forty-third street."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225215&GUID=14C665BA-A45B-44A6-80AD-F5E2ED746C3F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332413&GUID=51D9E581-DB5A-48DB-845B-2BFCA76B1115"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332414&GUID=791DB139-9C21-4591-822E-936C0D04CBAF"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332431&GUID=F6F5F95B-A740-4FB8-9DE8-27BF44557CE1"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

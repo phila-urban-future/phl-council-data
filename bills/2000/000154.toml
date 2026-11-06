@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2000-03-16"
+file_number = "000154"
+file_year = "2000"
+final_action = "2000-03-16"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Designating Sunday, March 26, 2000 as "Knights of Columbus Day" in the City of Philadelphia.'
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224591&GUID=D6934144-2979-44A4-843F-7371551450E9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328498&GUID=147A22A8-A824-442A-AC6C-53147B9CB8A9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328499&GUID=526A7FF9-A131-46A3-BB41-E2C726B58BF9"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328500&GUID=8911D270-2F09-417D-BFE2-8D0753A7C211"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1

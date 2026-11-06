@@ -1,0 +1,121 @@
+committee = "Committee on Public Safety"
+file_created = "2000-03-16"
+file_number = "000149"
+file_year = "2000"
+final_action = "2000-05-18"
+index_terms = ["MINORS", "WEAPONS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity" by adding a new Section 10-828 entitled "Prohibition on Sale of Box Cutters and Similar Utility Knives to Persons Under the Age of Eighteen," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224586&GUID=D50F0764-674E-4A6B-B0A8-A9A14AF04FFB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329738&GUID=4F1343AD-0366-4F1F-A47D-3314FCBBE265"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329516&GUID=E9843210-5064-4F87-8108-92328C2CE63E"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329555&GUID=3866CF1D-76D3-4B4A-9B9C-CF67EC3B94F6"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329488&GUID=29DAC941-7B09-4571-B449-031560D84D14"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329489&GUID=B21DBE1B-EF0B-4B75-9CD1-3B2BE8314543"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329490&GUID=E38BBF2D-82E6-4AD2-A497-A497DD0CDAAF"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Safety"
+date = "2000-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329194&GUID=00F5BE93-07C8-4232-B30E-29D6931232B9"
+seq = 6
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328485&GUID=6AA3F366-DEC7-45E5-8C92-5BA5F4B21F66"
+result = "Pass"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328486&GUID=AE82A6CD-63CD-4203-951A-6CC14DE3BDC3"
+seq = 8
+
+[[code_sections]]
+section_ref = "10-828 - Prohibition on Sale of Box Cutters and Similiar Utility Knives to Persons Under the Age of Eighteen, Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329555&GUID=3866CF1D-76D3-4B4A-9B9C-CF67EC3B94F6"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

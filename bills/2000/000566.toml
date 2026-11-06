@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2000-09-14"
+file_number = "000566"
+file_year = "2000"
+final_action = "2000-09-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council, Bill No. 000088, entitled, "An Ordinance amending Title 17 of The Philadelphia Code, relating to the 'Contracts and Procurement,' by amending Chapter 17-500, entitled 'Goals for the Participation of Minority, Female and Disabled Owned Business in City Contracts' to extend the life of the Minority Business Enterprise Council ('MBEC'), grant authority to MBEC to monitor participation of minority, female, disabled owned business and socially and economically disadvantaged individuals in all City contracts, City Agencies and Quasi-Public Agencies, and to"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225004&GUID=0DAEE6A7-ED3F-47DA-B35F-9E78565AEA8E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330740&GUID=35A81D54-6CDB-4698-8B93-CF9B16FE9185"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330741&GUID=5FDDEDE2-7807-48DB-8BFB-44544B06535D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330742&GUID=281F7A64-C8C0-4723-9A00-99DB0A24583B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "17-500 - Goals for the Pariticipation of Minority, Female and Disabled Owned Businesses in City Contracts"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

@@ -1,0 +1,110 @@
+committee = "CITY COUNCIL"
+file_created = "2000-05-18"
+file_number = "000353"
+file_year = "2000"
+final_action = "2000-06-22"
+index_terms = ["AGREEMENTS", "PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = "Approving a Third Lease Amendment Agreement between Philadelphia Gas Works by Philadelphia Facilities Management Corporation, solely in its capacity as operator and manager of the City-owned Philadelphia Gas Works, and the Philadelphia Regional Port Authority for premises known as PGW Lot #1, located near the intersection of Delaware avenue and Tioga street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224790&GUID=37E87A2C-B472-42E9-B665-7C9BF7129F68&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-08-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330684&GUID=02B2A501-720B-454B-8DD2-E56A8CC08920"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330393&GUID=C0DD3D75-2967-449C-ACAD-4AF35DCAAE3D"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330621&GUID=09739A79-E875-413D-829E-8E4A1251150A"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330204&GUID=AEB55D67-6F38-49CB-9AC7-DE0FA15F20BB"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330205&GUID=2D4F1868-D050-47FA-A2BC-31150EE3485C"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330312&GUID=30AAB035-2AEF-4AAC-85E8-6BA71D3EE2B4"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Property and Public Works"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329603&GUID=8EC38391-F15C-4BF0-8723-30E1E779CA65"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Property and Public Works"
+date = "2000-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330084&GUID=480D0641-5E0D-4453-AD72-5081026B74BB"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329634&GUID=8ECB78A8-4B3F-4B89-A858-3D8E9B868E47"
+result = "Pass"
+seq = 8
+
+[[roll_calls]]
+date = "2000-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330621&GUID=09739A79-E875-413D-829E-8E4A1251150A"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

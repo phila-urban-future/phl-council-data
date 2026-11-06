@@ -1,0 +1,59 @@
+committee = "Committee of the Whole"
+file_created = "2000-11-16"
+file_number = "000727"
+file_year = "2000"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps, by changing the zoning designations of certain areas of land located within an area bounded by Hartranft street, Twentieth street, Pattison avenue and Broad street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225165&GUID=75FAEDEC-B953-4710-B1F5-764283238AF4&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2000
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2000-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332112&GUID=B961AA15-D9AB-45B7-985B-B4C05F1EAF20"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "Committee of the Whole"
+date = "2000-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332127&GUID=FDC7866A-9DEB-41FD-A69B-01DA6917ADCF"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331911&GUID=5269A9D2-3F3D-4BC8-A87F-60C49DCE7718"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331912&GUID=8A972701-FA36-49A6-A3C0-72F1373E1E68"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

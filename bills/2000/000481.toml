@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-15"
+file_number = "000481"
+file_year = "2000"
+final_action = "2000-06-15"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of Central Tioga Urban Renewal Area, identified by house number and street address as 1721 West Tioga street and authorizing the Redevelopment Authority to execute the redevelopment contract with Tioga Housing Four, L.P. and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224919&GUID=E685E1FD-D989-4E6C-A98C-1E8B10206115&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330498&GUID=FD7A58AE-DD99-43E1-BEA6-D3618230A730"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330499&GUID=CC431A54-8420-4709-8C04-1B7D854666DC"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330500&GUID=946AABAE-D4F2-445E-9917-BFBB7AD6112A"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

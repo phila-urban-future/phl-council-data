@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2000-02-17"
+file_number = "000090"
+file_year = "2000"
+final_action = "2000-02-17"
+index_terms = ["HOMELESS"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Authorizing the Office of Emergency Shelter and Services to apply on behalf of the City of Philadelphia to the Department of Community and Economic Development, Commonwealth of Pennsylvania, for funds for a project for the prevention and alleviation of homelessness in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224527&GUID=8C153213-0D97-4988-8763-363B71834268&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327808&GUID=796C1E1C-1F31-4928-835E-F444A83BF835"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327918&GUID=A59C2748-1A4E-4ACC-8D9E-318246AA46C4"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6327919&GUID=0A8EFA1D-C642-49BF-AD3E-CF5C9AF5A888"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

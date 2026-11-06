@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2000-06-15"
+file_number = "000471"
+file_year = "2000"
+final_action = "2000-06-15"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia which includes, inter alia, the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 175 also sometimes identified by respective house number and street address as 1026 South Colorado street and a portion of the Point Breeze East Urban Renewal Area designated as Parcel Nos. 32 and 33 also sometimes identified by respective house number and street address for Parcel No. 32 as 1437 South Hicks street and for Parcel No"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224909&GUID=C9ECEBE3-2A66-4893-86F2-E47DD3C93D0B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2000
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330463&GUID=A453F0D3-D9DB-48B8-ADA3-B973433CD1B3"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330464&GUID=72CC1181-8C1D-450D-BBC1-FBC636681368"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330465&GUID=91B96F8B-4E15-412A-9960-628221923628"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

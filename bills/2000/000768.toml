@@ -1,0 +1,38 @@
+committee = "Committee on Public Safety"
+file_created = "2000-12-07"
+file_number = "000768"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by adding a new Section prohibiting the ownership, use, possession or sale within the City of Philadelphia of any motor vehicle that uses tinted glass, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225206&GUID=58A31500-B9B4-48B9-AE61-1FE47BE26C32&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332369&GUID=E02E3D64-F7A9-4A4B-B47B-639FFBA3EBD6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332370&GUID=B3CD7D67-65B0-405A-9C97-F4152E767EFC"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-800 - Safety, 10-830 - Tinted Glass on Motor Vehicles"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0

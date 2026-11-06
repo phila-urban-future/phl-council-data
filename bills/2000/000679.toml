@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2000-11-02"
+file_number = "000679"
+file_year = "2000"
+final_action = "2000-12-14"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ENACTED"
+title = 'Amending Title 14 of The Philadelphia Code, relating to "Zoning and Planning," by amending Chapter 14-1600, entitled "Miscellaneous," by amending Section 14-1616, entitled "East Falls Special District Controls," by expanding the area subject to the controls, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225117&GUID=395C38C1-C3F4-487D-9B17-DD36482629AE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332627&GUID=45E27BE9-0F1E-4562-87E6-2D6A088EDFC0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332393&GUID=CC4D9EB1-99A3-4476-BB12-B8A1BF3A5B69"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332523&GUID=7D91FC9D-4743-43ED-A0E2-BA2F7644E8F8"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332266&GUID=0B784C5B-BD5E-4BB2-B829-0E0B0BA477C9"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332267&GUID=80F7557A-8394-428E-A768-12E834C64700"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332294&GUID=40E0F491-76A3-43F3-B0A9-325E278F0241"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2000-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331300&GUID=44FA40C3-C02A-4208-902F-23C15052C866"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2000-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332089&GUID=E041C584-9095-4538-9042-236D99E5DF75"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2000-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332090&GUID=1C69A08A-86CE-4827-AE50-BAAAADA229AF"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331350&GUID=C56DFB6C-FDE4-40E3-B030-F5DEB0E615A6"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331351&GUID=60E6EE76-9A21-458B-84B6-9405889266B9"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "14-1600 - Miscellaneous, 14-1616 - East Falls Special District Controls, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332523&GUID=7D91FC9D-4743-43ED-A0E2-BA2F7644E8F8"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

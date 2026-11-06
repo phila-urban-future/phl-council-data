@@ -1,0 +1,95 @@
+committee = "CITY COUNCIL"
+file_created = "2000-03-02"
+file_number = "000123"
+file_year = "2000"
+final_action = "2000-03-02"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = """Honoring the ALS Hope Foundation for its work in the research and treatment of "Lou Gehrig's Disease.""""
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224560&GUID=30D23DCD-F169-4627-96AD-522F1AF2A3AE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328244&GUID=7EE08BA2-31BC-4193-A846-3C517BE5F69D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328245&GUID=B8444B4D-B348-43DC-B1F1-BCF24CC33A48"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2000-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328246&GUID=A47401BA-2C38-40B9-ABD0-5B9BFB4CF305"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 9

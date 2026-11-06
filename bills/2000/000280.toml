@@ -1,0 +1,131 @@
+committee = "Committee on Finance"
+file_created = "2000-05-04"
+file_number = "000280"
+file_year = "2000"
+final_action = "2000-06-08"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = "Approving the Fiscal Year 2000 Capital Budget providing for expenditures for the capital purposes of the Philadelphia Gas Works, including the supplying of funds to be obtained in connection therewith, and rejecting the Forecast for Fiscal Years 2001 through 2005."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224717&GUID=389C46F8-FC94-4E51-BB12-71BBB93AA96B&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2000-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330440&GUID=D8C5E52A-7D1C-41FB-A3A9-2559F6C4375B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329880&GUID=6E02C80F-CD34-4E2A-A1D6-D83C647D76A2"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330011&GUID=52713D5E-E35E-4000-8401-F7B5FD03FB45"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329819&GUID=72A2D233-2A42-406E-8F94-DC5BC161983F"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329822&GUID=87634A18-DFCC-4037-92E1-BA591BCFCDD6"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329838&GUID=0DFA3CB7-CE2B-4902-9FAA-324DB57C18A8"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329731&GUID=9AF2A219-EC25-40F7-AD6F-4CA82631B7FD"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329733&GUID=0435F565-93D8-479C-8B53-D4C909D03A74"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329417&GUID=A640A082-EE8A-40B3-A008-7AD3AF2C627C"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2000-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329526&GUID=C9050495-4311-4067-8594-607982D30D97"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329325&GUID=4C734338-9396-4767-8997-A5C15D183BB6"
+seq = 10
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2000-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329326&GUID=830628DD-EE41-4590-8DB4-CCEE4AF45A47"
+result = "Pass"
+seq = 11
+
+[[roll_calls]]
+date = "2000-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330011&GUID=52713D5E-E35E-4000-8401-F7B5FD03FB45"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

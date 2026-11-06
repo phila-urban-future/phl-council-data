@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2000-09-14"
+file_number = "000549"
+file_year = "2000"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 16 of The Philadelphia Code, relating to the "Public Property" by adding a new section 16-600 entitled "Development Districts" to grant the Redevelopment Authority of the City of Philadelphia the authority to create development districts that will waive the certain procedural challenges to condemnation within a development district, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224987&GUID=C4EB118B-CB73-4B61-803E-98A6DB76A79F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330787&GUID=2B0EAF1F-6F0A-44A5-A4A0-B43209A9C01E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330788&GUID=8A0BD42E-8710-48B7-9644-5FF9A6ED3E50"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-600 - Prohibited Uses, 16-601 - Legislative Findings, 16-602 - Definitions, 16-604 - Notice of Hearings"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

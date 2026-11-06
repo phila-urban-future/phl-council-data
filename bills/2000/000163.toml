@@ -1,0 +1,57 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2000-03-23"
+file_number = "000163"
+file_year = "2000"
+index_terms = ["NAMING OF PUBLIC PROPERTY", "PUBLIC PROPERTY"]
+outcome = "died"
+prime_sponsor = "mariano"
+status = "LAPSED"
+title = 'Amending Title 16 of the Philadelphia Code, entitled "Public Property" providing for prohibited naming of public property.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1224600&GUID=1B5815B9-BE44-4CDB-AEF5-281FF352E908&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328633&GUID=8D5F47BD-B022-4A8A-BA2A-6FFBA7262002"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6328634&GUID=1E8D7713-1A7E-4070-B338-2390995526EA"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-600 - Prohibited Uses, 16-601 - Legislative Findings, 16-602 - Definitions, 16-603 - Prohibited Naming of Public Property, Title 16 - PUBLIC PROPERTY"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3

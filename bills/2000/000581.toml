@@ -1,0 +1,128 @@
+committee = "Committee on Finance"
+file_created = "2000-09-21"
+file_number = "000581"
+file_year = "2000"
+final_action = "2000-12-14"
+index_terms = ["PAYROLL DEDUCTIONS"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Section 19-203 of The Philadelphia Code entitled "Payroll Deductions," by adding a new subsection permitting certain City employees to authorize additional payroll deductions, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225019&GUID=7D6EE266-F354-4918-90F1-B2AFF805A1FB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2000
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332620&GUID=1C500D28-5703-4762-A031-EF9D727FA929"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332385&GUID=C4AE703C-1D55-40C1-A7E5-237676247A9B"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332524&GUID=EF26B5C3-2158-457D-8897-923687347B53"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332272&GUID=16D5F188-8EC0-41FC-A658-387A750CEE0B"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332273&GUID=89140386-6675-4F61-AA6C-62E98B72A842"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2000-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332293&GUID=20284E51-D687-4A66-AE6E-B47F87772B6F"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2000-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6331299&GUID=9C3F693C-9671-487A-AE67-81E497B38A7D"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2000-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332255&GUID=438953C3-10D2-4DDD-8AC4-75ED5BC78892"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2000-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330867&GUID=4771437F-3F92-4F99-9FE0-6A99B47FCE72"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2000-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330868&GUID=276CBA0C-E75E-4B18-821A-09347EE2A431"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-203 - Payroll Deductions"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2000-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332524&GUID=EF26B5C3-2158-457D-8897-923687347B53"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
