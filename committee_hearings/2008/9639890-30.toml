@@ -5,10 +5,12 @@ hearing_date = "2008-05-12"
 listed_date = "2008-05-12"
 transcript_key = "9639890-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9639890?docType=30&FileName=ru051208.pdf"
 
 [[motions]]
 file_numbers = ["080377", "080401"]
+legistar_action_matched = ["080377", "080401"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080401"]
+legistar_action_matched = ["080401"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080362", "080401"]
+legistar_action_matched = ["080362", "080401"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080362"]
+legistar_action_matched = ["080362"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

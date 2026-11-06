@@ -5,10 +5,12 @@ hearing_date = "2008-04-03"
 listed_date = "2008-04-03"
 transcript_key = "1927398-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1927398?docType=30&FileName=ce040308.pdf"
 
 [[motions]]
 file_numbers = ["080021"]
+legistar_action_matched = ["080021"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080021"]
+legistar_action_matched = ["080021"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

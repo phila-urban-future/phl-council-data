@@ -6,10 +6,12 @@ listed_date = "2008-06-11"
 members_present = ["clarke_darrell", "jones", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "8114338-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8114338?docType=30&FileName=pr061108.pdf"
 
 [[motions]]
 file_numbers = ["080427"]
+legistar_action_matched = ["080427"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

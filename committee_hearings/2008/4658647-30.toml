@@ -6,10 +6,12 @@ listed_date = "2008-03-27"
 members_present = ["clarke_darrell", "jones", "kenney", "krajewski", "miller", "rizzo"]
 transcript_key = "4658647-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4658647?docType=30&FileName=ps032708.pdf"
 
 [[motions]]
 file_numbers = ["080015"]
+legistar_action_matched = ["080015"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080016"]
+legistar_action_matched = ["080016"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080017"]
+legistar_action_matched = ["080017"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080018-A"]
+legistar_action_matched = ["080018-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080018-A", "080032-A"]
+legistar_action_matched = ["080018-A", "080032-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080033"]
+legistar_action_matched = ["080033"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080034"]
+legistar_action_matched = ["080034"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -276,6 +284,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080035-A"]
+legistar_action_matched = ["080035-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -314,6 +323,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080036"]
+legistar_action_matched = ["080036"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 9

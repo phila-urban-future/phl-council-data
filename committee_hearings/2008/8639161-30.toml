@@ -6,10 +6,12 @@ listed_date = "2008-12-03"
 members_present = ["blackwell", "dicicco", "goode", "green_bill", "greenlee", "kenney", "o_neill", "reynolds_brown", "tasco"]
 transcript_key = "8639161-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8639161?docType=30&FileName=fi120308.pdf"
 
 [[motions]]
 file_numbers = ["080882"]
+legistar_action_matched = ["080882"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080882"]
+legistar_action_matched = ["080882"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

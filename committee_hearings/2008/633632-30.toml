@@ -6,10 +6,12 @@ listed_date = "2008-05-22"
 members_present = ["clarke_darrell", "goode", "kelly", "krajewski", "miller", "quinones_sanchez", "rizzo"]
 transcript_key = "633632-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/633632?docType=30&FileName=ap052208.pdf"
 
 [[motions]]
 file_numbers = ["080470"]
+legistar_action_matched = ["080470"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080471"]
+legistar_action_matched = ["080471"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080472"]
+legistar_action_matched = ["080472"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

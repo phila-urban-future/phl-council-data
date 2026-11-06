@@ -6,10 +6,12 @@ listed_date = "2008-06-03"
 members_present = ["clarke_darrell", "dicicco", "greenlee", "krajewski", "miller"]
 transcript_key = "3648644-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3648644?docType=30&FileName=pp060308.pdf"
 
 [[motions]]
 file_numbers = ["080499"]
+legistar_action_matched = ["080499"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

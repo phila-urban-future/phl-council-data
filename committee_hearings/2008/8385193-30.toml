@@ -5,10 +5,12 @@ hearing_date = "2008-06-10"
 listed_date = "2008-06-10"
 transcript_key = "8385193-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8385193?docType=30&FileName=lg061008.pdf"
 
 [[motions]]
 file_numbers = ["080468-A"]
+legistar_action_matched = ["080468-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080468-A"]
+legistar_action_matched = ["080468-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080169", "080468-A", "089169"]
+legistar_action_matched = ["080169", "080468-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080169", "080181", "080468-A"]
+legistar_action_matched = ["080169", "080181", "080468-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080181"]
+legistar_action_matched = ["080181"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080181", "080468-A"]
+legistar_action_matched = ["080181", "080468-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

@@ -5,10 +5,12 @@ hearing_date = "2008-06-10"
 listed_date = "2008-06-10"
 transcript_key = "8404988-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8404988?docType=30&FileName=ps061008.pdf"
 
 [[motions]]
 file_numbers = ["080425"]
+legistar_action_matched = ["080425"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

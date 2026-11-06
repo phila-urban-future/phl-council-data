@@ -6,10 +6,12 @@ listed_date = "2008-12-08"
 members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "kenney", "miller"]
 transcript_key = "9502833-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9502833?docType=30&FileName=ru120808.pdf"
 
 [[motions]]
 file_numbers = ["080881"]
+legistar_action_matched = ["080881"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

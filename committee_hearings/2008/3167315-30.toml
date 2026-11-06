@@ -6,10 +6,12 @@ listed_date = "2008-06-02"
 members_present = ["dicicco", "goode", "green_bill", "greenlee", "kenney"]
 transcript_key = "3167315-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3167315?docType=30&FileName=lc060208.pdf"
 
 [[motions]]
 file_numbers = ["080148"]
+legistar_action_matched = ["080148"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080148"]
+legistar_action_matched = ["080148"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

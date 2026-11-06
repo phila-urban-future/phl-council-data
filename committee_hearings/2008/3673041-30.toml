@@ -6,10 +6,12 @@ listed_date = "2008-03-05"
 members_present = ["clarke_darrell", "goode", "green_bill", "jones", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "3673041-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3673041?docType=30&FileName=ce030508.pdf"
 
 [[motions]]
 file_numbers = ["080023"]
+legistar_action_matched = ["080023"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2008-06-12"
 members_present = ["blackwell", "clarke_darrell", "goode", "greenlee", "jones", "kelly", "kenney", "krajewski", "miller", "o_neill", "rizzo", "tasco", "verna_anna"]
 transcript_key = "3943092-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3943092?docType=30&FileName=wh061208.pdf"
 
 [[motions]]
 file_numbers = ["080553"]
+legistar_action_matched = ["080553"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080554"]
+legistar_action_matched = ["080554"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

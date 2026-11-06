@@ -5,10 +5,12 @@ hearing_date = "2008-02-28"
 listed_date = "2008-02-28"
 transcript_key = "4078164-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4078164?docType=30&FileName=ss022807.pdf"
 
 [[motions]]
 file_numbers = ["080131"]
+legistar_action_matched = ["080131"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["080131"]
+legistar_action_matched = ["080131"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["080132", "080133"]
+legistar_action_matched = ["080132", "080133"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080133"]
+legistar_action_matched = ["080133"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080030"]
+legistar_action_matched = ["080030"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080031"]
+legistar_action_matched = ["080031"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080086"]
+legistar_action_matched = ["080086"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080086"]
+legistar_action_matched = ["080086"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080019"]
+legistar_action_matched = ["080019"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080081"]
+legistar_action_matched = ["080081"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 10

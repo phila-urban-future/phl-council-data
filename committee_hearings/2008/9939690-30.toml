@@ -6,10 +6,12 @@ listed_date = "2008-04-17"
 members_present = ["dicicco", "goode", "greenlee", "kenney"]
 transcript_key = "9939690-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9939690?docType=30&FileName=lg041708.pdf"
 
 [[motions]]
 file_numbers = ["080320"]
+legistar_action_matched = ["080320"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080336"]
+legistar_action_matched = ["080336"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

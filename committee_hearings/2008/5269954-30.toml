@@ -6,10 +6,12 @@ listed_date = "2008-11-01"
 members_present = ["dicicco", "goode", "greenlee", "kelly", "kenney", "reynolds_brown", "verna_anna"]
 transcript_key = "5269954-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5269954?docType=30&FileName=ru110108.pdf"
 
 [[motions]]
 file_numbers = ["080741"]
+legistar_action_matched = ["080741"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080742"]
+legistar_action_matched = ["080742"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

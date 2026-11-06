@@ -6,10 +6,12 @@ listed_date = "2008-06-12"
 members_present = ["clarke_darrell", "greenlee", "kenney", "krajewski", "miller", "o_neill", "rizzo"]
 transcript_key = "9325973-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9325973?docType=30&FileName=pp061208.pdf"
 
 [[motions]]
 file_numbers = ["080541"]
+legistar_action_matched = ["080541"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080541"]
+legistar_action_matched = ["080541"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2008-02-12"
 members_present = ["clarke_darrell", "dicicco", "jones", "kenney", "o_neill", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "5917492-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5917492?docType=30&FileName=pr021208.pdf"
 
 [[motions]]
 file_numbers = ["080084"]
+legistar_action_matched = ["080084"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080084"]
+legistar_action_matched = ["080084"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080078"]
+legistar_action_matched = ["080078"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080078"]
+legistar_action_matched = ["080078"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

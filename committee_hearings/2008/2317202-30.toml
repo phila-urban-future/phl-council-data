@@ -6,10 +6,12 @@ listed_date = "2008-09-23"
 members_present = ["clarke_darrell", "goode", "greenlee", "kelly", "kenney", "miller", "reynolds_brown", "verna_anna"]
 transcript_key = "2317202-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2317202?docType=30&FileName=ru092308.pdf"
 
 [[motions]]
 file_numbers = ["080376"]
+legistar_action_matched = ["080376"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

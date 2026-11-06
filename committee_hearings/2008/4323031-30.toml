@@ -6,10 +6,12 @@ listed_date = "2008-05-08"
 members_present = ["dicicco", "green_bill", "jones", "kenney", "o_neill", "reynolds_brown", "rizzo"]
 transcript_key = "4323031-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4323031?docType=30&FileName=te050808.pdf"
 
 [[motions]]
 file_numbers = ["080407"]
+legistar_action_matched = ["080407"]
 motion = "other"
 outcome = "carried"
 seq = 1

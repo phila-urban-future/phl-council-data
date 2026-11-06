@@ -6,10 +6,12 @@ listed_date = "2008-03-05"
 members_present = ["clarke_darrell", "goode", "jones", "kelly", "kenney", "krajewski", "miller", "quinones_sanchez"]
 transcript_key = "3231729-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3231729?docType=30&FileName=ap030508.pdf"
 
 [[motions]]
 file_numbers = ["080150"]
+legistar_action_matched = ["080150"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080151"]
+legistar_action_matched = ["080151"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080152"]
+legistar_action_matched = ["080152"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080153"]
+legistar_action_matched = ["080153"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
