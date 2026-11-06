@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-12"
+file_number = "180353"
+file_year = "2018"
+final_action = "2018-04-19"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house numbers and street addresses as 1029-1031 Mount Vernon street and 1028 Lemon street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Yung King Lau and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3476385&GUID=981E4353-A534-42AC-862C-DD47919391CE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15108967&GUID=D8032521-FA53-4BC0-BC30-BFED3C686302"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15130902&GUID=0A18DE20-A2CC-40C8-B0C8-CC032E8202AE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

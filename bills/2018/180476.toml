@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-10"
+file_number = "180476"
+file_year = "2018"
+final_action = "2018-05-17"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Calling for a Philadelphia Historic Marker on the campus of Temple University, on the northeast corner of 13th Street and Cecil B. Moore Avenue, to commemorate Edith "Edie" Windsor with a dedication on September 12, 2018, the First Anniversary of her passing.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3500512&GUID=A455F91E-204E-4E40-A604-617A40E6CB66&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15251969&GUID=ED3034B8-3FE1-4185-A904-472BE47DF015"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15277903&GUID=DE563CB9-38CB-4117-90E9-69D98EB8A5C4"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

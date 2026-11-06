@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-17"
+file_number = "180535"
+file_year = "2018"
+final_action = "2018-05-24"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Twenty-Fifth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Philadelphia Redevelopment Authority to dispose of such properties for rehabilitation and/or improvements in accordance with the terms of Chapter l6-400 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3506554&GUID=420A2EC9-110F-48AC-8F91-C04A28F8F3EA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15291005&GUID=B8580AFB-F8EF-45D1-BAF4-F588BC7D7577"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15330556&GUID=33DE0023-9E19-481F-9FC4-2B3425CF07FB"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

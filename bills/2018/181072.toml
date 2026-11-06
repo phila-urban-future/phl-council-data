@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-12-06"
+file_number = "181072"
+file_year = "2018"
+final_action = "2018-12-06"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring Odath Baker on his 102nd Birthday and Congratulating him for his stellar voting record."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3774180&GUID=768E30F5-E54A-4508-A2E9-E2C073786F27&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694591&GUID=4E261CEA-4FA3-4D9C-AD92-5ADDBD288ED5"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694737&GUID=EAFACC0F-7FA1-476C-AF54-CA05FB09C711"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

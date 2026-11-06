@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-09-13"
+file_number = "180781"
+file_year = "2018"
+final_action = "2018-09-13"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 180077, entitled "An Ordinance amending Chapter 19-2600 of The Philadelphia Code, entitled 'Business Privilege Taxes,' by eliminating for new businesses the requirement to make an estimated payment when filing a return for their first tax year of business operations and allowing the estimated payment in succeeding years to be made in quarterly installments, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678710&GUID=D68AD656-74BA-421E-9A67-F859E1B8E679&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209438&GUID=F1679E74-4F85-4F73-A8E9-2616BD391B12"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209561&GUID=E49DC925-2FA1-419B-AB53-7F59B6B70C10"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0

@@ -1,0 +1,51 @@
+committee = "Committee on Education"
+file_created = "2018-04-26"
+file_number = "180407"
+file_year = "2018"
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Authorizing the Committee on Education to conduct hearings regarding the financial state of the Philadelphia Parking Authority and the allocation of Parking Authority funds to the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3488010&GUID=FB31D785-042B-4624-BEA3-33F264ADC1F9&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203844&GUID=DD3EFECD-82C6-4B5D-A4FF-2877C6001DBA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203906&GUID=C9E880C5-1828-42D1-90FE-D635FFD6C1B9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

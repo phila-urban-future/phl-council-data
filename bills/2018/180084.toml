@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2018-02-01"
+file_number = "180084"
+file_year = "2018"
+final_action = "2018-02-15"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing Philadelphia to officially join the National Stepping Up Initiative, to reduce the number of people with mental illnesses in jails."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3334218&GUID=CF55264E-F4D0-45C0-B84B-A1427911902B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14776294&GUID=D9767425-9B11-493B-B75B-5F1690DD2D70"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14766417&GUID=6E6D8778-17CD-4139-8D6B-5AED5B63F70C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4

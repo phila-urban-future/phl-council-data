@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-11-15"
+file_number = "181016"
+file_year = "2018"
+final_action = "2018-11-29"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1302 South Cleveland Street located in the Second Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3756204&GUID=235737B5-26B7-407D-B48A-F9D9E358154E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16571220&GUID=6AFBC418-CA43-42D3-9F10-B6DD3D80EA3F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16615685&GUID=0B3CAD50-5BB3-45BA-AE19-9E20192F843C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

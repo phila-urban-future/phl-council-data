@@ -1,0 +1,65 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2018-10-25"
+file_number = "180938"
+file_year = "2018"
+final_action = "2019-03-28"
+index_terms = ["CITY-OWNED PARCELS", "LEAD-BASED PAINT"]
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ENACTED"
+title = "Amending Title 16 of The Philadelphia Code, entitled “Public Property,” by adding a new section requiring that certain renovation projects involving City-owned or occupied buildings, or the use of City capital dollars, be certified as lead free or lead safe prior to the completion of the renovation project; all under terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3710538&GUID=6B1E0DDB-22AD-4A49-9B3C-254C44DE85A9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2019
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17579057&GUID=A2416542-6F73-4B9C-8C4A-F34F8DCE6E40"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2019-03-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16414884&GUID=6C2C9DB6-2197-4C58-A371-124944728303"
+seq = 1
+
+[[actions]]
+body = "Committee on Public Health and Human Services"
+date = "2019-03-19"
+seq = 2
+
+[[actions]]
+body = "Committee on Public Health and Human Services"
+date = "2019-03-19"
+seq = 3
+
+[[actions]]
+body = "Committee on Public Health and Human Services"
+date = "2019-03-19"
+seq = 4
+
+[[actions]]
+body = "Committee on Public Health and Human Services"
+date = "2019-03-19"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-10-25"
+result = "Pass"
+seq = 6
+
+[[code_sections]]
+section_ref = "16-300 - Maintenance and Supervision, Title 16 - PUBLIC PROPERTY"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0

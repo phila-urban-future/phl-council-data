@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-07"
+file_number = "180615"
+file_year = "2018"
+final_action = "2018-06-14"
+index_terms = ["PHILADELPHIA LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2006 N. Woodstock Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3523293&GUID=BFA42E38-26C3-4356-B4D4-DD70734D3035&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15393342&GUID=B8EB811F-4948-469A-9D0B-2FFCC404BEC3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15409453&GUID=576A6297-F21D-49F8-A72D-EE2D48FA272A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

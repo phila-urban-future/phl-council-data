@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-07"
+file_number = "180614"
+file_year = "2018"
+final_action = "2018-06-14"
+index_terms = ["PHILADELPHIA LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2145, 2147 and 2149 N. 15th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3523292&GUID=FA1150DF-FEFC-445C-9856-64C0A01B370C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15393343&GUID=57642C82-830F-4D6B-9F21-6329CCBC00AE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15409454&GUID=E8BC961C-2F2E-4C53-9FB8-8226F99725D1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

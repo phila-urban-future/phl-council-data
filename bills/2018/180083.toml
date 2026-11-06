@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2018-02-01"
+file_number = "180083"
+file_year = "2018"
+final_action = "2018-02-15"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house numbers and street addresses as 815-819 North Fifteenth street, 825-831 North Fifteenth street and 824-826 Burns street, 1522-1524 Parrish street, 1536 Parrish street and 1538 Parrish street; and authorizing the Redevelopment Authority to execute the redevelopment contract with BMK Properties, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3334217&GUID=C49DF9BB-D8C5-4D4A-9A4E-B8353C0124AE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14776295&GUID=DC920862-649C-459A-9560-5B34B5AF7915"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14766422&GUID=2B382C31-EE9C-4DBE-AAD7-25A2A26E2739"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

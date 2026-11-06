@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-26"
+file_number = "180405"
+file_year = "2018"
+final_action = "2018-05-03"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Calling on the First Judicial District to develop user-friendly forms to improve access to justice for unrepresented victims of illegal possession of real property, and to facilitate an improved process for said victims to be heard by the court to address the rising level of illegal possessions of residential properties, and to address the problems with the current system, so as to prevent delayed justice and irreparable harm to homeowners."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3487984&GUID=7F454B8A-C300-4453-B1AD-3F06ED6F5C5F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15181486&GUID=D0EC8D73-8E7A-4492-A9A6-4F8ED147128A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203846&GUID=2D258296-566D-4945-8F8F-F0EE6C719B74"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

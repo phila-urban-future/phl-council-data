@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2018-09-13"
+file_number = "180771"
+file_year = "2018"
+final_action = "2018-09-13"
+index_terms = ["AFFORDABLE HOUSING"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 170678-A, entitled "An ordinance amending Title 7 of The Philadelphia Code, entitled 'Housing Code,' by adding a new Chapter 7-200, entitled 'Mixed Income Housing Program,' to provide for affordable housing standards; amending Section 14-702 of The Philadelphia Code, entitled 'Mixed Income Housing,' to make related changes; amending Chapters 14-600 and 14-700 of The Philadelphia Code, entitled, respectively, 'Use Regulations' and 'Development Standards,' to amend certain zoning standards relating to residential development; and making related"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678700&GUID=A9E444AE-3483-445A-977E-186B15F8578E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16208395&GUID=C3E65003-54B3-4792-9DFC-A5BF3661086C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209559&GUID=F1A0554D-DAFA-4643-BAA3-AA733A2284A2"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[code_sections]]
+section_ref = "Title 7 (inferred from title)"
+src = "inferred"
+title_num = "7"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

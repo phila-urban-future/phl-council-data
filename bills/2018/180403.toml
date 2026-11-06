@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2018-04-26"
+file_number = "180403"
+file_year = "2018"
+final_action = "2018-06-21"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Abby Pozefsky to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3487982&GUID=63B307B0-953B-4FA2-8C2F-83757CF52539&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15437627&GUID=1F5BD27D-EC5B-4DD2-B40F-219FD46C5ACB"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15366365&GUID=A5519E26-B2C3-4C2F-82DF-1A7D18045CC8"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15421100&GUID=FEB5E302-51C2-45A0-87C5-BB187C1BD7F6"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15421101&GUID=A21E5ADD-414C-49D5-88A6-3FFE99945A37"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15456100&GUID=AF22366F-05E9-4C68-9EC5-E645BE149B5F"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203831&GUID=58A4F07D-81CE-4332-9891-3BCCF2DBF3AF"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

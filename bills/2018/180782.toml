@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-09-13"
+file_number = "180782"
+file_year = "2018"
+final_action = "2018-09-13"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing the 85th Anniversary of the Ukrainian Genocide of 1932-1933."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678711&GUID=AC86EA62-E359-49F4-997B-589A42CD5043&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209485&GUID=A78DD4CE-D9D8-4B1D-8735-55D001C1BDAC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209550&GUID=BCA80701-8EA6-4A5C-8A23-5786A7A3A0EE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1

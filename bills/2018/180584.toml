@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-24"
+file_number = "180584"
+file_year = "2018"
+final_action = "2018-06-07"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Supporting the concept of the nine-county region of Circuit Trails, working toward the completion of 500 miles of Trails in the Greater Philadelphia Region by 2025."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3514199&GUID=19AAD238-8AC9-48C8-90AE-F29472B50F4C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15331082&GUID=189108E5-E859-4689-8986-D24AE3C48722"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15371557&GUID=1CB06990-7E23-4FE0-9A92-2811095F9297"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-03-08"
+file_number = "180225"
+file_year = "2018"
+final_action = "2018-03-15"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2520 Potter Street located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3373143&GUID=F4B9A3A5-B932-4A9C-8BA0-897963389DCE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14935472&GUID=F6011761-2F7D-4C0E-90AB-A1474D6B7160"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14959210&GUID=A6B9302D-9DA5-4E09-96C2-56EACE073D5C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

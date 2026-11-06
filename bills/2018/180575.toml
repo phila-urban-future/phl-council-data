@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-24"
+file_number = "180575"
+file_year = "2018"
+final_action = "2018-06-07"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1248-52 S. 23rd Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3514190&GUID=E44F7C29-078B-4AA1-8655-8BF014077172&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15331086&GUID=741AB4F3-8783-464C-92C0-626A79C8B451"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15369141&GUID=B249D871-80E7-4B96-B872-A67B33FD9B36"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

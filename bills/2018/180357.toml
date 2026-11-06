@@ -1,0 +1,60 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-12"
+file_number = "180357"
+file_year = "2018"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Law and Government to hold hearings regarding the use of THC screenings for people on probation or parole in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3476410&GUID=5D3D1BE3-DD97-4ACB-984F-D2C4C732266F&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2018
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2019-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15130897&GUID=FB563B04-4151-478B-B681-0FB5BD94CAF6"
+seq = 0
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2019-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15132182&GUID=9FC077C3-6846-4DE0-B540-FDF9768571CF"
+seq = 1
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2019-02-05"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2

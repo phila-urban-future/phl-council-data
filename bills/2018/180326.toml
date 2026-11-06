@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-05"
+file_number = "180326"
+file_year = "2018"
+final_action = "2018-04-12"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2549 S. 3rd Street located in the First Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3470361&GUID=70AF03AE-A352-406F-AA12-239CDA321EB2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15070653&GUID=2CBACFDB-4446-4114-8683-F3EE7F3C6640"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15102393&GUID=9F3F5B03-9FBD-4BFA-A462-5A53CBD3A934"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

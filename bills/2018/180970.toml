@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2018-11-01"
+file_number = "180970"
+file_year = "2018"
+final_action = "2018-12-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by the Delaware Expressway, Tolbut Street (extended), Torresdale Avenue and Pennypack Street (extended)."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3716659&GUID=F74D2E9F-5C7A-4F3E-BC55-F137A7159044&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17073829&GUID=C1AF3A2F-8566-4A7C-91DB-3B81803E108C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008068&GUID=5EE0089B-6CA0-4C7B-B111-29709C8A0CE4"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16693348&GUID=9C224593-015C-4578-B0CB-D4A67B49DB5B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16693349&GUID=9DC40760-BA19-401D-A215-57EF1ACB06D1"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694442&GUID=C1D67240-2FC5-4B8D-818F-C8D05376F4AA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2018-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16551575&GUID=7F04F621-D8A5-4039-A834-35DA77B0E86D"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2018-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16644668&GUID=50046ABE-7F63-4567-8D11-135A6596552D"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2018-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16644669&GUID=43E0CEB1-CA26-4121-9898-4B0C7C8B97E7"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16555423&GUID=83FD5772-2730-4D9A-A933-28B43CBC5AA2"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008068&GUID=5EE0089B-6CA0-4C7B-B111-29709C8A0CE4"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

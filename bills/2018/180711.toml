@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-21"
+file_number = "180711"
+file_year = "2018"
+final_action = "2018-09-13"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Also Naming the 2900 Block of Holme Avenue in honor of Police Officer Timothy Simpson."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3537281&GUID=DCDD5752-F04D-4952-9F77-908873A22D16&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15477992&GUID=89CC03D8-93A1-464E-B405-2801493CABC0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15575846&GUID=233FDC32-921B-4EB9-9083-45F03FE68BD3"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

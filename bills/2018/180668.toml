@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-14"
+file_number = "180668"
+file_year = "2018"
+final_action = "2018-06-21"
+index_terms = ["PARKING AUTHORITY", "SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon Governor Tom Wolf and the General Assembly to enact the proposal of the Philadelphia Parking Authority in order to provide new capital funding for the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3529970&GUID=A403994F-1A84-411D-B5A1-A170E5B9698C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15437632&GUID=47AC6DB8-F271-4053-8EF3-A573746545F2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15457123&GUID=3D0FF472-F180-45E4-BA78-B9D61DDA23E1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3

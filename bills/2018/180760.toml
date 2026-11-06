@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-09-13"
+file_number = "180760"
+file_year = "2018"
+final_action = "2018-09-13"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 180498, entitled "An Ordinance amending Title 14 of The Philadelphia Code, entitled 'Zoning and Planning,' to provide for the procedures for the Administrative Review process; all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678689&GUID=56180B9D-C128-4520-8310-775349E0D626&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16208419&GUID=6AEDC5BF-CA72-4558-8416-9643C21505E0"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209560&GUID=1CADB256-4B8C-4493-B100-11AB419966CE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2018-03-08"
+file_number = "180219"
+file_year = "2018"
+final_action = "2018-03-15"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Calling for the prompt discharge of the #METOO Act from the Pennsylvania House's Committee on Labor and Industry with an affirmative and favorable recommendation."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3373007&GUID=1D141306-A4F7-43F9-B1C6-C2465C015391&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14935475&GUID=470AB49A-A9C6-4077-A96C-C8BC7825A41E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14959207&GUID=7F62A220-34C5-4204-AF88-5C9F6952A87F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4

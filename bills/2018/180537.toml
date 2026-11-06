@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-17"
+file_number = "180537"
+file_year = "2018"
+final_action = "2018-06-14"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Respectfully requesting that Governor Wolf grant a pardon to Eric Riddick in consideration of the evidence establishing his innocence."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3506556&GUID=2AA717BB-A31E-45F6-B8BF-3629BC3022BC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15393344&GUID=6649FE4A-4F12-4FEF-8899-C9A87446581E"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15330521&GUID=C2DBD7EF-0810-4C85-B48F-ED587CB1070B"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15393344&GUID=6649FE4A-4F12-4FEF-8899-C9A87446581E"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Nays"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Nays"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2

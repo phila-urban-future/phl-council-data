@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-05"
+file_number = "180327"
+file_year = "2018"
+final_action = "2018-04-12"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 726 Emily Street located in the First Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3470362&GUID=9B5C532F-210D-4F25-90FD-5A91537E4B15&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15070652&GUID=C54C18EF-D8B5-4D80-8DE4-A2A4434CCB20"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15102392&GUID=2E65882B-93C6-401D-9395-E55560EC08A1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-14"
+file_number = "180660"
+file_year = "2018"
+final_action = "2018-06-21"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 3101 Ceil B. Moore avenue; and authorizing the Redevelopment Authority to execute the redevelopment contract with Mosaic Development Partners, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3529962&GUID=B39E91DE-EAAB-4C2B-9EB2-06B630ACE59C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15437637&GUID=002F282A-A8B8-4653-9198-77EDBE7DF168"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15457117&GUID=D00E1E28-C180-4B14-AFAE-20E1D873EEE6"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

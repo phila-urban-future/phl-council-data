@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-03"
+file_number = "180437"
+file_year = "2018"
+final_action = "2018-05-10"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of certain properties located in the Second Councilmanic District, which will be transferred by the City to the Authority, by conveyance of such properties to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3493910&GUID=7EFA05ED-F692-4F2B-8864-7EC8B30C4C92&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15217174&GUID=2CAD1B72-A61D-4F19-89FD-6E12F1F0A2B2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15240380&GUID=179457C6-CFF9-4736-BFA4-7DCB48C4C03B"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

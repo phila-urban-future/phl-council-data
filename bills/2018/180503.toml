@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2018-05-17"
+file_number = "180503"
+file_year = "2018"
+final_action = "2018-06-21"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Blue Grass Road, Grant Avenue, Ashton Road, Willits Road, Welsh Road, Dewees Street, Revere Street, Tremont Street, Leonard Street, and Welsh Road."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3506406&GUID=387204DA-D166-495A-A792-B2AF25D0D4F9&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-07-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15788980&GUID=C8071DA2-31F5-4606-AF32-1B0F0F68E308"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15437594&GUID=A8FA3BAD-230E-4BFD-AFEB-EB049ADD92FF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15456133&GUID=ECEFA944-57C6-41BF-9DA9-085186C5695A"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15456134&GUID=C0C62DCF-0764-439A-B20D-BB398CA33134"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15456933&GUID=3831ED95-0F70-4F31-A9CA-F60DD743DD10"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2018-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15330440&GUID=2F083485-48A7-4DC3-B2D4-206D04352C35"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2018-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15411944&GUID=984C1F65-DDB7-4822-A2E9-2AC4DB3F9DDE"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2018-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15411945&GUID=357E8FC0-2849-4A8C-8FCF-2E9B1FC3F357"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15330536&GUID=547F5674-2395-4CBE-B6C5-F56F299655B8"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2018-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15437594&GUID=A8FA3BAD-230E-4BFD-AFEB-EB049ADD92FF"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

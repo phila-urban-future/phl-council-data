@@ -1,0 +1,116 @@
+committee = "Committee on Finance"
+file_created = "2018-11-15"
+file_number = "180994"
+file_year = "2018"
+final_action = "2018-12-13"
+index_terms = ["AIR MANAGEMENT", "ASBESTOS"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = 'Amending Title 3 of The Philadelphia Code, entitled "Air Management Code," and Chapter 6-600 of The Philadelphia Code, entitled "Asbestos Projects," to revise fees, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3756182&GUID=9A9FCF69-9D58-4105-9245-A6916F178A4D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2019-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17065202&GUID=8D0F47D6-183E-4452-990D-EE64B62A2121"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008081&GUID=D5F17E05-2E1E-49EC-B765-952D2B5F9352"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16693360&GUID=09807E4B-1B5B-4DCD-B174-12D0C2FCA23D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16693361&GUID=F8321DAC-E998-47EA-8DC7-DEEF05F8BA70"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694435&GUID=CE5CF86C-A209-47F6-8D89-73C96D342596"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2018-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16593194&GUID=CE3F9007-66A1-4AF7-8520-47B460121696"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2018-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16657552&GUID=3201C790-623A-465C-8DCE-39374DA2972D"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2018-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16657553&GUID=0E495392-2FD1-4420-929B-48CB282F4D2D"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16614683&GUID=B3693F73-9AEF-4303-A0AD-3C7FA9482C0D"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "6-600 - Asbestos Projects, Title 3 - AIR MANAGEMENT CODE"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008081&GUID=D5F17E05-2E1E-49EC-B765-952D2B5F9352"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

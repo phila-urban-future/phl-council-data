@@ -1,0 +1,128 @@
+committee = "Committee on Appropriations"
+file_created = "2018-09-13"
+file_number = "180739"
+file_year = "2018"
+final_action = "2018-10-04"
+index_terms = ["HOUSING TRUST FUND"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ENACTED"
+title = 'Amending Chapter 21-1600 of The Philadelphia Code, entitled "Housing Trust Fund," to authorize the establishment of separate sub-funds to receive, respectively, revenues attributable to recording fees and revenues from sources other than recording fees; to provide for and authorize the manner in which such revenues may be appropriated and spent; and to designate the agency within City government responsible for administering the Housing Trust Fund; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678668&GUID=2059A422-EE62-4027-BABE-96431282E433&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16360594&GUID=6700ECEE-01C8-494B-B43B-E9EFAC2A58CB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16262726&GUID=09985EF7-0CCD-47B5-8415-EED222A1A5F6"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16264767&GUID=5DF22863-4CE4-42E8-829F-64B3ACBAA300"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16264768&GUID=10EE3A31-F192-44E9-9933-E5AE88D797C7"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16264771&GUID=423123FA-ADD5-4041-AEF3-FA14BDB6E843"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Appropriations"
+date = "2018-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16202755&GUID=EDA31B85-D056-4B7C-B4E9-EB9B4FFC8D72"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Appropriations"
+date = "2018-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16244827&GUID=81DAB0E7-F3BC-4DA0-AFCD-353A29163825"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Appropriations"
+date = "2018-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16244828&GUID=866E2FF4-CEC2-4154-90BB-3906517A0705"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16208398&GUID=68053529-DE60-4174-8B25-39526A4E44DB"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "21-1600 - Housing Trust Fund"
+src = "legistar"
+title_num = "21"
+
+[[roll_calls]]
+date = "2018-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16262726&GUID=09985EF7-0CCD-47B5-8415-EED222A1A5F6"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Nays"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

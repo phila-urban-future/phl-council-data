@@ -1,0 +1,76 @@
+committee = "CITY COUNCIL"
+file_created = "2018-10-18"
+file_number = "180922"
+file_year = "2018"
+final_action = "2018-10-25"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging the US Department of Homeland Security to withdraw its proposed rule changing the definition of public charge, which would harm millions by undermining access to essential health, nutrition, and shelter for immigrants and their families in the City of Philadelphia and across the United States, and expressing opposition to the proposed rule as inhumane and contrary to public health."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3706379&GUID=33313F6D-6C5C-4215-8A27-B45D35D25F31&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16355973&GUID=9419B21C-1B25-47DF-BE2C-8D081595551F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16376319&GUID=4235B0DA-4DC2-481F-9387-48EC081F1169"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7

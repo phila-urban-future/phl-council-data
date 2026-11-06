@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-12-06"
+file_number = "181074"
+file_year = "2018"
+final_action = "2018-12-13"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2200 N. Cleveland Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3774182&GUID=43ACD129-05BE-4373-9B2E-76C66A079E77&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17007942&GUID=2C90824D-232E-4D1F-9B83-EAC43DA65588"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694589&GUID=C82F5BC0-C3B8-4B6C-B44B-9E6B6EA94440"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

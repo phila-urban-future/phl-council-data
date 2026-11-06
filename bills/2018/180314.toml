@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-05"
+file_number = "180314"
+file_year = "2018"
+final_action = "2018-04-12"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3250 Hartville Street located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3470308&GUID=C5E127C1-E971-40AF-B3C1-A4B631FCB375&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15070655&GUID=4EE7C5FC-3DBD-4EEE-82CB-B170E97C4047"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15101829&GUID=98B848BD-9324-4A5C-AB1F-D0AB488C48B9"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

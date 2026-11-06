@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-12-06"
+file_number = "181085"
+file_year = "2018"
+final_action = "2018-12-13"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Sixth Street, between Race Street and Lombard Street, as "Avenue to Freedom".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3774251&GUID=2B064D82-FBBC-45BF-968F-B315E82FD31F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17007948&GUID=9C986565-8D7C-414B-9354-E5C37D9A8DF8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694729&GUID=E5FFE782-5F9F-4DFB-B0EE-528979589095"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

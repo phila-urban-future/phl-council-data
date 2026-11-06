@@ -1,0 +1,169 @@
+committee = "Committee on Finance"
+file_created = "2018-10-04"
+file_number = "180870"
+file_year = "2018"
+final_action = "2018-11-15"
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ENACTED"
+title = 'Amending Section 21-2302 of The Philadelphia Code, entitled "Form of Fiscal Impact Statements," by amending Exhibit "A" to add job growth or loss information, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3693929&GUID=0B5E34CC-795A-4841-ADA5-D0DCD5A7AB4A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-11-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16627951&GUID=90A1910F-F079-458A-81DE-5DE77E3C9501"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16419792&GUID=C61E65A3-C57D-40CF-999A-C43AD586C397"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16552977&GUID=8E36F649-E9F0-4EEF-8E6A-0D3615C9FC60"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16552978&GUID=66B47B92-A69B-4994-A40E-5A90B5B2EEBF"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16552981&GUID=BC9CBE08-5519-4C26-8691-0B7F4253BF0E"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2018-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16367568&GUID=8C63236A-914A-4B80-BCB2-93A72816A96B"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2018-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16398986&GUID=C74CE0E6-46F3-45F3-BC1D-8E6A57A5EB11"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2018-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16398987&GUID=5CC9F262-1325-4E78-AAD4-213FEC99BDED"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16317021&GUID=279FF07D-14B3-43A0-A5F5-D8ADAAF36B25"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[roll_calls]]
+date = "2018-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16419792&GUID=C61E65A3-C57D-40CF-999A-C43AD586C397"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 9

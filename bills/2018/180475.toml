@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-10"
+file_number = "180475"
+file_year = "2018"
+final_action = "2018-05-17"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming South 13th Street, between Walnut and Locust Streets, as "Edie Windsor Way".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3500499&GUID=CA664214-4AD1-4736-81B1-BB2350DBAC06&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15251970&GUID=8C972302-FA4C-4F61-B8F3-C11E5A7DD85F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15277904&GUID=A8A457F7-9853-43AC-8778-CBBBA1D3F6E3"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

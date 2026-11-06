@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-26"
+file_number = "180401"
+file_year = "2018"
+final_action = "2018-05-03"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Calling on the United States Congress to release the necessary funding required to dredge the Schuylkill River, which is crucial in maintaining Philadelphia's status as the nation's best competitive rowing city."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3487968&GUID=55EECCFE-72FA-49A7-9396-0FF23BD49810&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15181488&GUID=69DD5C54-2E3D-4104-BECE-89CF69ABF267"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203825&GUID=920BF6DE-9088-474A-8D2E-C1024B119201"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3

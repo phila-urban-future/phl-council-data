@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-10"
+file_number = "180473"
+file_year = "2018"
+final_action = "2018-05-10"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Honoring and recognizing the Centennial Celebration of the Nation's First Regularly Scheduled Air Mail Delivery."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3500497&GUID=43ABAFA7-E694-42C6-A220-FFA2E72E785F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15277897&GUID=E2B7B0B4-6384-478B-A1F8-06320BFB1BAD"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15285792&GUID=740C4516-A9EE-4AF7-850E-2E5D0AE8C7F7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

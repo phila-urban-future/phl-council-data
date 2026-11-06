@@ -1,0 +1,27 @@
+committee = "CITY COUNCIL"
+file_created = "2018-10-04"
+file_number = "180887"
+file_year = "2018"
+outcome = "died"
+status = "PLACED ON FILE"
+title = """Transmitting a bill amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," Subcode R, entitled 'The Philadelphia Residential Code," by adding amendments to the 2015 edition of the 'International Residential Code' as adopted by the Commonwealth of Pennsylvania; Subcode EC, entitled the Philadelphia Energy Conservation Code, by addition amendments as adopted by the Commonwealth of Pennsylvania, and Subcode P, entitled 'The Philadelphia Plumbing Code,' to allow for technical amendments to be made by regulations, all to conform with he Penn"""
+type = "COMMUNICATION"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3699321&GUID=18A0C612-BC5B-4690-B92A-A978734BCAAF&Options=Advanced&Search="
+work_kind = "communication"
+year = 2018
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2018-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16317035&GUID=4B8458F5-AB3E-4C0A-A951-B2096D9DE428"
+seq = 0
+
+[[code_sections]]
+section_ref = 'SUBCODE "R" - (INTERNATIONAL RESIDENTIAL CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"

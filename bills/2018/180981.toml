@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-11-01"
+file_number = "180981"
+file_year = "2018"
+final_action = "2018-11-01"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Recognizing and honoring the Mann Older Adult Center on their 60th Anniversary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3716724&GUID=7760EF77-3936-4A9B-8773-378517ADF76A&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16555538&GUID=EF4B2AD9-D744-463B-A04E-61A43C2F48BE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16555744&GUID=0ED27658-9E90-4961-9549-051482F14C6B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

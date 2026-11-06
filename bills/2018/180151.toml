@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2018-02-22"
+file_number = "180151"
+file_year = "2018"
+final_action = "2018-03-01"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Urging United States Commerce Secretary Wilbur Ross to adopt the recommendations of The U.S. Conference of Mayors on the 2020 Census and its impact on municipalities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3352901&GUID=7D50C04B-B499-4385-BB41-8ABF5F237A8C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857783&GUID=43E69F55-2056-424D-A71F-1B96EE096541"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14892234&GUID=8011E880-9ED5-497E-9CED-A22755E265F2"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

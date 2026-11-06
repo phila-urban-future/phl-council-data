@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-12-06"
+file_number = "181084"
+file_year = "2018"
+final_action = "2018-12-13"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Market Street, between Front Street and Eighth Street, as "Avenue of Our Founders".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3774250&GUID=1BC9CC76-7D45-4193-9E7C-097ECBA51CA4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17164465&GUID=E9FF41DE-E3BC-4489-8EFD-15E5BF07219F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694730&GUID=46746514-9162-4788-B18E-96CC626E11F8"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

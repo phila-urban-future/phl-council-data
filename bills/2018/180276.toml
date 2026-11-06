@@ -1,0 +1,108 @@
+committee = "CITY COUNCIL"
+file_created = "2018-03-22"
+file_number = "180276"
+file_year = "2018"
+final_action = "2018-03-22"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Honoring the life and activism of Rio de Janeiro City Councillor Marielle Franco, and expressing solidarity with public officials and advocates across the globe who bravely speak out for human rights."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3458807&GUID=86F22DD6-8456-49B4-876E-AFDCFA68692D&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15047324&GUID=F73ED96B-71D1-4F53-BBA4-DC0E7B511BF5"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED BY STANDING VOTE"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15047397&GUID=4D5DC0AB-5EA2-490E-BF7B-52D7E50C41D6"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[roll_calls]]
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15047397&GUID=4D5DC0AB-5EA2-490E-BF7B-52D7E50C41D6"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 8

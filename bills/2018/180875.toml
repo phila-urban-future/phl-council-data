@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2018-10-04"
+file_number = "180875"
+file_year = "2018"
+final_action = "2018-10-11"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 128 Melvale street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Mefail Kupa and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3694406&GUID=E3D9D4BD-D184-4837-9468-FE0B0A5463E7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16293051&GUID=5A68E635-01CB-4C5F-A9AF-2DCDFB1D0106"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16316385&GUID=42130137-9FB2-4219-96BE-D10710882999"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

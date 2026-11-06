@@ -1,0 +1,50 @@
+committee = "Committee on Finance"
+file_created = "2018-10-25"
+file_number = "180949"
+file_year = "2018"
+index_terms = ["SENIOR CITIZEN LOW INCOME SPECIAL TAX PROVISIONS"]
+outcome = "died"
+prime_sponsor = "johnson_kenyatta"
+status = "LAPSED"
+title = 'Amending Chapter 19-2900 of The Philadelphia Code, entitled "Senior Citizen Low Income Special Tax Provisions," by increasing the maximum income that will qualify claimants for the tax freeze authorized by this Chapter, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3710592&GUID=2A035676-A324-4A05-BD9E-325F056C0D55&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16414975&GUID=F3CFE968-DF05-430C-A89E-0E21D1404A0C"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-2900 - Senior Citizen Low Income Special Tax Provisions"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3

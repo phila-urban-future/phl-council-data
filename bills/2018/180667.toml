@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-06-14"
+file_number = "180667"
+file_year = "2018"
+final_action = "2018-06-14"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Commending the Philadelphia Energy Authority for offering the Service Line Warranty Program, an optional program to guarantee privately owned utility line repairs, to the citizens of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3529969&GUID=B307919A-96EC-437B-9CAC-C2D5356CECB9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15457124&GUID=F2A430A0-BB84-45F7-9C82-FD4D61962200"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15457148&GUID=45F72C50-08E7-4751-8124-A9D994B5BB67"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2

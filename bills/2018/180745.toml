@@ -1,0 +1,124 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2018-09-13"
+file_number = "180745"
+file_year = "2018"
+final_action = "2018-12-13"
+index_terms = ["BUILDING CODE", "FIRE CODE", "SPRINKLERS"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," by amending Subcode "B" (The Philadelphia Building Code), and Subcode "F" (The Philadelphia Fire Code), to add sections requiring fire sprinklers in portions of certain buildings, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3678674&GUID=015FCFE3-7EAF-438F-946B-7DE554B6BA5B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17020895&GUID=91B36ABC-2447-42C6-B1A5-8A69EA57F76B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008096&GUID=65D567BF-749C-46F4-8682-2D1B6977C05C"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694289&GUID=B6E52964-B4E1-421C-A470-6C583459FC48"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694290&GUID=AFA94243-A76D-4526-B728-3C3A0C0CC213"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16694574&GUID=377A88E9-611A-4D81-A3CE-429D707BF7C9"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2018-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16593176&GUID=F636151E-2E28-4898-9C9B-66F656358F43"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2018-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16640975&GUID=E780B3EF-40D9-444B-A410-20D2B103569D"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2018-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16640976&GUID=581F6BAE-8742-4479-848C-ACE8E7EF0A4B"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16209490&GUID=AE83F637-F26C-4D40-892B-2EDA6239636B"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = 'SUBCODE "B" - (THE PHILADELPHIA BUILDING CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = 'SUBCODE "F" - (THE PHILADELPHIA FIRE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2018-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17008096&GUID=65D567BF-749C-46F4-8682-2D1B6977C05C"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

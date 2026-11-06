@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-19"
+file_number = "180375"
+file_year = "2018"
+final_action = "2018-04-26"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Commending the Pennsylvania House of Representatives on the passage of a legislative package aimed at helping grandparents raising grandchildren and encouraging the Senate to pass this legislation into law."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3482638&GUID=90C97A0C-62AD-4164-BEC6-7CC91A25BE10&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15146090&GUID=934DE737-61BB-4B6D-AB0A-26057B86C38E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15167772&GUID=3D42DCB2-0471-42FD-95C7-05CB5BC1B17F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

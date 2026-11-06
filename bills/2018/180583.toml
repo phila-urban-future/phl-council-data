@@ -1,0 +1,46 @@
+committee = "Committee of the Whole"
+file_created = "2018-05-24"
+file_number = "180583"
+file_year = "2018"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Authorizing the City Council Committee of the Whole to explore the geographic scope of the 10-year real estate tax abatement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3514198&GUID=D3E29D8E-BBDB-4BA6-86D1-8FB9604ACB41&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15369129&GUID=39AB980E-05A2-4808-9835-8CC73E671FAA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15371561&GUID=F06B571E-9517-422E-B26B-EA41C3951EBB"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2

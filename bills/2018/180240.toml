@@ -1,0 +1,65 @@
+committee = "Committee on Law and Government"
+file_created = "2018-03-15"
+file_number = "180240"
+file_year = "2018"
+index_terms = ["POLITICAL CONTRIBUTIONS"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = 'Amending Chapter 20-1000 of The Philadelphia Code, entitled "Political Contributions and Expenditures," to add and make changes to provisions regarding campaign contributions; contributions to transition and inauguration committees; and campaign finance disclosures; and making technical changes; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3378581&GUID=2BD01DC3-ADB9-4D37-BC26-1517FC0BAF38&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2018-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15331124&GUID=2D1178B6-E62F-4424-A8DB-EF2600AAC313"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2018-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15369080&GUID=734BBAA6-73A9-4025-AE2D-09195A20C772"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Law and Government"
+date = "2018-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15369081&GUID=B0484F22-EDDD-499D-923A-12CF0A6A2083"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14996322&GUID=965174F1-3CD0-4065-94CA-B6445056351C"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "20-1000 - CAMPAIGN CONTRIBUTIONS AND EXPENDITURES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2

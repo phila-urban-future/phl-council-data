@@ -1,0 +1,126 @@
+committee = "Committee on Rules"
+file_created = "2018-01-25"
+file_number = "180003"
+file_year = "2018"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Girard Avenue, 5th Street, Spring Garden Street, 8th Street, Brown Street, and 9th Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3320177&GUID=A86B992C-46B1-4E43-A918-58D8803564C3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15203313&GUID=C40C19D9-5859-45D0-B15D-FADAD64D1E35"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15108989&GUID=78CFCEAD-630F-406E-91E5-450AEFC5DD5D"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15214229&GUID=9D02546F-7DBD-43AF-9CF2-4F851A03731B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15214230&GUID=11AA7175-D45F-4DA9-92CF-371B6A138311"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15214300&GUID=A602BF14-D6CA-4D1A-84BF-6E7A2D163BCB"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2018-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14983219&GUID=3F55312C-4F9F-489A-8412-18E6098FC635"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2018-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15078011&GUID=062702C1-B359-4A5C-A3CE-0CE756CAB168"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2018-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15078012&GUID=11CB3CE9-3AA0-4244-AB46-DD9261A66162"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2018-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15078013&GUID=F39FE197-A638-4D59-AC8F-D54BEB0CFA57"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-01-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14736785&GUID=C99B321F-FDA8-433F-B146-687CFFC5E70D"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2018-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15108989&GUID=78CFCEAD-630F-406E-91E5-450AEFC5DD5D"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

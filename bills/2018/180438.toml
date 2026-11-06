@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-03"
+file_number = "180438"
+file_year = "2018"
+final_action = "2018-05-10"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2860 N. Leithgow Street located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3493911&GUID=A22FFA47-CDC0-4F8D-87CD-EC5A79BB79D7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15217173&GUID=A35467A9-6D03-405E-A454-2C400F96D2E9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15240379&GUID=94D0C9D0-508E-481D-AF3C-CA1478CE3BB8"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

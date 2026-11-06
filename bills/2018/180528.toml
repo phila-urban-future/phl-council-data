@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-17"
+file_number = "180528"
+file_year = "2018"
+final_action = "2018-05-24"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Calling upon the School District of Philadelphia to guarantee access to traditional yellow school bus transportation for 7th and 8th grade students attending the School District of Philadelphia, Schools of the Archdiocese of Philadelphia, and other eligible educational institutions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3506547&GUID=B3C85D9F-16BD-49CD-B9B2-01C82FC0FADC&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15291009&GUID=8667F08B-A4F6-4B5D-AA14-D355BE64C671"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15330533&GUID=B9EA41DE-6F7A-48F7-A4F5-7C7C4E08CF7E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3

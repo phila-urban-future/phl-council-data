@@ -1,0 +1,108 @@
+committee = "CITY COUNCIL"
+file_created = "2018-03-15"
+file_number = "180251"
+file_year = "2018"
+final_action = "2018-03-22"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging the United States Senate to pass S. 1804, the Medicare for All Act of 2017, and affirming universal access to health care as a human right."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3378654&GUID=644381CD-9462-4526-A968-06BA23235877&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14971862&GUID=23E08789-7EBD-4EA7-BD19-7AC8F5E92B41"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14997025&GUID=1BD95516-49A0-4BB3-938B-B760C64ADD3E"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14971862&GUID=23E08789-7EBD-4EA7-BD19-7AC8F5E92B41"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 8

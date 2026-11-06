@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-10"
+file_number = "180474"
+file_year = "2018"
+final_action = "2018-05-10"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Honoring and Congratulating Roman Catholic High School Basketball Team, The Cahillites on winning the 2018 Philadelphia Catholic League Championship, The PIAA AAAAAA State Championship and The Philadelphia Catholic League Title."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3500498&GUID=AEBF7502-5B96-4A38-973F-6ACC795C5F88&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2018
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15277905&GUID=3A3873F0-3B14-4B47-92CA-81A56EF89D60"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15285795&GUID=7B0A79CD-ADB6-499C-868E-5B90D645158C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2

@@ -1,0 +1,38 @@
+committee = "Committee on Public Safety"
+file_created = "2018-10-11"
+file_number = "180889"
+file_year = "2018"
+index_terms = ["ROOFTOP CONDUCT"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by adding a new section entitled "Rooftop Conduct," by prohibiting certain conduct on roofs; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3703613&GUID=143649FF-5165-49AB-8D86-60D7D1E0ECB7&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2018-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=16349409&GUID=AD9E8538-5D2A-46B5-924C-07CF825A21EB"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-800 - Safety"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

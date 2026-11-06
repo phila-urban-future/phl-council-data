@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2018-04-05"
+file_number = "180322"
+file_year = "2018"
+final_action = "2018-04-19"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = 'Urging Congress to pass H.R. 669 and S. 200, the Restricting First Use of Nuclear Weapons Act of 2017, which would prohibit the President of the United States from launching a "nuclear first strike" without a congressional declaration of war.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3470357&GUID=3296A230-40DF-4A64-B777-4AF84F3B41D0&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15108969&GUID=D092CC9F-DF35-476F-A61B-B57F2D0BAF81"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15102223&GUID=F9F92945-F5B8-47EB-A8DA-E9F0C249A86B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2018-05-03"
+file_number = "180433"
+file_year = "2018"
+final_action = "2018-05-10"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2201 N. 27th Street (2603-51 W. Susquehanna Avenue), 2219-21 N. 27th Street, 2223 N. 27th Street, 2225 N. 27th Street, 2227 N. 27th Street and 2610-16 W. Fletcher Street located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3493884&GUID=E9CA5111-BA00-45B3-818A-FC9C7BC3AEDA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2018
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2018-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15217176&GUID=ACD77570-61C2-4B73-98E9-A5AEB04B9FEB"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
