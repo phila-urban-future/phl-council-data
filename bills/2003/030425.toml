@@ -1,0 +1,58 @@
+committee = "Committee on Finance"
+file_created = "2003-05-29"
+file_number = "030425"
+file_year = "2003"
+index_terms = ["PAID"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Authorizing the Commissioner of Public Property, on behalf of the City, to enter into a lease agreement with the Philadelphia Authority for Industrial Development ("PAID") providing for the leasing by the City to PAID of a certain City-owned building located at 1901 Vine Street ("Free Library Building"), including a ground lease of land bounded by Nineteenth Street, Vine Street, Twentieth Street and the former Wood Street ("Free Library Land"), and obligating PAID to finance a project involving renovation and expansion of the Free Library Building (the "Project") to be made by the City, and au'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227282&GUID=FF645477-BDB9-4D31-9E47-3A76E0FBEB73&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347533&GUID=77273788-9720-4B80-8874-A39BCA4B5B66"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347534&GUID=936A1D26-E9BC-4969-BE01-8F2E01DD4417"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 4

@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2003-09-18"
+file_number = "030614"
+file_year = "2003"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = """Amending Title 21 of The Philadelphia Code, entitled "Miscellaneous," by adding provisions requiring the Department of Records to submit an annual report, entitled "Philadelphia Regulations Codified," containing all City regulations then in effect, and to publish the report on the City's official website, and making findings urging the City Administration to promulgate an official codification of City regulations, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227471&GUID=6FE0B8C3-03E0-426B-9E98-9FDD8E5171DF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348600&GUID=BC8284BD-C82E-4B8B-9C6E-1E2F68A0BAF6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348601&GUID=3A78C46B-2CD5-4872-B682-374CB63A561E"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2003-12-04"
+file_number = "030836"
+file_year = "2003"
+final_action = "2003-12-04"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Commending Stella Maris Roman Catholic Church on its 50th Anniversary."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227693&GUID=B4FC40B4-3185-48B7-9611-73BDC029E16D&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349923&GUID=87A8B716-97FA-4902-BE6F-7E4A6CCA5ACE"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349924&GUID=739CE64E-582D-4AB0-AB8D-EAEF79D6A3C8"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349925&GUID=89C33FC9-6F09-45C1-9D1A-7023D01B4BA3"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

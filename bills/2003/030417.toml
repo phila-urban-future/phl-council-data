@@ -1,0 +1,127 @@
+committee = "Committee on Finance"
+file_created = "2003-05-29"
+file_number = "030417"
+file_year = "2003"
+final_action = "2003-06-12"
+index_terms = ["TRAFFIC CODE"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ENACTED"
+title = 'Amending Section 12-2809 of The Philadelphia Code, relating to civil penalties and costs for violations of certain provisions of Title 12 ("Traffic Code"), by increasing the civil penalty for violations of Section 12-908 relating to stopping, standing, and parking of buses and taxicabs, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227274&GUID=7D181867-E7C1-4A15-B490-39A5211A6EB6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2003-07-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348441&GUID=85D14B12-F894-4802-980E-B70BECA1A84D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347999&GUID=90F8DECF-E59C-4499-89C1-7A52E9FA8061"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348167&GUID=CD0FEEDE-C3DC-4FF3-9579-96D718A21C03"
+result = "Pass"
+seq = 2
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347772&GUID=2C4654D3-AB24-489B-8B46-CB4ABC0666C8"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347773&GUID=2817A1F6-1629-4A98-84FD-41C8805C7053"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347932&GUID=1F66FF92-17DF-402D-B12B-44EBD75D48A0"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2003-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347698&GUID=AB5F587E-52AC-40A5-9ACA-46238408F4D8"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2003-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347699&GUID=470DEFF9-F094-42A6-918A-1E5BF4BC1FDE"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347522&GUID=F45ECA69-03D4-4A28-9A50-F0D85487B030"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347523&GUID=8CB9518E-9CA1-4C45-BAEC-DF7B5255A47F"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "12-2800 - Administrative Adjudication of Parking Violations, 12-2809 - Civil Penalties and Costs"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348167&GUID=CD0FEEDE-C3DC-4FF3-9579-96D718A21C03"
+tally = "15:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

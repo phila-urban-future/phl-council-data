@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2003-03-13"
+file_number = "030157"
+file_year = "2003"
+final_action = "2003-03-13"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = """Authorizing the Committee on Legislative Oversight to compel the attendance of witnesses and the production of documents in furtherance of the investigation authorized by Resolution No. 020525 (adopted September 12, 2002), entitled "Resolution authorizing City Council's Committee on Legislative Oversight to hold public hearings on the City's 'Live Stop' program and to investigate its impact on high automobile insurance premiums in the City.""""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227014&GUID=F009DD2E-3691-4769-B329-34689F98F23A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2003
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344002&GUID=E6C41B9E-DA2C-450E-A3B7-7C5177ABB69E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344012&GUID=E2F3EDDC-94F7-4B76-BFF4-1CD765FF2E06"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344013&GUID=7A509066-11A1-41CA-875A-B7AEE2D21DA1"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

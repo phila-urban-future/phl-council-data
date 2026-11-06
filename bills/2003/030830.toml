@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2003-12-04"
+file_number = "030830"
+file_year = "2003"
+final_action = "2003-12-04"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = "Congratulating the Varsity Football Team of Saint Joseph's Preparatory School for winning the 2003 Philadelphia Catholic League Red Division Championship."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227687&GUID=8753744D-3A94-43FB-8C9A-1AEAACFC5DB9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349907&GUID=F8F07C99-906E-4A96-A6FC-DEFEAD78FC91"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349908&GUID=C11720BC-2969-4924-A87F-92517F19D43D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349909&GUID=0F63E958-D140-4671-8DCF-F5E2508BE9D7"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

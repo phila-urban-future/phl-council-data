@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2003-09-18"
+file_number = "030624"
+file_year = "2003"
+final_action = "2003-09-18"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = """Commending the "Friends of William Penn," a nonprofit educational society dedicated to reaffirming his "Holy Experiment," on the occasion of William Penn's birthday, October 24th."""
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227481&GUID=74D0BB29-F0A4-418D-86CD-67683153BD52&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2003
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348616&GUID=1759DF88-1C75-430C-9C88-5436435DDA1B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348617&GUID=5E5C4DD1-959C-4206-B415-E780A429AC93"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348628&GUID=B578CDAD-5D83-4991-8F43-B3471FAA993C"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

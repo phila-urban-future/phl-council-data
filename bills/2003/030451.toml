@@ -1,0 +1,119 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-05"
+file_number = "030451"
+file_year = "2003"
+final_action = "2003-06-05"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Memorializing the intent of the Council of the City of Philadelphia not to seek enforcement of Bill Nos. 030123 and 030138 (relating to the PGW senior citizen discount) if the City, by July 7, 2003, requests the Pennsylvania Public Utility Commission ("PUC") to approve a senior citizen discount program under which all senior households with incomes at or below 250% of the federal poverty level would qualify for the discount, and if the City undertakes a comprehensive outreach program to notify potentially eligible households of the discount and the procedure that needs to be followed to receiv'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227308&GUID=F0771AF9-C865-49D3-B360-290CDCE31DB5&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348072&GUID=13678D1E-F505-400A-86B8-819EC92D820C"
+result = "Pass"
+seq = 0
+tally = "12:2"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348073&GUID=70C79397-A27B-41C4-9910-BEF560073406"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348074&GUID=ECBE5153-F124-47FE-9EF2-5D7A9A88257B"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348072&GUID=13678D1E-F505-400A-86B8-819EC92D820C"
+tally = "12:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Nays"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 9

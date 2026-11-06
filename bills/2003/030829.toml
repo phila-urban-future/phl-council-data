@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2003-12-04"
+file_number = "030829"
+file_year = "2003"
+final_action = "2003-12-04"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly to provide fair and full funding of the HealthChoices program."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227686&GUID=68097EE2-84C4-45E3-B4F1-E354CD7257E1&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349910&GUID=3299ECD9-BF7F-4F68-8C07-D26888571937"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349911&GUID=D9D41FA3-401F-4574-9CD1-F0EA64A06F37"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349912&GUID=FD644D7A-EFA9-47BE-B0C8-34C317176BAF"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-05"
+file_number = "030469"
+file_year = "2003"
+final_action = "2003-06-05"
+index_terms = ["MOTOR SCOOTERS"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Calling on the Philadelphia Police Department, Parking Authority and Traffic Court to enforce all of the provisions of the Motor Vehicle Code that regulate the operation of motor scooters."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227326&GUID=9C53DCB1-2C9D-4DF3-ABF9-6C0792FCB17F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348109&GUID=E541E61E-36A1-462E-A247-4479D2C5F818"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348110&GUID=866C4632-9B21-4B4E-A680-D797688EAB3D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348111&GUID=D01AF550-0F9E-48D7-A752-6B11A698D022"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

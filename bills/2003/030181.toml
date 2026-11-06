@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2003-03-27"
+file_number = "030181"
+file_year = "2003"
+index_terms = ["WAGE AND NET PROFITS TAX"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Chapter 19-1500 of The Philadelphia Code, entitled "Wage and Net Profits Tax," by decreasing the rates of the tax, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227038&GUID=D863406F-DE04-4D18-A668-11635160C92E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345814&GUID=2DBA18BD-36F1-4A16-9279-40125454E1DE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345815&GUID=1FB160C1-CB9E-4CD4-9156-52EF689DF07A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1500 - Wage and Net Profits Tax, 19-1502 - Imposition of Tax."
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

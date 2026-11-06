@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2003-09-11"
+file_number = "030559"
+file_year = "2003"
+index_terms = ["REAL ESTATE TAX", "SENIOR CITIZENS"]
+outcome = "died"
+prime_sponsor = "mariano"
+status = "LAPSED"
+title = 'Amending Chapter 19-2900 of The Philadelphia Code, entitled "Senior Citizen Low Income Special Tax Provisions," by allowing deduction of certain medical expenses in determining eligibility, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227416&GUID=27CC50FB-4CED-46B1-9BCE-D70BFEF82F65&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348492&GUID=E3E1AC09-DBF8-48F2-A556-072C7FA54852"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348493&GUID=6D1FF194-E465-42FE-A6A1-29A7F6BBB2A0"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2900 - Senior Citizen Low Income Special Tax Provisions, 19-2902 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0

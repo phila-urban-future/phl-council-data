@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2003-05-01"
+file_number = "030308"
+file_year = "2003"
+final_action = "2003-05-01"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = 'Also naming, on a temporary basis, the 1200 block of North 58th Street as "Sears Way" from May 12, 2003 to May 17, 2003.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227165&GUID=E6380690-BD39-4F64-8B9B-84B578ADFF92&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346606&GUID=71D0B5B9-164B-4207-92F1-18E8436E3330"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346607&GUID=D41E8E65-680E-4D2C-B3CB-9FF60AFB9AF8"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346608&GUID=15889868-DA35-4FEE-9E51-B6DDAF25D6B2"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

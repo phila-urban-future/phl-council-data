@@ -1,0 +1,45 @@
+committee = "Committee on Rules"
+file_created = "2003-05-15"
+file_number = "030382"
+file_year = "2003"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "mariano"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code entitled "Zoning and Planning," by adding a new section requiring a Zoning Board of Adjustment Certificate for any new construction of a commercial or retail building of a certain size; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227239&GUID=37496023-4CFB-48AF-8A03-EBA27C254281&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347120&GUID=BF0D1E3A-C6FE-4074-A023-B0E07ACE2DCC"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347121&GUID=3E7E2B20-6E94-49AB-A64A-AC68ED6CE1B5"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 1

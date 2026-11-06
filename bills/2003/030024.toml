@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2003-01-28"
+file_number = "030024"
+file_year = "2003"
+final_action = "2003-03-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Forty-eighth street, Brown street, Forty-fourth street and Fairmount avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226881&GUID=E31EF75A-4212-431E-9A4C-B355B8686D16&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2003
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2003-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345943&GUID=CC6D7993-6135-4F30-AA19-420606282B82"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6344041&GUID=EBCEFFE3-3E24-4A23-AFD1-16A784F510A6"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345716&GUID=606FD2C0-7060-4B2A-A26A-2D29659938B0"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343968&GUID=7DE253B5-459A-4324-9FC5-D2FF7B4B76FE"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343974&GUID=790F2B37-9F1E-457F-AB94-5EA67193124A"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2003-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343473&GUID=2F291257-0954-471A-9A4E-392C96B3597D"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2003-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343879&GUID=47CE3A90-9D90-4554-A302-FE9AAB60D3A7"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2003-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343880&GUID=C7338EA7-C7F7-4A4F-AAFB-4AD6715019E5"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343395&GUID=D3E66414-4E87-46F2-A89B-ECFC51BE2846"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343396&GUID=98877165-DFE0-4C7B-9F3F-4A41779E23AE"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345716&GUID=606FD2C0-7060-4B2A-A26A-2D29659938B0"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

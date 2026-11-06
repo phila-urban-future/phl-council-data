@@ -1,0 +1,193 @@
+committee = "Committee of the Whole"
+file_created = "2003-02-06"
+file_number = "030078"
+file_year = "2003"
+final_action = "2003-05-15"
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = 'Naming and designating the West Philadelphia Regional Branch of the Free Library of Philadelphia located at 125 South Fifty-second street as the "Lucien E. Blackwell Regional Branch of the Free Library of Philadelphia."'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226935&GUID=3EA5D58A-1505-4D54-A02F-E5616E09542E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2003
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347306&GUID=F7BF5434-2DA1-4C2E-A0A1-2F06B9154BDA"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346861&GUID=0BB462F9-7A42-4647-B7AD-43F3F93419BC"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347025&GUID=661CCB47-3AE0-4913-95F3-2A6E22DE69B5"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2003-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346103&GUID=0B5F3291-F39C-4EF7-AF57-69BFC6D1A127"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2003-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346752&GUID=E71C9ACC-E00C-403E-BFA4-1294E676BE81"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346772&GUID=BA9163B1-6039-45B0-9747-CDEAB41EBBB2"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2003-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346773&GUID=89852C2B-726A-402A-A075-7528F42FD6CE"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343572&GUID=9E6A622C-C4D3-4256-B39A-E306E93FD8DA"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343573&GUID=41560D6D-0A4C-4220-B91F-A7B9180B73D4"
+result = "Pass"
+seq = 8
+
+[[roll_calls]]
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347025&GUID=661CCB47-3AE0-4913-95F3-2A6E22DE69B5"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 14

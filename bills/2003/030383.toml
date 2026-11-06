@@ -1,0 +1,45 @@
+committee = "Committee on Law and Government"
+file_created = "2003-05-15"
+file_number = "030383"
+file_year = "2003"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = "Providing for the submission to the qualified electors of the City of Philadelphia of an amendment to Section 8-200 of the Philadelphia Home Rule Charter, by permitting the use of electronic submissions to improve the bidding process, as approved by Resolution of the City Council; fixing the date of a special election for such purpose; prescribing the form of ballot question to be voted on; and authorizing the appropriate officers to publish notice and to make arrangements for the special election."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227240&GUID=1AE46B5E-698D-488B-A2CA-E91EE99E058D&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347118&GUID=B4AF397A-0A3A-41A8-A70D-9D3EFC7222DC"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347119&GUID=1CD49CF5-8969-42C4-8163-993EB3FD79DA"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 8 (inferred from title)"
+src = "inferred"
+title_num = "8"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

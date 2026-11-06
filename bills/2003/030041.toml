@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-01-28"
+file_number = "030041"
+file_year = "2003"
+final_action = "2003-01-28"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of Melville Urban Renewal Area, designated as Parcel No. 1 also sometimes identified by house number and street address as 1258-1260 South Forty-fifth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with University of the Sciences in Philadelphia and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226898&GUID=49EB81EE-9A43-4F5D-B9CF-A6D62BF53A37&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343455&GUID=20769DDE-1536-4D65-BE82-A65FEA273A4B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343456&GUID=F358EC4B-28F5-4433-95DF-6E8F7943E89E"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343463&GUID=1A31B8EF-9137-49F9-B3E1-D6299D49DFF4"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

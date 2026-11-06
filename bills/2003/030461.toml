@@ -1,0 +1,77 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-05"
+file_number = "030461"
+file_year = "2003"
+final_action = "2003-06-05"
+index_terms = ["NEIGHBORHOOD TRANSFORMATION INITIATIVE", "REDEVELOPMENT AUTHORITY"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Calling for a moratorium on the acquisition and/or condemnation of any and all occupied properties within the City of Philadelphia by the Redevelopment Authority of Philadelphia ("RDA") pending the outcome of a joint investigation by the Committees on Law and Government and Legislative Oversight, hereby duly authorized, into the apparent failures of the administration to adequately notify property owners and occupants that their properties are about to be condemned, or to advise them of any manner in which they can seek redress from the administration regarding mistakes that have been made for'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227318&GUID=9403B5E1-2CCF-40CF-8DF6-887AC8C99053&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348085&GUID=0C5EF96C-6C80-44AA-90B2-333891549534"
+result = "Fail"
+seq = 0
+tally = "3:11"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348086&GUID=4BA0F409-CE61-4DC5-9418-7E20E5AB3F9A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348087&GUID=0933D712-1783-44AC-9A92-2396381BBD0F"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348085&GUID=0C5EF96C-6C80-44AA-90B2-333891549534"
+tally = "3:11"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Nays"
+goode = "Nays"
+kenney = "Ayes"
+miller = "Nays"
+nutter = "Nays"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Nays"
+rizzo = "Nays"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 2

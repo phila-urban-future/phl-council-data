@@ -1,0 +1,127 @@
+committee = "Committee on Finance"
+file_created = "2003-06-12"
+file_number = "030487"
+file_year = "2003"
+final_action = "2003-10-02"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ENACTED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements," by amending Section 19-201, entitled "City Depositories," by authorizing the City Treasurer to deposit funds in Fleet Bank, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227344&GUID=8CC7EFC7-30A4-4C56-87EB-C4FE14BD76A5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2003-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348910&GUID=05162BB8-1644-4FD4-B5CD-28BD101549F3"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348691&GUID=202B2756-8AC3-4A41-8F19-95344742BC5C"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348740&GUID=65002003-7174-4A72-ABB4-F3D872C51D41"
+result = "Pass"
+seq = 2
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348631&GUID=88B13923-0345-40AE-903F-E5A7562D42B5"
+seq = 3
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2003-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348629&GUID=9AB6A899-32AA-4C69-A188-AF8BF806CB1C"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2003-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348406&GUID=E9FAA4F1-69D6-4F18-878D-2E817E0009FE"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2003-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348585&GUID=DBD28552-E8DA-43BE-A60B-7E211D3D2E1F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Finance"
+date = "2003-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348586&GUID=DE5ED604-D079-414B-924E-D4118680BB87"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348200&GUID=9C624A66-E6DD-4651-8B40-515A737FF31A"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348201&GUID=E03A751F-75C9-46B1-98F5-C51C4AAAA447"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements, 19-201 - City Depositories"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2003-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348740&GUID=65002003-7174-4A72-ABB4-F3D872C51D41"
+tally = "15:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

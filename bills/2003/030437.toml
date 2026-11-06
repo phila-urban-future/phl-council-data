@@ -1,0 +1,108 @@
+committee = "CITY COUNCIL"
+file_created = "2003-05-29"
+file_number = "030437"
+file_year = "2003"
+final_action = "2003-05-29"
+outcome = "passed"
+prime_sponsor = "ortiz"
+status = "ADOPTED"
+title = "Urging the City Administration to demonstrate Philadelphia's strong commitment to civil liberties by continuing and strengthening the City's protection of the Constitutional rights of all persons in our City, regardless of race, religion, or national origin, and urging our Congressional Delegation to vigilantly monitor the implementation of the USA Patriot Act and to actively work to repeal the Act or those sections of the Act and those Orders, rules and regulations issued under the Act, that violate the fundamental rights and liberties of persons protected by the United States Constitution an"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227294&GUID=4CFE241E-6052-49D8-9F7B-6F309474236D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347488&GUID=257214A7-7A70-4E73-827B-5E950B59E22D"
+result = "Pass"
+seq = 0
+tally = "14:2"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347489&GUID=756FC46E-997B-49FB-862D-FDB8EF110D07"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347490&GUID=9FBB1B9A-4741-453D-B111-B8301E9A8E77"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2003-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6347488&GUID=257214A7-7A70-4E73-827B-5E950B59E22D"
+tally = "14:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 7

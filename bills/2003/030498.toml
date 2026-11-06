@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-12"
+file_number = "030498"
+file_year = "2003"
+final_action = "2003-06-12"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "PAID", "PIDC"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel F-3, in the Eastwick Urban Renewal Area - Stage "A" Industrial, containing approximately three acres to Sterling Collision Centers, Inc.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227355&GUID=F26ED7ED-4153-478D-BB46-E0E53898E30F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348219&GUID=A914AFDC-36D6-4939-B499-B43727FA75A2"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348220&GUID=78F9CB70-87A4-4CAC-A07B-B61B28FBC2B4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348221&GUID=74EE126A-2DB7-42AC-BE3E-3071BB75C566"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

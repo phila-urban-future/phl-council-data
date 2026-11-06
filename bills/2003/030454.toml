@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-05"
+file_number = "030454"
+file_year = "2003"
+final_action = "2003-06-05"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 233 also sometimes identified by house number and street address as 1024 South Seventeenth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Donatucci Kitchens, and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227311&GUID=FE929E7B-6581-4BA6-843C-F7B308D6374B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348063&GUID=6CA24E36-3ED6-4890-9520-D3FD8669D32E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348064&GUID=F09543E9-FF1A-473F-866E-8F1FBAA0F85C"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2003-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348065&GUID=3662BB51-8D16-4631-953A-47CC329DC774"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

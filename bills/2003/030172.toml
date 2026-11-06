@@ -1,0 +1,114 @@
+committee = "CITY COUNCIL"
+file_created = "2003-03-20"
+file_number = "030172"
+file_year = "2003"
+final_action = "2003-03-20"
+outcome = "passed"
+prime_sponsor = "cohen"
+status = "ADOPTED"
+title = "Supporting diversity in media ownership by urging the Federal Communications Commission to protect and preserve its ban on cross-ownership of print and electronic media, and by urging the Congress to exercise its oversight in the area of federal communications policy by holding public hearings on media ownership issues, and by enacting legislation to prohibit further media consolidation."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227029&GUID=C621BB3D-825A-48E4-A177-BEB93592A0F9&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345661&GUID=FFF9CA6F-5EA3-4499-BD1E-973CAE3F7B03"
+result = "Pass"
+seq = 0
+tally = "13:3"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345662&GUID=5FD5FEAF-BFC3-4477-81A2-EB2B5A6E41CA"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345663&GUID=2D49839B-DFE4-499D-9A3A-1D7479A78B49"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2003-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345661&GUID=FFF9CA6F-5EA3-4499-BD1E-973CAE3F7B03"
+tally = "13:3"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 8

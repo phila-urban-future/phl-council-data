@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-11-13"
+file_number = "030745"
+file_year = "2003"
+final_action = "2003-11-13"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "PIDC"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel F-12 in the Eastwick Urban Renewal Area - Stage "A" Industrial, containing approximately three and three-quarters acres to Philadelphia Animal Boarding Facility.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227602&GUID=18922476-AE1D-43FA-B7E0-84BE9B95B5AA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349328&GUID=243C281B-A46E-48B7-A436-27209D614217"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349329&GUID=7EC69822-B821-46E7-ACF2-C5B3DFB4CBA5"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349330&GUID=4E5A5913-6E97-494B-9399-C3E612005D42"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

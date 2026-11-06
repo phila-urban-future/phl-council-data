@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2003-01-28"
+file_number = "030039"
+file_year = "2003"
+final_action = "2003-01-28"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 020761, entitled "An Ordinance amending Bill No. 010529 entitled 'An Ordinance amending Section 20-501 of The Philadelphia Code, relating to boundaries of Councilmanic District, by revising the boundaries of Councilmanic Districts, under certain terms and conditions,'" for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226896&GUID=4E5A6623-9DEC-4644-823B-CB34D494872A&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2003
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343306&GUID=CE26FE58-AB6E-41D4-AD36-82E7A01EBD08"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343307&GUID=8D646EFC-5946-4BED-8BDE-99DF48F7A66C"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343308&GUID=F6584CF6-6640-47CC-ABBE-1C14B2A899D9"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

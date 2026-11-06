@@ -1,0 +1,45 @@
+committee = "Committee on Rules"
+file_created = "2003-04-25"
+file_number = "030241"
+file_year = "2003"
+index_terms = ["LAND SUBDIVISION"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Chapter 14-2100 of The Philadelphia Code, entitled "Land Subdivision", by deleting certain provisions, by adding certain new provisions and by amending certain existing provisions, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227098&GUID=1F4F3270-C529-47B9-80B5-66B01E337990&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346402&GUID=01C57E06-C589-4510-9FD6-1B0BA9F0D67C"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6346403&GUID=C0155CBF-BFDB-4355-B3FE-1AF5E8A4DB75"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-2100 - Land Subdivision, 14-2101 - Declaration of Policy, 14-2102 - Definitions, 14-2103 - Subdivision Control, 14-2104 - Subdivision Design Standards, 14-2105 - Specifications for Maps and Plats, 14-2106 - Filing of Maps and Plats, 14-2107 - Variances"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

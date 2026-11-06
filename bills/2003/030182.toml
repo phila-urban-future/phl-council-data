@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2003-03-27"
+file_number = "030182"
+file_year = "2003"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by providing that for tax year 2004, real estate taxes levied under that Chapter shall not increase by more than a specified percentage as the result of an increase in the assessed value of the property as returned by the Board of Revision of Taxes, and by restating the rates of taxation in tabular form; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227039&GUID=BE179C32-0B31-403C-886A-3F97888F5CE0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345812&GUID=15D210E0-C731-436F-B2F9-6E3CED7E4594"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345813&GUID=B860CD76-6AA6-4C2D-8196-46DA17025B50"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

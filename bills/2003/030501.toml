@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-12"
+file_number = "030501"
+file_year = "2003"
+final_action = "2003-06-12"
+index_terms = ["PAID"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the sale by the Philadelphia Authority for Industrial Development for fair market value of the former Convention Hall and Commerce Museum properties, situate in the vicinity of Thirty-fourth Street and Civic Center Boulevard, to the University of Pennsylvania, under certain terms and conditions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227358&GUID=5F276A6B-311B-44A5-B7AB-E2A852497D6A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348217&GUID=DBD61D73-F554-4046-A783-D16D9C1C844F"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348218&GUID=1BD21EC7-001D-4959-93BA-FFDD92D64E45"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348231&GUID=5F85F097-02EF-41C5-94BE-B70F50F88E5E"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2003-10-23"
+file_number = "030699"
+file_year = "2003"
+final_action = "2003-10-23"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving a Revision to the Presbyterian Village Institutional Development District ("IDD") Master Plan.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227556&GUID=5D069653-BBCD-4EA5-AD16-B8DF067CF5A6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349006&GUID=754CA6B0-E5EE-4632-BEEC-288AA135DBB3"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349007&GUID=60ED76C5-5582-478F-8564-B126779A57EB"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349008&GUID=54A940BE-5C5F-4EDB-9F33-BA8FEF8569AA"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

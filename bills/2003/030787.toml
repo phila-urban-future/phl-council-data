@@ -1,0 +1,66 @@
+committee = "Committee on Rules"
+file_created = "2003-11-20"
+file_number = "030787"
+file_year = "2003"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "o_neill"
+status = "LAPSED"
+title = 'Amending Title 14 of the Philadelphia Code relating to "Zoning and Planning" by amending Chapter 14-1700, entitled "Administration and Enforcement" by establishing when a Bill to amend the Philadelphia Zoning Maps or Code shall be considered a pending ordinance, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227644&GUID=CB6727A8-B065-4D4C-AC34-D9644189442A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2003
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2003-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349524&GUID=F58E2C5D-7CF4-4756-AB08-6CB3B296FE85"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2003-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349886&GUID=7C531F87-3902-461A-9161-B4DE5E436402"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2003-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349887&GUID=1A482890-1C12-44FA-99BA-B687F38CDB15"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349543&GUID=5B0535C5-B9E4-448F-86A5-0DA11AAF58B0"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6349544&GUID=DDB2A216-65D7-4344-88FD-825CDE067E80"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2003-03-27"
+file_number = "030185"
+file_year = "2003"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by specifying a rate for tax year 2004 that is dependent on total taxable assessed values certified by the Board of Revision of Taxes, and by restating the rates of taxation in tabular form; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227042&GUID=92D2EBC9-58B9-401B-9D83-FC592E19BB53&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345822&GUID=FEAD5D55-B871-4C64-B2A2-58DBBB15A78B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345823&GUID=11CD3101-1618-4A72-92CA-0E5A479D67C6"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

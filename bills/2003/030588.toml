@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2003-09-11"
+file_number = "030588"
+file_year = "2003"
+final_action = "2003-09-11"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Fourth, Thirty-fourth and Fifty-second Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227445&GUID=C9C86578-415A-4494-982B-46A548713F18&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348563&GUID=D648FCFB-E4ED-4985-BAB1-A19B20EBB2D6"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348564&GUID=ECF574B8-C60C-4BB3-A47C-0A637D7A0C14"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348565&GUID=E5BA7B86-A2F5-451D-85A3-6BED6038DD16"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

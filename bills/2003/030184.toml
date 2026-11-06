@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2003-03-27"
+file_number = "030184"
+file_year = "2003"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by specifying a rate for tax year 2004 that is dependent on total taxable assessed values certified by the Board of Revision of Taxes; by restating the rates of taxation in tabular form; and by further authorizing the Board of Education to impose a tax on real estate within the City of Philadelphia; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227041&GUID=9FA70F71-200A-4B27-B290-DC5E06207FC2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345824&GUID=A8F58C17-8351-471D-9B3D-FC82760A1693"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6345825&GUID=65C38F42-741A-4FE3-A9C8-57A2B8AD1AAF"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2003-09-11"
+file_number = "030581"
+file_year = "2003"
+final_action = "2003-09-11"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Seventh, Nineteenth, Twenty-third, Thirty-third and Forty-third Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227438&GUID=5E18BFC4-B31D-4A3A-A456-A74904A42A38&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348544&GUID=5E6630D0-5872-4506-8436-CFAFF463C303"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348545&GUID=049CE0C3-08F5-4407-A9B4-BF0426664696"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348546&GUID=3C77BB66-93F3-4EBC-A01D-89F0AF14B976"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0

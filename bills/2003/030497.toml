@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2003-06-12"
+file_number = "030497"
+file_year = "2003"
+final_action = "2003-06-12"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze East Urban Renewal Area, designated as Parcel No. 34 and also sometimes identified by house addresses and street addresses as 2212-2238 Alter street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Octo Enterprises Incorporated and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227354&GUID=13EEC6F5-78FF-4025-ADCB-350933F2761A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348222&GUID=60470A29-D929-4D6E-9305-438CBAC0F77C"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348223&GUID=DCB2D6B6-4D02-48DC-A263-ECCF70508A6B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348224&GUID=0DBE229B-9E74-4A22-A6B3-DB6D40F60573"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

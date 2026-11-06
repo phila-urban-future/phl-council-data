@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2003-06-12"
+file_number = "030490"
+file_year = "2003"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Jefferson Street, Thirteenth Street and Oxford Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227347&GUID=1D9678DB-2B7F-4DF4-AECB-D1D5CA95213B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348207&GUID=7A1D721C-FBB7-45BA-8DE3-46E77D92D1C5"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2003-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6348208&GUID=1090E340-D5CE-495A-B8B5-266456E1891E"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
