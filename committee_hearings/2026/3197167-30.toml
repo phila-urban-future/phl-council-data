@@ -6,10 +6,12 @@ listed_date = "2026-02-09"
 members_present = ["brooks", "gilmore_richardson", "landau", "phillips"]
 transcript_key = "3197167-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3197167?docType=30&FileName=Committee%20on%20Law_and%20Government%20_020926.pdf"
 
 [[motions]]
 file_numbers = ["251108"]
+legistar_action_matched = ["251108"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["251108"]
+legistar_action_matched = ["251108"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["251098"]
+legistar_action_matched = ["251098"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

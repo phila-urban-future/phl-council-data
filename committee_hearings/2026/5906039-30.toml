@@ -6,10 +6,12 @@ listed_date = "2026-02-03"
 members_present = ["bass", "gauthier", "jones", "squilla"]
 transcript_key = "5906039-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5906039?docType=30&FileName=COMMITTEE_ON_RULES_020326.pdf"
 
 [[motions]]
 file_numbers = ["250917-A"]
+legistar_action_matched = ["250917-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250989-A"]
+legistar_action_matched = ["250989-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250989-A"]
+legistar_action_matched = ["250989-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250988"]
+legistar_action_matched = ["250988"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -122,6 +127,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250917-A", "250988", "250989-A", "251031"]
+legistar_action_matched = ["250917-A", "250988", "250989-A", "251031"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

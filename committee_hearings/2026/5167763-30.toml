@@ -6,10 +6,12 @@ listed_date = "2026-04-06"
 members_present = ["gilmore_richardson", "landau", "phillips", "squilla"]
 transcript_key = "5167763-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5167763?docType=30&FileName=COMMITTEE_ON_LAW_AND_GOVERNMENT_040626.pdf"
 
 [[motions]]
 file_numbers = ["260263"]
+legistar_action_matched = ["260263"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2026-04-20"
 members_present = ["bass", "gauthier", "gilmore_richardson", "lozada", "squilla", "thomas"]
 transcript_key = "7587385-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7587385?docType=30&FileName=COMMITTEE_ON_APPROPRIATIONS_042026.pdf"
 
 [[motions]]
 file_numbers = ["260213"]
+legistar_action_matched = ["260213"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["260214"]
+legistar_action_matched = ["260214"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["260215-A"]
+legistar_action_matched = ["260215-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["260215-A"]
+legistar_action_matched = ["260215-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

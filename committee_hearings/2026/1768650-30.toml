@@ -6,10 +6,12 @@ listed_date = "2026-03-04"
 members_present = ["bass", "driscoll", "gauthier", "jones", "landau", "squilla"]
 transcript_key = "1768650-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1768650?docType=30&FileName=COMMITTEE_ON_HOUSING_NEIGHBORHOOD_DEVELOPMENT_AND_THE_HOMELESS_030426_Full_Pdf%20(002).pdf"
 
 [[motions]]
 file_numbers = ["250329-AA"]
+legistar_action_matched = ["250329-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250330-AA"]
+legistar_action_matched = ["250330-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250329-AA"]
+legistar_action_matched = ["250329-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["250330-AA"]
+legistar_action_matched = ["250330-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

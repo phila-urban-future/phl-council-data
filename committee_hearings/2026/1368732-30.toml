@@ -6,10 +6,12 @@ listed_date = "2026-09-29"
 members_present = ["bass", "gauthier", "gilmore_richardson", "jones", "o_neill"]
 transcript_key = "1368732-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1368732?docType=30&FileName=Committee%20on_Rules_092926.pdf"
 
 [[motions]]
 file_numbers = ["260462"]
+legistar_action_matched = ["260462"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["260342-A", "260343-A", "260344-A", "260345-A", "260429", "260462"]
+legistar_action_matched = ["260342-A", "260343-A", "260344-A", "260345-A", "260429", "260462"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

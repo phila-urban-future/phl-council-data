@@ -6,10 +6,12 @@ listed_date = "2026-04-27"
 members_present = ["driscoll", "lozada", "squilla", "young"]
 transcript_key = "9650350-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9650350?docType=30&FileName=COMMITTEE_ON_PUBLIC_PROPERTY_PUBLIC_WORKS_042726.pdf"
 
 [[motions]]
 file_numbers = ["250063", "251067", "251100", "260063-A", "260242", "260337", "260338", "260339", "260341"]
+legistar_action_matched = ["251067", "251100", "260063-A", "260242", "260337", "260338", "260339", "260341"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

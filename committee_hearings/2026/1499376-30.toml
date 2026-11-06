@@ -6,10 +6,12 @@ listed_date = "2026-04-23"
 members_present = ["driscoll", "phillips", "squilla", "young"]
 transcript_key = "1499376-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1499376?docType=30&FileName=COMMITTEE_ON_TRANSPORTATION_AND_PUBLIC_UTILITIES_042326.pdf"
 
 [[motions]]
 file_numbers = ["260265"]
+legistar_action_matched = ["260265"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["260266"]
+legistar_action_matched = ["260266"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

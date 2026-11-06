@@ -6,10 +6,12 @@ listed_date = "2026-10-05"
 members_present = ["bass", "brooks", "driscoll", "harrity", "squilla", "young"]
 transcript_key = "7659440-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7659440?docType=30&FileName=COMMITTEE_ON_STREETS__SERVICES_100526.pdf"
 
 [[motions]]
 file_numbers = ["250566", "250649", "260566", "260609", "260692", "260693", "260706", "260707", "260758"]
+legistar_action_matched = ["250649", "260566", "260609", "260692", "260693", "260706", "260707", "260758"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2026-02-04"
 members_present = ["gauthier", "jones", "o_rourke"]
 transcript_key = "6787860-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6787860?docType=30&FileName=COMMITTE_ON_LICENSES_AND_INSPECTIONS_020426.pdf"
 
 [[motions]]
 file_numbers = ["251097"]
+legistar_action_matched = ["251097"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["251097"]
+legistar_action_matched = ["251097"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250980-A", "251097"]
+legistar_action_matched = ["250980-A", "251097"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["250980-A", "251097"]
+legistar_action_matched = ["250980-A", "251097"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

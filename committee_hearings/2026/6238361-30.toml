@@ -6,10 +6,12 @@ listed_date = "2026-05-26"
 members_present = ["driscoll", "harrity", "landau", "o_rourke", "phillips", "squilla", "thomas"]
 transcript_key = "6238361-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6238361?docType=30&FileName=COMMITTEE_ON_TECHNOLOGY_AND_INFORMATION_SERVICES_052626.pdf"
 
 [[motions]]
 file_numbers = ["260385"]
+legistar_action_matched = ["260385"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["260386"]
+legistar_action_matched = ["260386"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

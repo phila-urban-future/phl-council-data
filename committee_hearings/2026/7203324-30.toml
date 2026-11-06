@@ -6,10 +6,12 @@ listed_date = "2026-03-03"
 members_present = ["bass", "driscoll", "gilmore_richardson", "jones", "thomas"]
 transcript_key = "7203324-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7203324?docType=30&FileName=COMMITTEE_ON_FINANCE_030326.pdf"
 
 [[motions]]
 file_numbers = ["250769"]
+legistar_action_matched = ["250769"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["260112"]
+legistar_action_matched = ["260112"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["260113"]
+legistar_action_matched = ["260113"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["251066"]
+legistar_action_matched = ["251066"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["260021"]
+legistar_action_matched = ["260021"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
