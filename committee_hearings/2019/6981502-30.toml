@@ -6,10 +6,12 @@ listed_date = "2019-10-16"
 members_present = ["bass", "blackwell", "clarke_darrell", "greenlee", "henon", "johnson_kenyatta", "jones", "quinones_sanchez", "reynolds_brown", "squilla"]
 transcript_key = "6981502-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6981502?docType=30&FileName=ru101619.pdf"
 
 [[motions]]
 file_numbers = ["190506", "190601-A", "190612", "190613-A", "190711"]
+legistar_action_matched = ["190506", "190601-A", "190612", "190613-A", "190711"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["190506", "190551", "190601-A", "190611-A", "190612", "190613-A", "190655-A", "190659", "190660", "190711"]
+legistar_action_matched = ["190506", "190551", "190601-A", "190611-A", "190612", "190613-A", "190655-A", "190659", "190660", "190711"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

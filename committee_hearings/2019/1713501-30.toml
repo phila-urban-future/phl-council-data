@@ -6,10 +6,12 @@ listed_date = "2019-12-03"
 members_present = ["blackwell", "domb", "greenlee", "henon", "oh", "parker", "reynolds_brown", "squilla"]
 transcript_key = "1713501-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1713501?docType=30&FileName=fi120319.pdf"
 
 [[motions]]
 file_numbers = ["190848", "190850", "190911", "190935"]
+legistar_action_matched = ["190848", "190850", "190911", "190935"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2019-04-05"
 members_present = ["bass", "blackwell", "domb", "greenlee", "parker"]
 transcript_key = "3489419-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3489419?docType=30&FileName=fi040519.pdf"
 
 [[motions]]
 file_numbers = ["190186"]
+legistar_action_matched = ["190186"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1
@@ -48,6 +50,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["190186"]
+legistar_action_matched = ["190186"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2

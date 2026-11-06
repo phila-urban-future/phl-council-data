@@ -6,10 +6,12 @@ listed_date = "2019-02-13"
 members_present = ["bass", "greenlee", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "254148-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/254148?docType=30&FileName=ss021319.pdf"
 
 [[motions]]
 file_numbers = ["181099"]
+legistar_action_matched = ["181099"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["180996", "181010", "181048", "181065", "181097", "181098", "181099", "181104", "190009", "190010", "190011", "190014", "190015", "190063"]
+legistar_action_matched = ["180996", "181010", "181048", "181065", "181097", "181098", "181099", "181104", "190009", "190010", "190011", "190014", "190015", "190063"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

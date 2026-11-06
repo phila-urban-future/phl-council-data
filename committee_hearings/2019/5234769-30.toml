@@ -6,10 +6,12 @@ listed_date = "2019-06-11"
 members_present = ["domb", "greenlee", "henon", "quinones_sanchez", "squilla"]
 transcript_key = "5234769-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5234769?docType=30&FileName=li061119.pdf"
 
 [[motions]]
 file_numbers = ["181006", "190133", "190455"]
+legistar_action_matched = ["181006", "190133", "190455"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["181006", "190455"]
+legistar_action_matched = ["181006", "190455"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["181006", "190455"]
+legistar_action_matched = ["181006", "190455"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3

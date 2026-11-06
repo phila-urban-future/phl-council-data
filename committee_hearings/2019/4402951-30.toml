@@ -6,10 +6,12 @@ listed_date = "2019-04-12"
 members_present = ["clarke_darrell", "greenlee", "jones", "reynolds_brown", "squilla"]
 transcript_key = "4402951-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4402951?docType=30&FileName=ru041219.pdf"
 
 [[motions]]
 file_numbers = ["180998"]
+legistar_action_matched = ["180998"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["180998", "190151"]
+legistar_action_matched = ["180998", "190151"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2019-02-05"
 members_present = ["bass", "blackwell", "clarke_darrell", "domb", "greenlee", "henon", "parker", "squilla"]
 transcript_key = "6842639-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6842639?docType=30&FileName=fi020519.pdf"
 
 [[motions]]
 file_numbers = ["190004"]
+legistar_action_matched = ["190004"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190004"]
+legistar_action_matched = ["190004"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

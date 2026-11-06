@@ -6,10 +6,12 @@ listed_date = "2019-06-11"
 members_present = ["bass", "clarke_darrell", "greenlee", "reynolds_brown"]
 transcript_key = "6927621-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6927621?docType=30&FileName=en061119.pdf"
 
 [[motions]]
 file_numbers = ["190378"]
+legistar_action_matched = ["190378"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190378"]
+legistar_action_matched = ["190378"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

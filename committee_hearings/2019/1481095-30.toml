@@ -6,10 +6,12 @@ listed_date = "2019-12-02"
 members_present = ["bass", "domb", "greenlee", "gym", "quinones_sanchez"]
 transcript_key = "1481095-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1481095?docType=30&FileName=ph120219.pdf"
 
 [[motions]]
 file_numbers = ["190864"]
+legistar_action_matched = ["190864"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

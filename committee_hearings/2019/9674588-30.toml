@@ -6,10 +6,12 @@ listed_date = "2019-02-19"
 members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "jones", "parker", "taubenberger"]
 transcript_key = "9674588-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9674588?docType=30&FileName=ce021919.pdf"
 
 [[motions]]
 file_numbers = ["180864"]
+legistar_action_matched = ["180864"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2019-02-27"
 members_present = ["green_derek", "johnson_kenyatta", "oh", "parker", "squilla"]
 transcript_key = "3053174-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3053174?docType=30&FileName=tr0227b9.pdf"
 
 [[motions]]
 file_numbers = ["181063-A"]
+legistar_action_matched = ["181063-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

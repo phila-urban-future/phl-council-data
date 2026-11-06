@@ -6,10 +6,12 @@ listed_date = "2019-10-29"
 members_present = ["bass", "blackwell", "greenlee", "jones", "squilla"]
 transcript_key = "8263990-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8263990?docType=30&FileName=ss102919.pdf"
 
 [[motions]]
 file_numbers = ["190782", "190806"]
+legistar_action_matched = ["190782", "190806"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190080", "190308", "190446", "190452", "190764", "190782", "190801", "190802-A", "190803", "190805", "190806"]
+legistar_action_matched = ["190080", "190308", "190446", "190452", "190764", "190782", "190801", "190802-A", "190803", "190805", "190806"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

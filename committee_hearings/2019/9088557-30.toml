@@ -6,10 +6,12 @@ listed_date = "2019-05-09"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "henon", "oh"]
 transcript_key = "9088557-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9088557?docType=30&FileName=fi050919.pdf"
 
 [[motions]]
 file_numbers = ["190353"]
+legistar_action_matched = ["190353"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2019-06-10"
 members_present = ["bass", "blackwell", "domb", "greenlee", "parker", "reynolds_brown", "squilla"]
 transcript_key = "4003888-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4003888?docType=30&FileName=fi061019.pdf"
 
 [[motions]]
 file_numbers = ["190358", "190412", "190440"]
+legistar_action_matched = ["190358", "190412", "190440"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190358", "190412", "190440"]
+legistar_action_matched = ["190358", "190412", "190440"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190229", "190383", "190384", "190385", "190431", "190432", "190433", "190439", "190441", "190442"]
+legistar_action_matched = ["190229", "190383", "190384", "190385", "190431", "190432", "190433", "190439", "190441", "190442"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

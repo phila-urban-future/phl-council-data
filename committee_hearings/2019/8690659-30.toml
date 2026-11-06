@@ -6,10 +6,12 @@ listed_date = "2019-06-04"
 members_present = ["bass", "clarke_darrell", "green_derek", "greenlee", "gym", "henon", "jones", "oh", "o_neill"]
 transcript_key = "8690659-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8690659?docType=30&FileName=lg060419.pdf"
 
 [[motions]]
 file_numbers = ["190182"]
+legistar_action_matched = ["190182"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190299"]
+legistar_action_matched = ["190299"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190182"]
+legistar_action_matched = ["190182"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190290"]
+legistar_action_matched = ["190290"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -222,6 +227,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190299"]
+legistar_action_matched = ["190299"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

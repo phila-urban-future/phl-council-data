@@ -6,10 +6,12 @@ listed_date = "2019-10-23"
 members_present = ["blackwell", "green_derek", "greenlee", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "5092091-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5092091?docType=30&FileName=ru102319.pdf"
 
 [[motions]]
 file_numbers = ["190704-A"]
+legistar_action_matched = ["190704-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["190704-A", "190717"]
+legistar_action_matched = ["190704-A", "190717"]
 motion = "amend"
 outcome = "carried"
 seq = 2

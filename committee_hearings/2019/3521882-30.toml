@@ -6,10 +6,12 @@ listed_date = "2019-05-29"
 members_present = ["domb", "greenlee", "henon", "oh", "squilla"]
 transcript_key = "3521882-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3521882?docType=30&FileName=pp052919.pdf"
 
 [[motions]]
 file_numbers = ["190206"]
+legistar_action_matched = ["190206"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190206", "190207", "190208", "190310"]
+legistar_action_matched = ["190206", "190207", "190208", "190310"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2019-11-22"
 members_present = ["blackwell", "gym", "henon", "reynolds_brown", "taubenberger"]
 transcript_key = "987113-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/987113?docType=30&FileName=en1122a9.pdf"
 
 [[motions]]
 file_numbers = ["190716"]
+legistar_action_matched = ["190716"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

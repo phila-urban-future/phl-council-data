@@ -6,10 +6,12 @@ listed_date = "2019-02-12"
 members_present = ["bass", "blackwell", "domb", "greenlee", "johnson_kenyatta", "parker", "quinones_sanchez", "reynolds_brown", "squilla"]
 transcript_key = "8305470-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8305470?docType=30&FileName=fi021219.pdf"
 
 [[motions]]
 file_numbers = ["181103"]
+legistar_action_matched = ["181103"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["181103"]
+legistar_action_matched = ["181103"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

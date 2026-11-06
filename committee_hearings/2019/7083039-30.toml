@@ -6,10 +6,12 @@ listed_date = "2019-02-28"
 members_present = ["blackwell", "clarke_darrell", "domb", "johnson_kenyatta", "oh", "quinones_sanchez"]
 transcript_key = "7083039-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7083039?docType=30&FileName=ap022819.pdf"
 
 [[motions]]
 file_numbers = ["190006"]
+legistar_action_matched = ["190006"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["190006"]
+legistar_action_matched = ["190006"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
