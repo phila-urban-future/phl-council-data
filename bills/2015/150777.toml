@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-10-15"
+file_number = "150777"
+file_year = "2015"
+final_action = "2015-10-15"
+index_terms = ["INCOME INEQUALITY INITIATIVE", "REVENUE DEPARTMENT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia City Council to hold hearings to investigate the progress of the Income Inequality Initiative implemented by the Department of Revenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2485191&GUID=F5749D58-631B-4A8B-803D-82A540A13004&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962988&GUID=BE7B2EF4-F6CB-450E-B1CB-FAF0BD82C5D0"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10963011&GUID=6EE3BEA3-D3A6-4BE3-9665-D59BFFB865D2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1

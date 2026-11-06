@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2015-12-03"
+file_number = "150939"
+file_year = "2015"
+final_action = "2015-12-10"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Kimball Street between 6th and 7th Streets as "Theresa Pozzi Way".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2528775&GUID=C5F5AC7B-D3ED-4E3F-9319-75537D5BBDB4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176683&GUID=01F41763-7FFF-4BFB-9D8E-881FB949ABC2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193614&GUID=F0495B4B-D76C-4D29-989E-7AEB34DEB3D6"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

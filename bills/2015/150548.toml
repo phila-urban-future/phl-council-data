@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-04"
+file_number = "150548"
+file_year = "2015"
+final_action = "2015-06-11"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 871-873 North Opal street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Sracic Real Estate LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2339078&GUID=BF047DCF-2412-4067-A72D-2ACBF7CAEF7F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10204503&GUID=420A427E-8019-402C-A3D8-6EEDC4AB7BC6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216648&GUID=63B810AB-00D7-4E12-8AB1-843133087756"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

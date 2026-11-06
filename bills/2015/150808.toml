@@ -1,0 +1,52 @@
+committee = "Committee on Finance"
+file_created = "2015-10-29"
+file_number = "150808"
+file_year = "2015"
+index_terms = ["REAL ESTATE TAX", "TAX LIENS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by repealing Section 19-1305(4)(e)(7) related to the sale of tax liens, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2506515&GUID=B9BD8357-A1EB-4BEF-A206-B73C1C2E59A1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2015-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11023540&GUID=BCC8C988-5E5E-4526-B440-261983D131AC"
+seq = 0
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee on Finance"
+date = "2015-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11074857&GUID=7F1262BB-341B-4F76-917D-5EAC3670CB2A"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11061285&GUID=3E30F2E0-A85C-4D4D-A8DE-3D90DD974989"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

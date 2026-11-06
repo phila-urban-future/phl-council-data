@@ -1,0 +1,114 @@
+committee = "Committee of the Whole"
+file_created = "2015-06-04"
+file_number = "150533"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by establishing a tax rate for City real estate tax; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2352191&GUID=6DA0B5C7-A5AA-4AC6-8DCC-7719A75A83C9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10297845&GUID=F07483F0-F7AD-489C-AB62-381AC90D5749"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263191&GUID=B45D5F72-52CB-40E5-9C30-32527CA909CE"
+result = "Pass"
+seq = 1
+tally = "10:5"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276726&GUID=AC7939E4-2437-4640-BE6B-FF35C7894F87"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276734&GUID=1E6301F1-CB44-41BD-8D03-98DCC6AAD2DF"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10280677&GUID=1A20AADA-734C-4277-A276-029C569711B7"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10188558&GUID=077A41DE-C85E-43F8-944F-A02ADD4CFB4F"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10223140&GUID=6C6F35DD-03F8-4487-A05A-F7D315AFDF66"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10223141&GUID=CE5FDF64-BF52-40D0-931C-CACF76CDC9BC"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217221&GUID=F91C9FAE-186B-417B-96F1-FFDA86C28E15"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263191&GUID=B45D5F72-52CB-40E5-9C30-32527CA909CE"
+tally = "10:5"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Nays"
+o_brien = "Nays"
+o_neill = "Nays"
+oh = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

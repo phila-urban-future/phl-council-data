@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-12-03"
+file_number = "150927"
+file_year = "2015"
+final_action = "2015-12-10"
+index_terms = ["PHILADELPHIA LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of certain properties located in the Sixth Councilmanic District that will be transferred by the City to the Authority, by conveyance of such properties to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2528725&GUID=514FC476-3C77-4FD5-B53B-F0C32B3CE1F3&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176694&GUID=1CB1558A-F551-4905-8E3A-261306F41D89"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193622&GUID=11609A8D-D984-47A8-926C-C237CED083F4"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

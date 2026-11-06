@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2015-05-21"
+file_number = "150519"
+file_year = "2015"
+final_action = "2015-06-04"
+index_terms = ["PHILADELPHIA ENERGY AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the reappointment of Barbara Adams as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2020."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2322518&GUID=D6DFB016-1773-4047-A039-ABD58DBDD6F1&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10150128&GUID=3B5DA297-14F1-425F-BBBD-1144FEC8F7EC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-05-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10184458&GUID=475C6672-2AE4-4B32-BD95-B602489FCA45"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

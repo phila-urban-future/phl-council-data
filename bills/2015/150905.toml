@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2015-11-19"
+file_number = "150905"
+file_year = "2015"
+final_action = "2015-12-03"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the 2015 Progress Report and Strategic Plan Update of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2520891&GUID=D0BCB607-6835-4FFE-AB17-253242FFC26F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11128834&GUID=10E5CD30-3CAF-442D-9106-4B94F91F7B0F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11151518&GUID=7AACD083-757F-423D-BADB-2F34604543CB"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

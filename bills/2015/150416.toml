@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-04-30"
+file_number = "150416"
+file_year = "2015"
+final_action = "2015-05-07"
+index_terms = ["EAST POPLAR URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the East Poplar Urban Renewal Area, identified by house numbers and street addresses as 942 North Marshall street, 948 North Marshall street, 950 North Marshall street, 962 North Marshall street, 981 North Marshall street, 983 North Marshall street, 985 North Marshall street, 987 North Marshall street, 993 North Marshall street, 995 North Marshall street, 996-998 North Marshall street, 1010 North Marshall street and 1012 North Marshall street; and authorizing"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2272878&GUID=84E3BC79-19A9-4B70-84C2-8A19C5F1A271&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005122&GUID=3DB9563A-5CD4-413E-A906-AB6EF607F7BD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005242&GUID=DBE686FB-77D1-4F5F-A427-40432D71A02D"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

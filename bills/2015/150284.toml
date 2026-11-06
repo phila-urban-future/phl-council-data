@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2015-04-09"
+file_number = "150284"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tulip Street, Tucker Street, Memphis Street, and Albert Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2259797&GUID=7CCE14CF-7C02-4907-8849-C199B5821464&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10325652&GUID=86C10389-C2BB-41DE-8335-E7D3CD3A67FC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263185&GUID=2FD5BF36-7422-486C-A2FB-EAE2B2E538BE"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276832&GUID=5F53B71F-A935-44B3-80CA-8300B831CC29"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276849&GUID=81C8DD1C-0EA7-48A1-8208-7A4F9028E601"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10280758&GUID=22D57EFA-B2E0-4FA3-A2C6-DC83059163C5"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10133322&GUID=854F2924-178E-47A7-BECC-B722859CBFEE"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216224&GUID=A6BB2B9F-D76D-4AD9-9185-E39C6A970322"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216225&GUID=6E141577-E7A2-471B-AE97-4AB304EC8FD1"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9897510&GUID=43EB2FB1-80AC-485F-9A2A-AC88E54522C7"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263185&GUID=2FD5BF36-7422-486C-A2FB-EAE2B2E538BE"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

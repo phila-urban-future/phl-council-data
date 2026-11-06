@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2015-12-03"
+file_number = "150941"
+file_year = "2015"
+outcome = "died"
+prime_sponsor = "oh"
+status = "LAPSED"
+title = "Respectfully urging Pennsylvania Governor Tom Wolf and the Leadership of the Pennsylvania House and Senate to exempt Philadelphia, a City of the First Class, from any increase in the State Sales Tax."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2528777&GUID=DA2C7E2F-3B52-4481-AA13-BB97E89809FB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193632&GUID=37D877FC-7617-4DF0-A4F5-3ED20AE198FD"
+result = "Pass"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

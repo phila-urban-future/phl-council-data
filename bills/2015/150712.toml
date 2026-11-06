@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-17"
+file_number = "150712"
+file_year = "2015"
+final_action = "2015-10-01"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Urging the Pennsylvania delegation to the United States Senate to oppose any attempt to limit the ability of States to require labeling of GMO foods."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2460929&GUID=422DA3D3-81EA-4533-A9EA-B00FA746B96B&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10808536&GUID=4E021E42-A550-4F55-82F1-E806A20B9ADD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810302&GUID=F29861C2-4FBF-4D33-BDE3-0D747CB1B0F1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3

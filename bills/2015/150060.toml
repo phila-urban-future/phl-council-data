@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-01-29"
+file_number = "150060"
+file_year = "2015"
+final_action = "2015-02-05"
+index_terms = ["STREET RENAMING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Also naming 7th Street from Girard Avenue to Poplar Street as "Reverend Martha A. Lang Drive."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2160824&GUID=CD82DA28-4623-414F-BDB1-6C9E827ABD1C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9500296&GUID=717C365F-E705-4FF2-9AC6-3F6E9527A420"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9507129&GUID=CA67BA07-FDC5-4675-9ECC-F020D5F72185"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

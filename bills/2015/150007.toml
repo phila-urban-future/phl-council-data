@@ -1,0 +1,127 @@
+committee = "Committee on Rules"
+file_created = "2015-01-22"
+file_number = "150007"
+file_year = "2015"
+final_action = "2015-03-05"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, Oxford Street, Frankford Avenue, Norris Street, Aramingo Avenue, Fletcher Street, Moyer Street, Berks Street, Girard Avenue, Columbia Avenue, Beach Street, Delaware Avenue, Frankford Avenue, and Girard Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2141909&GUID=896504BA-5F82-4B9C-9504-A851E7277EA1&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9774786&GUID=656A9D3D-A679-4A27-ACBD-9009D4FAE684"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9702885&GUID=E7ACC61E-C841-4ABC-9C1C-9385567D0C29"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9716636&GUID=6023A786-078E-4468-8897-DE43746BA28D"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9716644&GUID=224E5AE4-358B-42E9-8E59-244D8288CABC"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9716651&GUID=9483577F-A8E3-4198-A6BB-8AD9E6E6FEFC"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9523960&GUID=D99ABE22-CC58-4FF7-A629-E321D9C4BD04"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9684424&GUID=27981E4A-10C9-4523-92B6-E9A621D31F28"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2015-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9684434&GUID=B289D1E8-9677-4981-B79D-DA5E1DF153ED"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9684442&GUID=22066BDE-04E1-43A3-B9C3-B6977D16CD5F"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9480173&GUID=CAE13F94-1A36-428A-A5CC-AD4A903D8B82"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9702885&GUID=E7ACC61E-C841-4ABC-9C1C-9385567D0C29"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

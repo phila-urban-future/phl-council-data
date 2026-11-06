@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2015-02-12"
+file_number = "150110"
+file_year = "2015"
+final_action = "2015-02-19"
+index_terms = ["REDEVELOPMENT AUTHORITY", "WHITMAN URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Whitman Urban Renewal Area, identified by house number and street address as 509 Wolf street and authorizing the Redevelopment Authority to execute the redevelopment contract with James Close and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2171029&GUID=047CE044-29D7-4AFD-8C45-08406535645A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9552399&GUID=8AD789AF-5D41-44BC-937C-6AB77E8D7DF3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9637920&GUID=515A83F4-FB3E-49E6-AC34-C9930DC87CAE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

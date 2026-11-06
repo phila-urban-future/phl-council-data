@@ -1,0 +1,52 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2015-09-10"
+file_number = "150652"
+file_year = "2015"
+index_terms = ["CITY-OWNED PARCELS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 21 of The Philadelphia Code, entitled "Miscellaneous," for the purpose of improving the quality of life for students, teachers and all City residents by authorizing capital expenditures for improvements to property owned by the City and City-related agencies including the School District of Philadelphia, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2456365&GUID=3D156763-A7BF-498E-8542-DA2B005B8CB5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Property and Public Works"
+date = "2015-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11124510&GUID=919F56F7-6165-42E0-9B16-AADCB79420A6"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Property and Public Works"
+date = "2015-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11152946&GUID=95612D2B-4EF3-4D14-A794-28D1BBEAFD57"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10785983&GUID=66A6BC75-85CC-410B-84D5-D2C24C34547B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

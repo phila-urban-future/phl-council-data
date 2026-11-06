@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-11"
+file_number = "150593"
+file_year = "2015"
+final_action = "2015-06-18"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling upon the Governor and the Mayor to jointly issue an Executive Order establishing an intergovernmental fiscal oversight entity for the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2354273&GUID=1E194224-0982-4669-9B50-C7B2E0260351&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263031&GUID=242F0ECD-6366-44B9-8D6D-7BCAF21CAB15"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276625&GUID=1191015D-8E83-4065-AA21-ECFD43E939F6"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 1

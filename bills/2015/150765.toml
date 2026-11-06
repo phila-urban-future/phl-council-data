@@ -1,0 +1,127 @@
+committee = "Committee on Streets and Services"
+file_created = "2015-10-15"
+file_number = "150765"
+file_year = "2015"
+final_action = "2015-12-10"
+index_terms = ["TOWING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Section 9-605 of The Philadelphia Code, entitled "Towing," by clarifying when storage fees can be charged and accrued, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2485101&GUID=D1BA586B-05EA-4921-8EAF-3612617E92C8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11275608&GUID=AD9D78E0-AFAD-4B59-A799-833A5F8587EC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176990&GUID=01F1D999-B7F7-488A-A2A1-E6C4EBAFDEC6"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11197860&GUID=05FA2FD8-39E8-4907-A4EE-11500102609C"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11197861&GUID=B4D5CF07-E99D-4583-B859-CBA1359586B3"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11200322&GUID=22576D07-DFDA-467D-8D09-3182044F5E87"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2015-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11124545&GUID=2EC73E8C-8FA3-43E7-9184-F021D608C181"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2015-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11148221&GUID=D0E0E28F-4143-4EE0-B0D3-D846D791EAB0"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Streets and Services"
+date = "2015-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11148222&GUID=DCB8D7D8-DA69-4455-A3AC-961EAB38C78D"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2015-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11148223&GUID=ECBB9582-97B2-4F09-9A4A-A570B87555AE"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962983&GUID=840043F7-752A-4F07-B0EC-924FCE4B3088"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "9-605 - Towing"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176990&GUID=01F1D999-B7F7-488A-A2A1-E6C4EBAFDEC6"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

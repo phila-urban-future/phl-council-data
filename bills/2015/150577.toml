@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-11"
+file_number = "150577"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the agreement of sale of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, to convey certain portions of property identified by house number and street address as 1600-1636 North Broad street; and authorizing the Redevelopment Authority to execute the agreement of sale with 1600 Broad Associates, L.P. and/or KBC 1600 Associates LP and to take such action as may be necessary to effectuate the agreement of sale."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2354257&GUID=D5834738-60D3-4721-AD48-FF813BB36244&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263041&GUID=E8F93662-91EF-465C-AD78-BC9F46E52A01"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10275655&GUID=03C8DE56-ACC8-4334-B15B-E6D710E2251D"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

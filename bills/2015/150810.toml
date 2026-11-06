@@ -1,0 +1,46 @@
+committee = "Committee on Rules"
+file_created = "2015-10-29"
+file_number = "150810"
+file_year = "2015"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Adams Avenue, Tabor Road, Harrison Street, Whitaker Avenue, Roosevelt Boulevard, Bingham Street, Olney Avenue, Front Street, Nedro Avenue, and Hammond Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2506542&GUID=400E5A4F-C6A7-4616-AC87-2D76B17DECD1&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11098291&GUID=72858C26-EC45-4714-8544-3EA60A5723C1"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11162024&GUID=C2A42FBE-0A2A-4FBE-9938-09A74AFB821C"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11061282&GUID=0DDAE043-9982-4F54-B503-C03BD88A0CFE"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

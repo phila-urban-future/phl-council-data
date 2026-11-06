@@ -1,0 +1,140 @@
+committee = "Committee on Finance"
+file_created = "2015-04-09"
+file_number = "150265"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["REAL ESTATE TAX", "SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by authorizing, for the benefit of the School District of Philadelphia, the assignment or transfer of real estate tax liens on commercial property either absolutely or as collateral security, for an amount to be determined by the Department; and removing certain restrictions on the assignment or transfer of real estate tax liens on commercial property, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2259775&GUID=6ED4D5FD-660C-4A7D-9369-AFAE5B859982&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10296623&GUID=2EBA2B79-4C39-421E-A527-F68CCC712171"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263169&GUID=993FDD67-3B18-4BA5-9250-AE1D31A7CB0F"
+result = "Pass"
+seq = 1
+tally = "14:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276891&GUID=7D27D68D-372D-4A3D-B77B-560779E96B2B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276892&GUID=931A772C-1BB0-4783-A978-2540093FCB3C"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10281567&GUID=9C0C539B-5B17-4169-AF1A-58FF0F491C97"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10212107&GUID=E5DDC463-E854-45A8-8A82-4BD70D04E386"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10273448&GUID=B0D45E14-AE87-4F42-B568-5C954CA7BF04"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2015-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10177436&GUID=380CD4D8-2E93-4277-BD5F-1A14D16DE22E"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2015-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10212072&GUID=02FBC298-F548-48E5-A8DB-E3E005B40FAC"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2015-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10212073&GUID=8709D616-5BCB-4D54-8298-35449F5B5C40"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9897148&GUID=BC395906-F787-468C-842A-576A2584BC44"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263169&GUID=993FDD67-3B18-4BA5-9250-AE1D31A7CB0F"
+tally = "14:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Nays"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

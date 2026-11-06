@@ -1,0 +1,40 @@
+committee = "Committee on Finance"
+file_created = "2015-10-15"
+file_number = "150773"
+file_year = "2015"
+index_terms = ["TAX LIENS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Authorizing the Philadelphia City Council to hold hearings to evaluate the online tax lien auction implemented by the Department of Revenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2485133&GUID=9DA991F0-A07C-4D6F-9797-3D9CF405629B&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962991&GUID=00E3CB89-A572-420B-A414-CA3EADAF7B67"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10963008&GUID=21E3A6A4-E1C4-4ECD-99B1-B892C23B891B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

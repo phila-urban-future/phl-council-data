@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-10"
+file_number = "150685"
+file_year = "2015"
+final_action = "2015-09-10"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring the memory and civic contribution of Sergeant Rafael Ali, a 10-year veteran of the Philadelphia Police Force with the 39th District until his untimely death. Sergeant Ali served Philadelphia, and its inhabitants, with honor and distinction, earning a special place in the hearts of those in his community, his family, the Police Force and fellow Philadelphians."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2456407&GUID=50EA539C-A674-4A9D-92DE-0E8666F3BA23&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10787513&GUID=C4037597-BFBA-4581-88B2-6CED487C5132"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10788001&GUID=39AC55EE-B64F-45BD-B74F-8C9DC5979157"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

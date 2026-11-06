@@ -1,0 +1,121 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-17"
+file_number = "150705"
+file_year = "2015"
+final_action = "2015-12-03"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ludlow Street, Farragut Street, 46th Street, Haverford Avenue, and 40th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2460910&GUID=8D4A0F2D-8348-44BF-9752-C3060CD91EF6&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11267236&GUID=21D0362C-598B-4FFC-AB1A-F2BBC8674364"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193601&GUID=5DDDCB3E-2A72-4A2B-9F68-D9ED18FC5A33"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155792&GUID=ACDAD557-CE18-4403-B0A1-FD291838784A"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155793&GUID=0CE232D8-C9FF-4E64-9238-97C88891AA6C"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11156219&GUID=11B95126-B31B-42A2-9C60-639819623006"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10999662&GUID=7D24F976-74E0-4776-AE11-0451295911AE"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11106667&GUID=602FEF49-50F8-4867-890A-0879624AAFC6"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11106670&GUID=287AD911-C810-4B17-A1B0-FC514C6B2D0F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11106772&GUID=EF4E277B-0831-45E2-ABAE-AEFF47A83D00"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810308&GUID=79FC3228-91FC-4427-8B6D-C5DCD3DAE925"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193601&GUID=5DDDCB3E-2A72-4A2B-9F68-D9ED18FC5A33"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

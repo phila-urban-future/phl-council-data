@@ -1,0 +1,142 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2015-10-01"
+file_number = "150719"
+file_year = "2015"
+final_action = "2015-12-03"
+index_terms = ["BUILDING CODE"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ENACTED"
+title = "Amending Title 4 of The Philadelphia Code (The Philadelphia Building Construction and Occupancy Code), Subcode PM (The Philadelphia Property Maintenance Code), by providing for definitions and amending requirements applicable to foreclosed residential premises, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2475424&GUID=4D948128-AAD5-4FBE-906A-21E5A7719CE4&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11267322&GUID=15721339-EF1F-4F29-9932-31242AF0D4CB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11129049&GUID=F265885A-A179-48A7-824C-B7BDC5AC0B66"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11156011&GUID=D11404C6-D0B1-4476-ABF1-28D90EB54B72"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11156012&GUID=735F1833-CC0C-4075-B5F6-8A0F578425A3"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11156223&GUID=D63B22FC-0D9A-4E6A-9EFB-D82E41930E9C"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2015-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11075005&GUID=D231DC61-7E7D-4667-A770-D56A6F1F7B49"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2015-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11108457&GUID=C7B4E71D-F8F3-48D6-B18F-75CD62E108E0"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2015-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11108458&GUID=557AB3E0-C084-4B0E-8803-1414AFDC4560"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10881082&GUID=0181C122-31DC-4AE3-8E91-8319FE901634"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = 'PM-202.0 - GENERAL DEFINITIONS, SUBCODE "PM" - (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11129049&GUID=F265885A-A179-48A7-824C-B7BDC5AC0B66"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 4

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-10"
+file_number = "150681"
+file_year = "2015"
+final_action = "2015-09-10"
+index_terms = ["FINANCE, TAXES AND COLLECTIONS", "WATER AND SEWER"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 140607, entitled "Amending Title 19 of The Philadelphia Code (Finance, Taxes, and Collections), Chapter 1600 (Water and Sewer Rents), by providing for installment payment agreements, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2456403&GUID=8764AACD-71B0-4475-9339-5F55E8F18BDC&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10786899&GUID=B3D68391-E5A3-47DA-B019-17C245F04E38"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10787891&GUID=CA0F2CEA-F652-4156-8F33-C9884632AADC"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

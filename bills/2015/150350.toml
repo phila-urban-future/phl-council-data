@@ -1,0 +1,127 @@
+committee = "Committee on Rules"
+file_created = "2015-04-16"
+file_number = "150350"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Dauphin Street, Watts Street, and Susquehanna Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2264611&GUID=6CF42A7C-AC45-49BC-AE43-8DF305FBE628&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10326313&GUID=AA8EECAF-2239-49AA-9A81-34044A5B48C2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10326312&GUID=5EE782E3-5935-4661-8EC3-42985E154D24"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276841&GUID=23E1990F-EB98-430E-BFF3-207356A04136"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276842&GUID=BF5191EE-CA64-49EF-B351-6EB62804FC38"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10281073&GUID=1DC42CBC-2995-46B3-8941-C7BFDB065DB6"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10133319&GUID=4C4C8424-B494-4B24-90E2-6AD654AE0639"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216230&GUID=E9EC5CBE-DC65-4D9D-B875-51474F7D2E62"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216231&GUID=96F3B3AB-90FD-4646-89B2-3E55DD49BF6F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216238&GUID=DACC12C3-CC99-430F-AD21-AC765DF6C12C"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9931708&GUID=60A91AF6-5DD9-40A8-8BEE-BFDA4B2B906A"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10326312&GUID=5EE782E3-5935-4661-8EC3-42985E154D24"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

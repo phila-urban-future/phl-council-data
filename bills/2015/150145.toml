@@ -1,0 +1,141 @@
+committee = "Committee on Rules"
+file_created = "2015-02-26"
+file_number = "150145"
+file_year = "2015"
+final_action = "2015-10-08"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Eleventh Street, Susquehanna Street, Tenth Street, and Diamond Street. Further to approve the Master Plan for Temple University by adding the site bounded by Eleventh Street, Susquehanna Avenue, Tenth Street, and Diamond Street; and the site bounded by Broad Street, Master Street, Thirteenth Street, Girard Avenue, Watts Street, and Thompson Street; to their Institutional (Special Purpose) District and approving various construction projects."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2231394&GUID=07D5DB7B-1BCC-4A95-BCED-717D3A09FB12&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10987647&GUID=BB610641-1689-4530-A001-E7D1BBB5DBDF"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10870701&GUID=62924B70-99F8-4AEC-B33A-226AFF675201"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10880365&GUID=34000BEE-E7D1-403B-A588-6B950B4EE412"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10880366&GUID=ED5FB04E-FC28-4785-8719-B5759E1543A2"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10880947&GUID=D215556F-EDF2-43F6-892E-2C2336862E99"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10779151&GUID=37008935-0745-4212-A735-09F51EF9F55E"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10857884&GUID=6AD6B0EF-7E78-4D4A-837F-70C38E72B766"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2015-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10857885&GUID=35CE674F-964C-4B2A-806C-378BB82C255F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10857886&GUID=4A8B2C43-2894-4925-A95D-2EAD552B8AA0"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9727559&GUID=489996E5-8C8C-4BD6-987F-F98C97A3A478"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2015-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9789212&GUID=C3960D50-B001-4202-9AED-9648E97CE8B0"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9717429&GUID=ED96FD5F-5689-428D-B35F-75030834A9EB"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10870701&GUID=62924B70-99F8-4AEC-B33A-226AFF675201"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

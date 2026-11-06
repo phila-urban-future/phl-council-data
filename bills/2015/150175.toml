@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-03-05"
+file_number = "150175"
+file_year = "2015"
+final_action = "2015-03-05"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring the 28th Annual All Star Labor Classic Basketball Tournament."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2237852&GUID=EA525CE8-386C-432D-BE44-16E6B9EECC49&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9740388&GUID=CD28277E-4095-4565-A295-3E045EB49791"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9740778&GUID=2F85BBA6-2B53-4546-AC38-72611B5FAF6D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 2

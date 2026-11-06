@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-01-29"
+file_number = "150069"
+file_year = "2015"
+final_action = "2015-02-05"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Also naming West Berks Street between North 54th Street and North 56th Street as "Nelson Williams Way" memorializing the dedicated service of Nelson Williams, Sr. to the Wynnefield Community and his tireless advocacy on behalf of at-risk youth.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2160891&GUID=F93C5333-8AE9-482E-9DFD-6B23BB1F1AC5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9500295&GUID=EAB2BB4E-9D67-4D26-B709-CDDCC23DD7CF"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9507169&GUID=4F8CB3F2-D554-498F-854D-57900D79B99E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

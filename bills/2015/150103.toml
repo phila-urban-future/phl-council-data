@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2015-02-12"
+file_number = "150103"
+file_year = "2015"
+final_action = "2015-02-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = 'Honoring, recognizing and commending the "Prince Hall Shrinedom" for embracing all of the basic fundamental concepts of the Masonic Order and for giving back to the Philadelphia Community.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2170979&GUID=92F6576D-E0DA-4DDA-867C-FC851BD44F78&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9637502&GUID=8EEA602E-E530-4B7A-B62D-96D2B0240DE7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9637939&GUID=DECFAB8B-9A34-4B55-8DB8-3CB6E6EF121A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4

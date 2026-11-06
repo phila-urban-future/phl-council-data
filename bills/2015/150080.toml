@@ -1,0 +1,37 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2015-02-05"
+file_number = "150080"
+file_year = "2015"
+index_terms = ["FEES"]
+outcome = "died"
+prime_sponsor = "bass"
+status = "LAPSED"
+title = 'Amending Subcode "A" (The Philadelphia Administrative Code) of The Philadelphia Code, by amending Chapter 9, entitled "Fees," by revising fee requirements pertaining to accelerated plan review, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2166614&GUID=E30FF6FB-42D6-459C-B8BA-B2B53F69C8FF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9539017&GUID=2DDDC760-78BF-45BB-A6AD-DBAB2B63CB2E"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = 'SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1

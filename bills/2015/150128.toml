@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-02-19"
+file_number = "150128"
+file_year = "2015"
+final_action = "2015-02-26"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1925 West Wilt street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Chaz Williams and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2211859&GUID=0752DBBB-D890-48E0-B879-0706F0BA2533&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9661879&GUID=6CE9BD9F-A1B8-4A09-AA41-0876DF8D9FAE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9685448&GUID=46A674A7-0E92-4D1B-A628-B63CED0279D3"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

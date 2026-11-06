@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2015-10-01"
+file_number = "150721"
+file_year = "2015"
+final_action = "2015-12-03"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Hermitage Street, Lawnton Street, Green Lane, Jannette Street, Monastery Avenue, Houghton Street, Walnut Lane, Shurs Lane, Merrick Street, Pensdale Street, and Mitchell Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2475451&GUID=C1F82C60-2F94-4D5B-B36C-225C55332B65&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11267435&GUID=79803AB0-8065-4748-BD27-B48BAEA7CD49"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11129060&GUID=DA96656A-DA6B-4B3F-BDA8-4EB4327D85D5"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155876&GUID=191693E3-FB33-4C26-90E6-D38F099B8C28"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155883&GUID=0E0DF448-8240-4308-8D66-93205F79D71B"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11156218&GUID=A6916C0E-0A18-4C27-8319-D2758641686F"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10999661&GUID=03617DC2-3918-4016-860D-40FAFA1C30C2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11106662&GUID=920AA93C-E8D6-4511-8525-13A7ADC7B0B4"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11106663&GUID=810B241A-898D-41E5-8B33-81E0D645907C"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10880972&GUID=94EB09D9-BB0B-4BD5-88B3-CF29C2B7FBCE"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11129060&GUID=DA96656A-DA6B-4B3F-BDA8-4EB4327D85D5"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

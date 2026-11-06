@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-04-09"
+file_number = "150291"
+file_year = "2015"
+final_action = "2015-04-16"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1733 North Thirty-first street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Raymond C. Boston, Sr. and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2259804&GUID=A079669E-67E5-4725-A8BE-EE9630264C96&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9889409&GUID=8F67B171-70CF-479C-8F0A-A1D96354B56C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9897149&GUID=DC94E4E5-A3D7-4660-88D3-155E454FD5AD"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,121 @@
+committee = "Committee on Rules"
+file_created = "2015-02-19"
+file_number = "150124"
+file_year = "2015"
+final_action = "2015-04-09"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Kensington Avenue, Letterly Street, Jasper Street, and Hagert Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2211846&GUID=3DD352A2-95D6-44EC-8CBD-E3F7A7AE9C73&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9941753&GUID=A8A8CFE2-A382-4F11-BB00-8BA7D0DFF186"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9804305&GUID=86B9D74B-9CC7-4198-B7AB-D6420D3CC86E"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9868638&GUID=E736F869-7BE3-4972-8813-85AF1B53EF98"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9868637&GUID=9F7C075E-CD49-4361-BA07-D9B31D92D093"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9868684&GUID=0265A3F9-5714-4A55-946D-386229BBFA2B"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9727560&GUID=8A999D6A-162D-4BBD-9DC4-4DCBF9249181"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9789213&GUID=BD13E852-F63C-4764-BAB5-182085EED206"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9789214&GUID=F5D59BAE-9974-4E04-BD1B-62410FCF2D58"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9685910&GUID=311DC038-67B3-4717-9514-202C7DE1A87B"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9804305&GUID=86B9D74B-9CC7-4198-B7AB-D6420D3CC86E"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

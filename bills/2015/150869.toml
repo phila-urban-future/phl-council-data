@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-11-12"
+file_number = "150869"
+file_year = "2015"
+final_action = "2015-11-19"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 8 East Palmer street; and authorizing the Redevelopment Authority to execute the redevelopment contract with George Johnston and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2515998&GUID=5952424B-BE4D-4F0D-B6B7-DBEC62A3D220&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11099319&GUID=C621A74D-959D-4C01-91EE-4449BD20031D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11111935&GUID=150F3BFE-4F6F-408D-B794-5A94A1B2D6CB"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

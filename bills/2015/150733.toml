@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-10-01"
+file_number = "150733"
+file_year = "2015"
+final_action = "2015-10-01"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = """Designating the week of Monday, October 5 through Monday, October 12, 2015 as "Christopher Columbus/Italian American Heritage Week" in the City of Philadelphia. This is done in celebration of the festivities commemorating Columbus' historic voyage to the New World and honoring Frankie Avalon as Grand Marshall of the 2015 Philadelphia Columbus Day Parade."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2475614&GUID=AEA1D6D9-93B9-4218-9528-F6655F78D781&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10880967&GUID=8ED0A4DC-6DA2-4954-956E-1B5C62A30EFE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10881090&GUID=BDD6A9E0-5FB9-446F-91D2-2ADFB1EA0CB5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2

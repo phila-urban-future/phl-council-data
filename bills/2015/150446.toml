@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-05-07"
+file_number = "150446"
+file_year = "2015"
+final_action = "2015-05-14"
+index_terms = ["AMERICAN STREET INDUSTRIAL CORRIDOR URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the American Street Industrial Corridor Urban Renewal Area, identified by house number and street address as 1355-1359 Germantown avenue; and authorizing the Redevelopment Authority to execute the redevelopment contract with North Liberty Realty, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2284633&GUID=26EC0EC2-C159-4CC7-AEAA-455B4F3A0C3A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005510&GUID=0CC1D8D2-E2F6-479F-9D4C-67D2E9BADD53"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10017437&GUID=20603CE8-C24D-4E6D-8C87-A6A5B20C7876"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

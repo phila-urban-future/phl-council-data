@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2015-10-15"
+file_number = "150779"
+file_year = "2015"
+final_action = "2015-10-15"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = """Recognizing and honoring 14 year-old Bobby Hill for stunning the world with his impromptu, a cappella rendition of Andrew Lloyd Webber's "Pie Jesu" for Pope Francis at the recent Festival of Families concert in Philadelphia."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2485193&GUID=A0A96AD2-47BE-427D-B8B8-8A4D7888547F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962986&GUID=F8DDBD11-CCCF-464F-85E1-1E9715974114"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10963009&GUID=B9F41DF3-97DC-4627-9BDF-9C4FBC2BEF56"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 3

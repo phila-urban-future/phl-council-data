@@ -1,0 +1,46 @@
+committee = "Committee on Rules"
+file_created = "2015-11-12"
+file_number = "150847"
+file_year = "2015"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Rising Sun Avenue, Disston Street, Oxford Avenue, and Longshore Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2515905&GUID=CF7CCF72-F477-4755-8E63-52BC8BC45AD2&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11098301&GUID=47382690-5045-4A5D-AB5F-3EAF61BECAC4"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11162026&GUID=B122F371-472B-41A8-981C-189CB44B7318"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11109406&GUID=182769E1-CFC2-4534-803D-16942CA8E84C"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

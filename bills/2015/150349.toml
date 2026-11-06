@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2015-04-16"
+file_number = "150349"
+file_year = "2015"
+index_terms = ["SIGNS"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = """Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Section 14-200 entitled "Definitions," and Section 14-900 entitled "Signs," to provide for wacky-waving, inflatable arm-flailing tube persons and to further provide for wacky-waving, inflatable arm-flailing tube persons sold by Al Harrington of Al Harrington's Wacky Waving Inflatable Arm-Flailing Tubemen Emporium and Warehouse in Weekapaug, Rhode Island, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2264610&GUID=FF44DC7C-9E72-456A-89C3-3CEF6E34A0DC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9931711&GUID=B274D002-F833-4E4E-B863-DC6164FB8103"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "14-200 - Residential Districts, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 1

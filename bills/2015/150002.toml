@@ -1,0 +1,52 @@
+committee = "Committee on Finance"
+file_created = "2015-01-22"
+file_number = "150002"
+file_year = "2015"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements", by revising the list of City depositories; under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2141904&GUID=4598328F-B43C-4BB3-B900-02282673DBFA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9480547&GUID=78228F75-3269-4E75-A6D4-5BAA0D72766A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9480548&GUID=7D993D8D-7995-4EE4-A2F0-599A0415E856"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2

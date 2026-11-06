@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-17"
+file_number = "150713"
+file_year = "2015"
+final_action = "2015-09-17"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Declaring September 19th It Can Wait Day in Philadelphia to bring attention to the dangers of distracted driving and the use of smartphones while behind the wheel and requesting everyone to take the It Can Wait Pledge."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2460930&GUID=F432F4FC-2862-41C0-88FC-19F1327D1014&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810301&GUID=824AE2EA-3CE7-4E78-8D55-B910F0304ADB"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810327&GUID=2DEB9DA7-F32B-4B73-BE4F-9BA1E7B5E1D3"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

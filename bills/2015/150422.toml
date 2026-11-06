@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-04-30"
+file_number = "150422"
+file_year = "2015"
+final_action = "2015-05-07"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = 'Also naming Luzerne Street between Whitaker Avenue and North 5th Street as "Edison 64 Memorial Street" memorializing the ultimate sacrifice made by sixty-four Edison High School alumni who gave their lives during the Vietnam War.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2272899&GUID=207B7973-AF06-4C69-BC13-39F7FF19FE92&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005118&GUID=095DDDBF-0ADF-415B-BD35-B5EAA05C4B13"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005236&GUID=EA6F2BA5-DA10-4229-9CBB-55C13FEBA04C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

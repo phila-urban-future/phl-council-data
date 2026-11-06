@@ -1,0 +1,120 @@
+committee = "Committee on Rules"
+file_created = "2015-11-12"
+file_number = "150844"
+file_year = "2015"
+final_action = "2015-12-10"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Atlantic Street, Old York Road, Tioga Street, and 13th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2515902&GUID=C749E68B-22B4-4D6A-AAB9-94EC74C44650&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11299785&GUID=2EBF89EC-9944-4E46-B095-0EAD3673F03A"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176962&GUID=C49E5A79-D167-4F3A-92B9-8DF6AB549096"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193637&GUID=BE286D4D-14B7-438C-933E-BEAE54583A17"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193638&GUID=BA717F3C-D5B5-48B0-B572-96325E953A80"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193664&GUID=CD720A4C-E88B-45F3-A80E-A36AD2746508"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11098302&GUID=69EECAAE-4792-4A54-A659-1553CCD457E5"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11162037&GUID=1FBCE857-3F37-4474-9F68-9AAB95FF89E5"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11162038&GUID=2F281E7D-7695-4194-A0D8-4F3401046322"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11109411&GUID=D87BFCA4-B9BE-43AE-A935-9E027F02EFED"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176962&GUID=C49E5A79-D167-4F3A-92B9-8DF6AB549096"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

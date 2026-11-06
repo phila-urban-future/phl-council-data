@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-10-29"
+file_number = "150826"
+file_year = "2015"
+final_action = "2015-11-12"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Also naming the unit block of Malvern Avenue between North 63rd Street and Wynnewood Road as "Reverend Beatty Way" in recognition of the 65th Anniversary of Holy Cross Baptist Church and in honor of the dedicated service and tireless effort of its founding pastor, Reverend Joseph H. Beatty, Sr.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2506669&GUID=235B4DCA-0E6C-4839-8ACE-0B0A8BCCD274&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11019634&GUID=4BFD1AB0-5D31-4884-99CE-F6E9E09AAED5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11062191&GUID=1610DE02-3F51-4338-8352-42EC3293811B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

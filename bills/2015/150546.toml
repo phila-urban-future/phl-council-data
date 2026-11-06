@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-04"
+file_number = "150546"
+file_year = "2015"
+final_action = "2015-06-04"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Recognizing and congratulating the Philadelphia Coalition of Labor Union Women on their 40th Anniversary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2339076&GUID=32D58BAC-DE56-426E-9A33-1DFC7413D233&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216650&GUID=2096CBBA-2D52-41ED-857A-5A1A1145AD28"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217237&GUID=861F8C6C-5CB4-4724-9E29-D8B69D169487"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2

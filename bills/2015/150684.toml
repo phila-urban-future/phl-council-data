@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-10"
+file_number = "150684"
+file_year = "2015"
+final_action = "2015-09-10"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Congratulating and honoring Philadelphia Daily News staffers for their professional excellence and achievements in winning six of eight categories in the Newspaper's Division of the National Association of Black Journalists 2015 Salute to Excellence Awards."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2456406&GUID=DEA5B88D-BF78-4C23-927D-31C363632FBD&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10787514&GUID=66C00ED7-82E4-4D64-BB33-A28BB54A2742"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-09-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10788002&GUID=55045837-CFF3-435D-A3A5-00ADB75EE896"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3

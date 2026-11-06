@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-12-03"
+file_number = "150926"
+file_year = "2015"
+final_action = "2015-12-10"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Also naming Lehigh Avenue from 24th Street to 25th Street as "Rev. Henry T. Wells Walk".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2528724&GUID=FA456BEA-72C2-471F-A72F-8DDFF4E7B248&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176695&GUID=A17E7991-DC7A-4612-BD43-8A0D859C17D7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193623&GUID=F67D4D2E-0DE5-4A7D-9CF0-43EBE1ED090D"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

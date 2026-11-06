@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2015-12-03"
+file_number = "150936"
+file_year = "2015"
+final_action = "2015-12-10"
+index_terms = ["BOARD OF ETHICS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the reappointment of Michael H. Reed as a member of the Board of Ethics, to serve in the term ending November 16, 2020."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2528772&GUID=B01E4F4D-520C-4408-A8A5-2A167E7A382F&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11176686&GUID=4428011A-AD45-417D-B431-CD7D5AE75E51"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11193628&GUID=77FDD007-950B-4A2F-8B3E-2DAF0B72DA39"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

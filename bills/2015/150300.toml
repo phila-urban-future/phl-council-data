@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2015-04-09"
+file_number = "150300"
+file_year = "2015"
+final_action = "2015-04-16"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Urging President Barack Obama to issue an Executive Order to the United States Treasury to put a woman on the twenty dollar bill by 2020, marking the 100th Anniversary of the 19th Amendment granting women the right to vote."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2259851&GUID=463DDCAD-9470-49CA-A6FF-35D99C933404&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9889405&GUID=E20C3E86-3CEE-4D75-A28A-310E2178EF8C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9897505&GUID=A6B2FAAC-8E7B-49C0-9832-B4AAA35AF705"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

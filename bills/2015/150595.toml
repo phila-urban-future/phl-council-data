@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-11"
+file_number = "150595"
+file_year = "2015"
+final_action = "2015-06-11"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and celebrating the 50 year anniversary of the Schyulkill Center for its pioneering environmental education and arts programs located on 340 acres of preserved natural habitat in the 4th Councilmanic District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2354275&GUID=EE6CFD2A-DF2E-498F-90CA-B9B7F49AFF49&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276630&GUID=3C232054-872A-41DA-B67D-C4D147B0C152"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276694&GUID=EB74DDB4-2986-4FF5-A059-C4E04BC85195"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

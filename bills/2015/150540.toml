@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2015-06-04"
+file_number = "150540"
+file_year = "2015"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Chapter 14-700, entitled "Development Standards", by adding an additional level of LEED certification for Floor Area and Height Bonuses, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2339070&GUID=C4988420-C65E-44D2-B0BA-91C31770B23A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217227&GUID=5F484EDD-541E-42F3-B4BC-15C39DEA329A"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

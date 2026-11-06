@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2015-11-19"
+file_number = "150911"
+file_year = "2015"
+final_action = "2015-12-03"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Naming the newly renovated boxing gym at the Kendrick Recreation Center the "Harold Johnson Memorial Boxing Gym" in honor of the International Boxing Hall of Fame legend who formerly resided in the Manayunk neighborhood of Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2520938&GUID=0B71880E-4DD5-4ACA-A602-C34AB6987DFC&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11128831&GUID=1A29A483-C22A-42EC-B0ED-D69B976E6021"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155536&GUID=2BD04F16-03F8-419E-BCD4-0F06FB372FED"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

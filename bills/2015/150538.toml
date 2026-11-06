@@ -1,0 +1,36 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2015-06-04"
+file_number = "150538"
+file_year = "2015"
+index_terms = ["BUILDING CODE", "FIRE ESCAPES", "PROPERTY MAINTENANCE CODE"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction And Occupancy Code," by amending Subcode "PM" (The Philadelphia Property Maintenance Code), by providing further requirements relating to the maintenance of exterior stairs and fire escapes, including but not limited to requiring professional safety inspections and reports and requiring signs, regarding the proper use of exterior fire escapes, providing penalties for violations, and making technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2339068&GUID=41CBB839-6186-4AA4-9DBD-E3B7EB7B9647&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217219&GUID=C8A278F9-5C60-41C0-88EC-3D535751B4E7"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = 'SUBCODE "PM" - (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

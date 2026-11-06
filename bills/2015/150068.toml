@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2015-01-29"
+file_number = "150068"
+file_year = "2015"
+final_action = "2015-01-29"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Honoring and celebrating the "Philadelphia Mummers Mardi Gras in Manayunk Parade" to be held on February 22, 2015 on Main Street in the Fourth Councilmanic District of Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2160875&GUID=D0F34B34-9E70-4255-BA88-D096348A29A5&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9507170&GUID=0C76B854-4A2D-43C1-BC04-5C84D7AA928C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9507221&GUID=ED84CBF6-2024-45A2-8E7E-2887252550C4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

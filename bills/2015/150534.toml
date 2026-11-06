@@ -1,0 +1,114 @@
+committee = "Committee of the Whole"
+file_created = "2015-06-04"
+file_number = "150534"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["PARKING TAX"]
+outcome = "passed"
+prime_sponsor = "greenlee"
+status = "ENACTED"
+title = 'Amending Chapter 19-1200 of The Philadelphia Code, entitled "Parking Tax," by establishing a rate of taxation on parking transactions for fiscal year 2016 and thereafter.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2352192&GUID=6FA03E99-A28A-420B-9E13-893AEA2E05C2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10297846&GUID=BC5FE307-07CB-493A-907B-D0FC667AB745"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263190&GUID=DDC1D51E-EB15-4A73-9506-0A7F696428B9"
+result = "Pass"
+seq = 1
+tally = "11:4"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276732&GUID=DA39B28E-E68C-4CFC-B2CE-C2255991FC73"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276733&GUID=90DFD0DF-4899-4178-86BF-6E5B9A1EEDF8"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10280676&GUID=337CC410-B084-4863-B215-63142A9A8AA0"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10188557&GUID=C99A9E9B-6F94-4E08-9550-88F34339BACE"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10223142&GUID=B2BD208A-4E2A-4F29-AA36-9C3C409D9148"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2015-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10223143&GUID=DC2C0653-BE70-499E-B199-AD2999F671F8"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216651&GUID=2524DAC0-DB4C-4A6D-AC2A-10631A5046A3"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263190&GUID=DDC1D51E-EB15-4A73-9506-0A7F696428B9"
+tally = "11:4"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Nays"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Nays"
+quinones_sanchez = "Nays"
+reynolds_brown = "Ayes"
+squilla = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0

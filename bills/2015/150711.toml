@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2015-09-17"
+file_number = "150711"
+file_year = "2015"
+final_action = "2015-09-17"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Recognizing and honoring Sustainable Philadelphia Alliance of Regional Campuses (SPARC) for its commitment to a Greener Philadelphia"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2460928&GUID=F547C141-896C-460E-98D3-23D4FD1E0DCF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810303&GUID=79DB4BD1-B80A-4605-8B4C-750865A10FDF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10810328&GUID=2E5C96B3-06F8-4D3E-8E32-B476D15BE00C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2

@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2015-10-22"
+file_number = "150798"
+file_year = "2015"
+final_action = "2015-10-29"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Calling on Au Bon Pain to resolve its ongoing labor dispute quickly and peacefully with workers at the Philadelphia International Airport."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2502046&GUID=2AC0E9D2-F85B-484D-8203-FF0B3B53AD3B&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2015
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10987492&GUID=12F23ED4-315D-48D2-A69B-D60036A6496F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11002317&GUID=91DEA17F-7F54-45F1-AD8D-93FD900E9E9F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

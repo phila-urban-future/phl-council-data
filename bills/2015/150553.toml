@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2015-06-04"
+file_number = "150553"
+file_year = "2015"
+final_action = "2015-06-04"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing Council's Committees on the Public Safety and Public Health and Human Services to conduct joint public hearings to investigate funding opportunities for the research towards the cure of Sickle Cell disease underway at the Children's Hospital of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2339082&GUID=5F94D32F-D535-4AE0-88DD-9DB41D7665D4&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2015
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217225&GUID=E356B575-25E3-4B45-B24E-26653A3E78FF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2015-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10217239&GUID=D20E3BDB-0F8A-4586-B647-104845A873B7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

@@ -1,0 +1,121 @@
+committee = "Committee on Finance"
+file_created = "2015-03-12"
+file_number = "150197"
+file_year = "2015"
+final_action = "2015-04-23"
+index_terms = ["REALTY USE AND OCCUPANCY TAX"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = 'Amending Sections 19-1303 of The Philadelphia Code, entitled "Discounts and Additions to Tax," and 19-1806, entitled "Authorization of Realty Use and Occupancy Tax," by further tolling additions, interest and penalties when the assessed value of property is under appeal and further limiting tax payments due based on certain assessments under appeal; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2241790&GUID=C1474192-53FA-4A46-89DA-5090ED764ECD&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10005532&GUID=140BE6AF-B7E4-45D1-9A90-75747C0145B6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9915690&GUID=A0689397-32D6-441B-BFAF-15E7AFDE86EB"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9926511&GUID=B3B8D02D-BDFE-435B-9911-87CAF755DCCE"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9926512&GUID=4E676733-D9E2-4DDB-8005-0E710F5F3F52"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9926601&GUID=0EAE8738-2340-4D28-B054-21998D70CC0D"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9842510&GUID=528DD1AC-7F72-47C1-955D-DAA3660099A7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9885358&GUID=FB0012C5-E581-45B3-838C-98C8F6973CB7"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2015-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9885359&GUID=A0CD6040-527E-436F-BDD8-411E00FA46D6"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9766266&GUID=B5BC0679-3C5F-44B0-894F-4E2822B7C4F0"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1303 - Discounts and Additions to Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2015-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9915690&GUID=A0689397-32D6-441B-BFAF-15E7AFDE86EB"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

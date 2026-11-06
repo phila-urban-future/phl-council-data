@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2015-11-19"
+file_number = "150913"
+file_year = "2015"
+final_action = "2015-12-03"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming South 12th Street, between Walnut and Locust Streets, as "Gloria Casarez Way".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2520940&GUID=E6517FD5-083E-4CE0-B6BF-990A5755CC3D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2015
+
+[[actions]]
+action = "ADOPTED BY STANDING VOTE"
+body = "CITY COUNCIL"
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11128849&GUID=2AD0A61E-D58A-4530-B76A-8FEF0971280A"
+result = "Pass"
+seq = 0
+tally = "15:0"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2015-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11155568&GUID=C404A69B-3A13-4E1C-9BA0-0BE30B5C4D6A"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2015-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11128849&GUID=2AD0A61E-D58A-4530-B76A-8FEF0971280A"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

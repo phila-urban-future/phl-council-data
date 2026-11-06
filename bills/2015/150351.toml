@@ -1,0 +1,120 @@
+committee = "Committee on Rules"
+file_created = "2015-04-16"
+file_number = "150351"
+file_year = "2015"
+final_action = "2015-06-18"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Thompson Street, 4th Street, Girard Avenue, and Lawrence Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2264612&GUID=65349AA8-262B-494B-BFA2-5D3677C7C0F9&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10326406&GUID=9A1124AE-19E6-4A0E-A7E7-2F9A3F80C6BD"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263180&GUID=CD09E382-2073-4D07-A8A7-16983FEA63F5"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276859&GUID=C88DA2ED-8146-412C-9397-01CAE820E851"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10276860&GUID=859B8DAC-E204-45D2-88C4-6BD5A5D6578A"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10281072&GUID=D19B6425-DB0F-41E4-8F48-5C962B022E43"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10133318&GUID=5AB17897-0E34-48CD-89C7-B40FEE7355B2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216258&GUID=3FC750EF-F99C-4007-A1BC-18E8953EB3EE"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2015-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10216259&GUID=E0EDBD2E-766E-47AA-8A20-53FC7415460C"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2015-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9931707&GUID=AEBE430F-6BDF-4890-B5C0-D4DB149A1A8B"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2015-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10263180&GUID=CD09E382-2073-4D07-A8A7-16983FEA63F5"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
