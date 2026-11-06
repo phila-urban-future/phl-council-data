@@ -6,6 +6,7 @@ listed_date = "2003-11-18"
 members_present = ["blackwell", "clarke_darrell", "kenney", "miller", "nutter", "rizzo"]
 transcript_key = "6452728-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6452728?docType=30&FileName=pp111803.pdf"
 
 [[motions]]
@@ -47,6 +48,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030662-A"]
+legistar_action_matched = ["030662-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -85,6 +87,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030684"]
+legistar_action_matched = ["030684"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -160,6 +163,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030689"]
+legistar_action_matched = ["030689"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -198,6 +202,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030711"]
+legistar_action_matched = ["030711"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -236,6 +241,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["030713"]
+legistar_action_matched = ["030713"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -274,6 +280,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030713"]
+legistar_action_matched = ["030713"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

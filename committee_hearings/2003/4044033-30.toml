@@ -6,10 +6,12 @@ listed_date = "2003-12-10"
 members_present = ["clarke_darrell", "cohen", "dicicco", "krajewski", "mariano", "nutter", "reynolds_brown"]
 transcript_key = "4044033-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4044033?docType=30&FileName=li121003.pdf"
 
 [[motions]]
 file_numbers = ["030682"]
+legistar_action_matched = ["030682"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030682"]
+legistar_action_matched = ["030682"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030775"]
+legistar_action_matched = ["030775"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030780"]
+legistar_action_matched = ["030780"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030780", "030781"]
+legistar_action_matched = ["030780", "030781"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

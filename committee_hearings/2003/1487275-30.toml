@@ -6,10 +6,12 @@ listed_date = "2003-09-17"
 members_present = ["blackwell", "clarke_darrell", "goode", "tasco"]
 transcript_key = "1487275-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1487275?docType=30&FileName=fi091703.pdf"
 
 [[motions]]
 file_numbers = ["030487"]
+legistar_action_matched = ["030487"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

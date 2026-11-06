@@ -6,10 +6,12 @@ listed_date = "2003-03-18"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "mariano", "miller", "nutter", "ortiz", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "1434254-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1434254?docType=30&FileName=wh0318b3.pdf"
 
 [[motions]]
 file_numbers = ["030096"]
+legistar_action_matched = ["030096"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -88,6 +90,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030073"]
+legistar_action_matched = ["030073"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -166,6 +169,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030073"]
+legistar_action_matched = ["030073"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

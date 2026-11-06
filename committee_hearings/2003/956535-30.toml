@@ -6,10 +6,12 @@ listed_date = "2003-04-23"
 members_present = ["clarke_darrell", "goode", "nutter", "ortiz", "reynolds_brown"]
 transcript_key = "956535-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/956535?docType=30&FileName=ce042303.pdf"
 
 [[motions]]
 file_numbers = ["000691"]
+legistar_action_matched = ["000691"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020522"]
+legistar_action_matched = ["020522"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030038"]
+legistar_action_matched = ["030038"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

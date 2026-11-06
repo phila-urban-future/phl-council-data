@@ -6,10 +6,12 @@ listed_date = "2003-05-06"
 members_present = ["cohen", "dicicco", "goode", "kenney", "mariano", "miller", "nutter", "rizzo"]
 transcript_key = "1537125-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1537125?docType=30&FileName=ss050603.pdf"
 
 [[motions]]
 file_numbers = ["000682"]
+legistar_action_matched = ["000682"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

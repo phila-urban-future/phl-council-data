@@ -6,10 +6,12 @@ listed_date = "2003-12-11"
 members_present = ["clarke_darrell", "dicicco", "miller", "rizzo", "verna_anna"]
 transcript_key = "7387187-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7387187?docType=30&FileName=lc121103.pdf"
 
 [[motions]]
 file_numbers = ["030827"]
+legistar_action_matched = ["030827"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

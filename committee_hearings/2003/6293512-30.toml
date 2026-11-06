@@ -6,10 +6,12 @@ listed_date = "2003-11-18"
 members_present = ["clarke_darrell", "cohen", "dicicco", "kenney", "nutter", "rizzo", "verna_anna"]
 transcript_key = "6293512-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6293512?docType=30&FileName=ru111803.pdf"
 
 [[motions]]
 file_numbers = ["030686"]
+legistar_action_matched = ["030686"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030686"]
+legistar_action_matched = ["030686"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030716"]
+legistar_action_matched = ["030716"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030719"]
+legistar_action_matched = ["030719"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

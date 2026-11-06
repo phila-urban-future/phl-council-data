@@ -6,10 +6,12 @@ listed_date = "2003-05-28"
 members_present = ["clarke_darrell", "dicicco", "goode", "mariano", "nutter", "rizzo"]
 transcript_key = "515115-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/515115?docType=30&FileName=li052803.pdf"
 
 [[motions]]
 file_numbers = ["030254-A"]
+legistar_action_matched = ["030254-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

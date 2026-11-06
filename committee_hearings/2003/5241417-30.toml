@@ -6,10 +6,12 @@ listed_date = "2003-05-13"
 members_present = ["blackwell", "clarke_darrell", "cohen", "goode", "kenney", "krajewski", "miller", "nutter", "ortiz", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "5241417-30"
 transcript_room_committee = "Fiscal Stability"
+transcript_room_committee_id = "4022261"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5241417?docType=30&FileName=fs051303.pdf"
 
 [[motions]]
 file_numbers = ["030030"]
+legistar_action_matched = ["030030"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

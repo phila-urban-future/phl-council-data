@@ -6,10 +6,12 @@ listed_date = "2003-03-27"
 members_present = ["clarke_darrell", "nutter", "ortiz", "reynolds_brown", "tasco"]
 transcript_key = "1310807-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1310807?docType=30&FileName=ce032703.pdf"
 
 [[motions]]
 file_numbers = ["020816"]
+legistar_action_matched = ["020816"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020816"]
+legistar_action_matched = ["020816"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020827"]
+legistar_action_matched = ["020827"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -119,6 +123,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020827"]
+legistar_action_matched = ["020827"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -152,6 +157,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020816", "020827"]
+legistar_action_matched = ["020816", "020827"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -185,6 +191,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030125"]
+legistar_action_matched = ["030125"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -218,6 +225,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030125"]
+legistar_action_matched = ["030125"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

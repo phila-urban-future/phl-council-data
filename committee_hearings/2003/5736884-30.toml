@@ -6,10 +6,12 @@ listed_date = "2003-12-08"
 members_present = ["kenney"]
 transcript_key = "5736884-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5736884?docType=30&FileName=ru1208b3.pdf"
 
 [[motions]]
 file_numbers = ["030767", "030768"]
+legistar_action_matched = ["030767", "030768"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["030768"]
+legistar_action_matched = ["030768"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["030768"]
+legistar_action_matched = ["030768"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

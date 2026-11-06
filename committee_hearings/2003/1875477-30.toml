@@ -6,10 +6,12 @@ listed_date = "2003-10-08"
 members_present = ["blackwell", "clarke_darrell", "goode", "kenney", "krajewski", "mariano", "miller", "nutter", "rizzo", "tasco", "verna_anna"]
 transcript_key = "1875477-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1875477?docType=30&FileName=wh1008b3.pdf"
 
 [[motions]]
 file_numbers = ["030634"]
+legistar_action_matched = ["030634"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

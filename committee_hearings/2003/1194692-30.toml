@@ -6,10 +6,12 @@ listed_date = "2003-06-05"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "miller", "nutter", "o_neill", "ortiz", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "1194692-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1194692?docType=30&FileName=wh060503.pdf"
 
 [[motions]]
 file_numbers = ["030372"]
+legistar_action_matched = ["030372"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -88,6 +90,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030372"]
+legistar_action_matched = ["030372"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -166,6 +169,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030429"]
+legistar_action_matched = ["030429"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -244,6 +248,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030429"]
+legistar_action_matched = ["030429"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -322,6 +327,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030306"]
+legistar_action_matched = ["030306"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -400,6 +406,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030306"]
+legistar_action_matched = ["030306"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

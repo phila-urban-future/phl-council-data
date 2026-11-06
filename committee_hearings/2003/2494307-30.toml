@@ -6,10 +6,12 @@ listed_date = "2003-02-19"
 members_present = ["clarke_darrell", "dicicco", "krajewski", "miller", "nutter", "o_neill", "rizzo"]
 transcript_key = "2494307-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2494307?docType=30&FileName=ap021903.pdf"
 
 [[motions]]
 file_numbers = ["030007"]
+legistar_action_matched = ["030007"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030007"]
+legistar_action_matched = ["030007"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

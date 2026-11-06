@@ -6,10 +6,12 @@ listed_date = "2003-06-05"
 members_present = ["blackwell", "clarke_darrell", "miller", "nutter", "ortiz", "verna_anna"]
 transcript_key = "9770790-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9770790?docType=30&FileName=ap060503.pdf"
 
 [[motions]]
 file_numbers = ["030423"]
+legistar_action_matched = ["030423"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

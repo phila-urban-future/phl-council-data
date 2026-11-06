@@ -6,10 +6,12 @@ listed_date = "2003-10-08"
 members_present = ["blackwell", "dicicco", "kenney", "nutter", "tasco"]
 transcript_key = "1863649-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1863649?docType=30&FileName=fi100803.pdf"
 
 [[motions]]
 file_numbers = ["030611"]
+legistar_action_matched = ["030611"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

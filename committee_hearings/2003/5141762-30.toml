@@ -6,10 +6,12 @@ listed_date = "2003-05-01"
 members_present = ["cohen", "goode", "ortiz", "rizzo"]
 transcript_key = "5141762-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5141762?docType=30&FileName=lg050103.pdf"
 
 [[motions]]
 file_numbers = ["030082"]
+legistar_action_matched = ["030082"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2003-02-05"
 members_present = ["clarke_darrell", "cohen", "dicicco", "goode", "miller", "ortiz", "rizzo"]
 transcript_key = "8803949-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8803949?docType=30&FileName=ss020503.pdf"
 
 [[motions]]
 file_numbers = ["020825"]
+legistar_action_matched = ["020825"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020815"]
+legistar_action_matched = ["020815"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020822"]
+legistar_action_matched = ["020822"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030011"]
+legistar_action_matched = ["030011"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020437"]
+legistar_action_matched = ["020437"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020762-A"]
+legistar_action_matched = ["020762-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020763"]
+legistar_action_matched = ["020763"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -311,6 +319,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020763"]
+legistar_action_matched = ["020763"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

@@ -6,6 +6,7 @@ listed_date = "2003-12-01"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "kenney", "mariano", "nutter", "o_neill"]
 transcript_key = "7134298-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7134298?docType=30&FileName=ru120103.pdf"
 
 [[motions]]
@@ -57,6 +58,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030730"]
+legistar_action_matched = ["030730"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -152,6 +154,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030709"]
+legistar_action_matched = ["030709"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -200,6 +203,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030721"]
+legistar_action_matched = ["030721"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

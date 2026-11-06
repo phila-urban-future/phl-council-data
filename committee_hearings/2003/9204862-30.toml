@@ -6,10 +6,12 @@ listed_date = "2003-05-29"
 members_present = ["blackwell", "clarke_darrell", "kenney", "miller", "nutter", "reynolds_brown"]
 transcript_key = "9204862-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9204862?docType=30&FileName=pp052903.pdf"
 
 [[motions]]
 file_numbers = ["030246"]
+legistar_action_matched = ["030246"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["030292"]
+legistar_action_matched = ["030292"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030245"]
+legistar_action_matched = ["030245"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -161,6 +165,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030216"]
+legistar_action_matched = ["030216"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -199,6 +204,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030332"]
+legistar_action_matched = ["030332"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -237,6 +243,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030379"]
+legistar_action_matched = ["030379"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -275,6 +282,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030379"]
+legistar_action_matched = ["030379"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -313,6 +321,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030200-A"]
+legistar_action_matched = ["030200-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -351,6 +360,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030353"]
+legistar_action_matched = ["030353"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -389,6 +399,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["030253"]
+legistar_action_matched = ["030253"]
 motion = "other"
 outcome = "carried"
 seq = 11

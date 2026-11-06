@@ -6,10 +6,12 @@ listed_date = "2003-06-05"
 members_present = ["blackwell", "clarke_darrell", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "2552446-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2552446?docType=30&FileName=pr060503.pdf"
 
 [[motions]]
 file_numbers = ["030300"]
+legistar_action_matched = ["030300"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1
