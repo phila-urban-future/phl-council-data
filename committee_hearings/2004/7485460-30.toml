@@ -6,10 +6,12 @@ listed_date = "2004-03-10"
 members_present = ["clarke_darrell", "dicicco", "goode", "kelly", "miller", "nutter", "o_neill", "reynolds_brown", "tasco"]
 transcript_key = "7485460-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7485460?docType=30&FileName=pr031004.pdf"
 
 [[motions]]
 file_numbers = ["040031", "040093"]
+legistar_action_matched = ["040031", "040093"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040031", "040093"]
+legistar_action_matched = ["040031", "040093"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040031"]
+legistar_action_matched = ["040031"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

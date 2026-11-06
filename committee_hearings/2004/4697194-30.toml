@@ -5,10 +5,12 @@ hearing_date = "2004-06-09"
 listed_date = "2004-06-09"
 transcript_key = "4697194-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4697194?docType=30&FileName=ss0609b4.pdf"
 
 [[motions]]
 file_numbers = ["040400"]
+legistar_action_matched = ["040400"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040400"]
+legistar_action_matched = ["040400"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040568"]
+legistar_action_matched = ["040568"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -53,6 +57,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040568"]
+legistar_action_matched = ["040568"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -71,6 +76,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040370"]
+legistar_action_matched = ["040370"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -84,6 +90,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040606", "040686"]
+legistar_action_matched = ["040606"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -97,6 +104,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040514", "040606", "040686"]
+legistar_action_matched = ["040514", "040606"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -122,6 +130,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040562"]
+legistar_action_matched = ["040562"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -140,6 +149,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["040560"]
+legistar_action_matched = ["040560"]
 motion = "other"
 outcome = "carried"
 seq = 10

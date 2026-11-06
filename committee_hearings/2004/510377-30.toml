@@ -6,10 +6,12 @@ listed_date = "2004-04-06"
 members_present = ["blackwell", "clarke_darrell", "miller", "ramos", "reynolds_brown", "rizzo"]
 transcript_key = "510377-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/510377?docType=30&FileName=ps0406a4.pdf"
 
 [[motions]]
 file_numbers = ["040315"]
+legistar_action_matched = ["040315"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040312"]
+legistar_action_matched = ["040312"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2004-05-13"
 members_present = ["cohen", "krajewski", "mariano", "miller", "rizzo"]
 transcript_key = "1560198-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1560198?docType=30&FileName=ps051304.pdf"
 
 [[motions]]
 file_numbers = ["040378"]
+legistar_action_matched = ["040378"]
 motion = "favorable"
 outcome = "unknown"
 seq = 1

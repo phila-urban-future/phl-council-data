@@ -6,10 +6,12 @@ listed_date = "2004-06-21"
 members_present = ["cohen", "dicicco", "goode", "kelly", "o_neill", "verna_anna"]
 transcript_key = "5946028-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5946028?docType=30&FileName=ru0621b4.pdf"
 
 [[motions]]
 file_numbers = ["040666"]
+legistar_action_matched = ["040666"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

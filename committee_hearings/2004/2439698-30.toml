@@ -6,10 +6,12 @@ listed_date = "2004-03-29"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kelly", "krajewski", "mariano", "miller", "ramos", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "2439698-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2439698?docType=30&FileName=ho032904.pdf"
 
 [[motions]]
 file_numbers = ["040095"]
+legistar_action_matched = ["040095"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -88,6 +90,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040095"]
+legistar_action_matched = ["040095"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

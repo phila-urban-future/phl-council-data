@@ -5,10 +5,12 @@ hearing_date = "2004-12-08"
 listed_date = "2004-12-08"
 transcript_key = "8270227-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8270227?docType=30&FileName=wh120804.pdf"
 
 [[motions]]
 file_numbers = ["041039"]
+legistar_action_matched = ["041039"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["041039", "041040"]
+legistar_action_matched = ["041039", "041040"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["041041"]
+legistar_action_matched = ["041041"]
 motion = "amend"
 outcome = "carried"
 seq = 3

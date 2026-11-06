@@ -6,10 +6,12 @@ listed_date = "2004-09-22"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "kenney", "miller", "reynolds_brown", "verna_anna"]
 transcript_key = "1472984-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1472984?docType=30&FileName=ru092204.pdf"
 
 [[motions]]
 file_numbers = ["040611"]
+legistar_action_matched = ["040611"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

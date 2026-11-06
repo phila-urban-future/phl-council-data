@@ -6,10 +6,12 @@ listed_date = "2004-10-07"
 members_present = ["clarke_darrell", "dicicco", "kelly", "kenney", "krajewski", "mariano", "ramos", "reynolds_brown", "rizzo"]
 transcript_key = "5819459-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5819459?docType=30&FileName=li100704.pdf"
 
 [[motions]]
 file_numbers = ["040698"]
+legistar_action_matched = ["040698"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

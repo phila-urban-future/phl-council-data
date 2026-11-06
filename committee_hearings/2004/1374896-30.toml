@@ -6,10 +6,12 @@ listed_date = "2004-06-02"
 members_present = ["blackwell", "dicicco", "mariano", "nutter", "ramos", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "1374896-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1374896?docType=30&FileName=wh0602b4.pdf"
 
 [[motions]]
 file_numbers = ["040618"]
+legistar_action_matched = ["040618"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040619"]
+legistar_action_matched = ["040619"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

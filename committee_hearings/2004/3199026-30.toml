@@ -6,10 +6,12 @@ listed_date = "2004-10-25"
 members_present = ["clarke_darrell", "dicicco", "kelly", "kenney", "mariano", "miller", "o_neill", "reynolds_brown"]
 transcript_key = "3199026-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3199026?docType=30&FileName=ru1025d4.pdf"
 
 [[motions]]
 file_numbers = ["040873"]
+legistar_action_matched = ["040873"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040873"]
+legistar_action_matched = ["040873"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

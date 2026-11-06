@@ -6,10 +6,12 @@ listed_date = "2004-10-14"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "kelly", "kenney", "krajewski", "miller", "nutter", "o_neill", "ramos", "verna_anna"]
 transcript_key = "5183069-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5183069?docType=30&FileName=ap101404.pdf"
 
 [[motions]]
 file_numbers = ["040760"]
+legistar_action_matched = ["040760"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

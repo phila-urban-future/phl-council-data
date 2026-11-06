@@ -5,10 +5,12 @@ hearing_date = "2004-05-24"
 listed_date = "2004-05-24"
 transcript_key = "3928673-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3928673?docType=30&FileName=wh0524b4.pdf"
 
 [[motions]]
 file_numbers = ["040009"]
+legistar_action_matched = ["040009"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 1
@@ -42,6 +44,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040012"]
+legistar_action_matched = ["040012"]
 motion = "amend"
 outcome = "unknown"
 seq = 2
@@ -65,6 +68,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040012"]
+legistar_action_matched = ["040012"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3
@@ -98,6 +102,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040015"]
+legistar_action_matched = ["040015"]
 motion = "amend"
 outcome = "unknown"
 seq = 4
@@ -126,6 +131,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040017"]
+legistar_action_matched = ["040017"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -139,6 +145,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040017"]
+legistar_action_matched = ["040017"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 6
@@ -157,6 +164,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040019"]
+legistar_action_matched = ["040019"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -170,6 +178,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040019"]
+legistar_action_matched = ["040019"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -183,6 +192,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040021"]
+legistar_action_matched = ["040021"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -196,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040021"]
+legistar_action_matched = ["040021"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10
@@ -209,6 +220,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040022"]
+legistar_action_matched = ["040022"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11
@@ -222,6 +234,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040022", "040255"]
+legistar_action_matched = ["040022", "040255"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 12
@@ -235,6 +248,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040255"]
+legistar_action_matched = ["040255"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 13
@@ -275,6 +289,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040256"]
+legistar_action_matched = ["040256"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 15
@@ -288,6 +303,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["040257"]
+legistar_action_matched = ["040257"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 16
@@ -306,6 +322,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["040258"]
+legistar_action_matched = ["040258"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 17
@@ -324,6 +341,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["040259"]
+legistar_action_matched = ["040259"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 18
@@ -337,6 +355,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040260"]
+legistar_action_matched = ["040260"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 19
@@ -350,6 +369,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040262"]
+legistar_action_matched = ["040262"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 20
@@ -363,6 +383,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040262", "040313"]
+legistar_action_matched = ["040262", "040313"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 21
@@ -376,6 +397,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040313"]
+legistar_action_matched = ["040313"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 22
@@ -389,6 +411,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040397"]
+legistar_action_matched = ["040397"]
 motion = "amend"
 outcome = "carried"
 seq = 23
@@ -407,6 +430,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040397"]
+legistar_action_matched = ["040397"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 24
@@ -425,6 +449,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["040421"]
+legistar_action_matched = ["040421"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 25
@@ -438,6 +463,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040422"]
+legistar_action_matched = ["040422"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 26
@@ -451,6 +477,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040423"]
+legistar_action_matched = ["040423"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 27

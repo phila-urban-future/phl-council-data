@@ -6,10 +6,12 @@ listed_date = "2004-10-06"
 members_present = ["cohen", "dicicco", "miller", "nutter", "ramos", "rizzo"]
 transcript_key = "6013778-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6013778?docType=30&FileName=ss100604.pdf"
 
 [[motions]]
 file_numbers = ["040766"]
+legistar_action_matched = ["040766"]
 motion = "other"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040783"]
+legistar_action_matched = ["040783"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040784"]
+legistar_action_matched = ["040784"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040643"]
+legistar_action_matched = ["040643"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040763"]
+legistar_action_matched = ["040763"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040781"]
+legistar_action_matched = ["040781"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 6

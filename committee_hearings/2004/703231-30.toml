@@ -6,10 +6,12 @@ listed_date = "2004-05-24"
 members_present = ["dicicco", "goode", "kelly", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "703231-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/703231?docType=30&FileName=pr052404.pdf"
 
 [[motions]]
 file_numbers = ["040508"]
+legistar_action_matched = ["040508"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2004-03-23"
 members_present = ["clarke_darrell", "cohen", "dicicco", "kelly", "kenney", "mariano", "miller", "nutter", "o_neill", "verna_anna"]
 transcript_key = "2706055-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2706055?docType=30&FileName=ru032304.pdf"
 
 [[motions]]
 file_numbers = ["040024"]
+legistar_action_matched = ["040024"]
 motion = "hold"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040092"]
+legistar_action_matched = ["040092"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040092", "040138"]
+legistar_action_matched = ["040092", "040138"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

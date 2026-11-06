@@ -6,10 +6,12 @@ listed_date = "2004-06-10"
 members_present = ["blackwell", "goode", "mariano", "o_neill", "reynolds_brown", "tasco"]
 transcript_key = "4106450-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4106450?docType=30&FileName=fi0610b4.pdf"
 
 [[motions]]
 file_numbers = ["040153"]
+legistar_action_matched = ["040153"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040328-A"]
+legistar_action_matched = ["040328-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040559"]
+legistar_action_matched = ["040559"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040599"]
+legistar_action_matched = ["040599"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040599"]
+legistar_action_matched = ["040599"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040600"]
+legistar_action_matched = ["040600"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

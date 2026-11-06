@@ -6,10 +6,12 @@ listed_date = "2004-06-08"
 members_present = ["dicicco", "krajewski", "o_neill", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "8704590-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8704590?docType=30&FileName=te060804.pdf"
 
 [[motions]]
 file_numbers = ["040615"]
+legistar_action_matched = ["040615"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

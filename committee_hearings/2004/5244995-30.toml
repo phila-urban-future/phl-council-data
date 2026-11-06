@@ -6,10 +6,12 @@ listed_date = "2004-10-20"
 members_present = ["blackwell", "cohen", "goode", "kelly", "kenney", "nutter", "ramos", "verna_anna"]
 transcript_key = "5244995-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5244995?docType=30&FileName=lc1020a4.pdf"
 
 [[motions]]
 file_numbers = ["040184"]
+legistar_action_matched = ["040184"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

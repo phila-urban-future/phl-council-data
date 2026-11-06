@@ -6,10 +6,12 @@ listed_date = "2004-06-07"
 members_present = ["clarke_darrell"]
 transcript_key = "5012431-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5012431?docType=30&FileName=pp060704.pdf"
 
 [[motions]]
 file_numbers = ["040553"]
+legistar_action_matched = ["040553"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040555"]
+legistar_action_matched = ["040555"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040556"]
+legistar_action_matched = ["040556"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040558"]
+legistar_action_matched = ["040558"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -82,6 +87,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040570"]
+legistar_action_matched = ["040570"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
