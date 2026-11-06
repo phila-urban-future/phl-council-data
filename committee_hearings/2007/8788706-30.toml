@@ -5,10 +5,12 @@ hearing_date = "2007-12-05"
 listed_date = "2007-12-05"
 transcript_key = "8788706-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8788706?docType=30&FileName=li120507.pdf"
 
 [[motions]]
 file_numbers = ["070390", "070556", "070944"]
+legistar_action_matched = ["070390", "070556"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070556", "070944"]
+legistar_action_matched = ["070556"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070679", "070870", "070944"]
+legistar_action_matched = ["070679", "070870"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070870"]
+legistar_action_matched = ["070870"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070870", "070876", "070944"]
+legistar_action_matched = ["070870", "070876"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070876", "070944"]
+legistar_action_matched = ["070876"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070876", "070914"]
+legistar_action_matched = ["070876", "070914"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070914", "070944"]
+legistar_action_matched = ["070914"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070914", "070944"]
+legistar_action_matched = ["070914"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9

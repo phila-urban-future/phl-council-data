@@ -6,10 +6,12 @@ listed_date = "2007-10-02"
 members_present = ["clarke_darrell", "dicicco", "greenlee", "kenney", "miller", "savage", "verna_anna"]
 transcript_key = "6796546-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6796546?docType=30&FileName=ru100207.pdf"
 
 [[motions]]
 file_numbers = ["070338"]
+legistar_action_matched = ["070338"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

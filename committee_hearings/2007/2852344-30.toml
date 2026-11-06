@@ -5,10 +5,12 @@ hearing_date = "2007-06-13"
 listed_date = "2007-06-13"
 transcript_key = "2852344-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2852344?docType=30&FileName=ru061307.pdf"
 
 [[motions]]
 file_numbers = ["070456"]
+legistar_action_matched = ["070456"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070458"]
+legistar_action_matched = ["070458"]
 motion = "amend"
 outcome = "carried"
 seq = 2

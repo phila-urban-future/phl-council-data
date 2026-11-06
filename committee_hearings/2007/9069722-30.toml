@@ -6,10 +6,12 @@ listed_date = "2007-06-06"
 members_present = ["clarke_darrell", "greenlee", "kenney", "miller", "ramos", "rizzo", "tasco"]
 transcript_key = "9069722-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9069722?docType=30&FileName=pp060607.pdf"
 
 [[motions]]
 file_numbers = ["070506"]
+legistar_action_matched = ["070506"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070430", "070506"]
+legistar_action_matched = ["070430", "070506"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070434"]
+legistar_action_matched = ["070434"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

@@ -6,10 +6,12 @@ listed_date = "2007-12-04"
 members_present = ["kelly", "miller", "ramos", "tasco"]
 transcript_key = "4903848-30"
 transcript_room_committee = "People With Disabilities"
+transcript_room_committee_id = "525037"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4903848?docType=30&FileName=dh120407.pdf"
 
 [[motions]]
 file_numbers = ["071002"]
+legistar_action_matched = ["071002"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

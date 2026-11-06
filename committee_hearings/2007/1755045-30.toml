@@ -6,10 +6,12 @@ listed_date = "2007-10-17"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "kenney", "miller", "o_neill", "reynolds_brown", "verna_anna"]
 transcript_key = "1755045-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1755045?docType=30&FileName=ru101707.pdf"
 
 [[motions]]
 file_numbers = ["070437-A"]
+legistar_action_matched = ["070437-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070674-A"]
+legistar_action_matched = ["070674-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070675"]
+legistar_action_matched = ["070675"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070676"]
+legistar_action_matched = ["070676"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070676"]
+legistar_action_matched = ["070676"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -250,6 +256,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070677"]
+legistar_action_matched = ["070677"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -298,6 +305,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070678"]
+legistar_action_matched = ["070678"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -346,6 +354,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070678"]
+legistar_action_matched = ["070678"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

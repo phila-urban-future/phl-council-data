@@ -6,10 +6,12 @@ listed_date = "2007-09-24"
 members_present = ["clarke_darrell", "dicicco", "greenlee", "kelly", "kenney", "o_neill", "reynolds_brown", "savage", "verna_anna"]
 transcript_key = "677916-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/677916?docType=30&FileName=ru092407.pdf"
 
 [[motions]]
 file_numbers = ["070512"]
+legistar_action_matched = ["070512"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070540"]
+legistar_action_matched = ["070540"]
 motion = "amend"
 outcome = "carried"
 seq = 2

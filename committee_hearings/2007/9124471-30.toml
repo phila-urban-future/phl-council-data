@@ -5,10 +5,12 @@ hearing_date = "2007-03-02"
 listed_date = "2007-03-02"
 transcript_key = "9124471-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9124471?docType=30&FileName=lg030207.pdf"
 
 [[motions]]
 file_numbers = ["070112"]
+legistar_action_matched = ["070112"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070113"]
+legistar_action_matched = ["070113"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

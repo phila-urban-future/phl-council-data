@@ -6,10 +6,12 @@ listed_date = "2007-01-25"
 members_present = ["clarke_darrell", "kenney", "miller", "ramos", "reynolds_brown", "tasco"]
 transcript_key = "3318558-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3318558?docType=30&FileName=ph012507.pdf"
 
 [[motions]]
 file_numbers = ["060958"]
+legistar_action_matched = ["060958"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

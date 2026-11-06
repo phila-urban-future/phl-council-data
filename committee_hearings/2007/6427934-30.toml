@@ -6,10 +6,12 @@ listed_date = "2007-03-14"
 members_present = ["clarke_darrell", "greenlee", "kelly", "kenney", "miller", "o_neill", "reynolds_brown", "savage", "verna_anna"]
 transcript_key = "6427934-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6427934?docType=30&FileName=ru031407.pdf"
 
 [[motions]]
 file_numbers = ["060957"]
+legistar_action_matched = ["060957"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

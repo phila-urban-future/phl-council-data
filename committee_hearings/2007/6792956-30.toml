@@ -5,10 +5,12 @@ hearing_date = "2007-03-12"
 listed_date = "2007-03-12"
 transcript_key = "6792956-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6792956?docType=30&FileName=ce031207.pdf"
 
 [[motions]]
 file_numbers = ["060226-AA"]
+legistar_action_matched = ["060226-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060226-AA", "070176"]
+legistar_action_matched = ["060226-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2007-06-05"
 members_present = ["campbell", "clarke_darrell", "dicicco", "kelly", "kenney", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "7871151-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7871151?docType=30&FileName=pr0605a7.pdf"
 
 [[motions]]
 file_numbers = ["070268-A"]
+legistar_action_matched = ["070268-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070268-A"]
+legistar_action_matched = ["070268-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070272"]
+legistar_action_matched = ["070272"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070269"]
+legistar_action_matched = ["070269"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070307"]
+legistar_action_matched = ["070307"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

@@ -5,10 +5,12 @@ hearing_date = "2007-05-10"
 listed_date = "2007-05-10"
 transcript_key = "2282818-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2282818?docType=30&FileName=pr051007.pdf"
 
 [[motions]]
 file_numbers = ["070229"]
+legistar_action_matched = ["070229"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

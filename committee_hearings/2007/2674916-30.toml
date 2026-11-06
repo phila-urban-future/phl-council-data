@@ -5,10 +5,12 @@ hearing_date = "2007-02-12"
 listed_date = "2007-02-12"
 transcript_key = "2674916-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2674916?docType=30&FileName=lg021207.pdf"
 
 [[motions]]
 file_numbers = ["060576-A"]
+legistar_action_matched = ["060576-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060576-A", "060590-A"]
+legistar_action_matched = ["060576-A", "060590-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060590-A"]
+legistar_action_matched = ["060590-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060590-A", "060849"]
+legistar_action_matched = ["060590-A", "060849"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060849"]
+legistar_action_matched = ["060849"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060861"]
+legistar_action_matched = ["060861"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060861"]
+legistar_action_matched = ["060861"]
 motion = "amend"
 outcome = "carried"
 seq = 7

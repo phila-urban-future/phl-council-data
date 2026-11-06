@@ -5,10 +5,12 @@ hearing_date = "2007-06-04"
 listed_date = "2007-06-04"
 transcript_key = "2868410-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2868410?docType=30&FileName=fi060407.pdf"
 
 [[motions]]
 file_numbers = ["070230", "070260"]
+legistar_action_matched = ["070230", "070260"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070151", "070260"]
+legistar_action_matched = ["070151", "070260"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070049", "070151"]
+legistar_action_matched = ["070049", "070151"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070049"]
+legistar_action_matched = ["070049"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070049", "070125"]
+legistar_action_matched = ["070049", "070125"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070125", "070170"]
+legistar_action_matched = ["070125", "070170"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070170", "070262"]
+legistar_action_matched = ["070170", "070262"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070262", "070368"]
+legistar_action_matched = ["070262", "070368"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070368", "070387"]
+legistar_action_matched = ["070368", "070387"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070387", "070388"]
+legistar_action_matched = ["070387", "070388"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -139,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070388", "070393"]
+legistar_action_matched = ["070388", "070393"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -152,6 +164,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070393", "070401"]
+legistar_action_matched = ["070393", "070401"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12
@@ -165,6 +178,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070401", "070402"]
+legistar_action_matched = ["070401", "070402"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 13
@@ -178,6 +192,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070402", "070405-A", "070420"]
+legistar_action_matched = ["070402", "070405-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 14
@@ -191,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["070405-A"]
+legistar_action_matched = ["070405-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 15

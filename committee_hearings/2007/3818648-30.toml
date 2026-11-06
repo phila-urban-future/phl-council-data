@@ -6,10 +6,12 @@ listed_date = "2007-11-27"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "kenney", "krajewski", "miller"]
 transcript_key = "3818648-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3818648?docType=30&FileName=ps112707.pdf"
 
 [[motions]]
 file_numbers = ["070949"]
+legistar_action_matched = ["070949"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

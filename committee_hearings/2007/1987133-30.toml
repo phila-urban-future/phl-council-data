@@ -6,10 +6,12 @@ listed_date = "2007-03-22"
 members_present = ["clarke_darrell", "dicicco", "greenlee", "kenney", "miller", "reynolds_brown", "verna_anna"]
 transcript_key = "1987133-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1987133?docType=30&FileName=ru032207.pdf"
 
 [[motions]]
 file_numbers = ["070009"]
+legistar_action_matched = ["070009"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070009"]
+legistar_action_matched = ["070009"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070013"]
+legistar_action_matched = ["070013"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["070013"]
+legistar_action_matched = ["070013"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
