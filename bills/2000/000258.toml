@@ -99,6 +99,15 @@ date = "2000-06-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6329732&GUID=A0647FC7-C5FC-40AA-BEBF-F33D4B377210"
 tally = "7:0"
 
+[roll_calls.legistar_names]
+blackwell = "Councilmember Blackwell"
+cohen = "Councilmember Cohen"
+dicicco = "Councilmember DiCicco"
+kenney = "Councilmember Kenney"
+nutter = "Councilmember Nutter"
+o_neill = "Councilmember O'Neill"
+tasco = "Councilmember Tasco"
+
 [roll_calls.votes]
 blackwell = "Present"
 cohen = "Present"
@@ -112,6 +121,24 @@ tasco = "Present"
 date = "2000-06-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6330010&GUID=6551CE7C-6086-4176-94D0-A8FB93A98C02"
 tally = "16:0"
+
+[roll_calls.legistar_names]
+blackwell = "Councilmember Blackwell"
+clarke_darrell = "Councilmember Clarke"
+cohen = "Councilmember Cohen"
+dicicco = "Councilmember DiCicco"
+goode = "Councilmember Goode"
+kenney = "Councilmember Kenney"
+krajewski = "Councilmember Krajewski"
+mariano = "Councilmember Mariano"
+miller = "Councilmember Miller"
+nutter = "Councilmember Nutter"
+o_neill = "Councilmember O'Neill"
+ortiz = "Councilmember Ortiz"
+reynolds_brown = "Councilmember Reynolds Brown"
+rizzo = "Councilmember Rizzo"
+tasco = "Councilmember Tasco"
+verna_anna = "Council President Verna"
 
 [roll_calls.votes]
 blackwell = "Ayes"
