@@ -6,10 +6,12 @@ listed_date = "2009-06-02"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "greenlee", "jones", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "9488609-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9488609?docType=30&FileName=fi060209.pdf"
 
 [[motions]]
 file_numbers = ["090288"]
+legistar_action_matched = ["090288"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

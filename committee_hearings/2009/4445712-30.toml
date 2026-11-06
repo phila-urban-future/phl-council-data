@@ -6,10 +6,12 @@ listed_date = "2009-12-16"
 members_present = ["dicicco", "greenlee", "kelly", "kenney", "reynolds_brown"]
 transcript_key = "4445712-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4445712?docType=30&FileName=lg121609.pdf"
 
 [[motions]]
 file_numbers = ["090467"]
+legistar_action_matched = ["090467"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090467"]
+legistar_action_matched = ["090467"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

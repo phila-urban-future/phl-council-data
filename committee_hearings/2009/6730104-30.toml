@@ -5,10 +5,12 @@ hearing_date = "2009-05-13"
 listed_date = "2009-05-13"
 transcript_key = "6730104-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6730104?docType=30&FileName=fi051309.pdf"
 
 [[motions]]
 file_numbers = ["090321", "090334"]
+legistar_action_matched = ["090321", "090334"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090321", "090350"]
+legistar_action_matched = ["090321", "090350"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090350"]
+legistar_action_matched = ["090350"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090350", "090351"]
+legistar_action_matched = ["090350", "090351"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090324", "090351", "090352"]
+legistar_action_matched = ["090324", "090351", "090352"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090324", "090325"]
+legistar_action_matched = ["090324", "090325"]
 motion = "favorable"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090322", "090325"]
+legistar_action_matched = ["090322", "090325"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090322"]
+legistar_action_matched = ["090322"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090322", "090323"]
+legistar_action_matched = ["090322", "090323"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090323"]
+legistar_action_matched = ["090323"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10

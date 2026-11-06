@@ -6,10 +6,12 @@ listed_date = "2009-12-10"
 members_present = ["dicicco", "goode", "greenlee", "jones", "miller", "quinones_sanchez"]
 transcript_key = "1900909-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1900909?docType=30&FileName=ss121009.pdf"
 
 [[motions]]
 file_numbers = ["090809"]
+legistar_action_matched = ["090809"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090809"]
+legistar_action_matched = ["090809"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090876"]
+legistar_action_matched = ["090876"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090876"]
+legistar_action_matched = ["090876"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090877"]
+legistar_action_matched = ["090877"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090877"]
+legistar_action_matched = ["090877"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090747", "090771", "090772", "090810", "090844", "090875"]
+legistar_action_matched = ["090747", "090771", "090772", "090810", "090844", "090875"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 7

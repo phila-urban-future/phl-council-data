@@ -5,10 +5,12 @@ hearing_date = "2009-06-10"
 listed_date = "2009-06-10"
 transcript_key = "1445292-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1445292?docType=30&FileName=wh061009.pdf"
 
 [[motions]]
 file_numbers = ["090465"]
+legistar_action_matched = ["090465"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

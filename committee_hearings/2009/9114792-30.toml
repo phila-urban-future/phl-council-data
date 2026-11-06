@@ -5,10 +5,12 @@ hearing_date = "2009-06-10"
 listed_date = "2009-06-10"
 transcript_key = "9114792-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9114792?docType=30&FileName=fi061009.pdf"
 
 [[motions]]
 file_numbers = ["090405", "090410"]
+legistar_action_matched = ["090405", "090410"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090410"]
+legistar_action_matched = ["090410"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090410", "090446-A"]
+legistar_action_matched = ["090410", "090446-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090446-A"]
+legistar_action_matched = ["090446-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

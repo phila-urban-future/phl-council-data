@@ -6,10 +6,12 @@ listed_date = "2009-10-20"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kelly", "kenney"]
 transcript_key = "3096105-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3096105?docType=30&FileName=lg102009.pdf"
 
 [[motions]]
 file_numbers = ["090660-A"]
+legistar_action_matched = ["090660-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090660-A"]
+legistar_action_matched = ["090660-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090591"]
+legistar_action_matched = ["090591"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090626"]
+legistar_action_matched = ["090626"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090689"]
+legistar_action_matched = ["090689"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090689"]
+legistar_action_matched = ["090689"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 6

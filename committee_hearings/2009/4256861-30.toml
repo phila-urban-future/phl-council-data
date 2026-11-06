@@ -5,10 +5,12 @@ hearing_date = "2009-03-23"
 listed_date = "2009-03-23"
 transcript_key = "4256861-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4256861?docType=30&FileName=wh032309.pdf"
 
 [[motions]]
 file_numbers = ["090143", "090148"]
+legistar_action_matched = ["090143", "090148"]
 motion = "amend"
 outcome = "carried"
 seq = 1

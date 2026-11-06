@@ -5,10 +5,12 @@ hearing_date = "2009-11-19"
 listed_date = "2009-11-19"
 transcript_key = "7861517-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7861517?docType=30&FileName=ap111909.pdf"
 
 [[motions]]
 file_numbers = ["090736", "090737", "090739"]
+legistar_action_matched = ["090736", "090737", "090739"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090736", "090739", "090740"]
+legistar_action_matched = ["090736", "090739", "090740"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090736", "090738", "090740"]
+legistar_action_matched = ["090736", "090738", "090740"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

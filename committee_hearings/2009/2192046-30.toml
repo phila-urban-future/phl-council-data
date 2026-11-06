@@ -6,10 +6,12 @@ listed_date = "2009-12-01"
 members_present = ["dicicco", "green_bill", "greenlee", "quinones_sanchez"]
 transcript_key = "2192046-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2192046?docType=30&FileName=ss120109.pdf"
 
 [[motions]]
 file_numbers = ["090780"]
+legistar_action_matched = ["090780"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

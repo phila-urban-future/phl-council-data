@@ -6,10 +6,12 @@ listed_date = "2009-06-09"
 members_present = ["clarke_darrell", "dicicco", "greenlee", "kenney", "miller", "rizzo"]
 transcript_key = "1191813-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1191813?docType=30&FileName=pp060909.pdf"
 
 [[motions]]
 file_numbers = ["090435"]
+legistar_action_matched = ["090435"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090439"]
+legistar_action_matched = ["090439"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090440"]
+legistar_action_matched = ["090440"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

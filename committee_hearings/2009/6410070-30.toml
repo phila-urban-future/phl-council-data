@@ -6,10 +6,12 @@ listed_date = "2009-03-04"
 members_present = ["goode", "green_bill", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "6410070-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6410070?docType=30&FileName=ce030409.pdf"
 
 [[motions]]
 file_numbers = ["090095"]
+legistar_action_matched = ["090095"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090095"]
+legistar_action_matched = ["090095"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

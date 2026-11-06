@@ -5,10 +5,12 @@ hearing_date = "2009-06-03"
 listed_date = "2009-06-03"
 transcript_key = "5776821-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5776821?docType=30&FileName=ru060309.pdf"
 
 [[motions]]
 file_numbers = ["090128", "090348"]
+legistar_action_matched = ["090128", "090348"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090348"]
+legistar_action_matched = ["090128", "090348"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090348", "090349"]
+legistar_action_matched = ["090128", "090348", "090349"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090349"]
+legistar_action_matched = ["090349"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090349", "090380", "090392-A"]
+legistar_action_matched = ["090128", "090349", "090380", "090392-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090392-A"]
+legistar_action_matched = ["090392-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090408"]
+legistar_action_matched = ["090408"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090169"]
+legistar_action_matched = ["090128", "090169"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090160", "090169", "090170-A"]
+legistar_action_matched = ["090128", "090169", "090170-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090170-A"]
+legistar_action_matched = ["090128", "090170-A"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -139,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128", "090170-A"]
+legistar_action_matched = ["090128", "090170-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11

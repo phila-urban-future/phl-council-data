@@ -6,10 +6,12 @@ listed_date = "2009-11-10"
 members_present = ["jones", "kenney", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "6399922-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6399922?docType=30&FileName=pr111009.pdf"
 
 [[motions]]
 file_numbers = ["090776"]
+legistar_action_matched = ["090776"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090778"]
+legistar_action_matched = ["090778"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2

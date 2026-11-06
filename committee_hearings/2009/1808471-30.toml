@@ -6,10 +6,12 @@ listed_date = "2009-12-02"
 members_present = ["dicicco", "jones", "kelly", "kenney", "miller", "reynolds_brown", "rizzo"]
 transcript_key = "1808471-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1808471?docType=30&FileName=en120209.pdf"
 
 [[motions]]
 file_numbers = ["080025"]
+legistar_action_matched = ["080025"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080025"]
+legistar_action_matched = ["080025"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

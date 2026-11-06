@@ -5,10 +5,12 @@ hearing_date = "2009-10-29"
 listed_date = "2009-10-29"
 transcript_key = "8131212-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8131212?docType=30&FileName=ru102909.pdf"
 
 [[motions]]
 file_numbers = ["080130", "090071"]
+legistar_action_matched = ["080130", "090071"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090071"]
+legistar_action_matched = ["090071"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090071", "090578"]
+legistar_action_matched = ["090071", "090578"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090578", "090582"]
+legistar_action_matched = ["090578", "090582"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090582", "090584"]
+legistar_action_matched = ["090582", "090584"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090584", "090585"]
+legistar_action_matched = ["090584", "090585"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090585"]
+legistar_action_matched = ["090585"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090585", "090667"]
+legistar_action_matched = ["090585", "090667"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090667"]
+legistar_action_matched = ["090667"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090667"]
+legistar_action_matched = ["090667"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10

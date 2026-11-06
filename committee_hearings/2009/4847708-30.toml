@@ -6,10 +6,12 @@ listed_date = "2009-04-01"
 members_present = ["clarke_darrell", "goode", "jones", "krajewski", "miller", "rizzo"]
 transcript_key = "4847708-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4847708?docType=30&FileName=ap040109.pdf"
 
 [[motions]]
 file_numbers = ["090211"]
+legistar_action_matched = ["090211"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

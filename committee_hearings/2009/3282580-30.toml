@@ -6,10 +6,12 @@ listed_date = "2009-03-18"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "jones", "kenney", "krajewski", "miller", "rizzo"]
 transcript_key = "3282580-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3282580?docType=30&FileName=ps031809.pdf"
 
 [[motions]]
 file_numbers = ["080750"]
+legistar_action_matched = ["080750"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["080750"]
+legistar_action_matched = ["080750"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2009-12-08"
 members_present = ["blackwell", "dicicco", "green_bill", "greenlee", "jones", "kenney", "miller", "quinones_sanchez"]
 transcript_key = "8895194-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8895194?docType=30&FileName=ss120809.pdf"
 
 [[motions]]
 file_numbers = ["090827"]
+legistar_action_matched = ["090827"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090827"]
+legistar_action_matched = ["090827"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090812"]
+legistar_action_matched = ["090812"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090812"]
+legistar_action_matched = ["090812"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090832"]
+legistar_action_matched = ["090832"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -250,6 +256,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090832"]
+legistar_action_matched = ["090832"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -298,6 +305,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090713"]
+legistar_action_matched = ["090713"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -346,6 +354,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090713"]
+legistar_action_matched = ["090713"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -394,6 +403,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090713", "090741", "090742", "090743", "090745", "090748", "090749", "090775", "090779", "090781", "090811", "090848"]
+legistar_action_matched = ["090713", "090741", "090742", "090743", "090745", "090748", "090749", "090775", "090779", "090781", "090811", "090848"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9

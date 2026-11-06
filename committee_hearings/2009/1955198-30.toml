@@ -5,6 +5,7 @@ hearing_date = "2009-06-03"
 listed_date = "2009-06-03"
 transcript_key = "1955198-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1955198?docType=30&FileName=ss060309.pdf"
 
 [[motions]]
@@ -47,6 +48,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090387"]
+legistar_action_matched = ["090387"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -60,6 +62,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090387"]
+legistar_action_matched = ["090387"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -73,6 +76,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090444"]
+legistar_action_matched = ["090444"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -86,6 +90,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090444"]
+legistar_action_matched = ["090444"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

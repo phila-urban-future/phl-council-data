@@ -6,10 +6,12 @@ listed_date = "2009-06-04"
 members_present = ["blackwell", "dicicco", "goode", "greenlee", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "7684273-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7684273?docType=30&FileName=fi060409.pdf"
 
 [[motions]]
 file_numbers = ["090451"]
+legistar_action_matched = ["090451"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090451"]
+legistar_action_matched = ["090451"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090437"]
+legistar_action_matched = ["090437"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090437"]
+legistar_action_matched = ["090437"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090352"]
+legistar_action_matched = ["090352"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090352"]
+legistar_action_matched = ["090352"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 6

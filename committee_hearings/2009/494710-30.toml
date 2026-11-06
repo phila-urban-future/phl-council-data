@@ -5,10 +5,12 @@ hearing_date = "2009-06-10"
 listed_date = "2009-06-10"
 transcript_key = "494710-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/494710?docType=30&FileName=ru061009.pdf"
 
 [[motions]]
 file_numbers = ["090072"]
+legistar_action_matched = ["090072"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090072"]
+legistar_action_matched = ["090072"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090191"]
+legistar_action_matched = ["090191"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090412"]
+legistar_action_matched = ["090412"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090412"]
+legistar_action_matched = ["090412"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -87,6 +93,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090143", "090413"]
+legistar_action_matched = ["090413"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

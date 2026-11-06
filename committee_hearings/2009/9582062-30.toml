@@ -6,10 +6,12 @@ listed_date = "2009-03-26"
 members_present = ["blackwell", "dicicco", "goode", "green_bill", "greenlee", "kelly", "kenney"]
 transcript_key = "9582062-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9582062?docType=30&FileName=lg032609.pdf"
 
 [[motions]]
 file_numbers = ["080748"]
+legistar_action_matched = ["080748"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080748"]
+legistar_action_matched = ["080748"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080765"]
+legistar_action_matched = ["080765"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["080765"]
+legistar_action_matched = ["080765"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

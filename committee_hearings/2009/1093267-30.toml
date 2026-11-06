@@ -5,10 +5,12 @@ hearing_date = "2009-04-08"
 listed_date = "2009-04-08"
 transcript_key = "1093267-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1093267?docType=30&FileName=ru040809.pdf"
 
 [[motions]]
 file_numbers = ["080901", "090128"]
+legistar_action_matched = ["080901", "090128"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090128"]
+legistar_action_matched = ["090128"]
 motion = "amend"
 outcome = "carried"
 seq = 2

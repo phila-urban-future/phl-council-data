@@ -6,10 +6,12 @@ listed_date = "2009-10-27"
 members_present = ["dicicco", "green_bill", "greenlee", "jones", "kelly", "kenney", "krajewski", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "5569017-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5569017?docType=30&FileName=li102709.pdf"
 
 [[motions]]
 file_numbers = ["090581-A"]
+legistar_action_matched = ["090581-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090581-A"]
+legistar_action_matched = ["090581-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2

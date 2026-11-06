@@ -6,10 +6,12 @@ listed_date = "2009-06-11"
 members_present = ["dicicco", "greenlee", "jones", "miller", "quinones_sanchez"]
 transcript_key = "4091108-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4091108?docType=30&FileName=ss061109.pdf"
 
 [[motions]]
 file_numbers = ["090008"]
+legistar_action_matched = ["090008"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090464"]
+legistar_action_matched = ["090464"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
