@@ -6,10 +6,12 @@ listed_date = "2011-06-09"
 members_present = ["blackwell", "dicicco", "goode", "green_bill", "greenlee", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "2237334-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2237334?docType=30&FileName=fi060911.pdf"
 
 [[motions]]
 file_numbers = ["110453"]
+legistar_action_matched = ["110453"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110453"]
+legistar_action_matched = ["110453"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2011-03-09"
 members_present = ["clarke_darrell", "dicicco", "jones", "reynolds_brown"]
 transcript_key = "2445309-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2445309?docType=30&FileName=pr030911.pdf"
 
 [[motions]]
 file_numbers = ["110002-A"]
+legistar_action_matched = ["110002-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110002-A"]
+legistar_action_matched = ["110002-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

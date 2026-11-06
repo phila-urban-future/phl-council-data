@@ -6,10 +6,12 @@ listed_date = "2011-12-06"
 members_present = ["goode", "green_bill", "greenlee", "jones", "kenney"]
 transcript_key = "6068902-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6068902?docType=30&FileName=lg120611.pdf"
 
 [[motions]]
 file_numbers = ["110716"]
+legistar_action_matched = ["110716"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2011-10-05"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "jones", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "6292938-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6292938?docType=30&FileName=ce100511.pdf"
 
 [[motions]]
 file_numbers = ["110557"]
+legistar_action_matched = ["110557"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110557"]
+legistar_action_matched = ["110557"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110558"]
+legistar_action_matched = ["110558"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110559"]
+legistar_action_matched = ["110559"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -202,6 +207,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110561"]
+legistar_action_matched = ["110561"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -250,6 +256,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110561"]
+legistar_action_matched = ["110561"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

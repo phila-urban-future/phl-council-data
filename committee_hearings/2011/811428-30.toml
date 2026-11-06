@@ -6,10 +6,12 @@ listed_date = "2011-06-06"
 members_present = ["greenlee", "jones", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "811428-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/811428?docType=30&FileName=pr060611.pdf"
 
 [[motions]]
 file_numbers = ["110056"]
+legistar_action_matched = ["110056"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110367"]
+legistar_action_matched = ["110367"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110379"]
+legistar_action_matched = ["110379"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110394"]
+legistar_action_matched = ["110394"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

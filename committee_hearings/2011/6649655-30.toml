@@ -6,10 +6,12 @@ listed_date = "2011-02-24"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kenney"]
 transcript_key = "6649655-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6649655?docType=30&FileName=lg022411.pdf"
 
 [[motions]]
 file_numbers = ["110050"]
+legistar_action_matched = ["110050"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110050"]
+legistar_action_matched = ["110050"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110060"]
+legistar_action_matched = ["110060"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110063"]
+legistar_action_matched = ["110063"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

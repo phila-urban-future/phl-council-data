@@ -6,10 +6,12 @@ listed_date = "2011-11-30"
 members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "kenney", "miller", "reynolds_brown"]
 transcript_key = "7763127-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7763127?docType=30&FileName=ru113011.pdf"
 
 [[motions]]
 file_numbers = ["110275"]
+legistar_action_matched = ["110275"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110275"]
+legistar_action_matched = ["110275"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110681"]
+legistar_action_matched = ["110681"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110762"]
+legistar_action_matched = ["110762"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110763-A"]
+legistar_action_matched = ["110763-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110768"]
+legistar_action_matched = ["110768"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110768"]
+legistar_action_matched = ["110768"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -311,6 +319,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110781"]
+legistar_action_matched = ["110781"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -354,6 +363,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110761"]
+legistar_action_matched = ["110761"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -397,6 +407,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110761"]
+legistar_action_matched = ["110761"]
 motion = "amend"
 outcome = "carried"
 seq = 10

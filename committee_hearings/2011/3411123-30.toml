@@ -6,10 +6,12 @@ listed_date = "2011-03-24"
 members_present = ["goode", "greenlee", "kelly", "kenney"]
 transcript_key = "3411123-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3411123?docType=30&FileName=lg032411.pdf"
 
 [[motions]]
 file_numbers = ["100303"]
+legistar_action_matched = ["100303"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100303"]
+legistar_action_matched = ["100303"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100314-A"]
+legistar_action_matched = ["100314-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100314-A"]
+legistar_action_matched = ["100314-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

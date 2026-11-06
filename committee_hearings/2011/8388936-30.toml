@@ -5,10 +5,12 @@ hearing_date = "2011-06-15"
 listed_date = "2011-06-15"
 transcript_key = "8388936-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8388936?docType=30&FileName=li061511.pdf"
 
 [[motions]]
 file_numbers = ["100613"]
+legistar_action_matched = ["100613"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100613"]
+legistar_action_matched = ["100613"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

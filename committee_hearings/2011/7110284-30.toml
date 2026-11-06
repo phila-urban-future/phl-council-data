@@ -6,10 +6,12 @@ listed_date = "2011-12-07"
 members_present = ["clarke_darrell", "greenlee", "kenney", "miller"]
 transcript_key = "7110284-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7110284?docType=30&FileName=pp120711.pdf"
 
 [[motions]]
 file_numbers = ["110831"]
+legistar_action_matched = ["110831"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110839"]
+legistar_action_matched = ["110839"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110848"]
+legistar_action_matched = ["110848"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110848"]
+legistar_action_matched = ["110848"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -122,6 +127,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110875"]
+legistar_action_matched = ["110875"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

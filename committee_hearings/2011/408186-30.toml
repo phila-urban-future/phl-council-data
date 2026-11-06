@@ -6,10 +6,12 @@ listed_date = "2011-03-08"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "miller", "rizzo"]
 transcript_key = "408186-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/408186?docType=30&FileName=pp030811.pdf"
 
 [[motions]]
 file_numbers = ["110059"]
+legistar_action_matched = ["110059"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

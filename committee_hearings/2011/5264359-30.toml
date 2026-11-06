@@ -6,10 +6,12 @@ listed_date = "2011-11-29"
 members_present = ["green_bill", "greenlee", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "5264359-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5264359?docType=30&FileName=li112911.pdf"
 
 [[motions]]
 file_numbers = ["110610"]
+legistar_action_matched = ["110610"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110610"]
+legistar_action_matched = ["110610"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110833"]
+legistar_action_matched = ["110833"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110834"]
+legistar_action_matched = ["110834"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 4

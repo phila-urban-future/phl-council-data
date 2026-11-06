@@ -5,10 +5,12 @@ hearing_date = "2011-04-14"
 listed_date = "2011-04-14"
 transcript_key = "5489232-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5489232?docType=30&FileName=wh041411.pdf"
 
 [[motions]]
 file_numbers = ["110196", "110197", "110198"]
+legistar_action_matched = ["110196", "110197", "110198"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110198", "110199"]
+legistar_action_matched = ["110198", "110199"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110199", "110237"]
+legistar_action_matched = ["110199", "110237"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110237"]
+legistar_action_matched = ["110237"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

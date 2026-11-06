@@ -6,10 +6,12 @@ listed_date = "2011-12-05"
 members_present = ["dicicco", "jones", "kenney", "reynolds_brown"]
 transcript_key = "7556631-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7556631?docType=30&FileName=en120511.pdf"
 
 [[motions]]
 file_numbers = ["110829"]
+legistar_action_matched = ["110829"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

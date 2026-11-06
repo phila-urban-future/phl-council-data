@@ -6,10 +6,12 @@ listed_date = "2011-03-16"
 members_present = ["blackwell", "clarke_darrell", "greenlee", "jones", "kenney", "miller", "rizzo"]
 transcript_key = "7240581-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7240581?docType=30&FileName=ps031611.pdf"
 
 [[motions]]
 file_numbers = ["110111-A"]
+legistar_action_matched = ["110111-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1

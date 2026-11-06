@@ -5,10 +5,12 @@ hearing_date = "2011-06-07"
 listed_date = "2011-06-07"
 transcript_key = "6882460-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6882460?docType=30&FileName=ru060711.pdf"
 
 [[motions]]
 file_numbers = ["100678"]
+legistar_action_matched = ["100678"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100678", "100720-A"]
+legistar_action_matched = ["100678", "100720-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100720-A"]
+legistar_action_matched = ["100720-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100720-A", "110185"]
+legistar_action_matched = ["100720-A", "110185"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110185"]
+legistar_action_matched = ["110185"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110185", "110302"]
+legistar_action_matched = ["110185", "110302"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110302"]
+legistar_action_matched = ["110302"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110302", "110306"]
+legistar_action_matched = ["110302", "110306"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -113,6 +122,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110306", "110312"]
+legistar_action_matched = ["110306", "110312"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -126,6 +136,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110312", "110344"]
+legistar_action_matched = ["110312", "110344"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -139,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110344", "110345"]
+legistar_action_matched = ["110344", "110345"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -152,6 +164,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110345", "110347"]
+legistar_action_matched = ["110345", "110347"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 12
@@ -165,6 +178,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110347"]
+legistar_action_matched = ["110347"]
 motion = "amend"
 outcome = "carried"
 seq = 13
@@ -178,6 +192,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110347", "110348"]
+legistar_action_matched = ["110347", "110348"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 14
@@ -191,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110348", "110377"]
+legistar_action_matched = ["110348", "110377"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 15
@@ -204,6 +220,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110077", "110377", "110381"]
+legistar_action_matched = ["110377", "110381"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 16
@@ -217,6 +234,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110381", "110382"]
+legistar_action_matched = ["110381", "110382"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 17
@@ -230,6 +248,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["110382"]
+legistar_action_matched = ["110382"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 18

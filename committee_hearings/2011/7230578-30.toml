@@ -6,10 +6,12 @@ listed_date = "2011-10-27"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kenney", "miller", "reynolds_brown", "rizzo"]
 transcript_key = "7230578-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7230578?docType=30&FileName=ru102711.pdf"
 
 [[motions]]
 file_numbers = ["110307"]
+legistar_action_matched = ["110307"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110307"]
+legistar_action_matched = ["110307"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2011-10-26"
 members_present = ["jones", "kenney", "reynolds_brown", "rizzo"]
 transcript_key = "4383361-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4383361?docType=30&FileName=en102611.pdf"
 
 [[motions]]
 file_numbers = ["110442"]
+legistar_action_matched = ["110442"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110533"]
+legistar_action_matched = ["110533"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110533"]
+legistar_action_matched = ["110533"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

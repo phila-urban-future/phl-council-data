@@ -6,10 +6,12 @@ listed_date = "2011-11-29"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "jones", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "7038770-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7038770?docType=30&FileName=fi112911.pdf"
 
 [[motions]]
 file_numbers = ["110733"]
+legistar_action_matched = ["110733"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110758"]
+legistar_action_matched = ["110758"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110758"]
+legistar_action_matched = ["110758"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -184,6 +188,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110787"]
+legistar_action_matched = ["110787"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -242,6 +247,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110787"]
+legistar_action_matched = ["110787"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -300,6 +306,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110788"]
+legistar_action_matched = ["110788"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -358,6 +365,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110789"]
+legistar_action_matched = ["110789"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -416,6 +424,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110830"]
+legistar_action_matched = ["110830"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -474,6 +483,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110832"]
+legistar_action_matched = ["110832"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9

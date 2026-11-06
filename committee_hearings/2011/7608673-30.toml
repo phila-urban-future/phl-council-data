@@ -6,10 +6,12 @@ listed_date = "2011-02-17"
 members_present = ["clarke_darrell", "goode", "krajewski", "miller", "o_neill", "quinones_sanchez", "rizzo"]
 transcript_key = "7608673-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7608673?docType=30&FileName=ap021711.pdf"
 
 [[motions]]
 file_numbers = ["110052"]
+legistar_action_matched = ["110052"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["110054"]
+legistar_action_matched = ["110054"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2

@@ -5,10 +5,12 @@ hearing_date = "2011-06-13"
 listed_date = "2011-06-13"
 transcript_key = "5912161-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5912161?docType=30&FileName=ph061311.pdf"
 
 [[motions]]
 file_numbers = ["110346"]
+legistar_action_matched = ["110346"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100011-A", "110346"]
+legistar_action_matched = ["100011-A", "110346"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
