@@ -6,10 +6,12 @@ listed_date = "2015-02-03"
 members_present = ["goode", "greenlee", "henon", "johnson_kenyatta", "o_brien", "tasco"]
 transcript_key = "4392435-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4392435?docType=30&FileName=fi020315.pdf"
 
 [[motions]]
 file_numbers = ["141027"]
+legistar_action_matched = ["141027"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

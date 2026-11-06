@@ -6,10 +6,12 @@ listed_date = "2015-11-16"
 members_present = ["bass", "blackwell", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "4392911-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4392911?docType=30&FileName=ru111615.pdf"
 
 [[motions]]
 file_numbers = ["150721", "150747"]
+legistar_action_matched = ["150721", "150747"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -73,6 +75,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150643", "150705", "150722", "150744", "150745-A", "150766", "150767"]
+legistar_action_matched = ["150643", "150705", "150722", "150744", "150745-A", "150766", "150767"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -136,6 +139,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150643", "150705", "150722", "150744", "150745-A", "150766", "150767"]
+legistar_action_matched = ["150643", "150705", "150722", "150744", "150745-A", "150766", "150767"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

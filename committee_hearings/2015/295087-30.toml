@@ -6,6 +6,7 @@ listed_date = "2015-02-12"
 members_present = ["bass", "greenlee", "henon", "neilson", "oh", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "295087-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/295087?docType=30&FileName=li021215.pdf"
 
 [[motions]]
@@ -52,6 +53,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["140944", "150008"]
+legistar_action_matched = ["140944", "150008"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

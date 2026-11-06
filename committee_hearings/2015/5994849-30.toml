@@ -6,10 +6,12 @@ listed_date = "2015-06-08"
 members_present = ["blackwell", "henon", "johnson_kenyatta", "jones", "squilla"]
 transcript_key = "5994849-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5994849?docType=30&FileName=ps060815.pdf"
 
 [[motions]]
 file_numbers = ["150532"]
+legistar_action_matched = ["150532"]
 motion = "other"
 outcome = "carried"
 seq = 1

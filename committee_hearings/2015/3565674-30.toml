@@ -6,10 +6,12 @@ listed_date = "2015-01-22"
 members_present = ["blackwell", "goode", "johnson_kenyatta", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "3565674-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3565674?docType=30&FileName=ce012215.pdf"
 
 [[motions]]
 file_numbers = ["141028"]
+legistar_action_matched = ["141028"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

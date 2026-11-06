@@ -6,10 +6,12 @@ listed_date = "2015-11-30"
 members_present = ["bass", "blackwell", "greenlee", "henon", "johnson_kenyatta", "o_neill", "squilla"]
 transcript_key = "5356879-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5356879?docType=30&FileName=tr113015.pdf"
 
 [[motions]]
 file_numbers = ["150768"]
+legistar_action_matched = ["150768"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150642-A", "150768"]
+legistar_action_matched = ["150642-A", "150768"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

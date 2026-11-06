@@ -6,10 +6,12 @@ listed_date = "2015-09-15"
 members_present = ["goode", "greenlee", "henon", "o_brien", "reynolds_brown", "squilla"]
 transcript_key = "6995712-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6995712?docType=30&FileName=ru091515.pdf"
 
 [[motions]]
 file_numbers = ["150374"]
+legistar_action_matched = ["150374"]
 motion = "amend"
 outcome = "carried"
 seq = 1

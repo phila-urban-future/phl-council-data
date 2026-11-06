@@ -6,10 +6,12 @@ listed_date = "2015-05-04"
 members_present = ["greenlee", "neilson", "oh", "squilla"]
 transcript_key = "6860753-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6860753?docType=30&FileName=ss050415.pdf"
 
 [[motions]]
 file_numbers = ["140644", "150214", "150267", "150278", "150353"]
+legistar_action_matched = ["140644", "150214", "150267", "150278", "150353"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150267"]
+legistar_action_matched = ["150267"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150267"]
+legistar_action_matched = ["150267"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150354"]
+legistar_action_matched = ["150354"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -122,6 +127,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130905", "140644", "150214", "150218", "150237", "150238", "150268", "150277", "150278", "150279", "150280", "150281", "150283", "150287", "150353", "150372"]
+legistar_action_matched = ["130905", "140644", "150214", "150218", "150237", "150238", "150268", "150277", "150278", "150279", "150280", "150281", "150283", "150287", "150353", "150372"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

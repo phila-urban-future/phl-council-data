@@ -6,10 +6,12 @@ listed_date = "2015-10-09"
 members_present = ["blackwell", "jones", "o_brien", "squilla"]
 transcript_key = "2726047-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2726047?docType=30&FileName=ps100915.pdf"
 
 [[motions]]
 file_numbers = ["150009"]
+legistar_action_matched = ["150009"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150009"]
+legistar_action_matched = ["150009"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2015-12-02"
 members_present = ["bass", "goode", "greenlee", "henon", "jones", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "9062796-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9062796?docType=30&FileName=ru120215.pdf"
 
 [[motions]]
 file_numbers = ["150649", "150667", "150814", "150858", "150859", "150863"]
+legistar_action_matched = ["150649", "150667", "150814", "150858", "150859", "150863"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150649", "150667", "150814", "150858", "150859", "150863"]
+legistar_action_matched = ["150649", "150667", "150814", "150858", "150859", "150863"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150843", "150844", "150857", "150861", "150862", "150864"]
+legistar_action_matched = ["150843", "150844", "150857", "150861", "150862", "150864"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150862"]
+legistar_action_matched = ["150862"]
 motion = "other"
 outcome = "carried"
 seq = 4

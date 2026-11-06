@@ -6,10 +6,12 @@ listed_date = "2015-05-11"
 members_present = ["blackwell", "greenlee", "henon", "jones", "squilla"]
 transcript_key = "9859789-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9859789?docType=30&FileName=pp051115.pdf"
 
 [[motions]]
 file_numbers = ["150415"]
+legistar_action_matched = ["150415"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150233", "150367", "150371", "150406", "150415"]
+legistar_action_matched = ["150233", "150367", "150371", "150406", "150415"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

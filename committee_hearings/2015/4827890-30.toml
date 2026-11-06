@@ -6,10 +6,12 @@ listed_date = "2015-10-14"
 members_present = ["blackwell", "clarke_darrell", "goode", "henon", "o_neill", "reynolds_brown"]
 transcript_key = "4827890-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4827890?docType=30&FileName=ap101415.pdf"
 
 [[motions]]
 file_numbers = ["150612"]
+legistar_action_matched = ["150612"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

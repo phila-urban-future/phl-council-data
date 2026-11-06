@@ -6,10 +6,12 @@ listed_date = "2015-11-30"
 members_present = ["bass", "clarke_darrell", "greenlee", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "4036102-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4036102?docType=30&FileName=ss113015.pdf"
 
 [[motions]]
 file_numbers = ["150346", "150511", "150656", "150670", "150748", "150765", "150788-A", "150860", "150893"]
+legistar_action_matched = ["150346", "150511", "150656", "150670", "150748", "150765", "150788-A", "150860", "150893"]
 motion = "amend"
 outcome = "carried"
 seq = 1

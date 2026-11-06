@@ -6,10 +6,12 @@ listed_date = "2015-04-27"
 members_present = ["goode", "neilson", "squilla"]
 transcript_key = "9308649-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9308649?docType=30&FileName=lc042715.pdf"
 
 [[motions]]
 file_numbers = ["150234"]
+legistar_action_matched = ["150234"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["150235"]
+legistar_action_matched = ["150235"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -61,6 +64,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150234", "150235"]
+legistar_action_matched = ["150234", "150235"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

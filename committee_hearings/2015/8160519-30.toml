@@ -6,10 +6,12 @@ listed_date = "2015-12-03"
 members_present = ["blackwell", "goode", "henon", "reynolds_brown", "squilla"]
 transcript_key = "8160519-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8160519?docType=30&FileName=ap120315.pdf"
 
 [[motions]]
 file_numbers = ["150851", "150852", "150853", "150854"]
+legistar_action_matched = ["150851", "150852", "150853", "150854"]
 motion = "other"
 outcome = "unknown"
 seq = 1

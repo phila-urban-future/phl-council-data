@@ -6,10 +6,12 @@ listed_date = "2015-02-11"
 members_present = ["bass", "greenlee", "johnson_kenyatta", "neilson", "squilla", "tasco"]
 transcript_key = "9141208-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9141208?docType=30&FileName=ph021115.pdf"
 
 [[motions]]
 file_numbers = ["140517", "140635", "140649", "140886"]
+legistar_action_matched = ["140517", "140635", "140649", "140886"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2015-03-17"
 members_present = ["bass", "greenlee", "neilson", "o_brien", "quinones_sanchez", "tasco"]
 transcript_key = "979003-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/979003?docType=30&FileName=ph031715.pdf"
 
 [[motions]]
 file_numbers = ["150090"]
+legistar_action_matched = ["150090"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

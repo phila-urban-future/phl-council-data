@@ -6,10 +6,12 @@ listed_date = "2015-10-27"
 members_present = ["bass", "blackwell", "jones", "oh", "reynolds_brown"]
 transcript_key = "5760099-30"
 transcript_room_committee = "Global Opportunities"
+transcript_room_committee_id = "5186517"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5760099?docType=30&FileName=go102715.pdf"
 
 [[motions]]
 file_numbers = ["150708"]
+legistar_action_matched = ["150708"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["150708"]
+legistar_action_matched = ["150708"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

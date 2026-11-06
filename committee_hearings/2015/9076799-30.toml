@@ -6,10 +6,12 @@ listed_date = "2015-03-16"
 members_present = ["blackwell", "goode", "greenlee", "johnson_kenyatta", "jones", "o_brien", "oh", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "9076799-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9076799?docType=30&FileName=fi031615.pdf"
 
 [[motions]]
 file_numbers = ["150159"]
+legistar_action_matched = ["150159"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150160"]
+legistar_action_matched = ["150160"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150078"]
+legistar_action_matched = ["150078"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -184,6 +188,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150144"]
+legistar_action_matched = ["150144"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

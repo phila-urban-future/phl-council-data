@@ -6,10 +6,12 @@ listed_date = "2015-06-05"
 members_present = ["o_brien", "oh", "reynolds_brown"]
 transcript_key = "7939340-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7939340?docType=30&FileName=en060515.pdf"
 
 [[motions]]
 file_numbers = ["150500-A"]
+legistar_action_matched = ["150500-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["150500-A"]
+legistar_action_matched = ["150500-A"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2
