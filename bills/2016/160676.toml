@@ -1,0 +1,38 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2016-06-16"
+file_number = "160676"
+file_year = "2016"
+index_terms = ["PERCENT FOR ART"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = """Amending Section 16-103 of The Philadelphia Code, entitled "Aesthetic Ornamentation of City Structures," to modify the City's "Percent for Art" requirement, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2762896&GUID=6DB1B4D8-C6CB-4578-A1B5-C8E19BCDD13A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12287923&GUID=15C1E12F-9D3E-4B57-AA65-FEF6643BE4C8"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

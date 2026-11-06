@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2016-03-10"
+file_number = "160199"
+file_year = "2016"
+index_terms = ["CONTRACTS AND PROCUREMENT"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 17 of The Philadelphia Code, entitled "Contracts and Procurement," by adding language to bar the City from contracting with companies that use tax inversion or earnings stripping strategies to avoid paying taxes to the United States of America; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2600832&GUID=D50C2DF0-709A-491A-8EE0-9E3C4FD2B221&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11576230&GUID=4FEEC039-9939-4999-8E95-7C2862356234"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

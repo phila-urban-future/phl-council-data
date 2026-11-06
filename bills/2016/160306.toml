@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-14"
+file_number = "160306"
+file_year = "2016"
+final_action = "2016-04-21"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Twenty-eighth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Philadelphia Redevelopment Authority to dispose of such properties for rehabilitation and/or improvements in accordance with the terms of Chapter l6-400 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2691176&GUID=38D47CFE-CF9E-4551-8E3E-6D4D8D74E486&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11773330&GUID=44BBF792-5236-4002-8A82-8772A2F895EB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11792872&GUID=3C02620A-BDDC-4940-AD6E-E8B7C96B78FF"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

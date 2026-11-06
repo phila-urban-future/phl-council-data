@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160645"
+file_year = "2016"
+final_action = "2016-06-09"
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ADOPTED"
+title = 'Honoring and recognizing Philadelphia Business Journal and their 2016 "40 under 40" Class.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748254&GUID=FD760155-1784-4135-91DB-9D0A33BF0A84&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089105&GUID=DB833B13-8E1B-4421-B6A3-9E341BE55C6B"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12094598&GUID=93D3301B-4D64-4785-900C-BBD64C692EEC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

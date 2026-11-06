@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-22"
+file_number = "160815"
+file_year = "2016"
+final_action = "2016-09-29"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 2056 East Sergeant street; and authorizing the Redevelopment Authority to execute the redevelopment contract with 2056 E. Sergeant Street, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2843448&GUID=42D35249-3B02-42B9-A261-0F022266945F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527860&GUID=3E441887-FAD4-4EA6-833B-237F3DF852BD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547442&GUID=1065680D-0B7B-4577-8E88-B442D713EE2E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

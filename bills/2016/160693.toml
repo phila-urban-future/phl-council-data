@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-16"
+file_number = "160693"
+file_year = "2016"
+final_action = "2016-06-16"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring the Father's Day Rally Committee, Inc. on its efforts and initiatives that have positively impacted the quality of life of African American communities and men of color in the City of Philadelphia and the Delaware Valley region."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2762913&GUID=2F388473-C6C5-448B-AC28-DBD8D23F44CE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12287929&GUID=391AAE68-B987-4C79-965C-F67C2DD23DBF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12288221&GUID=FA2F5B27-2647-48E0-8B10-C3E20F64F114"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3

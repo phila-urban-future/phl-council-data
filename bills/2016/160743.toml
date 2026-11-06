@@ -1,0 +1,96 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-08"
+file_number = "160743"
+file_year = "2016"
+final_action = "2016-09-15"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Urging the United States federal government to show leadership on the humanitarian crisis in Syria by resettling a greater number of Syrian refugees."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2831253&GUID=9164F556-FB54-4789-A471-87827D3BC790&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461117&GUID=63EC9955-B8E8-4FC9-88E5-240F113EE792"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461359&GUID=D45727D1-4A76-4483-8AEA-83CF3B9AD454"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461117&GUID=63EC9955-B8E8-4FC9-88E5-240F113EE792"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 6

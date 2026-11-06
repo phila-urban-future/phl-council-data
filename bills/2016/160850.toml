@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-29"
+file_number = "160850"
+file_year = "2016"
+final_action = "2016-10-06"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the United States Congress to reject the proposed Trans-Pacific Partnership (TPP) due to the agreement's negative impact on workers' rights in the United States and across the world; and calling on the Pennsylvania Congressional delegation to unite in opposition to the agreement's ratification."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2849985&GUID=C4415371-23BE-4677-84A4-35934E707B64&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12559869&GUID=2C40B1E7-EA3F-4BCE-9744-820481BC43DE"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12565540&GUID=23B4E595-3CAD-439F-8FB2-FC81D8B545BD"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12559869&GUID=2C40B1E7-EA3F-4BCE-9744-820481BC43DE"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 11

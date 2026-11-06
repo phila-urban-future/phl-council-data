@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-03-17"
+file_number = "160234"
+file_year = "2016"
+final_action = "2016-03-31"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 2208 East Norris street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Margaret McDermott and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2635230&GUID=78278A59-522C-4323-A35D-81767FAA2F7B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11655062&GUID=2E509FB0-1722-4D7D-B55B-A985351368D0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11671824&GUID=F59A0C34-7B79-46D1-AEEF-95F4428A72BD"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

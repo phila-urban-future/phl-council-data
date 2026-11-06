@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-11-03"
+file_number = "160976"
+file_year = "2016"
+final_action = "2016-11-17"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = 'Urging President Obama and the United States Congress to require the United States Department of Environmental Protection to change the "obligated party" mechanism in the Renewable Fuel Standard program, from refiners and importers of gasoline and diesel to the companies who blend renewable fuels in order to avoid adverse economic impacts caused by the Renewable Identification Numbers compliance mechanism.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877141&GUID=24DE41C3-F666-416D-8AF0-A798CF4EAE09&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12805997&GUID=80B58CF2-072D-4254-94AB-661213607D19"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793749&GUID=2C63F6CE-5B0E-44D3-9BE8-BAFD8BBEC98E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

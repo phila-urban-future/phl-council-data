@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-12"
+file_number = "160485"
+file_year = "2016"
+final_action = "2016-05-19"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA", "SCHOOL REFORM COMMISSION"]
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Calling upon the School Reform Commission, Superintendent William Hite, and the School District of Philadelphia to address widespread overcrowding in Philadelphia schools by enacting a lower class size in kindergarten through third grade, and ending the practice of split-grade classrooms unless specifically designed for pedagogical purposes."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2723645&GUID=AAE053FD-9E0A-44A7-9CD3-E7585DB3F267&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11931803&GUID=F40675DD-1259-4F41-815A-D83174365297"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11974519&GUID=03B31AB5-0CA7-4577-B6A1-519C820BE211"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

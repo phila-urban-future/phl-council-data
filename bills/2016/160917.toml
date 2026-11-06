@@ -1,0 +1,115 @@
+committee = "Committee on Rules"
+file_created = "2016-10-20"
+file_number = "160917"
+file_year = "2016"
+final_action = "2016-12-01"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Charles Street, Unruh Avenue, Marsden Street, Levick Street, Cottage Street, Devereaux Avenue, Marsden Street, Benner Street, Ditman Street, Cheltenham Avenue, Harbison Avenue, Charles Street, Comly Street, Mulberry Street, Harbison Avenue, and Deveraux Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2863845&GUID=9336AFF5-EC4B-471A-ADC9-8C9E2EC7944D&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12904975&GUID=A125983B-BE4F-47E0-A7E3-70CC49592451"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793993&GUID=DB7BBDFD-D9E0-4476-9D6B-0F8BEEE0C37B"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12806018&GUID=01C95265-3AB6-4DAB-B191-99BE727ECD57"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12806019&GUID=59FF7F63-0A6D-4E16-AD69-9CA4A567FC4F"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12806036&GUID=B7248AA5-CA8C-460E-96F6-A9C2743ABF18"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12656124&GUID=B6B98876-6A96-46BA-9908-D9B4178FA8F7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793800&GUID=78B77D08-8B21-4814-B13E-15740307584A"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793801&GUID=2B7289B5-30E7-4AFF-976D-BADFC79233FB"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12666867&GUID=129D4E2B-6A8E-409F-81F5-B22DC48875B8"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793993&GUID=DB7BBDFD-D9E0-4476-9D6B-0F8BEEE0C37B"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2016-12-08"
+file_number = "161117"
+file_year = "2016"
+final_action = "2016-12-08"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = """Honoring and celebrating Henry H. Houston Elementary School on the occasion of its student-created album, "A Day in My Life," being placed on the first-round ballot for a Grammy Award nomination in the category of "Best Children's Album.""""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2905067&GUID=BAF9DC89-B896-4B57-8366-B93CD5D6EDF8&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12884473&GUID=231419FD-1369-4D53-A938-50535B8976BE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12884489&GUID=DF87E76F-0BE3-474E-8750-2DC1F9F112D9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3

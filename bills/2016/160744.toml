@@ -1,0 +1,101 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-08"
+file_number = "160744"
+file_year = "2016"
+final_action = "2016-09-15"
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ADOPTED"
+title = "Calling on the General Assembly of the Commonwealth of Pennsylvania to support House Bill 2233 of the 2015-2016 Session, currently before the Committee on Transportation, which amends Title 75 of the Pennsylvania Consolidated Statutes further providing for speed timing devices and providing a for pilot program for an automated speed enforcement system on designated highways."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2831254&GUID=AB12F58B-3EA6-4AA2-B986-55C4CD5440BF&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461116&GUID=7D140913-53BE-4999-AE5A-1380E053B094"
+result = "Pass"
+seq = 0
+tally = "17:0"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461358&GUID=3AD704C8-79F2-4A9D-B17A-C3401D8EDD5B"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 75 (inferred from title)"
+src = "inferred"
+title_num = "75"
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461116&GUID=7D140913-53BE-4999-AE5A-1380E053B094"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 6

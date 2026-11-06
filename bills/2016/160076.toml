@@ -1,0 +1,45 @@
+committee = "Committee on Education"
+file_created = "2016-01-28"
+file_number = "160076"
+file_year = "2016"
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = "Authorizing the Committee on Education to conduct public hearings to examine the Philadelphia School Reform Commission's approval process as it pertains to the composition, qualifications, and diversity of a Charter School applicant's Board of Trustees."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2559358&GUID=00136534-0283-40A9-8633-DAD2E3DFBC10&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11396014&GUID=49C7C87C-3B97-430E-98EE-92190E0ACA35"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2016-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11407186&GUID=380B2F4A-7BFF-49E6-85E3-CC3EFC921F87"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

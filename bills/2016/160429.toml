@@ -1,0 +1,70 @@
+committee = "Committee of the Whole"
+file_created = "2016-05-05"
+file_number = "160429"
+file_year = "2016"
+final_action = "2016-05-26"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Fredrick S. Purnell, Sr., as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2711163&GUID=ECA50564-FCE9-4331-8A32-B1F870509BF2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11983843&GUID=774E115B-B917-4BAD-96A0-ADACE4EA10AF"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11963319&GUID=8CA3D6D3-A1A9-422D-9E49-82CF9A0B3C2C"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977664&GUID=6AB26FDD-44D7-401F-9CDB-BED58F566FA6"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977665&GUID=96908B8A-BBFB-4857-ABC0-A2A55FE6B518"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12014170&GUID=9FA68136-6B1A-4574-814F-31C3BB645F8A"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11909007&GUID=69A730B7-63D0-4B7F-8AC8-C00769D20D7D"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1

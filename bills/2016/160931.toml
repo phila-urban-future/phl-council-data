@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-10-20"
+file_number = "160931"
+file_year = "2016"
+final_action = "2016-10-27"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to dispose of certain properties located in the Seventh Councilmanic District that will be transferred by the City to the Authority, by conveyance of such properties to the Philadelphia Land Bank in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2864068&GUID=B471A56D-FF5C-4FD4-919D-E2DD00F3AF81&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12649492&GUID=595E0DD1-3287-4167-9536-6F1C0050ACD3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12666882&GUID=6C623C66-EEEE-437F-A532-184FF07F56C9"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

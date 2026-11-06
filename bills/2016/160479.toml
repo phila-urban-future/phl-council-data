@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-12"
+file_number = "160479"
+file_year = "2016"
+final_action = "2016-05-19"
+index_terms = ["REDEVELOPMENT AUTHORITY", "WEST FAIRHILL/EAST TIOGA/HUNTING PARK URBAN RERNEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the West Fairhill/East Tioga/Hunting Park Urban Renewal Area, identified by house number and street address as 3110 North Percy street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Josefina Vazquez and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2723639&GUID=23C1FA98-9ECA-414F-9A51-2EE5BB55D601&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11931808&GUID=F651FB8D-C6F4-4BBD-AB69-768C9EB09CB0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11974124&GUID=8505303D-6B76-4959-9E98-5E701675791B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

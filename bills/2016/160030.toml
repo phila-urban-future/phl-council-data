@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2016-01-21"
+file_number = "160030"
+file_year = "2016"
+final_action = "2016-01-21"
+index_terms = ["CIVIL SERVICE REGULATIONS"]
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = """Authorizing Philadelphia City Council's Committee on Labor and Civil Service to conduct public hearings to examine Philadelphia's Civil Service "Rule of Two"."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2554781&GUID=77AEF4D4-CB36-447F-A7E6-4521D176AC0A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11359558&GUID=E0114CB4-45A2-446D-8288-FB7545B841A6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11360712&GUID=9DE1AA77-3BA5-4E84-8073-5189F28F9DF4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3

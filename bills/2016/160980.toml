@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-11-03"
+file_number = "160980"
+file_year = "2016"
+final_action = "2016-11-17"
+index_terms = ["BREWERYTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "greenlee"
+status = "ADOPTED"
+title = "Approving the ratification and first amendment to the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Brewerytown Urban Renewal Area, identified by house numbers and street addresses as 1408-1424 North Thirty-first street, 1415-1437 North Thirty-first street, and 1421-1427 North Thirty-second street (including 3129-3145 West Master street); and authorizing the Redevelopment Authority to execute the ratification and first amendment to the redevelopment contract with Westrum BT2, L.P. and to take such action as may be"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877145&GUID=C07F2ECD-FB5E-4001-AB0D-32AF294CF6D7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12806001&GUID=548BF4E0-076B-49AC-903D-816424BC5AB7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793758&GUID=0892EF45-8EEB-4834-AE88-AB7324446505"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

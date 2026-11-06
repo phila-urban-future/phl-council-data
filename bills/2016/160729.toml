@@ -1,0 +1,139 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-08"
+file_number = "160729"
+file_year = "2016"
+final_action = "2016-09-15"
+index_terms = ["SANCTUARY CITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Commending Mayor Kenney's support and affirmation of Philadelphia's status as a sanctuary city for immigrants and our City's continued support for our immigrant population whom we are privileged to have as part of our community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2831239&GUID=EE36611D-0C56-405B-BDBD-765A0C5D7A2B&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461119&GUID=2BA84C37-130D-474F-936A-63EB51196F7F"
+result = "Pass"
+seq = 0
+tally = "15:2"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461334&GUID=9C92B218-832E-4D22-8113-5993C22E9165"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461119&GUID=2BA84C37-130D-474F-936A-63EB51196F7F"
+tally = "15:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 13

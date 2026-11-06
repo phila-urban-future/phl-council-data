@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-10-13"
+file_number = "160900"
+file_year = "2016"
+final_action = "2016-10-13"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and Congratulating the Friends Housing Cooperative on its 2016 Pennsylvania Historic Preservation Community Involvement Award from Preservation Pennsylvania."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2861769&GUID=A1ACE521-97DA-4877-A850-05E70218DC1E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12641310&GUID=2239347A-A8B9-4710-9DF3-A2E42CCAF285"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12641432&GUID=E52564F0-1374-467F-93CF-B034193EBDB5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

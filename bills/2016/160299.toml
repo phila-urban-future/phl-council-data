@@ -1,0 +1,123 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-14"
+file_number = "160299"
+file_year = "2016"
+final_action = "2016-06-16"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ridge Avenue, Hermit Street, Henry Avenue, and Lincoln Drive."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2690669&GUID=9C5C4D1F-CBFD-46E1-9567-44A5A6006E43&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-06-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12180900&GUID=0C880FC0-4910-4D9A-881C-3A2E04B02DAE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080218&GUID=2F9FAF86-F105-4982-B1A1-1D70B1EC65C2"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080767&GUID=8F0F59F1-FDB2-47B4-BE13-87948ED32100"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080768&GUID=D9385AA3-EF79-4984-BE5E-08B349C9DD5F"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12081451&GUID=9E20D766-6824-4053-AD73-1E321B6F3BA9"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11984006&GUID=113035FD-25D4-446A-9EDC-F943B41C438B"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12052415&GUID=68CC7668-C034-4D7C-8374-AD61BD8B29D4"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12053548&GUID=2E787E1C-ACC1-42F9-B97B-E86F9B260C81"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12053549&GUID=D5192FE7-3FD6-459D-9761-A0106F82C3F5"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11792874&GUID=D1FFBB74-6286-4EF5-9DD5-C87C8E2FD1B6"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080218&GUID=2F9FAF86-F105-4982-B1A1-1D70B1EC65C2"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

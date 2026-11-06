@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-26"
+file_number = "160570"
+file_year = "2016"
+final_action = "2016-06-09"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Adopting the report issued by Council's Special Committee on Criminal Justice Reform on how to prevent youth from becoming involved with the justice system in the Summer of 2016."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2736776&GUID=550F372C-B342-4088-BFB2-BE03CFE314A6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12014717&GUID=2B348F84-2B8A-4C6E-BF4B-5936AE133CBA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12040721&GUID=1BAFEDBA-0921-46AA-95B6-A8DBCEE58D24"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

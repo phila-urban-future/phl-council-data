@@ -1,0 +1,76 @@
+committee = "Committee of the Whole"
+file_created = "2016-05-05"
+file_number = "160411"
+file_year = "2016"
+final_action = "2016-05-26"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Ethel M. Wise as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2711145&GUID=A35175C8-3AFE-4701-B3EB-843CE7E3F280&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11983850&GUID=9ECF6B29-39B1-4B72-A18D-482B61C585E8"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11963326&GUID=460F763F-F6EC-44C1-94B4-A520E59ACA5C"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977650&GUID=B1A51A5F-972D-42BC-A643-909DEDEBCDB0"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977651&GUID=96D82B59-4684-4E88-908D-126D0C634DDA"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12014164&GUID=BA6A3FFB-26E3-423F-8BD4-92AD5BD3B538"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11909001&GUID=3467D002-9F92-4951-88C4-E669D3AF983D"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

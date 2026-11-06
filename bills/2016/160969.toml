@@ -1,0 +1,121 @@
+committee = "Committee on Rules"
+file_created = "2016-11-03"
+file_number = "160969"
+file_year = "2016"
+final_action = "2016-12-08"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Spring Garden Street, Broad Street, John F. Kennedy Boulevard, and the Schuylkill River."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877134&GUID=B7AAA514-FE74-4992-99A9-988DCF870D51&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12923971&GUID=F15B42FF-637D-4039-8D8B-5C20CC7A3B48"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848199&GUID=DDFC4E76-A53A-43D0-9C66-7729D5D624F7"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848015&GUID=32B5E969-BE6B-41F6-92F5-5AA84BB195FD"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848087&GUID=458FCED8-2832-4A0F-8360-12ECBD8D6A2B"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12738361&GUID=621CBC9F-9BDF-4930-BFA4-87E0331423D5"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12827536&GUID=BEF19051-8FCE-48FC-BCAF-073F161112B1"
+seq = 5
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2016-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12827537&GUID=B72C500A-BA59-4C42-904F-2E468113BB86"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12827538&GUID=83F702FC-A2D0-439F-A0C4-98DD688ED37C"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793744&GUID=36433111-E12C-4323-BF80-8179EA2BAB39"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848199&GUID=DDFC4E76-A53A-43D0-9C66-7729D5D624F7"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

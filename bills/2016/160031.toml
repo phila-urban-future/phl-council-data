@@ -1,0 +1,67 @@
+committee = "CITY COUNCIL"
+file_created = "2016-01-21"
+file_number = "160031"
+file_year = "2016"
+index_terms = ["PROCUREMENT"]
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Authorizing City Council's Committee on the Environment to hold public hearings on implementing sustainable procurement practices for the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2554782&GUID=93971A4F-50FE-4AC0-BA4D-B3526B508953&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2016
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on the Environment"
+date = "2016-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11480375&GUID=DD703387-10BA-4110-AB1F-B815E4CFB0A8"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on the Environment"
+date = "2016-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11517015&GUID=D4A7B3C3-C0F4-4671-8745-910B44BD4551"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on the Environment"
+date = "2016-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11517016&GUID=61D940C8-FC7F-4C83-9365-F211B0CE1508"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11359557&GUID=5BDF11EA-64F6-4A9F-BA8C-BB6E4D57BACE"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11360711&GUID=0DB963F8-7B9F-4EF8-82D4-3AA12AAB34CA"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

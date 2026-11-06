@@ -1,0 +1,67 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160623"
+file_year = "2016"
+final_action = "2016-09-15"
+index_terms = ["AMERICAN STREET INDUSTRIAL CORRIDOR URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the American Street Industrial Corridor Urban Renewal Area, identified by house numbers and street addresses as 1361 Germantown avenue and 1363-1365 Germantown avenue; and authorizing the Redevelopment Authority to execute the redevelopment contract with 1365 Developers LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748232&GUID=04C32273-4463-432B-9D0C-317228060091&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461122&GUID=D181D04E-5015-44F0-A08E-A9BBEF5AF05A"
+result = "Pass"
+seq = 0
+tally = "17:0"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089062&GUID=344B99C4-9A83-4AAF-A8B8-0AB0455A6FC1"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461122&GUID=D181D04E-5015-44F0-A08E-A9BBEF5AF05A"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

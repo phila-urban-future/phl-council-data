@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-28"
+file_number = "160389"
+file_year = "2016"
+final_action = "2016-04-28"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Recognizing and honoring Opera Philadelphia on their prestigious nomination as the Best Opera Company at the 2016 International Opera Awards."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2705388&GUID=FC7DD8A7-7B6F-4611-A15C-64FF162F9A09&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11879024&GUID=6E004040-D08C-4677-A18B-4660A1944738"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11879106&GUID=D6B1ED83-67BF-42FD-A04C-7A5E298E16B6"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

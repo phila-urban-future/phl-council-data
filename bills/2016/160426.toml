@@ -1,0 +1,70 @@
+committee = "Committee of the Whole"
+file_created = "2016-05-05"
+file_number = "160426"
+file_year = "2016"
+final_action = "2016-05-26"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Herbert Wetzel as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2711160&GUID=C40FADCD-83F8-4CF2-87A6-2BA218D310AC&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11983846&GUID=38C042F9-83E4-4999-BEE3-9E4920CA564D"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11963322&GUID=A85C4F13-DD57-4243-8093-F7902443A30A"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977658&GUID=01001168-5506-48FA-AD31-63C2E864D28C"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11977659&GUID=C27286F3-D91E-4734-B64F-AA905AEDCB60"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12014160&GUID=155A4705-5DFC-4509-9246-0DF155C6CC80"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11920779&GUID=DB40A8F7-1FDA-42C1-9239-CD78896D713C"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1

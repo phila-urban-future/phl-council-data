@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160624"
+file_year = "2016"
+final_action = "2016-06-16"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Cecil B. Moore Avenue Urban Renewal Area, identified by house numbers and street addresses as 1800 Cecil B. Moore Avenue and 1804 Cecil B. Moore avenue; authorizing the Redevelopment Authority to execute the redevelopment contract with Owl Realty Group, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748233&GUID=6E53D228-83A1-4534-9EB2-D84242F70EB5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080194&GUID=DC361AB8-8FCF-44B0-AA56-95B4B4DE5A5A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089061&GUID=5815840B-035E-4232-9BEE-6F3D1C84642E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

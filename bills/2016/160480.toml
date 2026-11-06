@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-12"
+file_number = "160480"
+file_year = "2016"
+final_action = "2016-05-19"
+index_terms = ["PHILADELPHIA LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the Second Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2723640&GUID=B69C99E4-DA3B-458E-9414-3ED05B36A2C6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11931807&GUID=8367C7B5-8D95-44C6-8704-5D250792DFE8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11974149&GUID=CBD6C519-4C4A-4816-BA13-ACADF3BAC146"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

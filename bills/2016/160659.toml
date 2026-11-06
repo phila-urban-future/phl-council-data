@@ -1,0 +1,79 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160659"
+file_year = "2016"
+outcome = "died"
+prime_sponsor = "oh"
+status = "FAILED"
+title = "Requesting the City Controller to conduct an audit of the Philadelphia Parking Authority's policies and procedures on the administration of its operations in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748268&GUID=95A180D3-F83D-445C-AB28-24BB868F1FDF&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527865&GUID=8219A6A8-B0F7-4FE1-9F9B-C8C56210ED32"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12565511&GUID=6683D847-3B87-4C9F-9B88-F70AFB4C1874"
+result = "Fail"
+seq = 1
+
+[[actions]]
+action = "TABLED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080180&GUID=8668509D-EFBE-40E5-B5BF-6C846EAD14C7"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089096&GUID=FC4C8BF6-E682-4033-B511-18882A6F0F82"
+result = "Pass"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5

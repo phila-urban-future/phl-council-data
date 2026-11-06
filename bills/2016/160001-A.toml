@@ -1,0 +1,48 @@
+committee = "Committee of the Whole"
+file_created = "2016-01-04"
+file_number = "160001-A"
+file_year = "2016"
+final_action = "2016-01-21"
+index_terms = ["CITY COUNCIL"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "To provide Rules for the Government of the Council of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2543086&GUID=E5D1659C-D9F1-4979-B2D3-7313ECEB84B3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11345606&GUID=B5BD84B3-9736-4680-B345-7DB1DFB99C1E"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11360650&GUID=C3CDF244-FEB5-472B-A07E-2930FF9624F1"
+seq = 1
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11360651&GUID=5B5A4BFC-B64F-4F98-91B0-6674FD82293E"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-01-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11346461&GUID=2A53B2FC-804F-47D2-BECD-79B3FC11E24B"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

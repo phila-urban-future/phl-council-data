@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-22"
+file_number = "160821"
+file_year = "2016"
+final_action = "2016-09-29"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Paulette Adams, Jennifer Kates, Michael Koonce, Angel Rodriguez, and Courtney Voss to the Board of Directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2843454&GUID=EDFDAA9F-6C1A-44F9-85AC-FB39C2124B95&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527857&GUID=79472D04-579B-407F-A274-891320476948"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547436&GUID=32405640-212D-4C8D-865A-72B3A0BE6675"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

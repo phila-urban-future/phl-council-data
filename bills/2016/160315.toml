@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-14"
+file_number = "160315"
+file_year = "2016"
+final_action = "2016-04-21"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Calling for the installation of a City Historic Marker in front of the Quaker Meetinghouse at 4th & Arch Streets and for the dedication of this marker to occur during the Democratic National Convention, July 25 to 28, 2016, when over 400 LGBT activists from every state will be in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2691210&GUID=7CD7D477-C50B-47FD-AB43-467225CC2200&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11773324&GUID=34E39193-F4D8-465E-88E5-DD662F1AC7C0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11792888&GUID=03EA6418-0BF7-4086-89CA-E24670386C1B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

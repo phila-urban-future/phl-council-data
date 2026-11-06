@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-14"
+file_number = "160307"
+file_year = "2016"
+final_action = "2016-04-21"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 1507 Frankford avenue; and authorizing the Redevelopment Authority to execute the redevelopment contract with 1507 Frankford City Associates, LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2691177&GUID=06C47AF2-2DD4-4627-97F0-3F5F2AC18A4D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11773329&GUID=A8980751-16B5-46C4-840D-45BB730A5374"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11792871&GUID=D28ED1CF-CD81-4883-AD0F-00F1739B8D11"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

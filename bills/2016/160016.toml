@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-01-21"
+file_number = "160016"
+file_year = "2016"
+index_terms = ["SPECIAL ASSEMBLY OCCUPANCIES"]
+outcome = "died"
+prime_sponsor = "squilla"
+status = "WITHDRAWN"
+title = 'Amending Section 9-703 of The Philadelphia Code, entitled "Special Assembly Occupancies," by providing for additional types of activity to be regulated, amending the application procedures and increasing the fee for a Special Assembly Occupancy license and for Promoter registration, clarifying the role of the Police Department in approvals of licenses, and making other technical changes; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2554767&GUID=19930B0C-6DA9-48B3-B2C0-6F5E43B9BC13&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2016-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11430608&GUID=E21E2A4A-EF4D-41DF-830C-F4F420095B1F"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2016-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11430609&GUID=C119CF97-F2D7-4041-804B-E226E73E857F"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11359827&GUID=27C63269-0CC2-4D95-A7AD-9EDF02976737"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

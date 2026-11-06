@@ -1,0 +1,129 @@
+committee = "Committee on Finance"
+file_created = "2016-05-12"
+file_number = "160471"
+file_year = "2016"
+final_action = "2016-06-16"
+index_terms = ["REALTY TRANSFER TAX"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-1400 of The Philadelphia Code, entitled "Realty Transfer Tax," by revising the rate of the tax, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2723631&GUID=55E55649-7099-4834-8A84-B5BC0A16FE5A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12150731&GUID=9FC5F684-00DB-41F6-9CE6-DC90F72DDFE2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080256&GUID=F67C9F35-5A5A-4E5F-A75C-4CBDB5BF9AA5"
+result = "Pass"
+seq = 1
+tally = "13:4"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12081468&GUID=18EF6772-785F-4316-A044-31394D2D064C"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12081476&GUID=AB81B215-B399-460F-BC53-EC885FBAEA1A"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12081477&GUID=3524BFE6-4B77-441B-BD08-44799F658875"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2016-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11992222&GUID=544138A0-B2CD-45EF-A4FA-B5EAB61CF77F"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2016-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12038694&GUID=BB3DB43C-850C-4A0B-A824-73D0DEE046D7"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2016-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12038695&GUID=10548EB7-D02E-444C-8AA5-57EC4D0E370D"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2016-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12038696&GUID=C915350E-7434-452F-A376-EC3BDA7AC961"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11974139&GUID=D0DE1F54-AE04-499F-A6F9-41C3B5F0454D"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-1400 - Realty Transfer Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080256&GUID=F67C9F35-5A5A-4E5F-A75C-4CBDB5BF9AA5"
+tally = "13:4"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Nays"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

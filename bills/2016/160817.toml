@@ -1,0 +1,82 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-22"
+file_number = "160817"
+file_year = "2016"
+final_action = "2016-09-29"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Denouncing Pennsylvania House Bill No. 2258, which would allow for the National Rifle Association and other similar organizations to challenge local gun regulations and hold municipalities liable for their legal fees."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2843450&GUID=5A2003CE-785D-4734-8C74-E622106A7EE5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527859&GUID=69737D9E-AF86-44BA-8E24-B3FAC4C33742"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547440&GUID=EFC220B4-AF5F-406D-8FDF-A3B9D50D2512"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 8

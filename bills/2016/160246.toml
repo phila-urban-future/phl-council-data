@@ -1,0 +1,115 @@
+committee = "Committee on Rules"
+file_created = "2016-03-31"
+file_number = "160246"
+file_year = "2016"
+final_action = "2016-05-05"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 28th Street, Thompson Street, 25th Street, North College Avenue, West College Avenue, and Girard Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2679811&GUID=3AF09B1C-6D8F-4122-BBED-5825D98E1EFD&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11979693&GUID=FF68ACCC-A8DC-43B2-8C9B-124884630F56"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11857280&GUID=028D8398-179A-40D8-9E0D-EC33ECB4E180"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11879115&GUID=FA09424E-8CE3-4921-87E4-D5916F4291E0"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11881253&GUID=B95E96B0-13B0-4ABD-8951-D7C04CF16CCE"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11717999&GUID=88328C71-10CC-46FE-88DA-0A34AC45D93C"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805498&GUID=68458841-6FE8-4041-A0DA-4F7A0155CCB6"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805499&GUID=271F77B3-0861-42B7-A0A0-4859C85AABDD"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11711783&GUID=323C88C5-C508-442C-8FC2-F9C43DE3D77E"
+result = "Pass"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11857280&GUID=028D8398-179A-40D8-9E0D-EC33ECB4E180"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

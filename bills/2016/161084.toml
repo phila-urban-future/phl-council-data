@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2016-12-01"
+file_number = "161084"
+file_year = "2016"
+final_action = "2016-12-08"
+index_terms = ["PHILADELPHIA HEROIN EPIDEMIC"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Adopting the report issued by Council's Public Health and Human Services Committee with Findings and Recommendations to Address Philadelphia's Heroin Epidemic."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2898530&GUID=A3818F1A-9B89-40AA-A8CD-B2D15734270A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848213&GUID=F1CFDA22-4A7F-46E7-8DCB-045460B87617"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848151&GUID=AE59EC87-AD0C-4437-BFB8-9A4C9024A9CA"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3

@@ -1,0 +1,121 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-21"
+file_number = "160326"
+file_year = "2016"
+final_action = "2016-12-08"
+index_terms = ["TAX REVIEW BOARD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Section 19-1701 of The Philadelphia Code, entitled "Tax Review Board" by providing a limited exception to the requirement that all hearings be public, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2700351&GUID=0AC94333-020E-44E5-B52A-D042776BF081&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12904980&GUID=FF9751E5-ACD7-44F5-A43A-9E00591D3C68"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848198&GUID=3D97AD6B-7293-4EFF-85DB-7EB12206756E"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848017&GUID=1A346D58-26CB-4634-8301-634E67BC280E"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848023&GUID=D9E2A030-334A-4026-8F19-19F3C35D3C2E"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848086&GUID=9425D8F0-35E8-4D0F-9044-6A7AA82237B8"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2016-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12794023&GUID=5DA3AE5E-BECC-4A06-8A6C-BA5D3F6668F5"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2016-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12814029&GUID=A29BDE6D-6DE3-4B8A-BEE3-2A57C2C4A56B"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2016-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12814030&GUID=FFC93ED4-2D99-414B-A3AB-FDC152DC3E7B"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11840441&GUID=679BD047-E8C7-4EEC-AA9E-7B82EBEDB8F3"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12848198&GUID=3D97AD6B-7293-4EFF-85DB-7EB12206756E"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

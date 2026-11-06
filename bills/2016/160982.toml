@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2016-11-03"
+file_number = "160982"
+file_year = "2016"
+final_action = "2016-11-17"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Calling on the Philadelphia Police Department and the Department of Commerce to develop a plan to equip every major commercial corridor within Philadelphia with surveillance cameras within the next three fiscal years."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877147&GUID=33F8ED0F-5DC6-43F1-8753-B3D21F60D515&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12806002&GUID=5401C6A7-7B32-4E10-9B54-23B5851A10B7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793762&GUID=B62F661E-D634-4506-8B0D-B24E1CD7E1DE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 4

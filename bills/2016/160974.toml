@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2016-11-03"
+file_number = "160974"
+file_year = "2016"
+index_terms = ["FAIR PRACTICES", "HUMAN RELATIONS COMMISSION"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = 'Amending Chapter 9-1100 of The Philadelphia Code, entitled "Fair Practices Ordinance: Protections Against Unlawful Discrimination," by adding a requirement that the Human Relations Commission inform the Department of Licenses and Inspections of violations of this title, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877139&GUID=F9BCA27F-A0FF-4455-8A0A-DC54C10708EF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793765&GUID=F5BCFC5C-35FB-4CB5-970A-057ADCC5E95E"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-1100 - Fair Practices"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

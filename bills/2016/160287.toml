@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-07"
+file_number = "160287"
+file_year = "2016"
+final_action = "2016-04-28"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = 'Calling upon the United States Senate to approve H.R. 2209, recently approved on February 1, 2016 by the House of Representatives, to require the appropriate Federal banking agencies to treat certain municipal obligations as level 2A liquid assets by amending the rule entitled "Liquidity Coverage Ratio: Liquidity Risk Measurement Standards; Final Rule"'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2684839&GUID=3CC76774-DEF1-421A-ACA5-2FA51D88C74E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11806910&GUID=ADDCDB9E-5280-4368-8E09-2D0695E33DD3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11760868&GUID=82008800-2E2A-4C16-A6B1-9FDD11E825D1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1

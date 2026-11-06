@@ -1,0 +1,108 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160644"
+file_year = "2016"
+final_action = "2016-06-16"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Condemning the racist, sexist, xenophobic, and anti-American values that have been espoused by Donald Trump during his bid for the United States Presidency, which are at odds with the deeply-held values of the City of Philadelphia, the City of Brotherly Love and Sisterly Affection."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748253&GUID=8CBFD57D-D00E-46A6-B975-7C98885C07E8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080184&GUID=B18FDB24-B408-4669-AECD-2CB3D9D14469"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089106&GUID=43284902-B7D9-4787-83F7-50ADF31FDE7A"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080184&GUID=B18FDB24-B408-4669-AECD-2CB3D9D14469"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 8

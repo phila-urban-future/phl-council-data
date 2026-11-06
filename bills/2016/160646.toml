@@ -1,0 +1,78 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160646"
+file_year = "2016"
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ADOPTED"
+title = "Authorizing the Committee on Aging to conduct public hearings regarding financial abuse of senior citizens in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748255&GUID=16DA31E2-2613-414B-85FA-60272261CB19&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2016
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Aging"
+date = "2016-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12805982&GUID=11448CAB-F35F-49EC-85B1-B2DD2DF7B6B2"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Aging"
+date = "2016-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12857586&GUID=18D5D582-EF4F-48F8-B705-407DC72D3CD9"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Aging"
+date = "2016-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12857587&GUID=B97AB5B8-A4DF-4394-8987-BCF50F65EAB6"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089104&GUID=724C9DA9-5F6B-4140-909F-CBB43AFED701"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12094602&GUID=1D061C99-2517-46CE-90F0-73183F57EF40"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4

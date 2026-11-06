@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2016-03-31"
+file_number = "160260"
+file_year = "2016"
+final_action = "2016-03-31"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Recognizing April 15, 2016, as a day honoring the lifetime achievements and lasting influence of Jackie Robinson and apologizing for the racism he faced as a player while visiting Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2679825&GUID=D3F2F082-8244-4F68-AEC5-A282EBF167DE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11711796&GUID=CCA02E53-12A4-427A-845D-F5C30C5C0F8C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11711814&GUID=C8CA9150-57D4-4474-A90B-8BEE33E95309"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 4

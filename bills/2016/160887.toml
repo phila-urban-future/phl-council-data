@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-10-06"
+file_number = "160887"
+file_year = "2016"
+final_action = "2016-10-06"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = """Designating the week of Monday, October 3 through Monday, October 10, 2016 as "Christopher Columbus/Italian American Heritage Week" in the City of Philadelphia. This is done in celebration of the festivities commemorating Columbus' historic voyage to the New World and honoring Danny Aiello as Grand Marshall of the 2016 Philadelphia Columbus Day Parade."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2854088&GUID=EF005652-4B7C-4D4A-A5F7-690E15FCBC3B&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12631182&GUID=1B5ABE55-ABD1-48D0-BA03-06837B930ADC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12631192&GUID=58565953-A789-4F9A-986C-7A882E9409AA"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

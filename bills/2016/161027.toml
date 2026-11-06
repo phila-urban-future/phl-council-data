@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2016-11-17"
+file_number = "161027"
+file_year = "2016"
+final_action = "2016-12-01"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Adopting the report issued by Council's Special Committee on Criminal Justice Reform, containing recommendations on how the City can minimize the amount of non-violent offenders who are incarcerated pretrial."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2892228&GUID=C50E11C7-CA5C-4749-B23D-C4322BE543F5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12794004&GUID=F15F78D4-8FDC-4CF5-9B5A-1BAEF3929A8E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12813937&GUID=5B85003D-A632-4CEA-B04D-059EE9D4F5CF"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3

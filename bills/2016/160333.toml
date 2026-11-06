@@ -1,0 +1,140 @@
+committee = "Committee on Public Safety"
+file_created = "2016-04-21"
+file_number = "160333"
+file_year = "2016"
+final_action = "2016-06-16"
+index_terms = ["SAFETY", "WEAPONS"]
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ENACTED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by amending Section 10-820, entitled "Cutting Weapons in Public Places," by excluding certain emergency personnel from the prohibition on the use and possession of cutting tools.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2700358&GUID=EB21B1CA-11F0-4B3C-AAA9-3BE87C1A7624&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-06-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12182748&GUID=52EAF76D-6B10-4064-9079-628664168656"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080258&GUID=0D7E030B-AE2A-456A-BBCF-B24D61F1198F"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12088858&GUID=ABCB31D6-6713-473A-AF9E-B18ADA5D9EB5"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12088859&GUID=BF56965D-0935-49EB-A345-FC130E430150"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12169857&GUID=1927F2E4-C290-4CFF-8207-F3B04E0D6151"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2016-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11992224&GUID=A217CBCF-6C20-4FCD-8D29-9C6E64FB3907"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2016-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12020369&GUID=8A49172F-6920-430F-AB67-CDB8BA77D885"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Safety"
+date = "2016-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12020370&GUID=46A417AE-C361-453E-A411-D3BB0ED84D69"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11840430&GUID=C2A6F90D-EBEC-46EA-8511-7C9B7D42D24D"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "10-800 - Safety, 10-820 - Cutting Weapons in Public Places"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080258&GUID=0D7E030B-AE2A-456A-BBCF-B24D61F1198F"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4

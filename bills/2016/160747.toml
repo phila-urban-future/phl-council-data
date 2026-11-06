@@ -1,0 +1,84 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-08"
+file_number = "160747"
+file_year = "2016"
+final_action = "2016-09-15"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = 'Also naming the 1600 block of Hunting Park Avenue as "James S. Hall, Jr. Drive" in honor of the Reverend Dr. James S. Hall, Jr., Pastor of Triumph Baptist Church on the occasion of his 65 years of preaching.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2831257&GUID=4C5FEEF0-4399-4A71-9C08-A8E8AB141CCC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461114&GUID=EC02BD50-B668-4A18-A779-63D006FAA5F1"
+result = "Pass"
+seq = 0
+tally = "17:0"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461374&GUID=BAD0956A-0FA7-42E8-8AF2-710346CDEFBA"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461114&GUID=EC02BD50-B668-4A18-A779-63D006FAA5F1"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4

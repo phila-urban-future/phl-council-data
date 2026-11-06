@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2016-11-03"
+file_number = "160975"
+file_year = "2016"
+index_terms = ["BUSINESS INCOME AND RECEIPTS TAXES", "FAIR PRACTICES"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Income and Receipt Taxes," by conditioning receipt and retention of commercial activities licenses on abiding by the Fair Practices Ordinance, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2877140&GUID=F73B2FE7-1A19-4C15-B789-4CB24CE1B028&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793764&GUID=460E57CB-DF95-4EE7-B6AA-CB329439BF4F"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

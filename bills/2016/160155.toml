@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2016-02-25"
+file_number = "160155"
+file_year = "2016"
+final_action = "2016-02-25"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring Paul Doris as Grand Marshal of the 246th Annual Saint Patrick's Day Parade."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2577871&GUID=A7AB4A17-3FDF-4A9F-BC5B-FA41684D37AA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11511986&GUID=A2CAAE90-24A4-4550-94BC-C7007FEDA6CE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12221759&GUID=A542DA88-30F5-418C-A8A9-F8045D29F059"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-09"
+file_number = "160628"
+file_year = "2016"
+final_action = "2016-06-09"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring the Wynnefield Residents Association for their diligent work in employing and mentoring youth during the summer."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2748237&GUID=1BA6799C-32FD-4546-A5C5-FD03A7E2A716&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12089110&GUID=662623B8-617F-43AC-9872-7B2636CA4D62"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12094593&GUID=5A6350BD-22F9-4BBB-9F72-09C10B44D3E2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

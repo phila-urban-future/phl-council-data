@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2016-02-11"
+file_number = "160114"
+file_year = "2016"
+index_terms = ["TAXES"]
+outcome = "died"
+prime_sponsor = "domb"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by amending Section 19-1303, entitled "Discounts and Additions to Tax," by revising the discount percentage for real estate taxes, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2569338&GUID=CA525D90-7855-4A74-A4DA-A121946A0BB3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-02-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11462047&GUID=59CE671D-0723-42DE-8618-4F816508E01F"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1303 - Discounts and Additions to Tax, Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1

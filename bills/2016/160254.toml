@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-03-31"
+file_number = "160254"
+file_year = "2016"
+final_action = "2016-04-07"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Councilmember Derek S. Green to the Philadelphia Gas Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2679819&GUID=906EB918-DEB2-4606-869D-F48FB341115A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11708962&GUID=86B2C59B-317B-4DFF-87BA-CE9B16D69BFD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11711802&GUID=084E8B53-4353-4277-85A6-059D73F6EC6F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

@@ -1,0 +1,52 @@
+committee = "Committee on Rules"
+file_created = "2016-02-25"
+file_number = "160149"
+file_year = "2016"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Buttonwood Street, Broad Street, Callowhill Street, and 15th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2577789&GUID=597FD88C-C80E-4F7A-8B12-FCB625FC891C&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11718006&GUID=D5EE6D00-F8D4-4EF1-A698-81B15F48F9A3"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805478&GUID=11B94632-34FC-48A8-91F4-2382C2E9C8CD"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11511988&GUID=62F15926-4AC7-4FC7-9C73-E0C4831A5F2C"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

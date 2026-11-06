@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-15"
+file_number = "160791"
+file_year = "2016"
+final_action = "2016-09-22"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Declaring the City of Philadelphia to be a "Bee Friendly City" that supports all of our numerous bee species.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2838467&GUID=21FCB670-7C95-4D56-91CC-DB38E70069A0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12492834&GUID=A8F0FCDF-0745-460D-9619-E65DB8D0C75A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12515973&GUID=2752024C-2BC7-4452-B612-675165F4156C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

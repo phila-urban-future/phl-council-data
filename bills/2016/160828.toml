@@ -1,0 +1,114 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-22"
+file_number = "160828"
+file_year = "2016"
+final_action = "2016-09-29"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Calling on Congress to reinstate abortion service coverage for women enrolled in public insurance programs by enacting the Equal Access to Abortion Coverage in Health Insurance (EACH Woman) Act, and further calling on the Pennsylvania General Assembly to provide abortion coverage in public insurance programs in Pennsylvania and lift the ban on such coverage in private insurance plans sold through the Pennsylvania Health Insurance Exchange."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2843461&GUID=4104EB16-8C7B-46B3-96F2-6FBCFCB16240&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527855&GUID=ABD39820-37F1-4483-A64D-DCB9BB73B122"
+result = "Pass"
+seq = 0
+tally = "14:2"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547455&GUID=2D7EF0D8-F004-48C7-887C-CE6C1DE47D88"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12527855&GUID=ABD39820-37F1-4483-A64D-DCB9BB73B122"
+tally = "14:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Absent"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 9

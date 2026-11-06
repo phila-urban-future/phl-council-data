@@ -1,0 +1,76 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-16"
+file_number = "160688"
+file_year = "2016"
+final_action = "2016-06-16"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = """Authorizing Philadelphia City Council's "Special Committee on Student Loan Debt" pursuant to Resolution No. 160048, to investigate ways the City of Philadelphia can lessen the burden of Student Loan Debt upon our citizens."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2762908&GUID=742E0948-B713-4B2D-9956-F99297571087&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12284534&GUID=80F6D1A0-5FF0-4532-815F-0D7DAFB22FF8"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12288225&GUID=5A3B798B-D712-4BD3-8EB9-B46BF3D06148"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 7

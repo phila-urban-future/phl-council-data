@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-02-25"
+file_number = "160158"
+file_year = "2016"
+final_action = "2016-02-25"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Honoring and recognizing Wayne Jacobs, Scott P. Charles and Dr. Robert Timothy Bryan for their role as co-founders of "Fighting Chance", the extraordinary new community trauma treatment training program at Temple University Hospital.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2577886&GUID=CC10DDA4-20E1-486D-8A2C-EA0B97F717E1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11511993&GUID=3EE7A2D6-278E-414C-A89E-8FCBA3CF2DE9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12221760&GUID=0BCD0F87-8079-4C2B-9C61-563EDDD6C389"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

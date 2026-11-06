@@ -1,0 +1,61 @@
+committee = "CITY COUNCIL"
+file_created = "2016-12-08"
+file_number = "161114-A"
+file_year = "2016"
+final_action = "2017-03-09"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of certain properties located in the Second Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2905064&GUID=D9115F94-AB26-4A62-8D7E-64780A8C4E25&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13229834&GUID=CAAE366B-DCD0-44C3-A597-4A025A0832D0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13178285&GUID=04A56443-1B47-43AA-A214-A6CE70380892"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243460&GUID=01927199-0C9C-481B-AF52-D6594E1123EE"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243461&GUID=71D7C86C-31D9-438C-BC8F-72D098B1C191"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12884477&GUID=D8F54332-32AC-4950-A571-1AC18B4A2560"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

@@ -1,0 +1,97 @@
+committee = "CITY COUNCIL"
+file_created = "2016-09-08"
+file_number = "160748"
+file_year = "2016"
+final_action = "2016-09-15"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Calling on the City's Department of Prisons, Office of Homeless Services and the School District of Philadelphia to provide adequate and free feminine hygiene products to women inmates, shelter residents and students as they are a vital component for the health, well-being and full participation of women and girls in our society."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2831258&GUID=EF0D759D-289D-4C8F-84D7-48BD18FE4C69&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461113&GUID=F90ECBEB-3B9D-4350-BDFB-E79FFCF7C212"
+result = "Pass"
+seq = 0
+tally = "17:0"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461373&GUID=DED43FF3-3477-4846-97C5-3744F7877E58"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461113&GUID=F90ECBEB-3B9D-4350-BDFB-E79FFCF7C212"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6

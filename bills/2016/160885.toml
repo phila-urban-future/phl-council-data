@@ -1,0 +1,96 @@
+committee = "CITY COUNCIL"
+file_created = "2016-10-06"
+file_number = "160885"
+file_year = "2016"
+final_action = "2016-10-13"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Condemning Chestnut Hill College for seeking exemption from anti-discrimination laws in its appeal to Commonwealth Court following a finding of probable cause of racial discrimination by the Pennsylvania Human Relations Commission, in defiance of its obligation to respect the civil rights of its students and employees, and urging the College to withdraw its appeal."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2854086&GUID=AEA143B8-93E9-4BB7-B4B3-CC19B33BB937&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12589434&GUID=33B7068C-69C6-4F1B-A175-E6ED89BDB0F4"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12631179&GUID=D3350B17-7BAD-4DBF-9499-F714D653B271"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12589434&GUID=33B7068C-69C6-4F1B-A175-E6ED89BDB0F4"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6

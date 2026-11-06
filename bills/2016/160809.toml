@@ -1,0 +1,40 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2016-09-22"
+file_number = "160809"
+file_year = "2016"
+index_terms = ["PAID"]
+outcome = "died"
+prime_sponsor = "squilla"
+status = "WITHDRAWN"
+title = "Authorizing the Commissioner of Public Property, on behalf of the City, to enter into a sublease agreement with the Philadelphia Authority for Industrial Development for use by the City of premises located at 456 N. 5th Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2843442&GUID=D8D464A2-674C-48F4-9EA2-148E92233127&Options=Advanced&Search="
+work_kind = "contract"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547448&GUID=11FE1F4F-700A-4505-87D9-288B13506781"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2016-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12547473&GUID=7996AECF-BCDD-4A48-A017-079968E838F3"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

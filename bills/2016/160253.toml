@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-03-31"
+file_number = "160253"
+file_year = "2016"
+final_action = "2016-04-07"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = """Calling on the General Assembly of the Commonwealth of Pennsylvania to oppose House Bill 1800 of the 2015-2016 Session, currently before the Committee on Labor and Industry, which amends the "Workers' Compensation Act" and creates unnecessary changes to a successful system."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2679818&GUID=06989AAF-96B8-486A-B384-CD733B67E886&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11708963&GUID=4758BCD3-2E4E-4415-BD2B-50C88635BAB1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11711803&GUID=E41E06BB-2B12-4868-966E-6F58CC51C77F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

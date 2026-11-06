@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2016-11-17"
+file_number = "161026"
+file_year = "2016"
+final_action = "2016-12-01"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Also naming the 2100 block of N. 56th Street as "Will Smith, Sr. Way" in honor of the late father of comedian and actor, Will Smith, to commemorate his life and service to the West Philadelphia Community.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2892227&GUID=B375759A-B75E-448E-AD64-A8601B6420C1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12794005&GUID=7CBF8E7C-D905-41B1-A928-0017FE72DECF"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12813938&GUID=8842BFA4-25A7-4A22-9C32-C4C000F32A46"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

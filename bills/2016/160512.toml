@@ -1,0 +1,88 @@
+committee = "Committee on Rules"
+file_created = "2016-05-19"
+file_number = "160512"
+file_year = "2016"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "WITHDRAWN"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Sarah Street, Wildey Street, Shackamaxon Street and the Delaware Expressway."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2732858&GUID=B7BCBC3A-8006-4C95-91BE-F89256D73225&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2016-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12793966&GUID=22FFA064-45C2-44A9-9291-50A795467C1D"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080779&GUID=6C49E59F-711E-49BF-BBD8-F9086B33FA57"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12080780&GUID=4CE47DD2-2D67-4DEE-9AFE-532C13A1D435"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12081462&GUID=7599F816-089D-49E2-A510-277FC3582B28"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11983997&GUID=BFCC028A-BE86-4602-AB8D-2652A3B7C5B8"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12052424&GUID=C3D48D54-9A48-4836-B4B7-3354A06C94B7"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12053903&GUID=FC4ED586-5207-4049-AD7E-0B05A2D2092B"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11998863&GUID=507B4FBE-E23D-4FC0-B2A0-D28E1FD9A830"
+result = "Pass"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

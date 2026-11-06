@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2016-01-21"
+file_number = "160006"
+file_year = "2016"
+final_action = "2016-05-05"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ridge Avenue, 16th Street, Ogden Street, 15th Street, Poplar Street, Carlisle Street, and Brown Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2554756&GUID=72E7CB5C-0AB3-4606-B163-81C6BF6C6E63&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2016
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2016-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11976449&GUID=393F0818-E355-490B-9CB0-73713E21C2CB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11857291&GUID=3DE7AE9C-9847-4924-9204-35581C394457"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11879112&GUID=99B23518-B787-419B-AC65-7754E1E4C1A0"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11879113&GUID=C5A0DFF3-44FD-41CA-B668-10648487AF96"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11881368&GUID=D0C06F5B-636F-4D47-A69F-51AA6B8DF8A2"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11718012&GUID=758D2B41-7960-4BC0-B317-61287A6D7ED4"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805417&GUID=104B3CEA-085E-4900-BC41-8E92D756A5B8"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805418&GUID=166311A6-F044-429F-A285-6256DD00E21E"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2016-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11805419&GUID=1A8A0DB5-84F2-494E-87DA-CBEC462E4C6D"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11359553&GUID=FC19191F-AB89-442C-8970-253E745FEFB8"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11857291&GUID=3DE7AE9C-9847-4924-9204-35581C394457"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-19"
+file_number = "160537"
+file_year = "2016"
+final_action = "2016-05-26"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Respectfully urging the General Assembly to restore funding for human services programs to historic levels, and to put mechanisms in place to assure any future budget impasse or budget delay does not become a burden on the citizens or City and County of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2732883&GUID=625A8FAD-53C2-441A-89CF-392CF5072D29&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11983903&GUID=B11A5AB1-3EA6-477D-A1E0-60D68B321AC3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11999414&GUID=9D96B498-733C-46BF-9A3F-1F23D1053A4A"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

@@ -1,0 +1,67 @@
+committee = "CITY COUNCIL"
+file_created = "2016-05-05"
+file_number = "160424"
+file_year = "2016"
+index_terms = ["MEDICAL MARIJUANA"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Public Health and Human Services to hold hearings to regarding the Medical Marijuana Act of Pennsylvania."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2711158&GUID=FF85A7BE-6EEA-48F4-B274-94F5959CF263&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2016
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Health and Human Services"
+date = "2016-09-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12406676&GUID=FBCB1168-958D-4795-A7F0-7C5E136C1DFD"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Health and Human Services"
+date = "2016-09-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461135&GUID=E84EBB8C-1590-47BB-886A-7BCC6C98BE90"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Health and Human Services"
+date = "2016-09-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12461136&GUID=C7E36994-FD10-4A0E-BC8B-F46BD9BA13FD"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11909009&GUID=B9D5A48B-90B3-4DAA-924C-768EF7995052"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11921085&GUID=24873CF1-5271-427D-A992-15A7E7BD7927"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2

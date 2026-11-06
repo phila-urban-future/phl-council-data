@@ -1,0 +1,102 @@
+committee = "CITY COUNCIL"
+file_created = "2016-10-06"
+file_number = "160886"
+file_year = "2016"
+final_action = "2016-10-13"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = 'Calling on Congress to immediately rectify the injustice of the "1996 Immigration Laws" by restoring due process to immigration procedures, ending automatic deportation, and discontinuing mass detention, in order to uphold human rights and dignity in the United States immigration system.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2854087&GUID=5340C906-3537-4BFF-9811-40F8EA0D14F8&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12589433&GUID=67059696-3A58-4193-954F-F94F2425231F"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12631178&GUID=FEB9A965-9A2A-4495-8536-66436D52CC41"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2016-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12589433&GUID=67059696-3A58-4193-954F-F94F2425231F"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 7

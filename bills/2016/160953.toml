@@ -1,0 +1,55 @@
+committee = "Committee of the Whole"
+file_created = "2016-10-27"
+file_number = "160953"
+file_year = "2016"
+final_action = "2016-12-08"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Patrick Eiding as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2868477&GUID=83AF6C88-30D1-4252-8A77-48BF9F0DDD1C&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2016
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14663928&GUID=795688FB-406B-440B-A76A-78034819B4BF"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S CALENDAR"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14663929&GUID=F4E0E654-7631-4D03-A021-553C4572B21C"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14663930&GUID=A31F0573-00B0-4335-AFB7-8AD3E9017142"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12705160&GUID=A8E55E8C-9893-403B-8CCC-9E62F7BA4A3D"
+result = "Pass"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

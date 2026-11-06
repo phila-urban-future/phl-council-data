@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-03-17"
+file_number = "160233"
+file_year = "2016"
+final_action = "2016-03-31"
+index_terms = ["REDEVELOPMENT AUTHORITY", "WEST FAIRHILL/EAST TIOGA/HUNTING PARK URBAN RERNEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the West Fairhill/East Tioga/Hunting Park Urban Renewal Area, identified by house number and street address as 3156 North Sixth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Jose Miguel Carrer Rodriguez and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2635228&GUID=4B64D07E-87DC-42DE-BD46-67B8620DD3B9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11655063&GUID=4E2CC699-0752-4D87-9BA6-9001D52D5568"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11671814&GUID=CCBEE72D-E201-4E0C-AD41-A0B5677B1DE2"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

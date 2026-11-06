@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-14"
+file_number = "160314"
+file_year = "2016"
+outcome = "died"
+prime_sponsor = "squilla"
+status = "LAPSED"
+title = "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to convey to the Philadelphia Authority for Industrial Development, all or part of a parcel of land located in the area bounded by Buttonwood Street, North 10th Street, Hamilton Street, Ridge Avenue and North 11th Street, for further conveyance, under certain terms and conditions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2691197&GUID=BA5306FC-4823-419D-8FB5-08577C68711B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2016
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11773325&GUID=82CFF991-4F0E-465B-82F7-E83D208A0D08"
+seq = 0
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2016-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11868689&GUID=E6B939BD-24D6-4975-87E8-FC6355BA6501"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11792885&GUID=62AE08FD-DD98-43EA-98F8-8FB441FF2437"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

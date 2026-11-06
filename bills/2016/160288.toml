@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2016-04-07"
+file_number = "160288"
+file_year = "2016"
+final_action = "2016-04-07"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = """Proclaiming and designating the week of April 10 - 16, 2016 as "Philadelphia Crime Victims' Rights Week" to encourage citizens to assist crime victims and to increase community awareness and support for the organizations that help crime victims rebuild their lives."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2684840&GUID=4E574056-335F-4279-92F0-F0F2273D31D1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11760867&GUID=AD130ACF-ED8D-4BB4-9F57-752699E8AFD6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11761653&GUID=911F2B57-CF98-4997-8EEB-9EF9A045E94C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2

@@ -1,0 +1,38 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2016-01-21"
+file_number = "160005"
+file_year = "2016"
+index_terms = ["RESTORATION CONTRACTOR LICENSE"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Chapter 9-1000 of The Philadelphia Code, entitled "Trades," to add Section 9-1009 entitled "Restoration Contractor License," to require restoration contractors to obtain a City license and comply with other requirements; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2554755&GUID=B17E3E7F-68A8-4FF5-91D9-788F2A87DE09&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-01-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11359556&GUID=07998518-1967-42C6-AF2C-55ED6E8F2F1C"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-1000 - Trades"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2016-03-10"
+file_number = "160201"
+file_year = "2016"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "domb"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by amending Chapter 19-1300, entitled "Real Estate Taxes," to modify the terms of some abatements, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2600885&GUID=6B9FCE42-35B1-4A80-9DC7-F1B9A00B9891&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2016
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2016-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11576231&GUID=CB626256-BF99-4B7C-8C9C-55823B7BFB1F"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

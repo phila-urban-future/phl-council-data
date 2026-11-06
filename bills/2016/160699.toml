@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-16"
+file_number = "160699"
+file_year = "2016"
+final_action = "2016-06-16"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Honoring and celebrating College Possible Philadelphia and its first graduating class of high school students on their many achievements."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2762919&GUID=AC311DCD-A399-41DF-9D8F-943D13C652D4&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12287935&GUID=9C20F1D7-D041-4DDC-B732-94CCFDA48BB9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12288227&GUID=445F7E78-8CA9-4D31-81F7-865F84112F23"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1

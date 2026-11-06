@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2016-06-16"
+file_number = "160692"
+file_year = "2016"
+final_action = "2016-06-16"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring Samuel Staten, Jr. on his appointment as Vice President of Laborers' International Union of North America."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2762912&GUID=F9096B48-4F2A-45C5-B579-D4384D872D96&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2016
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12287930&GUID=41AEC265-DD5B-4AAF-B0DC-2523EB911C47"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2016-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=12288222&GUID=23DB0E53-A7C1-43FE-9B94-E4508A2FBDB4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4
