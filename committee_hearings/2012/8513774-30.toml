@@ -6,10 +6,12 @@ listed_date = "2012-09-18"
 members_present = ["goode", "greenlee", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "8513774-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8513774?docType=30&FileName=ru091812.pdf"
 
 [[motions]]
 file_numbers = ["120301"]
+legistar_action_matched = ["120301"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120615"]
+legistar_action_matched = ["120615"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2012-09-27"
 members_present = ["blackwell", "goode", "jones", "quinones_sanchez"]
 transcript_key = "3095706-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3095706?docType=30&FileName=ap092712.pdf"
 
 [[motions]]
 file_numbers = ["120650"]
+legistar_action_matched = ["120650"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

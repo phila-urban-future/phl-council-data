@@ -6,10 +6,12 @@ listed_date = "2012-06-04"
 members_present = ["goode", "oh", "o_neill", "reynolds_brown", "tasco"]
 transcript_key = "7969258-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7969258?docType=30&FileName=ce060412.pdf"
 
 [[motions]]
 file_numbers = ["120491"]
+legistar_action_matched = ["120491"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120491"]
+legistar_action_matched = ["120491"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

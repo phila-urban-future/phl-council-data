@@ -6,10 +6,12 @@ listed_date = "2012-10-02"
 members_present = ["bass", "goode", "green_bill", "greenlee", "henon", "kenney", "o_brien", "reynolds_brown", "tasco"]
 transcript_key = "348511-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/348511?docType=30&FileName=ru100212.pdf"
 
 [[motions]]
 file_numbers = ["120645"]
+legistar_action_matched = ["120645"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120397"]
+legistar_action_matched = ["120397"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120397"]
+legistar_action_matched = ["120397"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

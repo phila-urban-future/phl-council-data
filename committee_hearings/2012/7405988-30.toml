@@ -6,10 +6,12 @@ listed_date = "2012-12-04"
 members_present = ["bass", "goode", "greenlee", "henon", "kenney", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "7405988-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7405988?docType=30&FileName=li120412.pdf"
 
 [[motions]]
 file_numbers = ["120719"]
+legistar_action_matched = ["120719"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120719"]
+legistar_action_matched = ["120719"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

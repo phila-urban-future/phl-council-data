@@ -6,10 +6,12 @@ listed_date = "2012-11-15"
 members_present = ["clarke_darrell", "greenlee", "henon", "johnson_kenyatta", "quinones_sanchez", "squilla"]
 transcript_key = "6075396-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6075396?docType=30&FileName=ss111512.pdf"
 
 [[motions]]
 file_numbers = ["120532"]
+legistar_action_matched = ["120532"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["120532"]
+legistar_action_matched = ["120532"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120777", "120778", "120817", "120856", "120870", "120871", "120872", "120873", "120874", "120876", "120877"]
+legistar_action_matched = ["120777", "120778", "120817", "120856", "120870", "120871", "120872", "120873", "120874", "120876", "120877"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

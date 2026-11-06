@@ -6,10 +6,12 @@ listed_date = "2012-12-05"
 members_present = ["clarke_darrell", "goode", "henon", "kenney", "o_neill", "squilla"]
 transcript_key = "8337210-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8337210?docType=30&FileName=lc120512.pdf"
 
 [[motions]]
 file_numbers = ["120915"]
+legistar_action_matched = ["120915"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

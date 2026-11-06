@@ -6,10 +6,12 @@ listed_date = "2012-10-03"
 members_present = ["bass", "blackwell", "henon", "johnson_kenyatta", "jones", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "1344445-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1344445?docType=30&FileName=ps100312.pdf"
 
 [[motions]]
 file_numbers = ["120725-A"]
+legistar_action_matched = ["120725-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

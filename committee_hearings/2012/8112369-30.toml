@@ -6,10 +6,12 @@ listed_date = "2012-06-13"
 members_present = ["bass", "blackwell", "henon", "johnson_kenyatta", "jones", "oh", "reynolds_brown"]
 transcript_key = "8112369-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8112369?docType=30&FileName=pr061312.pdf"
 
 [[motions]]
 file_numbers = ["120145"]
+legistar_action_matched = ["120145"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120145"]
+legistar_action_matched = ["120145"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120274"]
+legistar_action_matched = ["120274"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120433"]
+legistar_action_matched = ["120433"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120435"]
+legistar_action_matched = ["120435"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120482"]
+legistar_action_matched = ["120482"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

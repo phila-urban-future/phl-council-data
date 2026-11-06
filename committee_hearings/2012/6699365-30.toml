@@ -6,10 +6,12 @@ listed_date = "2012-06-05"
 members_present = ["blackwell", "jones", "kenney", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "6699365-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6699365?docType=30&FileName=en060512.pdf"
 
 [[motions]]
 file_numbers = ["120428-A"]
+legistar_action_matched = ["120428-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["120428-A"]
+legistar_action_matched = ["120428-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -81,6 +84,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120428-A"]
+legistar_action_matched = ["120428-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

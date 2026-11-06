@@ -6,10 +6,12 @@ listed_date = "2012-06-13"
 members_present = ["blackwell", "henon", "johnson_kenyatta", "jones"]
 transcript_key = "257249-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/257249?docType=30&FileName=ps061312.pdf"
 
 [[motions]]
 file_numbers = ["120328"]
+legistar_action_matched = ["120328"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120328"]
+legistar_action_matched = ["120328"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

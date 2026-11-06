@@ -6,10 +6,12 @@ listed_date = "2012-05-02"
 members_present = ["blackwell", "goode", "green_bill", "johnson_kenyatta", "jones", "squilla"]
 transcript_key = "4067089-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4067089?docType=30&FileName=fi050212.pdf"
 
 [[motions]]
 file_numbers = ["120298"]
+legistar_action_matched = ["120298"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 1

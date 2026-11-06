@@ -6,10 +6,12 @@ listed_date = "2012-04-12"
 members_present = ["greenlee", "henon", "johnson_kenyatta", "jones", "o_neill", "squilla"]
 transcript_key = "5603242-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5603242?docType=30&FileName=tr041212.pdf"
 
 [[motions]]
 file_numbers = ["120251"]
+legistar_action_matched = ["120251"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120251"]
+legistar_action_matched = ["120251"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

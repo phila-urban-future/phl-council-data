@@ -6,10 +6,12 @@ listed_date = "2012-06-20"
 members_present = ["blackwell", "greenlee", "henon", "johnson_kenyatta", "o_brien", "squilla", "tasco"]
 transcript_key = "2733085-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2733085?docType=30&FileName=fi062012.pdf"
 
 [[motions]]
 file_numbers = ["120483", "120562"]
+legistar_action_matched = ["120483", "120562"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120562"]
+legistar_action_matched = ["120562"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120483", "120562"]
+legistar_action_matched = ["120483", "120562"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

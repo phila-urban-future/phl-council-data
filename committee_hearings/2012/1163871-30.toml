@@ -6,10 +6,12 @@ listed_date = "2012-06-13"
 members_present = ["bass", "green_bill", "o_neill", "squilla"]
 transcript_key = "1163871-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1163871?docType=30&FileName=te061312.pdf"
 
 [[motions]]
 file_numbers = ["120392"]
+legistar_action_matched = ["120392"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120392"]
+legistar_action_matched = ["120392"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

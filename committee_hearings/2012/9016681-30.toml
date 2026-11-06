@@ -6,10 +6,12 @@ listed_date = "2012-11-14"
 members_present = ["blackwell", "goode", "jones", "o_neill"]
 transcript_key = "9016681-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9016681?docType=30&FileName=ap111412.pdf"
 
 [[motions]]
 file_numbers = ["120818"]
+legistar_action_matched = ["120818"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120818"]
+legistar_action_matched = ["120818"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120819"]
+legistar_action_matched = ["120819"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120820"]
+legistar_action_matched = ["120820"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

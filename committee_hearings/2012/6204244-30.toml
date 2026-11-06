@@ -6,10 +6,12 @@ listed_date = "2012-05-09"
 members_present = ["henon", "jones", "kenney", "o_brien", "reynolds_brown", "tasco"]
 transcript_key = "6204244-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6204244?docType=30&FileName=ru050912.pdf"
 
 [[motions]]
 file_numbers = ["120321"]
+legistar_action_matched = ["120321"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

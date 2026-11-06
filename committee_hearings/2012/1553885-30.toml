@@ -6,10 +6,12 @@ listed_date = "2012-09-12"
 members_present = ["blackwell", "goode", "o_neill", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "1553885-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1553885?docType=30&FileName=ce091212.pdf"
 
 [[motions]]
 file_numbers = ["120616"]
+legistar_action_matched = ["120616"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

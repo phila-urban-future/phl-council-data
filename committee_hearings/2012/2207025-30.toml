@@ -6,10 +6,12 @@ listed_date = "2012-09-25"
 members_present = ["blackwell", "greenlee", "henon", "squilla"]
 transcript_key = "2207025-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2207025?docType=30&FileName=ss092512.pdf"
 
 [[motions]]
 file_numbers = ["120563", "120564", "120566", "120567", "120648", "120653-A", "120657", "120659", "120660", "120661"]
+legistar_action_matched = ["120563", "120564", "120566", "120567", "120648", "120653-A", "120657", "120659", "120660", "120661"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

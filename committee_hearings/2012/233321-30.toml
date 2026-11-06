@@ -6,10 +6,12 @@ listed_date = "2012-05-22"
 members_present = ["clarke_darrell", "green_bill", "greenlee", "johnson_kenyatta", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "233321-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/233321?docType=30&FileName=wh052212.pdf"
 
 [[motions]]
 file_numbers = ["120343"]
+legistar_action_matched = ["120343"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

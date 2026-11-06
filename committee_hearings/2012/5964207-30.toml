@@ -6,10 +6,12 @@ listed_date = "2012-06-07"
 members_present = ["greenlee", "henon", "johnson_kenyatta", "jones", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "5964207-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5964207?docType=30&FileName=ss060712.pdf"
 
 [[motions]]
 file_numbers = ["120436"]
+legistar_action_matched = ["120436"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120436"]
+legistar_action_matched = ["120436"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120436"]
+legistar_action_matched = ["120436"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120518"]
+legistar_action_matched = ["120518"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120518"]
+legistar_action_matched = ["120518"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120144", "120331", "120395", "120396", "120490", "120519", "120520", "120521", "120522"]
+legistar_action_matched = ["120144", "120331", "120395", "120396", "120490", "120519", "120520", "120521", "120522"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

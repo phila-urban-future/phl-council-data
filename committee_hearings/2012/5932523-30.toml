@@ -6,6 +6,7 @@ listed_date = "2012-06-12"
 members_present = ["clarke_darrell", "green_bill", "greenlee", "johnson_kenyatta", "jones", "reynolds_brown", "tasco"]
 transcript_key = "5932523-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5932523?docType=30&FileName=ru061212.pdf"
 
 [[motions]]
@@ -52,6 +53,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120301", "120417", "120418", "120431"]
+legistar_action_matched = ["120301", "120417", "120418", "120431"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

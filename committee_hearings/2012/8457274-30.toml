@@ -6,10 +6,12 @@ listed_date = "2012-04-27"
 members_present = ["bass", "greenlee", "henon", "quinones_sanchez", "squilla"]
 transcript_key = "8457274-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8457274?docType=30&FileName=li042712.pdf"
 
 [[motions]]
 file_numbers = ["120137"]
+legistar_action_matched = ["120137"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120229-AA"]
+legistar_action_matched = ["120229-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120229-AA"]
+legistar_action_matched = ["120229-AA"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3

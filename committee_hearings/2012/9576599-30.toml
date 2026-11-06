@@ -6,10 +6,12 @@ listed_date = "2012-03-21"
 members_present = ["blackwell", "goode", "green_bill", "henon", "jones"]
 transcript_key = "9576599-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9576599?docType=30&FileName=ap032112.pdf"
 
 [[motions]]
 file_numbers = ["120169-A"]
+legistar_action_matched = ["120169-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120170"]
+legistar_action_matched = ["120170"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -108,6 +111,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120172"]
+legistar_action_matched = ["120172"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

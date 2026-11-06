@@ -6,10 +6,12 @@ listed_date = "2012-05-10"
 members_present = ["oh", "quinones_sanchez", "squilla"]
 transcript_key = "455085-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/455085?docType=30&FileName=ss051012.pdf"
 
 [[motions]]
 file_numbers = ["120212"]
+legistar_action_matched = ["120212"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120212"]
+legistar_action_matched = ["120212"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120212"]
+legistar_action_matched = ["120212"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100777", "110611", "120051", "120168", "120178", "120211", "120212", "120221", "120249", "120277", "120300"]
+legistar_action_matched = ["120051", "120168", "120178", "120211", "120212", "120249", "120277", "120300"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

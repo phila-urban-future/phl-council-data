@@ -6,10 +6,12 @@ listed_date = "2012-03-15"
 members_present = ["bass", "blackwell", "clarke_darrell", "goode", "greenlee", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "289702-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/289702?docType=30&FileName=wh031512.pdf"
 
 [[motions]]
 file_numbers = ["120074"]
+legistar_action_matched = ["120074"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -73,6 +75,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120075"]
+legistar_action_matched = ["120075"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

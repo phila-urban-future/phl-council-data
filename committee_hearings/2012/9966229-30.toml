@@ -6,10 +6,12 @@ listed_date = "2012-06-05"
 members_present = ["goode", "greenlee", "o_brien", "tasco"]
 transcript_key = "9966229-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9966229?docType=30&FileName=ph060512.pdf"
 
 [[motions]]
 file_numbers = ["120049", "120222", "120493"]
+legistar_action_matched = ["120049", "120222", "120493"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

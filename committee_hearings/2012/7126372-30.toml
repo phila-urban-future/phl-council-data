@@ -6,10 +6,12 @@ listed_date = "2012-06-07"
 members_present = ["bass", "blackwell", "clarke_darrell", "goode", "green_bill", "greenlee", "henon", "johnson_kenyatta", "jones", "kenney", "o_brien", "oh", "o_neill", "quinones_sanchez", "reynolds_brown", "squilla"]
 transcript_key = "7126372-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7126372?docType=30&FileName=wh060712.pdf"
 
 [[motions]]
 file_numbers = ["120173-A"]
+legistar_action_matched = ["120173-A"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -98,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120173-A"]
+legistar_action_matched = ["120173-A"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
@@ -186,6 +189,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120175-AA"]
+legistar_action_matched = ["120175-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -274,6 +278,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120175-AA"]
+legistar_action_matched = ["120175-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -449,6 +454,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120230"]
+legistar_action_matched = ["120230"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 6
