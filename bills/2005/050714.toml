@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-06-16"
+file_number = "050714"
+file_year = "2005"
+final_action = "2005-06-16"
+index_terms = ["PENNSYLVANIA CONVENTION CENTER AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Approving an Agreement of Agency Designation pursuant to the Urban Redevelopment Cooperation Law between the Commonwealth of Pennsylvania, acting by and through the Pennsylvania Department of General Services, and the Redevelopment Authority of the City of Philadelphia for the purpose of acquiring land, in the name of the Commonwealth of Pennsylvania, as part of the expansion of the Pennsylvania Convention Center, in a form acceptable to the Commonwealth of Pennsylvania and the Redevelopment Authority of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229542&GUID=9EB32D74-EE0B-4A19-9DF8-9D3ACCD6AAB1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360012&GUID=416CAF6B-1977-44B5-BEC0-7ED406472F92"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360013&GUID=7FE8471C-826E-4C8B-ACA6-6C378826B199"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360014&GUID=201779F0-C5CD-495C-949C-0704A389D971"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 2

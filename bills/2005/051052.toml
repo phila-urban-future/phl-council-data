@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051052"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Pete Ryan's Pub Inc 4628 N Mascher Street Philadelphia, PA 19140"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229880&GUID=BD87B82A-1AFA-4464-83B8-F97524CEDC44&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361542&GUID=76769952-26E2-44DE-A91D-F14F98CDE3C4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361543&GUID=29309FBB-C727-45B8-A417-E45ECB323A86"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361558&GUID=950B2248-7DC9-4495-80FC-016D4BB65717"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

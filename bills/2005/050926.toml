@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050926"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: RCP No. 3 105-107 Grape Street Philadelphia, PA 19127"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229754&GUID=8268F6F4-743F-415D-AD75-4EFC9E5C1B0D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360980&GUID=D0AA5CF7-49CF-4DCD-A197-CDB363BAAE9E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360981&GUID=7AD063E7-A0BE-4E07-8E80-DD1243D652DA"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360994&GUID=0899879C-F93A-43A7-9903-47EAFC4C6C65"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

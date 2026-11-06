@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051051"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: MIMM Corp 100 W. Wyoming Avenue Philadelphia, PA 19140"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229879&GUID=04444CAF-2436-4B12-8B35-E8B42D4E948C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361544&GUID=0EB7FB1D-5FE9-4FFF-95B1-D2DD27ED98D5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361545&GUID=25EBF8BB-DB97-4140-B987-B98616C1DC8E"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361546&GUID=53CF353E-8B56-432A-AC11-3410D8A9AAF7"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

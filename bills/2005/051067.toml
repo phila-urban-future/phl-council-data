@@ -1,0 +1,51 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-10"
+file_number = "051067"
+file_year = "2005"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by providing that real estate taxes levied under that Chapter shall be based on the average of several years of assessed values, so as to smooth out the effect of rapid increases in property values, and by making technical amendments, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229895&GUID=0D12A8D5-E74E-4993-AD61-43316651B583&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361646&GUID=C236D575-8E44-40C7-A538-6EC351633CF6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361647&GUID=1951F1EA-E02C-4FB3-9D6E-91C6DE4630B4"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

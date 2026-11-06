@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2005-06-09"
+file_number = "050616"
+file_year = "2005"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Christopher Columbus Boulevard, Fairmount Avenue, Front Street, Brown Street, I-95, Poplar Street, Front Street, Laurel Street, Christopher Columbus Boulevard, Canal Street and Poplar Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229444&GUID=8DB75BAE-B4CA-4399-AAAD-5E4513C2108A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359515&GUID=245FA4F5-2976-44C1-8246-690B7447EE4C"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359516&GUID=607F045A-A6AB-40DB-94DA-09FCDE5B9953"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

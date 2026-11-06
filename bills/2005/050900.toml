@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050900"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Jae Eop Lee 2333 N. Front Street Philadelphia, PA 19133"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229728&GUID=ECE831C6-FB73-4A0E-9AF7-03E9B9DC9BD5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360911&GUID=71AF0831-00C5-43E5-80AF-06CFC875173A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360912&GUID=0B92FB5A-117F-45F2-B5E0-33FF8EA3ACDC"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360913&GUID=C57ED89A-24B5-4C43-BEE1-4D6F79023E44"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

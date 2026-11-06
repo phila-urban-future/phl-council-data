@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050910"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Shin's Market 2248 Ridge Avenue Philadelphia, PA 19121"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229738&GUID=7414E538-611A-435C-BD2C-178C06629B05&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360952&GUID=13E7C36B-5449-4B71-AD01-B7CFF74A7749"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360953&GUID=899C8545-ED71-479D-8BAC-0AA5AA55691F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360954&GUID=D67691BD-9E91-4BF2-A8D9-F289D0B327EA"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

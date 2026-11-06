@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-02-24"
+file_number = "050172"
+file_year = "2005"
+final_action = "2005-02-24"
+index_terms = ["ATWATER KENT MUSEUM"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Appointing Councilmember David Cohen as a member of the Board of Directors of the Atwater Kent Museum."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229000&GUID=47259FD2-3E43-4989-9FA8-BD01C40CCFA5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356772&GUID=BA847AF7-C87A-4F32-ADA8-AD7EBD74D647"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356773&GUID=C8690F69-89A7-4A1C-BA13-4A43A844F191"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356774&GUID=F8EBF27C-E3AB-47C4-A808-225F89F4E3F6"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051046"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 6400 Red Sea Inc 6400 Vine Street Philadelphia, PA 19139"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229874&GUID=F523567F-E5D5-4C42-9087-96AAF4AFD6E0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361528&GUID=AFC2AFE6-A269-496A-ABFA-F756BFAFF6CF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361539&GUID=AE9C9E28-1081-4F82-BC0E-9A030F5D9A5A"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361540&GUID=45D12681-6FC3-4479-B706-1B8238672677"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

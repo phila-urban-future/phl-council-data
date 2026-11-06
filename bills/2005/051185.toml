@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2005-12-08"
+file_number = "051185"
+file_year = "2005"
+final_action = "2005-12-08"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 050202, entitled "An Ordinance amending Section 17-109 of The Philadelphia Code, entitled 'Local Bidding Preferences,' by amending the terms and conditions under which a Business Entity may be certified or continue to be certified as a Local Business Entity entitled to a bidding preference on City contracts," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230013&GUID=DC46EC50-5DA9-4D7E-AAB5-D99A6E5E6B1A&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2005
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362303&GUID=A7890FDA-E811-4D6B-8B4A-CC575E55F420"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362334&GUID=B933B6DE-4420-4071-AB1C-E2A8F4FEEACA"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362335&GUID=7A5A5FAA-79EA-4A42-91D3-006F833834EB"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 17 (inferred from title)"
+src = "inferred"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

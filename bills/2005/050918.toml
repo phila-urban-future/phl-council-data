@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050918"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: Jimmy's Germantown Place Inc 3509-15 Germantown Avenue Philadelphia, PA 19140"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229746&GUID=F4F78D61-374F-4EF8-B2D6-340FB47FF6E4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360965&GUID=E3D8BCEC-DEFE-4DE7-9732-C85221C14D7B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360966&GUID=E327228D-7B0A-4528-A946-15B2D2E2BC01"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360967&GUID=630EC47A-965B-4006-AE78-62338B31DC9D"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

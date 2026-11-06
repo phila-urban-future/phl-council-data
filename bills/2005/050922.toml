@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050922"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: 1338 BT Inc 1338 W Cambria Street Philadelphia, PA 19132"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229750&GUID=8D3B643B-7007-48FE-8210-63DC43789306&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360941&GUID=9B12859A-9AD7-41D6-BE2B-67C9C439DB58"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360960&GUID=8118801E-68C5-4733-AF47-6F9B7B2D902F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360976&GUID=E79CDF53-3C96-4869-B829-52938D6AAADC"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-12-08"
+file_number = "051194"
+file_year = "2005"
+final_action = "2005-12-08"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the hearing examiner's recommendation and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 4326 Main St Hold Co LLC 4326 Main Street Philadelphia, PA 19127"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230022&GUID=E47B4AD5-A989-4866-B71A-255C725E1F5C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362390&GUID=55BB6A2B-EF75-4CBB-BE2A-9E207DAEB51E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362402&GUID=D5CBF8D1-DBFE-4C03-AA84-596F93590D7C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362403&GUID=D4766FDE-479D-4E25-8BEB-BA8948B98213"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

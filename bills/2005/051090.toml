@@ -1,0 +1,39 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-17"
+file_number = "051090"
+file_year = "2005"
+index_terms = ["BOARD OF REVISION OF TAXES", "REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = """Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by providing that real estate taxes levied under that Chapter shall be based on the average of ten years of assessed values, to offset the affects of the BRT's Full Valuation Project and to allow real estate taxpayers who own existing properties to enjoy tax relief commensurate with that conferred upon those who enjoy tax abatements for new construction, and by making technical amendments, under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229918&GUID=8B9CE8E9-A5EF-4047-BEE1-AF27AB9D4B22&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361801&GUID=18132418-1C73-453B-AD9B-F77B8A77D4CF"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361802&GUID=6377F0BC-8C75-4897-A1CC-C51B3F564A85"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

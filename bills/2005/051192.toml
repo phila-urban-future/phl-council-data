@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-12-08"
+file_number = "051192"
+file_year = "2005"
+final_action = "2005-12-08"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: BJLM 6249 Catharine Street Philadelphia, PA 19143"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230020&GUID=A2FAFE6B-9793-4AB6-A646-A9D58D6257D8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362399&GUID=D5A3DFEE-5DDA-4274-941C-D7B5B0F4C02C"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362400&GUID=5F335D6F-BEF1-44D1-BC0F-AA813355F479"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362401&GUID=F7EECF0A-D672-4FE2-8879-723A6C6D67A3"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

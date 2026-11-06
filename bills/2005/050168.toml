@@ -1,0 +1,68 @@
+committee = "Committee on Law and Government"
+file_created = "2005-02-24"
+file_number = "050168"
+file_year = "2005"
+outcome = "died"
+prime_sponsor = "o_neill"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," by amending the provisions relating to campaign contributions and expenditures, relating to, including but not limited to, the District Attorney and City Controller.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228996&GUID=AB1B1E46-8DC3-413A-9307-E0743A46DDCB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356760&GUID=7EB0F208-7ED6-4D27-925E-34004E77EDD0"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356761&GUID=AA879E76-8140-4D35-B769-E17AB8672208"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "20-800 - CAMPAIGN FINANCE, Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 5

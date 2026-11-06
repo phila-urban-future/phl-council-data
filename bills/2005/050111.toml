@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-02-10"
+file_number = "050111"
+file_year = "2005"
+final_action = "2005-02-10"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 266 also sometimes identified by house number and street address as 1810 Christian street and authorizing the Redevelopment Authority to execute the redevelopment contract with Quincy Court, LP and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228939&GUID=B96A22F6-6531-40AA-958F-4603B822CC41&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356579&GUID=3E4BBEEF-90ED-4E70-8B88-7C9F1323FAB3"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356588&GUID=D43622E3-6EEB-455C-B7DE-DEE385F73A24"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356589&GUID=B1E52187-7B15-493C-A64B-6FA0BCD78E02"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

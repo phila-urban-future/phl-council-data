@@ -1,0 +1,78 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-10"
+file_number = "051064"
+file_year = "2005"
+index_terms = ["BUSINESS PRIVILEGE TAX", "TAXES"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229892&GUID=B661B119-B589-4151-BC29-33B77D6E8FA9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361460&GUID=A2071828-6C84-4B8D-8C1B-3DFE5193243E"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361946&GUID=DAF61051-6E5A-48ED-95B7-37EDD4EDCA23"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361947&GUID=A9D0F543-6640-4F07-9A79-59274A508C38"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361634&GUID=9D8647CE-C456-4514-950A-3466BBC03C62"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361635&GUID=3B9ADEEC-BBC9-40A9-B530-758752CBA22C"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "19-2604 - Tax Rates, Credits, and Alternative Computation"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 3

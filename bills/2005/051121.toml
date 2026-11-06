@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-17"
+file_number = "051121"
+file_year = "2005"
+final_action = "2005-11-17"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the hearing examiner's recommendation and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Stanley Stein Inc 2332 Orthodox Street Philadelphia, PA 19137"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229949&GUID=52D97B72-E26C-4A1E-A9CC-1199AE9E9C0F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361924&GUID=01886B56-FA06-457E-9B26-64F95F163E34"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361925&GUID=2448B760-5625-4FC4-8955-D4F7F801457C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361926&GUID=87224E43-9B2A-4B95-A53E-8C7DC3FB0EA1"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

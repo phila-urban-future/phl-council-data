@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051048"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: 2748 Salmons Inc 2748 N 29th Street Philadelphia, PA 19132"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229876&GUID=9A5FFC4A-73F0-4749-A212-5CBC802D6F06&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361553&GUID=A77514E8-FC0C-439A-B967-767D945F1A33"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361554&GUID=3CCBA3E6-8789-407A-8FDA-48B216C5E29D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361555&GUID=5B0D60CA-A316-4D90-AD2A-4377D7D37481"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

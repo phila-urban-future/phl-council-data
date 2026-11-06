@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-12-01"
+file_number = "051168"
+file_year = "2005"
+final_action = "2005-12-01"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: Tritune Inc 1508-10 South Street Philadelphia, PA 19146"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229996&GUID=A0B62A34-167F-4786-B429-677B19420C6C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362204&GUID=C07CBCFC-3E62-4B38-A607-AA2F5E62C387"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362216&GUID=C130C0CC-856E-4B4C-91EC-C29302F4AF2B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362217&GUID=6F8A7164-9769-4895-8650-B3F900907AB5"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

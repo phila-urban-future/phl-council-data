@@ -1,0 +1,45 @@
+committee = "Committee on Streets and Services"
+file_created = "2005-11-17"
+file_number = "051088"
+file_year = "2005"
+index_terms = ["HANDICAPPED PARKING"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Section 12-1117 of The Philadelphia Code, entitled "Physically Handicapped and Disabled or Severely Disabled Veteran Parking," by limiting, with respect to on-street parking spaces reserved for physically handicapped persons and severely-disabled veterans, the number of hours persons who do not live on the block may park in such reserved spaces, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229916&GUID=4D2A6C98-69EB-43C2-9AAA-BB1042F2CCF9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361805&GUID=D598EDE7-272B-4D14-8529-E5BE647A871A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361806&GUID=BCB2AB17-4DAB-49B6-BC0D-26CC84D0A54E"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-1117 - Physically Handicapped and Disabled or Severely Disabled Veteran Parking"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

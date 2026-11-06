@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2005-06-16"
+file_number = "050719"
+file_year = "2005"
+final_action = "2005-06-16"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deed conveying conditional fee simple title to a certain City-owned lot or piece of ground with the buildings and improvements thereon, situate in the Fifty-eighth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such property for rehabilitation and/or improvements in accordance with terms of Chapter 16-400 of The Philade"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229547&GUID=8F65381C-50C4-4B30-AE29-E9422E9FDDC7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360031&GUID=274EC145-BEB8-4E11-A8BA-4C06F373E5A5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360032&GUID=5D9A5A1F-3AF8-483B-AE29-077E7FE00EE0"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360033&GUID=60FF71C7-3E20-4163-B560-ECEDE1377023"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

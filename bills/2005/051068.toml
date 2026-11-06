@@ -1,0 +1,51 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-10"
+file_number = "051068"
+file_year = "2005"
+index_terms = ["REAL ESTATE TAX", "TAXES"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by providing that real estate taxes levied under that Chapter shall be based on the average of several years of assessed values, so as to smooth out the effect of rapid increases in property values, and by making technical amendments, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229896&GUID=1D54735F-5D50-4447-90FF-3B08DFF8C5D6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361644&GUID=AFE44544-413B-4CD7-B281-B043A6183405"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361645&GUID=87D07A58-44F4-4446-86D6-780D9D475291"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

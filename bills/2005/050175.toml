@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2005-02-24"
+file_number = "050175"
+file_year = "2005"
+final_action = "2005-02-24"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Council President to appoint certain individuals to serve as the Council President's representative on various boards and commissions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229003&GUID=38E114A3-ED6C-41D9-B171-C827AA3087B2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356781&GUID=01529055-0406-4C69-9EE7-5E46091CEDE7"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356782&GUID=6DB5001B-49A3-4759-9ED1-B5C002404FF9"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356787&GUID=F14BEBA1-31F8-4E30-9B3B-F00EEC9CC4D0"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

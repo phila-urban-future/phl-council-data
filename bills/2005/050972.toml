@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-27"
+file_number = "050972"
+file_year = "2005"
+final_action = "2005-10-27"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the hearing examiner's recommendation and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 37 Kim Inc 900 Washington Avenue Philadelphia, PA 19147"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229800&GUID=B45625FE-8952-4EF7-844A-739DACB22C13&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361150&GUID=C2964A74-89F8-4D89-8A1B-F9AE146732D4"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361151&GUID=3878B53B-EFF2-487C-B996-D8244FE1F69C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361152&GUID=CD45DCC5-010C-4A31-9E29-45DD9FE238E8"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

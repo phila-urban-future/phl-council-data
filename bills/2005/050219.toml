@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2005-03-17"
+file_number = "050219"
+file_year = "2005"
+final_action = "2005-03-17"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirtieth and Thirty-sixth Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229047&GUID=9646E319-E06C-4536-9374-BCF7C65E318D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357125&GUID=63A0FCA3-43D4-4BB5-BA98-481219D67F87"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357126&GUID=8554A002-1D7B-4043-B2F0-8DFCB1D66567"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357127&GUID=B12A0DB6-FB1A-4259-BE40-878C95850731"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

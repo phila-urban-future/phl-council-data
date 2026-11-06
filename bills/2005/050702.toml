@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2005-06-16"
+file_number = "050702"
+file_year = "2005"
+final_action = "2005-06-16"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirtieth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The Phil"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229530&GUID=6FB2A13C-8610-45A0-A4E9-13AA443305CB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359907&GUID=11D01F08-1228-4090-998D-C33EFF75AE38"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359908&GUID=EFFEEF2C-9D29-494F-8F5C-3E47642401D6"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359909&GUID=BF63CE3B-233B-40EE-9359-B9A891F6D2F4"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

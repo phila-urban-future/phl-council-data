@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050927"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Three Main Inc. 4245 Main Street Philadelphia, PA 19127"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229755&GUID=22F62E81-8DE9-4A12-8B89-379864C6B4C9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360999&GUID=9C0320E0-0AE6-4418-8724-BB412F452E92"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361000&GUID=58FA4B57-0545-4AC5-B1A5-64BB3A98C2D3"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361001&GUID=D01532BD-2EB0-4A59-87B5-D14A87BE9B02"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

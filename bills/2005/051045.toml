@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051045"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the hearing examiner's recommendation and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: McNamees Café Inc 899 N 66th Street Philadelphia, PA 19151"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229873&GUID=D255277C-E685-49E4-9123-F7755894D58F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361529&GUID=AE8B0CD8-592A-4E4F-A9FC-6CD3A83E293B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361530&GUID=CC0BC186-9E46-423E-B074-A463F619FB3F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361531&GUID=55935943-BE6E-4A8D-A3E9-00EFF86ECA96"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

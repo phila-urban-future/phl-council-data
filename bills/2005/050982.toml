@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-27"
+file_number = "050982"
+file_year = "2005"
+final_action = "2005-10-27"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the hearing examiner's recommendation and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 6233 Huynh Inc 6233 Lancaster Avenue Philadelphia, PA 19151"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229810&GUID=3DC8D7D6-09B8-48FB-8A66-92D4D1744E21&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361158&GUID=60EE6684-6F2F-46F5-BDF4-47805C2DA73D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361159&GUID=52E3891A-004C-4E80-807C-9A6D1532258A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361160&GUID=FBFCB399-AF8D-4AB5-B0A5-5DA9CD755D13"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-05-19"
+file_number = "050476"
+file_year = "2005"
+final_action = "2005-05-19"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "PAID", "PIDC"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel E-22, located at Seventieth Street and Holstein Avenue in the Eastwick Urban Renewal Area - Stage "A" Industrial, containing approximately five acres to the Automall Realty 70th Street, LLC, or its nominee.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229304&GUID=C3EB42BE-5158-4677-BDB2-53E045F5FFF0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358499&GUID=52282226-118D-4836-953C-0213ED5F0BC2"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358500&GUID=C6406FB6-3F72-4DE4-A7CB-065399852B59"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2005-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358501&GUID=183A212D-3E4E-4BD8-8B3F-6C083101B15D"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

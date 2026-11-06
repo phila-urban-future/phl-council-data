@@ -1,0 +1,138 @@
+committee = "CITY COUNCIL"
+file_created = "2005-03-10"
+file_number = "050209"
+file_year = "2005"
+final_action = "2005-03-10"
+outcome = "passed"
+prime_sponsor = "cohen"
+status = "ADOPTED"
+title = "Calling upon Congress to oppose any and all efforts to privatize Social Security."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229037&GUID=31259B9B-A9AD-4A2D-9ADF-60CD7045AD04&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357009&GUID=02152A88-90C8-485C-BE7F-A9F5330089BD"
+result = "Pass"
+seq = 0
+tally = "13:3"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357010&GUID=3F70794E-B503-4598-88E6-A5676FA95CF8"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357011&GUID=5B463556-28C4-4B30-8B8D-A9C49884E85B"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357009&GUID=02152A88-90C8-485C-BE7F-A9F5330089BD"
+tally = "13:3"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Nays"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 12

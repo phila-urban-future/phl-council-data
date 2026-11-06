@@ -1,0 +1,39 @@
+committee = "Committee on Law and Government"
+file_created = "2005-05-19"
+file_number = "050461"
+file_year = "2005"
+index_terms = ["LOBBYING"]
+outcome = "died"
+prime_sponsor = "cohen"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," by adding a new Chapter entitled "Lobbying," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229289&GUID=B1DA32F6-F12A-4881-A2BE-F137D06788A6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358464&GUID=D78AAB5A-3488-4C34-8062-744BB399A7E5"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358465&GUID=187EE082-5D16-42DC-84CB-335E5E89043C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "20-1101 - Definitions, 20-1102 - Registration, 20-1103 - Reporting, 20-1104 - Exemption from registration and reporting, 20-1105 - Prohibited Activities, 20-1106 - Administration and Enforcement, 20-1107 - Penalties, 20-1108 - Severability, Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0

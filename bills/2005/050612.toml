@@ -1,0 +1,63 @@
+committee = "Committee on Public Safety"
+file_created = "2005-06-09"
+file_number = "050612"
+file_year = "2005"
+index_terms = ["TAXES"]
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," to require City depositories to install systems that permit immediate audio connection to 911 emergency service in certain automated teller machines.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229440&GUID=FA05DD8F-90DC-4651-BD6B-8A0E9B4BF5BE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359519&GUID=7D67AD89-B3EC-493D-AECA-7CDEAC726C83"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359520&GUID=57C1020B-AC3C-426D-8BFE-578CE21AA7A8"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4

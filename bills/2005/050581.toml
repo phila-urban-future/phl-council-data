@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-06-02"
+file_number = "050581"
+file_year = "2005"
+final_action = "2005-06-02"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze East Urban Renewal Area, designated as Parcel No. 52 and also sometimes identified by house number and street address as 1618 Ellsworth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with North East Union, Inc. and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229409&GUID=3126848A-EF63-409E-80DC-21E520B57B48&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359178&GUID=A6708E98-2265-4333-BB85-86C4757629DD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359179&GUID=55763AAD-088C-4B1A-85C1-7285BECD79F7"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2005-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359180&GUID=09B5FA81-CDF5-4F97-944B-47111A72B4E2"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,45 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-10"
+file_number = "051060"
+file_year = "2005"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by providing that for tax year 2007 and thereafter, real estate taxes imposed by the Board of Education of the School District of Philadelphia on a property shall not increase by more than a specified percentage as the result of an increase in the assessed value of the property as returned by the Board of Revision of Taxes, and by making certain technical amendments; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229888&GUID=429509EB-6D8B-45BA-A7CA-375E39E61EE1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361629&GUID=0755FBEA-BE2B-4442-8FA5-C7D5861D0CD4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361630&GUID=F244F793-9C06-410A-A9E5-58A13CCAD7A3"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

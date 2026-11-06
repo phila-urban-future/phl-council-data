@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2005-06-16"
+file_number = "050704"
+file_year = "2005"
+final_action = "2005-06-16"
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ADOPTED"
+title = "Recognizing and supporting the efforts of the Norris Square Community and its team members who will participate in the Blueprint Communities Initiative."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229532&GUID=EC231F77-038E-4BD1-9DA1-D7497BB55C1E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359925&GUID=CBC1E433-3C8F-434D-AEC5-C9AD5A6DD204"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359926&GUID=097834A6-2131-4AEE-9209-C734F6709227"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6359927&GUID=F3EB9B95-4BFA-4448-8AF3-27ED6C1E688D"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 1

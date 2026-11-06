@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-04-21"
+file_number = "050306"
+file_year = "2005"
+final_action = "2005-04-21"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "PAID", "PIDC"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel E-21, located at 3201 South Seventy-fourth Street in the Eastwick Urban Renewal Area - Stage "A" Industrial, containing approximately eighteen acres to the United States Postal Service or its nominee.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229134&GUID=31F3EE7D-090D-4A5E-ADC0-8FEC13BD4804&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357891&GUID=65BBD8BB-AF79-4B43-A7D3-5E7F36F7F227"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357892&GUID=6DDA9F8B-5BD9-42BF-A54E-B61BA0962A8B"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2005-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357893&GUID=E4BBF99A-AB54-49B3-8114-1848C0C00137"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

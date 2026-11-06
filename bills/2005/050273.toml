@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2005-04-07"
+file_number = "050273"
+file_year = "2005"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Twenty-third Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The P"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229101&GUID=FD50B170-0683-46EB-9923-2C98FBE982CF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357502&GUID=E57140E0-8B90-42BC-BE73-1BD43D915181"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357503&GUID=05683D99-EA10-4DBC-AF8D-8F4B091511C8"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "TABLED"
+body = "CITY COUNCIL"
+date = "2005-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357511&GUID=7CEF3E83-0285-430D-8EA4-78C046416C9A"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357512&GUID=EC66A98B-3CAB-487B-944C-95912FBBDFC9"
+seq = 3
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

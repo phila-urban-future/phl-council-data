@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-02-24"
+file_number = "050171"
+file_year = "2005"
+final_action = "2005-02-24"
+index_terms = ["GAS COMMISSION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Appointing Councilmembers Juan Ramos and Marian Tasco to the Philadelphia Gas Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228999&GUID=C6280AA9-1B18-4239-BA6A-01F66CCF35A3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356765&GUID=943038A9-7DEF-42BC-925C-9822A5538A00"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356766&GUID=09A315DA-4EAB-4BEE-BC0E-A58B443D677A"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356775&GUID=F4D68147-9054-4F71-B043-914E3CA7775B"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

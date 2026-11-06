@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050903"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 2047 Deli Inc 2047 Chestnut Street Philadelphia, PA 19103"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229731&GUID=DB465D2A-8127-46E6-A5E0-AB413B3C35D0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360917&GUID=95F98DBD-BF17-43CC-9215-19F4FEBAC69E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360918&GUID=21256310-BF48-4F3C-A839-FC3C2719CDE8"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360919&GUID=AF069E6C-5000-4EA8-BD7D-70FF179689C8"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

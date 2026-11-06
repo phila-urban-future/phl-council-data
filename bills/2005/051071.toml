@@ -1,0 +1,51 @@
+committee = "Committee of the Whole"
+file_created = "2005-11-10"
+file_number = "051071"
+file_year = "2005"
+index_terms = ["BOARD OF REVISION OF TAXES"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Section 19-1304 of The Philadelphia Code, entitled "Duties of the Board of Revision of Taxes," by requiring the Board to notify all real estate taxpayers each year of certain real estate tax information, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229899&GUID=B4C61D1A-779E-4755-89FC-A7ECC06BFB74&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361648&GUID=380C871C-DA1B-4995-904B-60CEA57E6763"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361649&GUID=CFFDF4E7-CFC0-4CA5-80E9-B1A01A5B53BC"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1304 - Duties of the Board of Revision of Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-12-08"
+file_number = "051191"
+file_year = "2005"
+final_action = "2005-12-08"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: LW Restaurant Holdings LLC 1040 N 2nd Street Philadelphia, PA 19123"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230019&GUID=072BA43E-2E20-4B58-A30A-18A7D1600DF6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362391&GUID=B7911F32-BD57-4CD8-AF4A-CDDD84DB2C46"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362392&GUID=77C22FBF-0866-4A02-B4E9-C2EA5584ADCB"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362393&GUID=DE1E0736-E038-42FC-9D4F-98EC859BC149"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

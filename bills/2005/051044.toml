@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-03"
+file_number = "051044"
+file_year = "2005"
+final_action = "2005-11-03"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Lambert & Galasso, Inc 2301 E. Albert Street Philadelphia, PA 19125"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229872&GUID=35731F71-CB2B-44FE-8BAE-208AF7F81E66&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361532&GUID=9865317A-E694-4483-AC7B-96D5FF7CFCF5"
+result = "Pass"
+seq = 0
+tally = "14:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361533&GUID=1F3FD6C3-349C-4E58-812A-6153F7CE7FA2"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361534&GUID=EE3FB36A-B84C-4458-9BDA-651704B358E2"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2005-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361532&GUID=9865317A-E694-4483-AC7B-96D5FF7CFCF5"
+tally = "14:1"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Nays"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

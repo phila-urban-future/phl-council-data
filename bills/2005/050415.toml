@@ -1,0 +1,45 @@
+committee = "Committee on Law and Government"
+file_created = "2005-05-12"
+file_number = "050415"
+file_year = "2005"
+index_terms = ["ETHICS"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 20-600 of The Philadelphia Code, entitled "Standards of Conduct and Ethics," by making such Chapter applicable to the members and staff of the Philadelphia Gaming Advisory Task Force, and by adding provisions regulating the conduct of such members and staff during and after their service on such Task Force; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229243&GUID=7ABBC9CC-E80C-4F92-8CA9-60F33D177DDE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358334&GUID=634ACC48-40AB-4153-9E53-0EF836F65B77"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6358335&GUID=7A93EE5E-4EFA-4E45-924C-9E7B272B2184"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "20-600 - Standards of Conduct and Ethics, 20-601 - Definitions, 20-607 - Conflict of Interest"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050915"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Lyric 99 Inc 6000-02 Haverford Avenue Philadelphia, PA 19151"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229743&GUID=C38FBE25-9110-4777-9937-66E2467FDFB1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360955&GUID=3871E838-BF6D-45D1-BB6B-AD5E5DD39DD0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360956&GUID=B75DD523-A1C9-49BE-A1C3-FFE2D808EEE1"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360957&GUID=755A4133-2A32-4A0F-8297-3F1923F84F41"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

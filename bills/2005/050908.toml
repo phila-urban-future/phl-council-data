@@ -1,0 +1,73 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050908"
+file_year = "2005"
+final_action = "2005-10-20"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: Harry's Ogontz Deli Inc 7701 Ogontz Avenue Philadelphia, PA 19150"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229736&GUID=178C66D4-6F63-41E1-B5D2-8C28A12E37B8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360931&GUID=1F3CC569-7401-44F1-A657-AEB397A48D4C"
+result = "Pass"
+seq = 0
+tally = "15:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360932&GUID=F02841CA-60C1-4997-B952-9A8C18171C59"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360933&GUID=48621697-718A-4C33-9505-D103543DCF53"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6360931&GUID=1F3CC569-7401-44F1-A657-AEB397A48D4C"
+tally = "15:1"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Nays"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

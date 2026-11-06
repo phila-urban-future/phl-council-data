@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2005-03-10"
+file_number = "050208"
+file_year = "2005"
+final_action = "2005-03-10"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Also naming 29th Street at the intersection of 29th and Tasker Streets as Markey Boulevard and also naming Tasker Street at the intersection of 29th and Tasker Streets as Dean's Way."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229036&GUID=F4DC52E2-EF9B-4803-9549-1AE81251B306&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357012&GUID=A5E35EBC-E3DA-4E37-A64A-23D4D719302A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357013&GUID=36562243-976D-42B5-A6DE-CD89BA598EC1"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6357014&GUID=A4BAA2B4-101C-4682-89EC-4260F183FD83"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

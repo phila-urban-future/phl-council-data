@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-17"
+file_number = "051120"
+file_year = "2005"
+final_action = "2005-11-17"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: Taurus Investments 412 W Girard Avenue Philadelphia, PA 19123"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229948&GUID=41340EA0-B508-4438-BEB5-E0E359316648&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361918&GUID=CEDE2E56-8C07-4063-847F-93C04C5721B9"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361919&GUID=8500D40E-9BD8-4565-AD76-1FC764C0971F"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361927&GUID=58737EB4-49E6-4153-8773-859713F148FE"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

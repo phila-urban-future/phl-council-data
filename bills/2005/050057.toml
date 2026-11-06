@@ -1,0 +1,38 @@
+committee = "Committee on Law and Government"
+file_created = "2005-02-03"
+file_number = "050057"
+file_year = "2005"
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Repealing an Ordinance (Bill No. 030562), amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," that added a new Chapter entitled "Campaign Contributions and Expenditures," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228885&GUID=459C5F0C-E743-4C8B-907B-589F473D2172&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356573&GUID=32408261-C550-41A6-A073-EA64E5F8E259"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356574&GUID=57A130C4-3BFD-4F71-A124-2DD299D1A360"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

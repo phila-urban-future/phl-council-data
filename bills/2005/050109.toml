@@ -1,0 +1,47 @@
+committee = "Committee on Law and Government"
+file_created = "2005-02-10"
+file_number = "050109"
+file_year = "2005"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Proposing an amendment to the Philadelphia Home Rule Charter to create the Office of the Director of Immigrant Affairs, and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228937&GUID=9ABD72B0-699F-46A3-9C09-7F940E48F372&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356583&GUID=6475FB14-6D17-4919-A7BC-AEA9A87A30AB"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356584&GUID=8BFE26C0-BA86-4754-AD01-88337F31B077"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356585&GUID=6DBADE21-71AE-413A-9381-F46CFBE2CD9C"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 1

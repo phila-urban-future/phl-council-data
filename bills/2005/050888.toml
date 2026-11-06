@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-20"
+file_number = "050888"
+file_year = "2005"
+final_action = "2005-10-20"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Honoring Dorette Rota Jackson and Dawn Rhoades for their dedication to Philadelphia Row Home Magazine."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229716&GUID=115C85EB-232B-43A4-B017-8ED00545AF10&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361047&GUID=52A34AAC-19B0-42CA-AD7B-5C2671BAA683"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361048&GUID=5E88B31B-8BC4-4FBD-A56E-991917DECCA9"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 4

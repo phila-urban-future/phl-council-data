@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-11-10"
+file_number = "051083"
+file_year = "2005"
+final_action = "2005-11-10"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Rejecting the recommendation of the hearing examiner and disapproving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 5261 Perez Inc 5261 N 5th Street Philadelphia, PA 19120"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229911&GUID=07EC4399-B762-4430-BBE4-08C74DFC0CF4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361686&GUID=B5074E81-B477-4133-802E-498DD8533AAA"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361687&GUID=B53D6065-3A34-4B3A-893E-CE3E9886972C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361688&GUID=38D0519E-B18B-4EEA-8FF6-55CA949FB05D"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

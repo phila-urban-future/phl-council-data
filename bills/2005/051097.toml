@@ -1,0 +1,39 @@
+committee = "Committee on Law and Government"
+file_created = "2005-11-17"
+file_number = "051097"
+file_year = "2005"
+index_terms = ["CAMPAIGN CONTRIBUTIONS"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," by adding a new provision relating to campaign contributions and expenditures, relating to, including but not limited to, the Mayor, District Attorney, City Controller, Register of Wills, Sheriff, Clerk of Quarter Sessions Court, City Commissioner, and City Council.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229925&GUID=072B3EBE-FA9E-4B9F-AB76-3B645DB680C1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361808&GUID=2597719A-31EF-42E5-B897-63499177A5E4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361809&GUID=196DA23D-B668-403D-8729-960660E49E97"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "20-1000 - CAMPAIGN CONTRIBUTIONS AND EXPENDITURES, 20-1001 - Definitions, Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

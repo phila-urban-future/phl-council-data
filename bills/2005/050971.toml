@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-10-27"
+file_number = "050971"
+file_year = "2005"
+final_action = "2005-10-27"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving the following application for a permit to sell malt and brewed beverages for consumption off-premises: 2769 LY Inc 2769 Kensington Avenue Philadelphia, PA 19134"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229799&GUID=31646130-E3B4-41DC-93E1-AEE4B1F6111E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361153&GUID=74446704-DA0A-4342-882D-A86F284DE4B1"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361154&GUID=2CF22D47-E854-4F7A-BD19-C5962667AB5F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6361155&GUID=59DEB588-353C-45C7-B384-D506564E4866"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

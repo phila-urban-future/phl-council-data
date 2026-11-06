@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2005-02-24"
+file_number = "050174"
+file_year = "2005"
+final_action = "2005-02-24"
+index_terms = ["TIFD - 436 WALNUT"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Appointing Councilmember Juan Ramos to the 436 Walnut Tax Increment Financing District Oversight Committee."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1229002&GUID=7CF96094-A361-4FAA-93A4-6A2A892F0E38&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2005
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356776&GUID=05FA31AE-6082-4A51-B015-6FBBC31CC78B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356777&GUID=43F7DE90-13AB-4B0F-8C12-13422810F26A"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2005-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6356783&GUID=EB87C648-9891-445C-B8F6-695BD434F356"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

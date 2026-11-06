@@ -1,0 +1,38 @@
+committee = "Committee of the Whole"
+file_created = "2005-12-22"
+file_number = "051229"
+file_year = "2005"
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates to the extent business privilege and realty transfer tax receipts exceed the revenue projections in the City's approved five year plan for 2006-2010."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230057&GUID=5D70F3E0-93B5-4ED7-8DF8-F0D6C283972B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2005
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2005-12-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362543&GUID=30068791-1E6F-4D30-A20E-9BE9FD578F5C"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2005-12-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362544&GUID=F8666446-F8F4-4CDE-B57B-67190B15ABBA"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2604 - Tax Rates, Credits, and Alternative Computation"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
