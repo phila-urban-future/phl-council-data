@@ -15,7 +15,7 @@ additionalProperties = false
 [gitsheet.schema.properties.file_number]
 description = 'Legistar file number, e.g. "250574" or an amended "160026-A".'
 type = 'string'
-pattern = '^[0-9]{6}(-[A-Z0-9]+)*$'
+pattern = '^[0-9]{6,7}(-[A-Z0-9]+)*$'
 
 [gitsheet.schema.properties.file_year]
 description = 'Year encoded in the file number (25xxxx -> 2025). Used only to partition the tree.'

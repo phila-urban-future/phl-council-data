@@ -21,7 +21,7 @@ additionalProperties = false
 
 [gitsheet.schema.properties.file_number]
 type = 'string'
-pattern = '^[0-9]{6}(-[A-Z0-9]+)*$'
+pattern = '^[0-9]{6,7}(-[A-Z0-9]+)*$'
 
 [gitsheet.schema.properties.file_year]
 type = 'string'

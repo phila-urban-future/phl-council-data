@@ -1,0 +1,41 @@
+name: check
+
+# On every push and pull request: every record still validates against its
+# sheet's schema and is in canonical form, the CSVs build, and the analysis
+# scripts run.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Records are valid and canonical
+        run: |
+          axi="npx -y gitsheets-axi@2.11.0"
+          for sheet in members bills committee_hearings bill_text; do
+            # Round-trip every record through a dry-run upsert: it validates each
+            # against the schema and reports any whose bytes aren't canonical.
+            $axi query "$sheet" --ndjson-out="$RUNNER_TEMP/$sheet.ndjson" > /dev/null
+            out=$($axi upsert "$sheet" --dry-run < "$RUNNER_TEMP/$sheet.ndjson")
+            echo "$out" | head -20
+            grep -q '^invalid: 0$' <<<"$out" || { echo "::error::$sheet has invalid records"; exit 1; }
+            grep -q '^willChange: 0$' <<<"$out" || { echo "::error::$sheet has non-canonical records"; exit 1; }
+          done
+      - name: Build CSVs
+        run: python scripts/build_csv.py
+      - name: Analysis scripts run
+        run: |
+          pip install numpy
+          python analysis/network.py --since 2024 > /dev/null
+          python analysis/rollcalls.py --since 2024 > /dev/null
+          python analysis/nullmodel.py --since 2024 --samples 20 > /dev/null

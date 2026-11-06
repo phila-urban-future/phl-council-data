@@ -1,0 +1,109 @@
+# Philadelphia City Council legislative record, 2000–present
+
+Every Bill, Resolution, Privileged Resolution and Communication filed with
+Philadelphia City Council since 2000. That's 26,983 items, with their
+sponsors, action histories, full-Council roll calls, the Clerk's subject
+tags, the Philadelphia Code sections they amend, the text of enacted bills,
+and member participation in committee hearings. Each record is a plain-text
+file you can read, diff and cite.
+
+Published by the **Center for Philadelphia's Urban Future**. The data is
+harvested from [phila.legistar.com](https://phila.legistar.com) and
+[transcriptroom.org](https://www.transcriptroom.org) and refreshed weekly.
+
+## What's here
+
+| Folder | One file per | Count |
+|---|---|---:|
+| [`bills/`](bills) `YYYY/<file_number>.toml` | Legistar file number, with its sponsors, actions, roll calls, index terms and Code sections | 26,983 |
+| [`members/`](members) `<member_id>.toml` | Council member since 2000 | 50 |
+| [`committee_hearings/`](committee_hearings) `YYYY/<transcript_key>.toml` | committee hearing transcript, with each motion and who took part | 3,602 |
+| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked | 1,096 |
+| [`analysis/`](analysis) | scripts for "who legislates with whom" | |
+
+The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
+store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets), with
+a JSON Schema that every write is validated against. Every weekly refresh is
+one commit per sheet. So `git log bills/2025/250574.toml` is that bill's
+history, and the diff of a refresh commit is "what moved this week."
+
+### Member IDs
+
+Every sponsor, vote and participant refers to a stable `member_id` from
+`members/`, not to the name Legistar prints. Legistar names members by their
+*current* title. Kenyatta Johnson is both "Councilmember Johnson" and "Council
+President Johnson", and "Councilmember Green" is two different people (Bill
+Green, `green_bill`, through 2014; Derek Green, `green_derek`, from 2016).
+Joining on display names silently merges or splits people.
+
+## Getting tables
+
+gitsheets is good at "show me this bill" and "what changed." For analysis you
+want long tables:
+
+```bash
+python scripts/build_csv.py        # Python 3.11+, no dependencies -> csv/*.csv
+```
+
+That writes `legislation`, `sponsors`, `votes`, `actions`, `index_terms`,
+`code_sections`, `members`, `committee_hearings`, `committee_participation`
+and `bill_text` CSVs. Read them with DuckDB, R, pandas or a spreadsheet.
+Each weekly release attaches the same CSVs, if you'd rather not clone.
+
+To query the records directly:
+
+```bash
+npx -y gitsheets-axi query bills --filter prime_sponsor=gauthier --filter year=2025
+npx -y gitsheets-axi read bills 2025/250574
+```
+
+## Who legislates with whom
+
+The scripts in [`analysis/`](analysis) read `csv/`. Run `scripts/build_csv.py`
+first; `pip install numpy` for `nullmodel.py`.
+
+| Script | Question |
+|---|---|
+| `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *contested* roll calls? |
+| `nullmodel.py` | Which of those co-sponsorship affinities survive a null model that holds every member's signing volume and every bill's sponsor count fixed? |
+| `rollcalls.py` | Who votes No, how often, and with whom? Every divided roll call, listed. |
+| `classify.py` | The rules behind `work_kind`: ceremonial vs. substantive, which every measure above depends on. |
+
+```bash
+python analysis/network.py --since 2024     # current Council
+python analysis/nullmodel.py --since 2024
+python analysis/rollcalls.py --since 2020
+```
+
+Raw co-sponsorship counts in Philadelphia mostly measure how freely a member
+signs things. Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing
+conclusions from any of this.
+
+## License
+
+- **Data** (`bills/`, `members/`, `committee_hearings/`, `bill_text/`, and
+  CSVs built from them) is licensed under
+  [Creative Commons Attribution 4.0](LICENSE-DATA) (CC BY 4.0). Credit
+  *"Center for Philadelphia's Urban Future, Philadelphia City Council
+  legislative record"* and link to this repository.
+- **Code** (`scripts/`, `analysis/`, `.gitsheets/`) is licensed under the
+  [Apache License 2.0](LICENSE).
+
+The license covers what this project adds: the compilation, cleaning, record
+structure, member identifiers, classifications and markup. It does not claim
+the underlying public records. The text of legislation and the official
+record of Council's actions are government records, and the law itself is
+not subject to copyright. Those you may use however the law allows. Hearing
+transcripts are not republished here, only facts derived from them, with a
+link to each transcript.
+
+## How it's built
+
+A harvester (not yet in this repository) collects the Legistar search grid,
+detail pages, roll calls and bill text, plus the transcriptroom.org hearing
+index. It exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
+reshapes those into one JSON record per bill, hearing, member and bill text.
+[`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`,
+one commit per sheet. A load stops if a sheet would lose more than 25
+records, because a short export is far likelier to be a broken harvest than
+a real mass deletion.
