@@ -1,0 +1,133 @@
+committee = "CITY COUNCIL"
+file_created = "2001-06-14"
+file_number = "010510"
+file_year = "2001"
+final_action = "2001-06-14"
+outcome = "passed"
+prime_sponsor = "ortiz"
+status = "ENACTED"
+title = "Welcoming the distinguished Puerto Rican Reverend Wilfredo Estrada Adorno as he visits Philadelphia and other cities in the northeast as part of his ongoing work to end the U.S. Navy bombings in Vieques, Puerto Rico."
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225765&GUID=3E1D9ABF-7D09-4BEB-ADFA-AFAEA3F71D7E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335852&GUID=3FC5D96B-A466-4DE8-9E85-E7281F5A332D"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335853&GUID=E72DFDCB-7F35-44F0-91B1-7BF1E0B1EED4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335854&GUID=474BABFF-22EE-449E-9A7A-64E57CA7E896"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335852&GUID=3FC5D96B-A466-4DE8-9E85-E7281F5A332D"
+tally = "16:1"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Nays"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 11

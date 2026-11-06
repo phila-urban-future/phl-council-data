@@ -1,0 +1,114 @@
+committee = "Committee of the Whole"
+file_created = "2001-05-31"
+file_number = "010419"
+file_year = "2001"
+final_action = "2001-06-14"
+outcome = "died"
+prime_sponsor = "miller"
+status = "VETOED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," and amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by reducing the rate of tax on real estate within the City, and by authorizing the Board of Education of the School District of Philadelphia to impose an increase in the rate of tax on real estate within the City.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225674&GUID=7F2A3ECC-7173-4F56-BCA8-C9E9782CB1B3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2001
+
+[[actions]]
+action = "VETOED"
+body = "MAYOR"
+date = "2001-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335928&GUID=87F88F1F-6FCA-4805-B0C6-7930FF280FDE"
+seq = 0
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335535&GUID=3FF5C973-834F-48E0-B47A-E4248E4EBB91"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335736&GUID=B6D51687-2221-4E99-8761-3625F12B87ED"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335290&GUID=CDF567FC-3AD8-44F1-8C8C-EA20D440FCFB"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2001-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334920&GUID=5EABE5D8-E492-44C5-B340-1DDC8ECC43F2"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2001-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335216&GUID=C01EDD2B-DD52-4DF8-84F1-4292E3D9F3C2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335217&GUID=81F79FF5-A396-4BD5-BB19-2BEB5F316C41"
+seq = 6
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335046&GUID=F3DC857F-9CF8-49A0-ACE6-FA4BF2387BA0"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335047&GUID=707D7095-B8DB-46F9-AB50-9006E817B348"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1200 - Parking Tax, 19-1800 - School Tax Authorization"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335736&GUID=B6D51687-2221-4E99-8761-3625F12B87ED"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

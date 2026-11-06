@@ -1,0 +1,138 @@
+committee = "Committee on Finance"
+file_created = "2001-04-05"
+file_number = "010209"
+file_year = "2001"
+final_action = "2001-05-31"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "Approving the Fiscal Year 2001 Capital Budget providing for expenditures for the capital purposes of the Philadelphia Gas Works, including the supplying of funds to be obtained in connection therewith, and rejecting the Forecast for Fiscal Years 2002 through 2006."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225464&GUID=CDDC24E4-6C6F-4835-8EA3-A24FEC898210&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334964&GUID=205917BF-D816-4B83-8CB7-F0F2324272F7"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334848&GUID=F5586ECF-702B-4D23-BF6C-B91972CD21FA"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334938&GUID=07516DA4-6849-470E-B6B1-A43658DE3CB7"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334474&GUID=2C03C770-1C79-461A-938C-8A0AADC8C31A"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334475&GUID=B368C0AE-4FAA-44FD-8FF1-AC0512E31AAB"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334487&GUID=77993623-EC78-4733-81D7-5DC6CB543179"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2001-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334165&GUID=535332F7-6EA5-4A78-84AD-6241116E6358"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2001-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334313&GUID=A2383914-D9DF-48AF-AA1F-7FC4642D031F"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2001-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334314&GUID=826E0A1A-79BD-40B9-8A43-7FCA32D84CCB"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2001-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334315&GUID=622FE16D-84B2-45B5-8002-20009462F0B0"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333975&GUID=455DBD06-47BA-4598-8E7C-634916CA7735"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333976&GUID=4E292568-06F7-4AF3-9A61-EF3EB52D0BD6"
+result = "Pass"
+seq = 11
+
+[[roll_calls]]
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334938&GUID=07516DA4-6849-470E-B6B1-A43658DE3CB7"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

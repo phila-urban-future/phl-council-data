@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2001-05-10"
+file_number = "010351"
+file_year = "2001"
+final_action = "2001-05-10"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Amending Bill No. 010529 entitled "An Ordinance amending Section 20-501 of The Philadelphia Code, relating to boundaries of Councilmanic Districts, by revising the boundaries of Councilmanic Districts, under certain terms and conditions."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225606&GUID=73A1A403-9DDA-484A-BA62-50AE2B07C3CF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2001
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334526&GUID=2568C8F1-976A-4FCD-A76B-018AD6A0D3D2"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334527&GUID=C782CF77-ECEB-44C6-BB48-521F53964626"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334529&GUID=DDA37874-14C8-48AA-8FA2-B530C0402DFE"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

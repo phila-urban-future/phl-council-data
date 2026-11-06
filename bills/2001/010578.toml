@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2001-10-04"
+file_number = "010578"
+file_year = "2001"
+final_action = "2001-10-11"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Grays Ferry Urban Renewal Area designated as Parcel No. 150 also sometimes identified by respective house number and street address as 2731 Sears street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Philadelphia Housing Development Corporation and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225833&GUID=D69B77C7-3F28-4F72-92A2-E814D1A582D1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336423&GUID=F477D779-D9F6-4445-803F-FAC1C88D9671"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336424&GUID=63935CA0-5458-4BAF-A63F-D9819FD7FD2A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336319&GUID=CBF9EBC5-1756-4FBF-824C-BA497C1EE2FD"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

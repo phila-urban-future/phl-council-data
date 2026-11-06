@@ -1,0 +1,53 @@
+committee = "Committee on Rules"
+file_created = "2001-05-24"
+file_number = "010392"
+file_year = "2001"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps, by changing the zoning designations of certain areas of land located within an area bounded by Christopher Columbus boulevard, Catharine street, I-95 the Delaware Expressway and a proposed limited access right-of-way line."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225647&GUID=A7148373-7CD7-4710-B31B-1877BD76420E&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2001
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337658&GUID=011710F2-99CD-4C3C-A8A2-15F50147353E"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337707&GUID=31E7886E-0118-4715-83DB-183DEED89BE2"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334903&GUID=03BFDFE7-9FC8-4ADA-A614-08F7E3E40C19"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334904&GUID=4D2ED1E7-A107-40CF-AE6F-B0C891CD3F7F"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

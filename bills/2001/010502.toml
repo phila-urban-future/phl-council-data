@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2001-06-14"
+file_number = "010502"
+file_year = "2001"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by rescinding the authorization for the Board of Education of the School District of Philadelphia to impose the current single rate tax on land and improvements, and by authorizing the Board of Education to impose a tax on land or a split rate tax on land and improvements; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225757&GUID=756BB21D-E0AA-4FE4-9AC9-9997921CF94F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2001
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335830&GUID=9360A819-5E2B-4605-A53F-B86B5C865297"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335831&GUID=52C95BA0-55B6-4A2A-94F1-643B00432DB1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

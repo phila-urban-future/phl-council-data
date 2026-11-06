@@ -1,0 +1,68 @@
+committee = "Committee on Finance"
+file_created = "2001-12-20"
+file_number = "010746"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = """Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by providing for a credit against certain real estate taxes for owners of condominiums and cooperatives for a portion of such owners' costs of waste removal; all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226002&GUID=FFE254C5-AE7B-4912-AF5B-5C8FBF25D363&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2002-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341004&GUID=B09FEBA3-9A66-4FAF-956F-1C379CC59B57"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2002-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341012&GUID=D870D5D4-86F9-4EA9-8CA5-A902D2FF34CF"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2002-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341335&GUID=40E73FCE-04D4-4B57-A13C-1F4502A9EBCE"
+seq = 2
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2002-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6341332&GUID=A898DE39-75EA-4058-9A0F-465F665C90E7"
+seq = 3
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337587&GUID=097D8ECB-CFA8-4013-BEE0-57F4D1BA9396"
+seq = 4
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337588&GUID=635DB12C-80F4-4139-ABC5-6807D60EF9FC"
+result = "Pass"
+seq = 5
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2001-11-15"
+file_number = "010668"
+file_year = "2001"
+final_action = "2001-11-15"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 010368, entitled "An Ordinance amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning, " by amending Section 14-306.2, entitled "C-7" Commercial District, by deleting certain uses from the list of uses that are permitted in the "C-7" Commercial District, all under certain terms and conditions.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225923&GUID=854CB510-C421-4307-8248-F4582FBF50AF&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2001
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336986&GUID=593478C3-BE3A-47EC-BC07-C3D89EC73CC8"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336987&GUID=0DA1EC18-561B-4A28-880B-D71AFF36430A"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336989&GUID=7DA16642-C990-4F61-983D-478EE3502948"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

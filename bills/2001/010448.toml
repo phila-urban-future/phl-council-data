@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2001-06-07"
+file_number = "010448"
+file_year = "2001"
+final_action = "2001-06-07"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia which includes, inter alia, the redevelopment and urban renewal of; a portion of the West Philadelphia Redevelopment Area, identified by respective house numbers and street addresses as 1310 & 1320 Farson street; 5214 West Thompson street; 830 North Forty-sixth street; 1223, 1463 & 1475 North Fifty-third street; and 1305 North Fifty-fourth street; a portion of the West Mill Creek Addition Urban Renewal Area designated as Parcel No. 80 also sometimes identified by house num"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225703&GUID=27ABC554-91BF-415E-B89B-ECC01B67AD0C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335654&GUID=C1C313B2-7854-4D28-84E4-7191ABB80266"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335655&GUID=A47FBEC0-C780-438C-B952-4B1B5681FEDF"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335656&GUID=382BCF72-57ED-4E28-9446-D0DEDCDBEDAF"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1

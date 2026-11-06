@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2001-06-07"
+file_number = "010462"
+file_year = "2001"
+final_action = "2001-06-14"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Appointing Dean Adler to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225717&GUID=FD01B479-77A9-43AF-A067-CBB0932D45BB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED AND ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335704&GUID=EB0FFA56-9C09-47A8-8134-10501AEB32D7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335238&GUID=2B0C3D91-E1BE-44A5-94A4-B7418F8E0C7A"
+seq = 1
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335596&GUID=20EEE5C4-02C4-4606-B60D-0ACAF4416059"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335676&GUID=22DFF138-6A56-4669-A9C8-45E557C2D9B6"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335677&GUID=F41A5B97-48A4-4FDB-B2EF-CA660D31F772"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

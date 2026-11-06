@@ -1,0 +1,46 @@
+committee = "Committee of the Whole"
+file_created = "2001-03-08"
+file_number = "010149"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["KEYSTONE OPPORTUNITY ZONE"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by adding a new Section 14-1620, entitled "Keystone Opportunity Zone Special District Controls," prohibiting residential uses in certain deteriorated areas of the City and providing for service on the relevant City departments of certain applications relating to the use of property in such areas; and by making certain conforming changes in Section 14-1802, entitled "Criteria for Granting Variances"; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225404&GUID=FD9AE077-1C32-4D5E-9FAE-086C981E3C5D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333392&GUID=65D2767B-1CF0-4C51-B7DD-B575343F1CFF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333393&GUID=A141D41A-86FF-4DF7-8046-6956EA5AEB86"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1600 - Miscellaneous, 14-1800 - ZONING BOARD OF ADJUSTMENT, 14-1802 - Criteria for Granting Variances, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

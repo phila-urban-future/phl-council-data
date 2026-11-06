@@ -1,0 +1,142 @@
+committee = "Committee on Finance"
+file_created = "2001-06-14"
+file_number = "010492"
+file_year = "2001"
+final_action = "2002-06-06"
+index_terms = ["RAINY DAY FUND"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes And Collections," by creating a Rainy Day Fund to cushion the impact of unanticipated declines in City revenues; providing for the circumstances under which City monies must be deposited into the Rainy Day Fund and the circumstances under which expenditures may be made from the Rainy Day Fund; and providing for the custody and management of the Rainy Day Fund; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225747&GUID=87C036E6-7983-4F27-BC8D-BE28B95A5365&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2002
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340577&GUID=4D87BD26-A82B-456C-971C-6C1F29471E9C"
+result = "Fail"
+seq = 0
+tally = "8:9"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340578&GUID=E70E6D50-7F06-44AD-AFC1-1A3984DC199B"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336618&GUID=EF036EB5-156B-4A70-94A6-95D4AEEA2AF5"
+seq = 2
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336570&GUID=39076792-1B25-4EB6-A492-94588E8F8EF0"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2001-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336262&GUID=AE715C65-9C51-4980-AE88-F278013C2C69"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Finance"
+date = "2001-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336561&GUID=50B61F48-FCC0-4A93-B094-8BA8C9BD4F8B"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2001-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336562&GUID=0EC2EB40-DB17-48E8-B4C8-5FCE8A440B9F"
+seq = 6
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335825&GUID=E749BB3F-4EFB-4971-9BA6-B441611EDE39"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335826&GUID=56E4CBA8-B157-4E27-845A-E1EF3246502E"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-3400 - RAINY DAY FUND, 19-3401 - Definitions, 19-3402 - Creation of the Rainy Day Fund, 19-3403 - Deposits into the Rainy Day Fund"
+src = "legistar"
+title_num = "19"
+
+[[code_sections]]
+section_ref = "Cap, 19-3404 - Expenditures from the Rainy Day Fund, 19-3405 - Custody of the Rainy Day Fund"
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Investments, 19-3406 - Reporting, 19-3407 - Fail Safe Provisions"
+src = "legistar"
+
+[[roll_calls]]
+date = "2002-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6340577&GUID=4D87BD26-A82B-456C-971C-6C1F29471E9C"
+tally = "8:9"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+longstreth = "Nays"
+mariano = "Nays"
+miller = "Nays"
+nutter = "Ayes"
+o_neill = "Nays"
+ortiz = "Ayes"
+reynolds_brown = "Nays"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 3

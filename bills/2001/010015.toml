@@ -1,0 +1,40 @@
+committee = "Committee on Public Safety"
+file_created = "2001-01-23"
+file_number = "010015"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["FIREARMS", "GUNS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," by adding a new Section 10-830 entitled "Civil Penalties Upon the Manufacturers of Certain Weapons Illegally Used to Injure or Kill City Employees," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225270&GUID=02D8A6CF-E89A-43ED-93CD-F8ACDC70A6BB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332695&GUID=4A98703D-5513-4008-BC37-EAB6EA895391"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6332716&GUID=5280DBF1-7217-4166-960F-F5769D121627"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

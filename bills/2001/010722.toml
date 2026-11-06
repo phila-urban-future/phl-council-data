@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2001-12-06"
+file_number = "010722"
+file_year = "2001"
+final_action = "2001-12-06"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Director of Commerce, on behalf of The City of Philadelphia, to file an application and, if the application is accepted, to execute a contract to obtain a grant from the Commonwealth of Pennsylvania, Department of Conservation and Natural Resources, to create a recreational trail along the eastern shore of the Schuylkill River, extending south from the South Street Bridge."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225978&GUID=17070809-5D67-41CC-9A1C-0E63347EB9D5&Options=Advanced&Search="
+work_kind = "contract"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337341&GUID=86D9C27F-DC0C-48E8-ACD0-ED6999C02067"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337342&GUID=F4961C04-65F2-429D-8497-667452321C9F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337343&GUID=095C1171-7E6E-43FE-90AD-585345AA4A99"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

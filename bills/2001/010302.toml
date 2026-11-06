@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2001-05-03"
+file_number = "010302"
+file_year = "2001"
+final_action = "2001-06-14"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "krajewski"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Frankford avenue, Linden avenue, the I-95 Expressway on ramp and Torresdale avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225557&GUID=4CA4A414-34E1-41F2-8741-CD5392A0541B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-08-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335884&GUID=24CA7D10-01CF-41EB-B6D0-E6709924BCC9"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335492&GUID=A513D358-8828-4E20-A378-66B18085B728"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335730&GUID=A7A5739D-D0FC-4477-92C3-CFEB847B4CBA"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334932&GUID=A85E2A5B-87D1-4CD0-9B4E-CAB75B7ED02B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335025&GUID=8E76F1A3-DC15-4E43-B365-DB25BA1FFD5A"
+seq = 4
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334933&GUID=7B28E21D-A1EC-4D90-9282-58D028277F3E"
+result = "Pass"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334267&GUID=C611300C-341F-4A44-A10E-E8CB52E59339"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334980&GUID=2C552701-0F7F-4632-A46A-AF76A4B8CDA7"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334981&GUID=23FA06F9-D342-4995-9A4D-FB0E85183AA9"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334322&GUID=3D50E5D6-D21A-45F1-9513-3FFB9181E1A5"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334323&GUID=6DCCA3F1-A894-4882-BB46-95F8EE9DD8C1"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335730&GUID=A7A5739D-D0FC-4477-92C3-CFEB847B4CBA"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Absent"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

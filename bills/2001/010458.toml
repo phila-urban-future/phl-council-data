@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2001-06-07"
+file_number = "010458"
+file_year = "2001"
+final_action = "2001-06-14"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Appointing Barbara Potts to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225713&GUID=80E1F6AE-0EAF-4801-988C-2E2527E9176C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED AND ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335708&GUID=BF5A537D-00CF-4426-A009-603A22EF7982"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335242&GUID=C9E3A7F1-F580-4D62-9A00-3686DFAB98F2"
+seq = 1
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335592&GUID=D28628FB-B81A-4C9E-9F3B-EC0D806500F2"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335682&GUID=D9E0DF3B-1C68-4365-9674-666AE956C33D"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335683&GUID=CA3982FD-528B-4333-AA22-FA7534B35EF3"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

@@ -1,0 +1,46 @@
+committee = "Committee on Finance"
+file_created = "2001-11-29"
+file_number = "010692"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by adding the definition of "traveler accommodation services" and by excluding from the definition of receipts, any receipts from traveler accommodation services, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225948&GUID=7A33ABD7-1383-471A-9EF4-F6D7D8B5A812&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337261&GUID=40484B28-F040-4B45-A3EF-7A1AC6473B72"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337262&GUID=83D8600E-EED1-47AE-BB64-912C82FE9757"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax, 19-2601 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

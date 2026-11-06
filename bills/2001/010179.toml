@@ -1,0 +1,129 @@
+committee = "Committee of the Whole"
+file_created = "2001-03-22"
+file_number = "010179"
+file_year = "2001"
+final_action = "2001-04-05"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Authorizing the creation of a loan or loans to provide funds for and toward various capital municipal purposes; authorizing the Mayor, City Controller and City Solicitor or a majority of them to sell bonds at public or private negotiated sale; setting forth the capital purposes and the amounts for which the proceeds of the loan or loans will be expended; providing for the maturities and for other terms and conditions and for the form of the bonds; providing that certain bonds may be redeemable prior to maturity; providing sinking funds for the bonds and for appropriations to the Sinking Fund C"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225434&GUID=773A408C-9A10-4D8C-9B4E-13148F9F0BE2&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333893&GUID=73A542FB-91B5-469C-A2B6-27BB5741CDE4"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333875&GUID=1984B035-07CC-482B-8707-A24FF44995F4"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333892&GUID=F524820E-59D0-4885-86A4-EFBA2C174B3A"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333821&GUID=25C10460-CBEF-47C9-8D54-D71A9943BE19"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333822&GUID=F3D1BD3F-B447-4CFF-B73A-BCE12B760F45"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333824&GUID=4E05123D-F946-4D9B-A6CF-C470B41D162B"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2001-03-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333630&GUID=3DB914EA-2851-43E2-94FE-882CAA37BE12"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-03-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333813&GUID=F6C200C0-97C0-413C-8E8F-21530BC6F964"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2001-03-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333814&GUID=17EACC1E-8854-4029-88BB-568C824DDB8A"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333742&GUID=B5042410-3787-4978-A266-39232610D10C"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333743&GUID=07607320-D588-4044-A40B-D70CF7F64F42"
+result = "Pass"
+seq = 10
+
+[[roll_calls]]
+date = "2001-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333892&GUID=F524820E-59D0-4885-86A4-EFBA2C174B3A"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

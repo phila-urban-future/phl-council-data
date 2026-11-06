@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2001-11-01"
+file_number = "010632"
+file_year = "2001"
+final_action = "2002-02-14"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded generally by Redwing place, Meadowlark place, Lapwing place and Longspur place, and in the general vicinity of the northeast corner of Island avenue and Lindbergh boulevard."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225887&GUID=E667E04C-AE42-43E2-83F1-5BFDDB207D3B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2002
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2002-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6338104&GUID=9B630A90-E33E-4610-9912-4CF5191C6775"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337934&GUID=B56AD568-66B2-45D5-BE92-23708A5CD601"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337997&GUID=AC27C9CD-06B0-4F5B-9913-D7CA591A327F"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337766&GUID=5696981F-DDC6-44FE-9AAD-29FFACD5A57F"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337767&GUID=3A7D4C0A-5675-4588-89D7-33A1BBFB52A7"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337792&GUID=1B87D181-1F3E-42B6-9969-0E06AF51AF4A"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337635&GUID=4228FF5D-229C-467A-AC4C-3FFFCE4AC5EB"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337692&GUID=25825F60-AA7B-4934-8F52-03525E5D557A"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337693&GUID=52857F3E-EE5A-4D10-BD92-46C08C229708"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336722&GUID=5A3608AC-8693-4828-9CF5-5066CD99B35E"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336723&GUID=DE56000F-5D6A-4653-BE7C-B67DE6A628AE"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337997&GUID=AC27C9CD-06B0-4F5B-9913-D7CA591A327F"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

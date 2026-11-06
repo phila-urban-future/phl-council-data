@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2001-04-26"
+file_number = "010280"
+file_year = "2001"
+final_action = "2001-04-26"
+index_terms = ["BLIGHT ELIMINATION"]
+outcome = "passed"
+prime_sponsor = "mariano"
+status = "ADOPTED"
+title = "Resolution authorizing the Director of Commerce, on behalf of the City of Philadelphia, to file an application and, if the application is accepted, to execute a contract and obtain a grant from the Commonwealth of Pennsylvania, under the Act of April 12, 1956, P.L. 1449, Section 4, as amended, to prevent and eliminate blight and to support comprehensive economic development programs in the American Street, Hunting Park West, and Port of Philadelphia Enterprise Zones."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225535&GUID=285BD876-DFF0-4C43-990B-C56D6B59DA3D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334341&GUID=59397765-E5C1-4A44-A353-8F4A65CA1A16"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334342&GUID=D2455F1D-32AE-4F65-A135-CEC59BD687AA"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334343&GUID=5424552A-6DC7-42CC-862D-55BA8368BA06"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "prime"
+seq = 0

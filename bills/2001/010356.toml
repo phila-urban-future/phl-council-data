@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2001-05-10"
+file_number = "010356"
+file_year = "2001"
+final_action = "2001-05-10"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Sixteenth, Twenty-eighth and Thirty-second Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the t"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225611&GUID=1EC21BF3-BD95-4F03-8251-BC62640894A7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334588&GUID=C0C80CB9-28F1-42B4-80A0-20329ABB3405"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334597&GUID=037F2DC2-C07C-4AE5-938F-3B943068EFE2"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334602&GUID=A1F941F7-5191-44CF-8E79-44C082224F51"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

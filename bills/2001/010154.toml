@@ -1,0 +1,80 @@
+committee = "CITY COUNCIL"
+file_created = "2001-03-08"
+file_number = "010154"
+file_year = "2001"
+final_action = "2001-03-08"
+outcome = "passed"
+status = "ADOPTED"
+title = "Asking that the City of Philadelphia place municipal weather information on the City of Philadelphia Cable Access Station."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225409&GUID=8D671F17-763D-45E8-B53B-7C8871CAF76C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333514&GUID=F5E5B223-E297-4DC3-AAA0-833B683A1D44"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333514&GUID=F5E5B223-E297-4DC3-AAA0-833B683A1D44"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333515&GUID=CB0A61E8-0DA9-49DD-A629-26F3DF5DAF07"
+seq = 2
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333515&GUID=CB0A61E8-0DA9-49DD-A629-26F3DF5DAF07"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333516&GUID=0992E795-7652-4FE4-A955-CAF819D562A1"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333516&GUID=0992E795-7652-4FE4-A955-CAF819D562A1"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 7

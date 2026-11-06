@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2001-12-20"
+file_number = "010745"
+file_year = "2001"
+final_action = "2002-02-14"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps, by changing the zoning designations of certain areas of land located within an area bounded by Christian street, Christopher Columbus boulevard, a line one hundred forty-three feet north of Fitzwater street and the I-95 Expressway."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226001&GUID=F392434D-C809-4C24-9076-110E0066B904&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2002
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2002-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343242&GUID=257F22D1-2FB2-47A9-A44D-7A105233ACDF"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343241&GUID=39B1B0AA-AC6B-49F8-AC1C-B3B4B60C47EF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337938&GUID=7A4A6F74-DECB-43D3-B14F-66069A007E93"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343238&GUID=687AA5B4-B6D9-444E-9556-87CF67A7B3A0"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343239&GUID=0851E975-5861-4B46-9DDF-E8140623040F"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2002-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343240&GUID=1CAEFD24-A519-4F2A-AAEE-7F3A0F38DB7F"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337660&GUID=B00079CA-BEE7-443B-9365-5B8D606BDC98"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337709&GUID=599C3307-7579-40A3-94D1-0ED69399D3FE"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337597&GUID=C7F9D024-5A0D-472A-8802-A634785415F7"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337598&GUID=ECC835FE-C91A-4FAA-960F-599A06450C9C"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2002-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6343241&GUID=39B1B0AA-AC6B-49F8-AC1C-B3B4B60C47EF"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

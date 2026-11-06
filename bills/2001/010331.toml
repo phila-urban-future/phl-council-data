@@ -1,0 +1,130 @@
+committee = "Committee of the Whole"
+file_created = "2001-05-10"
+file_number = "010331"
+file_year = "2001"
+final_action = "2001-06-07"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to acquire by amicable negotiations or by condemnation, fee simple title to a certain parcel of real estate with the improvements situated thereon (and any covenants, restrictions, easements and other matters that burden said parcel of real estate and/or the improvements thereon) located on the easterly side of Darien street south of Pattison avenue, Philadelphia, Pennsylvania and to transfer that parcel to the Philadelphia Authority for Industrial Development in fee for nominal consideration."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225586&GUID=5605D9F4-0F47-4C91-AEC9-8B73D0864E61&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-08-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335869&GUID=51953CD1-52D8-4F06-AD1B-3C2A021A2EE5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335085&GUID=D337AD44-44A0-4358-8259-DDA248F01C1C"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335459&GUID=D9FF4260-4FA8-4C79-AC98-59BB741B401D"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335013&GUID=837312FE-93AE-4F01-9858-38FBC106AF50"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335014&GUID=D23EE302-B807-44F2-AF3A-5EA9BA90C15B"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335021&GUID=A1210D8F-4873-4F8C-9126-C6AC5087BF62"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334430&GUID=10FAFEBA-8B02-4DF9-8F86-0835B00FBD5E"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334984&GUID=4FAA8B5E-72F1-4DB3-B74E-47BF3E6C3BEA"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334985&GUID=3971C6E7-BC18-4A91-BEE2-10971B379380"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334540&GUID=E8CFADCF-D6E8-480E-91DB-541C381842DB"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334541&GUID=6C279E8A-C08D-4BCF-BE1C-F551EE85ECE9"
+result = "Pass"
+seq = 10
+
+[[roll_calls]]
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335459&GUID=D9FF4260-4FA8-4C79-AC98-59BB741B401D"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

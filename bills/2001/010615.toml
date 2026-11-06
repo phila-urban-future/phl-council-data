@@ -1,0 +1,46 @@
+committee = "Committee on Rules"
+file_created = "2001-10-25"
+file_number = "010615"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Chapter 14-1800 entitled "Zoning Board of Adjustment," by amending Section 14-1807 entitled "Appeals to the Courts," by amending language regarding appeals, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225870&GUID=F3F86DCB-7EF0-497F-9AC7-253D061841F3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336587&GUID=AB95371A-A206-4789-B7CC-666181AC48EC"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336588&GUID=9E104D9C-18DB-4A7F-9D9F-90B40689BA57"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1800 - ZONING BOARD OF ADJUSTMENT, 14-1807 - Appeals to the Court, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

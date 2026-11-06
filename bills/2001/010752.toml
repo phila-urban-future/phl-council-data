@@ -1,0 +1,46 @@
+committee = "Committee on Law and Government"
+file_created = "2001-12-20"
+file_number = "010752"
+file_year = "2001"
+final_action = "2003-12-31"
+outcome = "died"
+prime_sponsor = "cohen"
+status = "LAPSED"
+title = "Authorizing the Committee on Law and Government to investigate the City's lack of participation in the TransitChek program which would permit City employees to purchase vouchers for public transportation through pre-tax payroll deductions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1226008&GUID=99A91751-9C4A-44F7-9AA7-29D72AE414C0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337621&GUID=297D465A-437C-4633-A7A9-B99F77822D92"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337622&GUID=A30DA7A4-D651-42DB-9A3F-CA7508581D29"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Cohen"
+member_id = "cohen"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

@@ -1,0 +1,53 @@
+committee = "Committee on Appropriations"
+file_created = "2001-10-11"
+file_number = "010594"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["GRANTS REVENUE FUND"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2002 from the Grants Revenue Fund, the Director of Finance -- Provision for Other Grants to the General Fund, the Director of Finance -- Contribution to School District."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225849&GUID=EEF81BE3-96F1-48B8-8982-3A30F3669F4A&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336403&GUID=D10416B8-046B-481E-90EC-D42AFC607257"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336404&GUID=CC79513B-A40B-4696-95C9-BB2F54D2A238"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ortiz"
+member_id = "ortiz"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 3

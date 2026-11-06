@@ -1,0 +1,130 @@
+committee = "Committee on Rules"
+file_created = "2001-03-01"
+file_number = "010129"
+file_year = "2001"
+final_action = "2001-06-07"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of the following area of the City: area generally bounded by Rhawn street, Whitaker street, a certain railroad right-of-way, Kendrick street extended and Dorcas street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225384&GUID=07253708-B6C1-44D7-8D10-BDF7193D1985&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-08-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335880&GUID=F930DCF9-8D10-4732-8BF0-8E9E304520E0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335081&GUID=CB62AFC3-B3B4-460B-A3A0-F307BEB534CA"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335463&GUID=E19DDB90-B49D-4827-BD20-2351E14FACBB"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334934&GUID=259D5A4E-4A39-4C92-9CFB-11E8468EFF97"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335026&GUID=87CCC4A6-8766-46C0-9FC3-9502FC9C615E"
+seq = 4
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334935&GUID=01CE53E6-F2E8-4FE5-B1F7-2B9D7322B4AB"
+result = "Pass"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334319&GUID=2CFB6FD7-1C43-49D5-A12A-3C60439FE7E4"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334982&GUID=87614228-E109-4520-834F-6B92584EAF4C"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334983&GUID=C413BA39-0BBB-4C57-8B27-66A4D1C7E300"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333383&GUID=AF194D4E-A1B5-4202-822A-9AB740DCCF86"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333384&GUID=0CBA89C3-C4B0-4F5D-BC7B-5ED72E7DF1B3"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335463&GUID=E19DDB90-B49D-4827-BD20-2351E14FACBB"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

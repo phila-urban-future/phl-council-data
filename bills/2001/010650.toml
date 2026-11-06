@@ -1,0 +1,46 @@
+committee = "Committee of the Whole"
+file_created = "2001-11-05"
+file_number = "010650"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["REDISTRICTING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees" by amending Chapter 20-500 entitled "Councilmanic Districts" by amending Section 20-501 entitled "Boundaries of Districts" by revising the boundaries of the Councilmanic Districts, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225905&GUID=5954F3BB-1F20-42A2-91D9-70E23923C97A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336860&GUID=B3835881-DA20-4B5C-B8D9-650CC952298B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336861&GUID=EF6258B0-FC54-4676-8E2A-C7930ABF02A9"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "20-500 - Councilmanic Districts, 20-501 - Bounaries of Districts"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1

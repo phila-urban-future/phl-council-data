@@ -1,0 +1,138 @@
+committee = "Committee of the Whole"
+file_created = "2001-05-10"
+file_number = "010334"
+file_year = "2001"
+final_action = "2001-06-07"
+index_terms = ["PAID", "PHILLIES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Authorizing the Commissioner of Public Property and the Director of Commerce, on behalf of The City of Philadelphia (the "City"), to enter into a Ground Lease Agreement (the "Phillies Ground Lease") with the Philadelphia Authority for Industrial Development ("PAID") providing for the leasing by the City to PAID of certain parcels of land owned by the City, and further providing for the subleasing of said lands from PAID to The Phillies, a Pennsylvania limited partnership or its successor as holder of the Major League Baseball franchise for the City or a controlled affiliate thereof (the "Phill'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225589&GUID=73208EC4-63A6-46AC-8F89-AC5EE2BF04C7&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-08-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335872&GUID=DB69AE96-8362-49E5-BAC2-5EB78BB3C4D3"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335088&GUID=091E1B8F-0421-4531-A62E-86F89FC76D9A"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335462&GUID=DAE913F9-E49B-4139-BC67-499952B9767A"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334926&GUID=59AD3868-50E8-4301-9376-2D789147F231"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335028&GUID=3CB3CE70-D5C7-44FB-8083-B1834D776814"
+seq = 4
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334927&GUID=C34C2C4B-8C25-4025-A698-D6387F9044FC"
+result = "Pass"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334427&GUID=9A85A801-E917-487C-A999-856F008D21DE"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334990&GUID=AB11460D-17F6-44D7-914A-856A925C4642"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334991&GUID=227DB9BB-B580-4998-822E-FB4E270FC34E"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334992&GUID=D49BD1C6-F9A1-4268-BFFF-89572EC4C8F8"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334534&GUID=9D0DAC95-E1C1-4D1A-95B6-50C80E51BC00"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334535&GUID=861827C8-50DB-4A84-8AC5-7BAA1581AA42"
+result = "Pass"
+seq = 11
+
+[[roll_calls]]
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335462&GUID=DAE913F9-E49B-4139-BC67-499952B9767A"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

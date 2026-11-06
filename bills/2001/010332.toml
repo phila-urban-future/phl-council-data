@@ -1,0 +1,131 @@
+committee = "Committee of the Whole"
+file_created = "2001-05-10"
+file_number = "010332"
+file_year = "2001"
+final_action = "2001-06-07"
+index_terms = ["CITY PLAN, REVISION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "Authorizing the placing on City Plan No. 44-S of three (3) certain contiguous rights-of-way, for drainage purposes, water purposes and public utility purposes, collectively extending from the intersection of Pattison avenue and Eleventh street in a northeasterly, easterly and southeasterly direction, and intersecting with Tenth street between Pattison avenue and Packer avenue, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225587&GUID=3A606E9D-92DD-4220-8249-43E3707D8344&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2001
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2001-08-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335870&GUID=C6C64597-C74D-49D9-AA37-C39C0C2DBEA4"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335086&GUID=DAA0A312-609F-422E-9864-1426C7174AB5"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335460&GUID=2193A2EE-FB2B-484B-B3EC-D6A24E5DBD6D"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335011&GUID=569D3BAC-A071-46C3-B888-24F2E9927D5D"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335012&GUID=B4EA996E-6439-4328-91E2-7D9D6E5EDC5C"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335020&GUID=D1BCF284-6790-45D3-9517-66E4F1748A57"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334429&GUID=3C63ECBC-6369-4522-AA35-EE0715CFE3D9"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334986&GUID=9674B106-FF14-4174-B1B5-80A31BBD9D4F"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334987&GUID=D2365774-A9C6-4BEB-BF4D-F0DC083A4B55"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334538&GUID=17D94C1B-49C9-4FB8-AFA4-24DAC80B019C"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6334539&GUID=500B6E6A-1DF8-4BD0-A5AB-285047CE653D"
+result = "Pass"
+seq = 10
+
+[[roll_calls]]
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335460&GUID=2193A2EE-FB2B-484B-B3EC-D6A24E5DBD6D"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+longstreth = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

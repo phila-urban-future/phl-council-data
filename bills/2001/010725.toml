@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2001-12-06"
+file_number = "010725"
+file_year = "2001"
+final_action = "2001-12-06"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "krajewski"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Sixty-fifth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The Ph"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225981&GUID=1347D1D2-325C-49E8-82B0-E55B576FA9A3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337351&GUID=24699C01-AAD8-4C1B-8855-D4BC40F89E23"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337352&GUID=1524BEC6-133A-410D-909E-C7848A6D0C85"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337353&GUID=0098E3EE-0F30-4C86-B63D-DF1B88BE7C87"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "prime"
+seq = 0

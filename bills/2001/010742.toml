@@ -1,0 +1,51 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2001-12-20"
+file_number = "010742"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["BUILDING CODE"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Title 4 of "The Philadelphia Building Construction and Occupancy Code," Subcode B, "The Philadelphia Building Code," Chapter 11 to amend Section B-1101 to require newly constructed single and multi-family dwellings to be constructed according the principles of VisitAbility; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225998&GUID=5BB6C7A2-3384-4C2A-9EAB-F34DF2B0465F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337593&GUID=834E5EF9-F2E5-4C0F-87EC-D35C549DF8B6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337594&GUID=D8D6F194-4163-4E7F-9A78-F7A1E0D18C48"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Application, B-1101.7 - VisitAbility"
+src = "legistar"
+
+[[code_sections]]
+section_ref = "B-1101 - , B-1101.4 - VisitAbility"
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Design and Construction Requirements, Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Legislative Findings, B-1101.5 - VisitAbility"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,40 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2001-11-15"
+file_number = "010665"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["ANIMALS"]
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = "Amending Chapter 10-100 of The Philadelphia Code, relating to animals by adding a new Section creating licensing requirements applicable to certain breeds of dogs, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225920&GUID=F221D0EF-1A87-4D07-8470-28522DF933B0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337039&GUID=013483D2-947F-4137-8C17-A35BE59D4519"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337040&GUID=2CA397DD-830A-4A1A-BFC9-97AF1EBD4207"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-100 - Animals, 10-104.1 - Licensing Requirements Applicable to Dangerous Breeds of Dogs"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

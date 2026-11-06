@@ -1,0 +1,60 @@
+committee = "Committee on Rules"
+file_created = "2001-11-15"
+file_number = "010660"
+file_year = "2001"
+final_action = "2003-12-31"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designation of the following area of the City: area located on the south side of Bartram avenue, west of Eighty-fourth street and containing an area of approximately 16.26 acres."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225915&GUID=1574D87D-FE1E-4DD6-9F43-A66581B60015&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2003
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337659&GUID=03666BCD-1C83-4E65-A638-2449647C6654"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2002-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337708&GUID=7F04F390-A250-4864-899B-F55E5323065F"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337032&GUID=C1342266-079B-4C53-91BA-07198C21F9F3"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-11-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337033&GUID=2210C529-8908-484F-9B57-2ADC9B11396C"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

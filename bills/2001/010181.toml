@@ -1,0 +1,127 @@
+committee = "Committee on Rules"
+file_created = "2001-03-22"
+file_number = "010181"
+file_year = "2001"
+final_action = "2003-12-18"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Chapter 14-1500 entitled "Area Surrounding Airports" by adding a new Section 14-1503 entitled "Building Setback Line," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225436&GUID=023915F2-E413-44D0-A155-2C6F8DA1F983&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2003
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2003-12-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350298&GUID=6F2F2AA6-3CB1-4986-95BB-9F67E98A12B5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2003-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350085&GUID=CF3BEB43-3699-4936-BEDC-D0F66FB99B2F"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2003-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350236&GUID=EA298786-9DDD-4C9C-8FC4-DD66143456A7"
+result = "Pass"
+seq = 2
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337165&GUID=426D6EC4-668C-47DC-9116-97BB7707F12A"
+seq = 3
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2001-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6337144&GUID=B1433B6F-2945-4517-A614-390B1EC8069D"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2001-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336873&GUID=06BC5BD2-2704-4923-8265-96DDB0BD515D"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Rules"
+date = "2001-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336978&GUID=A19A6667-01E1-46F4-9D37-4DC20E1998B4"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2001-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336979&GUID=AE3D0C28-14F3-4411-8F17-5B79A545F682"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2001-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6336980&GUID=A77F3458-4A0C-466E-9116-C05C10009128"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333739&GUID=CE8A3B67-AC82-4808-9BF2-FB36A893A627"
+result = "Pass"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333746&GUID=8F2C5361-6437-4510-8B31-FBD640C91529"
+seq = 10
+
+[[code_sections]]
+section_ref = "14-1500 - Areas Surrounding Airports"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2003-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350236&GUID=EA298786-9DDD-4C9C-8FC4-DD66143456A7"
+tally = "15:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ortiz = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

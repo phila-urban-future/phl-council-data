@@ -1,0 +1,82 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2001-03-29"
+file_number = "010198"
+file_year = "2001"
+final_action = "2003-12-31"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Authorizing the Legislative Oversight Committee and the Committee on Law and Government to hold joint hearings for the purpose of making recommendations to the Pennsylvania General Assembly to pass legislation that will allow the Philadelphia Police Department to properly identify defendants arrested for summary offenses."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225453&GUID=FC28D0A5-B7DA-4837-B49B-C6C51F54544C&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2003
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333915&GUID=2A2630EC-20FA-46B6-814F-6FA9671004D0"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6333916&GUID=52780A7A-1956-44F7-9FAE-6CDF61E03ACE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Mariano"
+member_id = "mariano"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 8

@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2001-06-07"
+file_number = "010459"
+file_year = "2001"
+final_action = "2001-06-14"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Appointing Evelyn Smalls to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1225714&GUID=C603EB54-E126-4C1F-BAA9-0856006B58DA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2001
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED AND ADOPTED"
+body = "CITY COUNCIL"
+date = "2001-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335707&GUID=7E69F917-C0FD-4185-A76A-7172FB8CF861"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335241&GUID=EBB9D44F-D294-487F-AF42-F4F78DD51E98"
+seq = 1
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2001-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335593&GUID=C3A159B2-4F50-4472-9049-1EC26892AD8A"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335681&GUID=DC2EFB4C-FEFA-450D-9D26-B5E87098D082"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2001-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6335690&GUID=A414B56C-8824-4D69-897D-709498FE3E75"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
