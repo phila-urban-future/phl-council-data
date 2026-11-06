@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-03"
+file_number = "220094"
+file_year = "2022"
+final_action = "2022-02-03"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia City Council Committee on Commerce and Economic Development to conduct public hearings to investigate racial biases in development in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5437787&GUID=47A11D2A-3A19-4167-B418-EB2BAFEF88D0&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24319885&GUID=912005F9-FE98-444D-BE66-D1FD779CCDE2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355411&GUID=D3BDCC88-9ACC-43A0-BE3D-AC606126A3DB"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

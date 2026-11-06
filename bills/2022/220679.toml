@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-15"
+file_number = "220679"
+file_year = "2022"
+final_action = "2022-09-22"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2809, 2822, 2824, 2825, 2826, 2827 and 2828 Wharton Street, 1308-26, 1323, 1327 and 1355 S Dover Street and 1351 S. 29th Street (including 1354 S. Dover Street) located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843401&GUID=430E4268-2EB1-45B3-8C44-BC30A63E04A3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26311511&GUID=F8FC3C83-23C2-480B-A78F-6398835B1F26"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322725&GUID=EC81B395-29E6-4B8A-9AF7-53CA65F22F9C"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

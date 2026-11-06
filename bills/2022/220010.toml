@@ -1,0 +1,85 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220010"
+file_year = "2022"
+final_action = "2022-02-24"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Proposing an amendment to the Educational Supplement to the Philadelphia Home Rule Charter providing for the removal of gender-based references throughout the Educational Supplement; and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387293&GUID=19131C68-4E07-49D9-8708-FE099509946F&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415105&GUID=707E8A8D-351D-4DBA-80D3-FD680C19EE40"
+result = "Pass"
+seq = 0
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481830&GUID=9C42C64E-F67D-4EE0-AC24-3FB5DFD77BA8"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24351397&GUID=097C4E40-70E9-4770-B245-6296A1E22E27"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24399660&GUID=63FB3360-3255-4A1E-BB9D-7954797A69DB"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24399661&GUID=75EEBE54-C08C-483E-8999-0F7D0A4C6074"
+seq = 4
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 5
+
+[[roll_calls]]
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415105&GUID=707E8A8D-351D-4DBA-80D3-FD680C19EE40"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0

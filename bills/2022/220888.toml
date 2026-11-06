@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-27"
+file_number = "220888"
+file_year = "2022"
+final_action = "2022-11-03"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2037, 2038, 2039, 2040, 2042, 2044, 2047, 2050, 2052,2056, 2058, 2060, 2062, 2066, 2068, 2201-29 E. William Street and 2306 Collins Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5899635&GUID=BE61493D-F10E-49E5-97E4-EC3ADA7A94CE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608079&GUID=59BF4396-91AA-42AD-B625-8EC2580CFE63"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26679344&GUID=10403269-E750-4841-A458-DAD511E64717"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

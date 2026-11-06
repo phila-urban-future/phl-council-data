@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-09"
+file_number = "220596"
+file_year = "2022"
+final_action = "2022-06-16"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Supporting the Pennsylvania Commission for the United States Semi quincentennial (AMERICA250PA)."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5688774&GUID=66CA5E83-B917-4F9F-814F-CF4FB1751697&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646201&GUID=1328E92A-45D5-4205-8909-30B7DDE7980D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671846&GUID=C406E3E6-8726-4679-8AE2-00403DE24BA2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

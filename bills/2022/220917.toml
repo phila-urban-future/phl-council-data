@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2022-11-17"
+file_number = "220917"
+file_year = "2022"
+final_action = "2022-12-15"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by City Avenue, Stout Road, Monument Road, and Belmont Avenue, and to authorize Basic Utilities and Services in a section of Fairmount Park."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5942243&GUID=A13D7395-8639-4F92-BF7A-5B3AD960C331&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-01-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27136728&GUID=6EDEA394-468A-4F3B-8629-DF55F1A06858"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932570&GUID=550584C5-89A8-4989-9A15-C402FF2B9114"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947240&GUID=C7C5E3E0-5F96-414B-B6EF-6D0BB7B7FC2A"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947408&GUID=B18E0195-866E-4BEE-AC12-C757BD6380C5"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947428&GUID=059B57EE-C9A8-4665-B468-A8AD9529726D"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26818498&GUID=8D2E4378-9DBC-41D8-896A-AC485F06F130"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932570&GUID=550584C5-89A8-4989-9A15-C402FF2B9114"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

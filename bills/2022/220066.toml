@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-27"
+file_number = "220066"
+file_year = "2022"
+final_action = "2022-02-03"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2046 Martha Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5396427&GUID=5D66B450-1323-4082-A07A-26B2986B7DFC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24115943&GUID=7A10A8D7-30BA-4D67-BCF9-7746438E7CAD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24144371&GUID=7DDCAA03-4C42-4691-95CF-D979DB84F309"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

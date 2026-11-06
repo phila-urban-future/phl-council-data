@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-22"
+file_number = "220750"
+file_year = "2022"
+final_action = "2022-09-29"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1309, 1324, 1347, 1348, 1410, 1412, 1421, 1424, 1427, 1428, 1429, 1433, 1437, 1440, 1443, 1451, 1452, 1454, 1457, 1459, 1463, 1512, 1516, 1519, 1534 N. Myrtlewood Street; 1330, 1458, 1460, 1500 N. Hollywood Street; 1218, 1511, 1513, 1521, 1523, 1525,1537 N. 28th Street; 1257, 1253, 1402, 1457, 1648, 1652 N. 30th Street; 2713, 2922 W. Thompson Street; 1240, 1265, 1271, 1304, 1318, 1446 N. Dover Street; 1330, 1332, 1334, 1336 N. Marston Street; 1339, 1416, 1446, 1455, 1632 N. Newkirk Street; 3000 W. Oxford Street; and 2815 Jefferson Street loc"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5848961&GUID=BEDE86C6-586D-4E4A-B307-3160A3A1A4AA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358075&GUID=12EB0D4A-2779-46CA-B05A-3B8BE0CB4941"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358922&GUID=4FEE8654-C3BA-468B-8DC3-57BD8BDEDD5E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

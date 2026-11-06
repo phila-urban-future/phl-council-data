@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-22"
+file_number = "220749"
+file_year = "2022"
+final_action = "2022-09-29"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1402, 1403, 1405, 1407, 1408, 1409, 1411, 1412, 1413, 1414, 1417, 1418, 1421, 1422, 1423, 1424, 1425, 1426, 1427, 1429, 1431, 1432, 1433, 1435, 1436, 1438, 1441, 1443, 1445, 1446, 1447, 1449, 1457, 1462, 1513, 1514, 1532, 1536, 1547, 1559, 1561, 1611, 1613, 1629, 1631, 1633, 1635 and 1641 N. Marston Street; 2712, 2714, 2810, 2836 and 2838 Cecil B. Moore Avenue; 1316, 1318, 1400, 1406, 1408, 1414, 1418, 1422, 1426-32, 1434, 1436, 1438, 1444, 1448, 1450 and 1634 N. 27th Street; 1544 and 1546 N. 26th Street; 1602, 1608, 1614, 1632, 1637 and 163"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5848960&GUID=69015E4E-2F84-4BB2-A200-662775406555&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358074&GUID=3677A83F-D92A-4D9D-B4A0-D3E1E16DF763"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358921&GUID=BDAB8898-060E-4D13-900B-C15872FA8FF1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

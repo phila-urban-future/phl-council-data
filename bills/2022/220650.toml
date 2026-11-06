@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-23"
+file_number = "220650"
+file_year = "2022"
+final_action = "2022-09-15"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2863 Amber Street in the First Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5709202&GUID=DB58A737-8F53-4A1C-88BF-924BECBED5B8&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25768463&GUID=5758FBE1-2D1E-4CBB-872A-976AEAE3A743"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25815635&GUID=8C27DBB7-52CF-4360-B4F2-6D34DA9F0E22"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

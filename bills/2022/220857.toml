@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-20"
+file_number = "220857"
+file_year = "2022"
+final_action = "2022-10-27"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Urging Drexel University, as the recipient of the Atwater Kent Collection to ensure adequate stewardship of the collection and protect the interest of donors, art lovers, and the residents of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5892373&GUID=D9B30D9F-6BEB-402D-A46B-5287164D0750&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26567928&GUID=D2742525-D030-4538-93F4-5DDAE3B1A2EB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26582981&GUID=C8F58467-7B0E-4B5E-8B69-293C3BD0A909"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1

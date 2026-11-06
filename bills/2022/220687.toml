@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-15"
+file_number = "220687"
+file_year = "2022"
+final_action = "2022-09-22"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2318 E. Boston Street and 2160 E. Gordon Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843409&GUID=AF524D11-08DF-4FFC-A2C3-8F2A0963DFD9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26311518&GUID=80A93274-099B-48E5-BFCA-741ECE14AD63"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322736&GUID=730EE47D-FA2A-4B67-B239-B80590401F84"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

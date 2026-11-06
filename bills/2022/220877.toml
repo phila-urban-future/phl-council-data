@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-27"
+file_number = "220877"
+file_year = "2022"
+final_action = "2022-11-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3018 N. American Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5899624&GUID=3762B8DB-1A61-40F7-96A5-BD8765F6450A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608072&GUID=73AD9148-2FC9-4B38-B099-55F0BE6D2E35"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26679332&GUID=2A295767-1DD5-4D66-AC28-9F0C2FE39E89"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

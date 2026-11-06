@@ -1,0 +1,113 @@
+committee = "Committee on Rules"
+file_created = "2022-11-17"
+file_number = "220913"
+file_year = "2022"
+final_action = "2022-12-15"
+index_terms = ["OVERLAY ZONING DISTRICT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 14-504(11) of The Philadelphia Code, entitled “/NCO Neighborhood Conservation Overlay District (11) Strawberry Mansion,” all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5942239&GUID=B8EC9C5A-534C-4D02-A34B-94CC80F524B6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-01-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27136047&GUID=A0C9DAED-4BA9-47FC-8D94-006DE096F9EE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932567&GUID=1B20563A-D74F-407A-81E4-839B54FC7F1C"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947237&GUID=2B0EE207-0719-4C3B-BB0C-A4D7239F0AF2"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947405&GUID=5010883F-BF7F-4B00-B388-6CB42FB558DB"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947425&GUID=8A1563DB-69BF-4AC9-98EE-6FF7F5FEAE4C"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26818494&GUID=0751F37B-DE2D-4288-949D-D3BE258F04FF"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932567&GUID=1B20563A-D74F-407A-81E4-839B54FC7F1C"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

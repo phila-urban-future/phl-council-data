@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-29"
+file_number = "220786"
+file_year = "2022"
+final_action = "2022-10-06"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 650 N. Conestoga Street, 658 N. Conestoga Street, 662 N. Conestoga Street, 5436 W. Girard Avenue, 5552 Harmer Street, 653 N. Sickels Street, 534 -36 N. 54th Street, 538-40 N. 54th Street, 546 N. 54th Street, 550 N. 54th Street, 623-33 N. 55th Street located in the 4th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5858978&GUID=AD0C54A0-4745-4EEA-BFE1-1319F199AC1F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26401361&GUID=2B0C1D9F-B87A-4036-8183-21DB5C0B6EC5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26426994&GUID=8586C3BC-D308-42B4-8A97-A7E1413B62BB"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

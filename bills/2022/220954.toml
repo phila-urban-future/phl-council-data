@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-12-01"
+file_number = "220954"
+file_year = "2022"
+final_action = "2022-12-08"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the 2022-2023 Neighborhood Preservation Initiative Program Statement and Budget, which addresses the expenditure of $100 million by various agencies in the second year of the Neighborhood Preservation Initiative Program."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5954083&GUID=539E1C8B-6070-48D0-9362-91FAC9DEE0D0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26880073&GUID=40C47DA1-DC87-494A-A981-9D8F64E4E944"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26905163&GUID=FFCEBBD5-268A-4B55-89AD-6DCF29F5A476"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

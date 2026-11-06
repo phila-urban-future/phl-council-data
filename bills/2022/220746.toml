@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-22"
+file_number = "220746"
+file_year = "2022"
+final_action = "2022-09-29"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1942, 1944, 1946, 1950, 1952, 1954, 1956 N. 3rd Street; 1923, 1927, 1934, 1935 N. 4th Street; 1925 N. 5th Street; 301, 303, 305, 307, 309, 433, 437, 537 W. Berks Street; 2004 N. Bodine Street; 401, 405, 407 W. Hewson Street; 1916, 1922, 1940 N. Leithgow Street; 313, 421 W. Norris Street; 1910, 1923, 1926, 1927, 1930, 1931, 1936, 1951, 1952, 1954, 1958, 1961 N. Orianna Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5848957&GUID=2FBF20F0-6A75-437E-89E9-58B1BBCEA85C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358071&GUID=D5B2E608-8BC2-4B52-892A-974194ED7A60"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358918&GUID=25CB4130-E1B8-4FA0-9B2E-1BBDA5936975"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-12-15"
+file_number = "221021"
+file_year = "2022"
+final_action = "2022-12-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Amending Resolution No. 200001-A, as amended, which provides Rules for the Government of the Council of the City of Philadelphia, by establishing a new Standing Committee titled the “Committee on Neighborhood Services”."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5969582&GUID=5BF76437-64AD-424A-9F80-1BA791B3856D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26965714&GUID=75AE61DD-27DB-4B91-8DEE-059C44915F53"
+seq = 0
+
+[[actions]]
+action = "Introduced and Moved to Be Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27014185&GUID=DD80EAA7-0390-424E-8AC8-924FE41A44D5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

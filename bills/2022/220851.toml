@@ -1,0 +1,69 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-20"
+file_number = "220851"
+file_year = "2022"
+final_action = "2022-10-27"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Declaring October as Domestic Violence Awareness Month in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5892367&GUID=C1A2109D-180D-4985-9E4E-3BAF081534F3&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26567925&GUID=CC8CA75A-C903-4A89-824F-2AFF955D2F3C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26582967&GUID=ED3C6CCA-BC39-435B-A3FC-6EC72D0F1781"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 6

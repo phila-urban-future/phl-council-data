@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-04-28"
+file_number = "220370"
+file_year = "2022"
+final_action = "2022-05-05"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1834, 1837, 1840, 1846, 1848 S. Allison Street in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5570938&GUID=B818AB1D-8BB2-4443-B693-23A77A9C8A0D&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24953485&GUID=31F60DBE-8124-4229-9934-3D4CEB2674AB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24987803&GUID=3F5B3A78-E1CA-457B-A1D9-D442658DE2B1"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

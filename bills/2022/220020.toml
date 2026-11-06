@@ -1,0 +1,32 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220020"
+file_year = "2022"
+final_action = "2022-01-27"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Adara L. Combs as Victim Advocate."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387303&GUID=E8C3274F-2FAA-4BF7-B61F-1B26DCCC8F49&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24072265&GUID=D3CCD4DA-6C59-4114-8EE7-95692EFC6B09"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

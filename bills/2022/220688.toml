@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-15"
+file_number = "220688"
+file_year = "2022"
+final_action = "2022-09-22"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2863, 2868 Amber Street, 2044, 2077 E. Birch Street, 2118, 2138, 2142, 2150 Bellmore Street, 2115, 2140 E. Monmouth Street, 2100, 2108, 2117, 2120, 2138 E. Orleans Street, and 2106, 2150 E. Stella Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843410&GUID=A7CA2FC5-E57A-4F2A-AC01-DF2C607FB977&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26311519&GUID=A8362F72-A511-44ED-9413-E5790BDA9AC4"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322737&GUID=2FB0FACC-9593-471E-914F-0055CCD8DA94"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

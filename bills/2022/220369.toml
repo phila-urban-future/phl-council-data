@@ -1,0 +1,43 @@
+committee = "Committee of the Whole"
+file_created = "2022-04-28"
+file_number = "220369"
+file_year = "2022"
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Proposing an amendment to the Philadelphia Home Rule Charter relating to the reapportionment of Council districts; and providing for the submission of the amendment of the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5570937&GUID=A413C51C-66C6-4BF6-A4B2-680D17EAE230&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24987801&GUID=2B92CE28-EACA-48C7-9641-03F5EF0097CD"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

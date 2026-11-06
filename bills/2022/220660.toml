@@ -1,0 +1,95 @@
+committee = "Committee on Finance"
+file_created = "2022-09-15"
+file_number = "220660"
+file_year = "2022"
+final_action = "2022-11-03"
+index_terms = ["BUSINESS INCOME AND RECEIPTS TAXES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Bill No. 210284, entitled “An Ordinance Amending Chapter 19-2600 of The Philadelphia Code, entitled ‘Business Income and Receipts Taxes,’ by revising certain tax rates, under certain terms and conditions,” to fix a mistake in identifying the tax year to which a tax reduction applies, so that the tax reduction applies in FY2023, all under certain conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843382&GUID=13866A0B-53C7-4291-BC33-9D1B8BBA1CD1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-11-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26782327&GUID=4D51C644-082E-4C8B-817F-35A68DA7BC9C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608084&GUID=8017B4BD-FEB4-4ACF-8833-672451D13933"
+result = "Pass"
+seq = 1
+tally = "13:0"
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26372954&GUID=7AA9C6F3-76A9-45F4-988F-955939515B5B"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26534425&GUID=B41E1F25-BE18-4EFC-B88A-E798912ABA46"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26534426&GUID=504AFB4C-AF56-4887-8240-2DC78554C87E"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322720&GUID=AFEF3DC1-1E3B-4A48-9FD5-07559426A356"
+seq = 5
+
+[[code_sections]]
+section_ref = "19-2600 - Business Income and Reciepts Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608084&GUID=8017B4BD-FEB4-4ACF-8833-672451D13933"
+tally = "13:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

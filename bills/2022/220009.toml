@@ -1,0 +1,85 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220009"
+file_year = "2022"
+final_action = "2022-02-24"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter providing for the removal of gender-based references through the Charter; and providing for the submission of the proposed amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387292&GUID=31BF4A60-C570-4F39-9E15-B60572D36172&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415104&GUID=1CF4B6FA-8A85-4496-8B0C-FC38461436BD"
+result = "Pass"
+seq = 0
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481829&GUID=AC8C61B0-D5BA-49B5-B861-7FF2D7E1F963"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24351396&GUID=54942E4D-8A51-40F7-ADE6-9D1A7C9B9CC2"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24399658&GUID=248C2DD5-1981-43A7-91DE-50920A387753"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Law and Government"
+date = "2022-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24399659&GUID=F6E4D39E-0A8E-41AC-8CA2-43C84D4637D4"
+seq = 4
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 5
+
+[[roll_calls]]
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415104&GUID=1CF4B6FA-8A85-4496-8B0C-FC38461436BD"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0

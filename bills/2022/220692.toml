@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-15"
+file_number = "220692"
+file_year = "2022"
+final_action = "2022-09-29"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 3217, 3241, 3248, 3253, and 3257 N. 15th Street, 3305, 3333, 3340, 3342, and 3346 N. 16th Street, 3314, 3316, 3320, 3327, 3331, 3342, 3344, 3346, 3412 and 3414 N. 17th Street in the Eighth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843414&GUID=FC5C6BCA-199C-440B-B81F-6763C75DA76D&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26357627&GUID=3498C273-1934-4777-9569-8BF4095614AC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322741&GUID=3845ED9F-3C9A-4506-A919-27EDA9A6CD54"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

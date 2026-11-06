@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2022-09-29"
+file_number = "220769"
+file_year = "2022"
+final_action = "2022-11-17"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing Animal Husbandry Use on a certain location within an area bounded by Reservoir Drive, Fountain Green Drive, Kelly Drive, Girard Avenue, and 33rd Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5858961&GUID=15CB9BB3-B3FA-4944-9BC4-C1E8B8E67DDF&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26895099&GUID=AC899BBE-9B01-41F8-B8FA-0AD1DECBD24C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26709740&GUID=6515C97C-C790-4124-88D3-53C538CCE8BB"
+result = "Pass"
+seq = 1
+tally = "10:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26783553&GUID=6BB324F4-173F-4DD2-9A1B-6A552085A4E6"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26783584&GUID=8DF098F4-43B9-4E5D-AB18-D9E22AB6E22B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26783616&GUID=5C57889C-436F-45A2-8C8E-F99A08BAE6DB"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2022-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26468687&GUID=ABB2C694-55B2-4578-BF86-9BA37FC5B034"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2022-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26680130&GUID=909B7C7E-81EF-47F7-8011-00D1FC6B62DE"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2022-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26680131&GUID=2720E09F-4659-477E-8184-A19D9744CC62"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26426985&GUID=BE70B35F-91A9-4108-A10F-84ECEFB19FCE"
+seq = 8
+
+[[roll_calls]]
+date = "2022-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26709740&GUID=6515C97C-C790-4124-88D3-53C538CCE8BB"
+tally = "10:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gilmore_richardson = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+oh = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

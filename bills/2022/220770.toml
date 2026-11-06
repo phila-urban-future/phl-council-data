@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2022-09-29"
+file_number = "220770"
+file_year = "2022"
+final_action = "2023-01-26"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the measurements of zoning designations of certain areas of land located within an area bounded by Cottman Avenue, Oxford Avenue, Tyson Avenue, Rising Sun Avenue, Glenview Street, Bingham Street, Kerper Street, Rising Sun Avenue, Unruh Avenue, Martins Mill Road, City Boundary, and Hasbrook Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5858962&GUID=A9D2BA39-D4A4-4F45-AC90-73D8832AD4CE&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27340267&GUID=FCBC1C35-CB27-4B14-B91B-885EF32B6659"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162784&GUID=FBA09BBE-3601-406C-9750-334379A1EF5D"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173245&GUID=48A34D21-5BED-4143-AB37-49A222209D9A"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173247&GUID=0E0B6555-EAEA-4432-9129-466D058D1FE7"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173574&GUID=D9CB805D-25EF-4C35-B51B-8DE1F86C85A5"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26426986&GUID=AB2567B3-A20F-4ECA-9C9F-22E9F3CBAAD0"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162784&GUID=FBA09BBE-3601-406C-9750-334379A1EF5D"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

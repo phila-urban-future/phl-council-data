@@ -1,0 +1,48 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2022-02-03"
+file_number = "220078"
+file_year = "2022"
+index_terms = ["HEALTH CODE"]
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Amending Title 6 of The Philadelphia Code, entitled “Health Code,” to add a new Chapter 6-1400, entitled “Cumulative Impacts Assessment,” to provide for the identification of environmental justice communities and inclusion of cumulative impacts assessments as part of certain permit and license review and approval processes, to provide for the administration and enforcement of the cumulative impacts assessment approval process, and make certain technical changes; and amending Chapter 21-3000, entitled “Environmental Justice Reporting,” to further provide for certain powers and duties of the Env"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5437771&GUID=C0D32440-DB0F-427A-A8E7-F91A2DAD1797&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355396&GUID=2F185DE8-D8B8-49F2-9067-663E742617D5"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[code_sections]]
+section_ref = "Title 6 (inferred from title)"
+src = "inferred"
+title_num = "6"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2

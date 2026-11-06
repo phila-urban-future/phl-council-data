@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-12-01"
+file_number = "220960"
+file_year = "2022"
+final_action = "2022-12-08"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the creation of the Philadelphia Opioid Response Task Force."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5954089&GUID=BB27974C-6E52-41C3-BB5A-3EF8C78B12C2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26880079&GUID=90C251D9-0DBD-4D9C-876F-C10E0BF53366"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26905178&GUID=BB8684C2-1162-4382-A492-9B8EFBCE1AD2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2

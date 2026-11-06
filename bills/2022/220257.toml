@@ -1,0 +1,74 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-17"
+file_number = "220257"
+file_year = "2022"
+outcome = "died"
+prime_sponsor = "oh"
+status = "FAILED"
+title = "Urging the White House and United States Congress to work with NATO partners in establishing a limited no-fly-zone over humanitarian corridors in Ukraine."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5528222&GUID=325D2970-C28B-475B-BDBF-CD4CFD3B46BE&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2022-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24676661&GUID=F54CB562-2483-4CCA-B977-D40DAB119B1A"
+result = "Fail"
+seq = 0
+tally = "6:9"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24698810&GUID=86EAE4AD-E544-4967-AC87-D176873C8B39"
+seq = 1
+
+[[roll_calls]]
+date = "2022-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24676661&GUID=F54CB562-2483-4CCA-B977-D40DAB119B1A"
+tally = "6:9"
+
+[roll_calls.votes]
+bass = "Nays"
+brooks = "Nays"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Nays"
+gilmore_richardson = "Nays"
+green_derek = "Nays"
+gym = "Nays"
+jones = "Nays"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Nays"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

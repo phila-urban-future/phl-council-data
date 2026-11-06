@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-10"
+file_number = "220139"
+file_year = "2022"
+final_action = "2022-02-17"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Declaring March 6th as Lithuanian Independence Day in the City of Philadelphia in honor of its Restoration of the State Day on February 16th and Restoration of Independence Day on March 11th."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5452415&GUID=404B0D4C-1C61-495A-9874-86F3EBCDD899&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24368907&GUID=436F6431-C66C-41A5-90A0-916F07A19EF2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24393121&GUID=C3A66AA8-32F1-4F5D-BFA0-869719925EA9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

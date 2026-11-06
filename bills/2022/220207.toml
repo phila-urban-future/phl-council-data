@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-03"
+file_number = "220207"
+file_year = "2022"
+final_action = "2022-03-10"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing Darrell K. Choates Sr. for his ongoing success and contributions in fields of business and community development as CEO of the Choates Family of Companies LLC."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5475803&GUID=D22018B0-9732-4E08-9C48-3CC6D08FE3A7&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555410&GUID=7031B5EE-D7D4-4013-968C-1A86A48BA1FB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617194&GUID=2E9E6711-F9C9-459C-869D-5ED1F26370DA"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

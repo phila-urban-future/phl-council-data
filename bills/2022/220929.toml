@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-11-17"
+file_number = "220929"
+file_year = "2022"
+final_action = "2022-12-01"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2252 Hope Street (AKA Rear of 2251 N. Howard Street) in the Seventh Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5942255&GUID=808C8E7D-A39C-482E-B1D1-EB1D659D07A2&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26803484&GUID=3CD96774-0EEF-437C-8043-7173F5ACD507"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26818501&GUID=1E63863D-5FA0-4A5B-8B35-4E66D4F8DB71"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

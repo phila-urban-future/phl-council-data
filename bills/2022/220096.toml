@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-03"
+file_number = "220096"
+file_year = "2022"
+final_action = "2022-02-10"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Declaring “Philadelphia Stands with Ukraine” and urging the White House and the United States Congress to fully support Ukraine amid hostile acts and military build-up along its border from Russia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5437789&GUID=3C336386-542D-4EE2-BEFE-69E453B8548C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24324045&GUID=51C91984-59DC-4D0E-A73E-7209FBE227FD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355413&GUID=99D53AC4-43B2-4938-B327-1D58441F311D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

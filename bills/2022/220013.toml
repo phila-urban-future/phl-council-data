@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220013"
+file_year = "2022"
+final_action = "2022-02-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Seth Bluestein as City Commissioner, to fill out the unexpired term of a vacant seat in the Office of the City Commissioners."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387296&GUID=EABC8CF1-7052-41A3-A500-70F931CDE0D5&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24115878&GUID=AB222A27-AE34-4B49-A043-A4EA706B84FD"
+result = "Pass"
+seq = 0
+tally = "15:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 1
+
+[[roll_calls]]
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24115878&GUID=AB222A27-AE34-4B49-A043-A4EA706B84FD"
+tally = "15:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Nays"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

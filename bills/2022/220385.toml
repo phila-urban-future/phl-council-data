@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220385"
+file_year = "2022"
+final_action = "2022-05-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to various properties located in the Fifth Councilmanic District, including on the following streets: Monument street, N. Sydenham street, and N. 31st street, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641722&GUID=67D09FAB-A776-4BA3-8503-50D1BA84EBD2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25011340&GUID=4A3DC286-2560-4413-9365-5A54B0F7140C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038683&GUID=181039D1-55EC-467B-9FCC-AD24DF5625DC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

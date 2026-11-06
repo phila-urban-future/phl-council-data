@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220390"
+file_year = "2022"
+final_action = "2022-05-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2628 Titan Street and 2630 Titan Street in the Second Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641727&GUID=22B5C9BF-98C5-4AA5-86D8-2DB99A00166A&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25011344&GUID=5AE95E67-7C05-473F-81C7-2F2DE1D3CD1F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038689&GUID=A79367DF-805F-4599-8F3B-E9835D801F8E"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

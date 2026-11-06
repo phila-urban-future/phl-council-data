@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-04-21"
+file_number = "220340"
+file_year = "2022"
+final_action = "2022-04-28"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 3438 West Allegheny Avenue in the Fourth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such property pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5562955&GUID=84827E21-E012-439D-AA91-4BAE5C657ABD&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24903460&GUID=CC427253-3B4F-4150-932B-B53DB1988D4D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24936500&GUID=0FA09E0A-CC4D-4AEA-9E3A-C6639C05B88F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

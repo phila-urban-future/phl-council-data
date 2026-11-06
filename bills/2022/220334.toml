@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-04-07"
+file_number = "220334"
+file_year = "2022"
+final_action = "2022-04-21"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing and honoring Michael McGady and Matthew Mulholland - police officers in the 39th District - for their swift, lifesaving response to a fire in North Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5547704&GUID=0F0E809A-5D82-41B4-943F-97EABF4AE187&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24802071&GUID=143FEFE7-A7AA-4DFB-AB05-77412596B6C1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24895771&GUID=CBDF9D32-C4F7-4D46-9015-6CDA20E267C2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2

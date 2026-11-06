@@ -1,0 +1,66 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-20"
+file_number = "220859"
+file_year = "2022"
+final_action = "2022-10-20"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing Committee of Parks and Recreation to hold public hearings on the status of the City of Philadelphia’s Rebuild Initiative."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5892375&GUID=E32B5266-9033-4F77-8A1F-09E860F3CECD&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2022
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Parks, Recreation and Cultural Affairs"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26811692&GUID=D4548BE1-C013-46DB-B786-1B0B15E8E746"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Parks, Recreation and Cultural Affairs"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26879740&GUID=1B85F3A9-057E-4FC9-A96B-F3977CAF1746"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Parks, Recreation and Cultural Affairs"
+date = "2022-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26879741&GUID=3D96EEDB-5C0C-4047-A8D0-EADD162AE6C2"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26551709&GUID=196E3BC3-4A09-4114-803B-73AC7A772E87"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26582983&GUID=3C32FB7C-A553-4433-A549-952C89F9BC4E"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

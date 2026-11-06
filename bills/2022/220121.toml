@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-10"
+file_number = "220121"
+file_year = "2022"
+final_action = "2022-02-17"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Sophia Lee as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2023."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5452287&GUID=7726CB9A-BC29-42AB-A30D-3667C6849138&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24368891&GUID=9BAFD349-3E43-4FEA-80A3-0F066BA69928"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24393092&GUID=02B6E6C4-4A2A-4647-A7A4-6749AF588FF7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

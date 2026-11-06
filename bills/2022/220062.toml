@@ -1,0 +1,50 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-27"
+file_number = "220062"
+file_year = "2022"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter relating to age requirement to be eligible for election as City officers; and providing for the submission of the amendment of the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5396423&GUID=758592FB-894E-441D-BB10-5AE08B9B09DA&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24144364&GUID=F1E60D82-B479-4B9C-BCA7-19334BBCFA6A"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

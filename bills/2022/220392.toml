@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220392"
+file_year = "2022"
+final_action = "2022-05-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1210, 1212 and 1214 S. 27th Street, 2723, 2725, 2727, 2729, 2731, 2733, 2735, 2737 and 2739 Ingram Street, 2704, 2706, 2710, 2712, 2716, 2720, 2724, 2726, 2738 and 2740 Manton Street, 2705 and 2720 Oakford Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641729&GUID=09B7FBC6-E325-43B4-AE19-555A8A765EB4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25011346&GUID=F6261247-FD44-41D0-9988-C5DB04D6AC10"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038691&GUID=3676D623-B4EB-49FE-8C23-4508EE6D0B1D"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

@@ -1,0 +1,119 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220005"
+file_year = "2022"
+final_action = "2022-03-10"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Girard Avenue, 54th Street, Westminster Avenue, Haverford Avenue and 56th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387288&GUID=EF6F3F38-129D-484F-BA80-690D5B738EB8&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24746314&GUID=82199E22-58D4-43AC-A054-5E0743E69C65"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555630&GUID=04615F3A-B811-46D0-BFA3-A215C01D0BC4"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617151&GUID=81C6143D-BCCC-48A5-8138-DF2754D4252A"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617411&GUID=06FAAAF9-BFA1-4C27-959C-06758239A72F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617577&GUID=BC0E294A-900E-44BA-B438-0F6C4B7637D1"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2022-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24346741&GUID=8034AFE4-A492-487E-87CE-CB7E599AEABA"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2022-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24527544&GUID=35B7346C-37A4-42CE-83A3-1721DFF46BDF"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2022-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24527545&GUID=9FCEE8B9-1DED-475D-B348-787037E8172F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2022-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24527689&GUID=DB193863-8C46-4D7F-B70C-5DF8AD41D237"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555630&GUID=04615F3A-B811-46D0-BFA3-A215C01D0BC4"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

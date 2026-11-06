@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-03"
+file_number = "220206"
+file_year = "2022"
+final_action = "2022-03-10"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2919 N. 23rd Street located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5475802&GUID=8F61FCF1-1AEF-4E09-8300-A586D04CA70B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555409&GUID=35724BCF-C82D-43D1-BC47-215921E4E26B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617193&GUID=F07A8537-7C84-4794-AB88-539D1CFB8CD8"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

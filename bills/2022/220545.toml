@@ -1,0 +1,65 @@
+committee = "Committee of the Whole"
+file_created = "2022-05-26"
+file_number = "220545"
+file_year = "2022"
+final_action = "2022-06-23"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Chau Wing Lam to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5663744&GUID=99275FDE-4A55-4D25-9605-F9E1965A3AF2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714408&GUID=A8FDEECB-0F51-4BAD-B5AD-C04E2EB2055F"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671960&GUID=0DEB5BDE-AA50-43A1-B4FD-1DBBC0C66525"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25546614&GUID=6BA74330-7B93-4B0C-B2E2-C0EEA0BF293D"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25612255&GUID=82D21679-23DA-4CB1-AD67-E4167D48721C"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25612256&GUID=1D675F01-122E-4476-9BA3-1E1901189BC5"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-06"
+file_number = "220823"
+file_year = "2022"
+final_action = "2022-10-13"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 759, 761, 763, 773, 779, and 783 Pallas Street; 4041 Cambridge Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5866061&GUID=9148AC76-FB71-4735-88BB-9181BEAE3FE0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26444990&GUID=61CE660B-4AAE-4886-B87F-966AD8CB11EE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26469365&GUID=C27A19DE-2E0D-46EB-9D5B-1DC20DC85F22"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

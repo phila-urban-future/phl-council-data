@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-24"
+file_number = "220275"
+file_year = "2022"
+final_action = "2022-03-31"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Urging the White House to establish a process to swiftly admit displaced Ukrainians into the United States and grant refugee status to Ukrainian citizens."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5534600&GUID=972C586A-820B-4BC8-A8A2-FE531F009E73&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24714722&GUID=9CCBF7D3-745F-49C0-99D8-06C62B910FB2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24746388&GUID=B6A1549C-611C-4634-B641-8982F56E3B6A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 3

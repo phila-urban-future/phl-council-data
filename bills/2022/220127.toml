@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-10"
+file_number = "220127"
+file_year = "2022"
+outcome = "died"
+prime_sponsor = "domb"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter to provide for a limitation of Councilmembers’ terms in office to no more than four terms; and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5452293&GUID=C126B6BC-F254-4015-9EC9-EDA3FF83B185&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24393106&GUID=55716BBC-FF8B-4B7C-9092-2B49F39E7367"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 5

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-10"
+file_number = "220124"
+file_year = "2022"
+final_action = "2022-02-17"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2257 Hope Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5452290&GUID=D66372B9-63DB-483B-8021-6E8CA448BAF9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24368893&GUID=A7256555-544B-4086-AC4C-0C45DDE465B7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24393101&GUID=C5FF1BB4-FF19-40E1-AF2D-34549DF6DE52"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

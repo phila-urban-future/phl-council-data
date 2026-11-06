@@ -1,0 +1,29 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-09"
+file_number = "220578"
+file_year = "2022"
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Amending Chapters 19-1300 and 19-1800 of The Philadelphia Code, entitled, respectively, “Real Estate Taxes” and “School Tax Authorization,” by establishing a tax rate for City real estate tax and authorizing and establishing a tax rate for School District real estate tax; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5688750&GUID=CE0C6D25-FA94-4CDD-91DD-5B5CCF392B04&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes, 19-1800 - School Tax Authorization"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1

@@ -1,0 +1,75 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-12"
+file_number = "220430"
+file_year = "2022"
+final_action = "2022-05-19"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the United States Congress to pass the Judiciary Act of 2021, to restore the integrity of the United States Supreme Court by adding four new seats."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5651394&GUID=4EA08181-BC12-48A3-93E6-1F60604025D6&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25438191&GUID=A4989926-3D25-48E2-B324-12F5D77D2785"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25464413&GUID=1EA32675-0EAD-49C9-B030-23FB61B48AB7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7

@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-24"
+file_number = "220169"
+file_year = "2022"
+final_action = "2022-03-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 809 W. Firth Street and 2955 N. 8th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5465759&GUID=A4B7F40F-6E7D-4BAA-AA7E-E7A079F25DC5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24498247&GUID=59B75D32-C130-4946-B8E5-2A87840203E1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24528329&GUID=FA777158-289B-415D-98C8-F38CBD1F0A02"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

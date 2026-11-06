@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-17"
+file_number = "220146"
+file_year = "2022"
+final_action = "2022-02-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the conveyance of an interest in and the assignment of the redevelopment agreement for 3252 Germantown Avenue located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-600 of The Philadelphia Code as it pertains to dispositions of surplus property under Chapter 16-400 and 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5458693&GUID=9A6A17F6-8C16-4F05-BB70-2F0B252CB527&Options=Advanced&Search="
+work_kind = "contract"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415091&GUID=F505D164-191E-4195-95AC-63334781DEE8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481787&GUID=D7AB6A77-84F4-48A9-B0A2-7107AC14A824"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,146 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220003"
+file_year = "2022"
+final_action = "2022-02-10"
+index_terms = ["REDISTRICTING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Chapter 20-500 of The Philadelphia Code, entitled “Councilmanic Districts,” by revising the boundaries of the Councilmanic Districts, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387286&GUID=8DC69235-A42D-4BAB-8EF1-33FC9767B221&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24390639&GUID=0C8D5A1C-9710-4E37-84FC-8C3C653EEBAE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24324034&GUID=98BA039D-C5E8-4C30-A54D-7543D15CC925"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355379&GUID=5FC302D2-7ADF-4034-8351-FB06AB949CAD"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355414&GUID=A55CED8E-F791-4300-AA94-4577F32A1EA6"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355421&GUID=5CB30763-9158-4DB7-804A-305327B95D7C"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2022-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24100743&GUID=B6E748F3-1E17-489A-AC8F-F887474DAD3D"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2022-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24312920&GUID=2B0FE616-3CBD-460D-9767-BEB0DA92E7BC"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2022-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24312921&GUID=F355612C-0B87-4489-A24A-4DA35A907528"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2022-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24312922&GUID=A5112E56-94DB-40F3-BE6D-1E71856DB08B"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2022-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24053906&GUID=F9B25AB8-7A73-4E50-BC8E-DEE61DA2DBCC"
+seq = 9
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2022-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24100589&GUID=7093D018-0B27-4674-9329-589C39BE09AB"
+seq = 10
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2022-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24100593&GUID=B0D3EE5D-349A-4822-9342-5271FE2B2D7A"
+seq = 11
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 12
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[roll_calls]]
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24324034&GUID=98BA039D-C5E8-4C30-A54D-7543D15CC925"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

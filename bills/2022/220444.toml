@@ -1,0 +1,120 @@
+committee = "Committee of the Whole"
+file_created = "2022-05-19"
+file_number = "220444"
+file_year = "2022"
+final_action = "2022-06-16"
+index_terms = ["REDISTRICTING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Chapter 20-500 of The Philadelphia Code, entitled “Councilmanic Districts,” by revising the approximate population in each of the Councilmanic Districts to include state and county prisoner data, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5657753&GUID=40C297DA-E4DF-4A82-8063-3BC1A3E41295&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-08-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26314187&GUID=49A6985B-5AB8-43E3-81D8-D2A8A32A17A0"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646212&GUID=5E738040-4867-4B36-8762-58AA8D4E0F9C"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671958&GUID=F33A1F6F-3761-4705-AFAF-D22EF4F6FC90"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672082&GUID=6D7402DC-298C-49D4-90B3-111F1F6C2684"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672899&GUID=DD703E3D-C1FD-40E7-8B44-48049BAA8030"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25546607&GUID=00247151-9729-4B32-A59A-B130006C82BD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25612239&GUID=8850C19B-4609-4418-BB67-A21CEADE9DD7"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2022-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25612240&GUID=88DDB13C-6C5C-4318-9599-68BCCA79F48A"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25507871&GUID=FDCBFE7A-CF1D-4913-9642-84D99391129B"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[roll_calls]]
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646212&GUID=5E738040-4867-4B36-8762-58AA8D4E0F9C"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

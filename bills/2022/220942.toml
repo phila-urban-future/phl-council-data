@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2022-12-01"
+file_number = "220942"
+file_year = "2022"
+final_action = "2023-01-26"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designation of certain areas of land located within an area bounded by Parkside Avenue, 49th Street, Jefferson Street, and 48th Street (extended)."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5954522&GUID=1400E08B-A22A-422F-B691-4EA32F6DDE29&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27340339&GUID=5BBD299F-E6D7-40CF-86E1-83FFC8C7FA04"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162785&GUID=A8A76E1B-4BBE-419A-AA12-2E60C49C7C43"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173246&GUID=1E6ACA0D-51EA-477B-AE7B-576037912F74"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173248&GUID=4BA8ED4B-135F-44E7-A2B7-82D538514CAE"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173575&GUID=448EC7C1-04E2-47D0-9EDD-75E80A47F289"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26905162&GUID=DF4B2BC8-8FE8-4B1C-A7F1-BCF83AB8AE01"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-19"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-12-01"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162785&GUID=A8A76E1B-4BBE-419A-AA12-2E60C49C7C43"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

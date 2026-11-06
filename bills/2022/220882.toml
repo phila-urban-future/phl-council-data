@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-27"
+file_number = "220882"
+file_year = "2022"
+final_action = "2022-11-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 911, 913, 915, 919, 921, 923, and 925 W. Auburn Street, 3812, 3826, 3834, 3846, 3850, and 3861 N. Camac Street, 2317 Ridge Avenue, and 1436 N. 17th Street in the Fifth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5899629&GUID=15A5A15E-E6AE-4370-B19C-60CD9643AAFD&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608077&GUID=E42C1A0D-5FD5-40B4-9C9B-6309074A03EE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26679337&GUID=08AEB530-AB4F-426F-9D6C-419AD660BB28"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

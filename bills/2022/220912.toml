@@ -1,0 +1,67 @@
+committee = "CITY COUNCIL"
+file_created = "2022-11-17"
+file_number = "220912"
+file_year = "2022"
+index_terms = ["RESIDENCY REQUIREMENTS"]
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Amending Section 20-101 of The Philadelphia Code (“Residence Requirements”) to revise the residence requirement for appointment to civil service City employment, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5942238&GUID=562B8388-00EE-41B4-B31F-043C4CABBAD6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26818491&GUID=892CCAAC-CBDC-491E-937C-7799480F0387"
+seq = 0
+
+[[code_sections]]
+section_ref = "20-101 - Residence Requirements"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 6

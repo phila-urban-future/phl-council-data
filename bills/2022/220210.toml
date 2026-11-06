@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-03"
+file_number = "220210"
+file_year = "2022"
+final_action = "2022-03-10"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Calling on the City of Philadelphia to terminate all contracts and financial ties with Russian businesses and investments."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5475806&GUID=B34DD7D2-DCF1-478B-9A58-CF7BC30C4B2B&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555412&GUID=7F9176EA-EE34-42AE-BCA9-A44FC278DC45"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617197&GUID=1F00525E-EDB9-4865-A8AA-02963066880F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

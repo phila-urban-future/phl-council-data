@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-26"
+file_number = "220546"
+file_year = "2022"
+final_action = "2022-06-09"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon situate in the Seventh Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5663745&GUID=8DC05CFF-5308-4F96-B112-88D6E34A48FC&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25522548&GUID=7CEB57DF-12B3-4667-A797-EB78AFD7DB89"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

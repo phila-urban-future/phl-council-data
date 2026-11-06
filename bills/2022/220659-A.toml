@@ -1,0 +1,116 @@
+committee = "Committee on Finance"
+file_created = "2022-09-15"
+file_number = "220659-A"
+file_year = "2022"
+final_action = "2022-11-03"
+index_terms = ["WAGE AND NET PROFITS TAX"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Bill No. 220401, entitled “An Ordinance Amending Chapter 19-1500 of The Philadelphia Code, entitled ‘Wage and Net Profits Tax,’ by revising certain tax rates, under certain terms and conditions,” to correct a typographical error in stating the period in which a reduction in the resident Net Profits Tax rate is applicable."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5843381&GUID=854275BE-132C-466E-BF61-13912DD0CAD5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-11-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26782326&GUID=986E2562-61B9-4183-A3E9-18D4991329AB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608082&GUID=FF944B10-DF16-44EF-9E6A-89C9A5C52EDD"
+result = "Pass"
+seq = 1
+tally = "13:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26568105&GUID=49225CFC-7C33-4D27-8326-7460BF32BBAC"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26679757&GUID=0F7F0BCF-65AA-4487-BA64-1EB47EC9F276"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26679758&GUID=378D6BD6-4C1A-424E-88FB-A62692024420"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26372953&GUID=F8054669-48B3-42BC-B7D9-C0FC701694A7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26534423&GUID=5DD67A34-4558-4256-B664-71A61572811F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2022-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26534424&GUID=7FC5A13D-6C7D-4F6D-8146-D561B692501D"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26322719&GUID=885FCE2A-6BB0-4579-931D-1802D508A99A"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1500 - Wage and Net Profits Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2022-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26608082&GUID=FF944B10-DF16-44EF-9E6A-89C9A5C52EDD"
+tally = "13:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

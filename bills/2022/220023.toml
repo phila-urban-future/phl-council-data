@@ -1,0 +1,68 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220023"
+file_year = "2022"
+final_action = "2022-01-27"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Proclaiming May 2, 2022 as John Fryer Day in the City of Philadelphia for his contributions to Philadelphia and the LGBTQ Community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387306&GUID=AF207459-087F-4E85-9EB1-958179CFC9CE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24072268&GUID=653CA9A0-E5A0-4075-98E9-A78CD3A82C89"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 6

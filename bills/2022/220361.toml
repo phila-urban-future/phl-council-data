@@ -1,0 +1,112 @@
+committee = "Committee on Law and Government"
+file_created = "2022-04-28"
+file_number = "220361"
+file_year = "2022"
+final_action = "2022-06-09"
+index_terms = ["POLITICAL CONTRIBUTIONS"]
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ENACTED"
+title = "Amending Chapter 20-1000 of The Philadelphia Code (“Political Contributions and Expenditures”) to revise provisions and to make technical changes; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5570929&GUID=432A594F-8DBA-470F-AB0B-6D3605CD0945&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25771254&GUID=9115B476-0E49-44F6-8998-48943E39A30A"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25522468&GUID=2F2CADFB-56A8-4133-845C-6CF70A0915F6"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24987798&GUID=06F82B65-3464-4ED6-8A94-694B2F2C393E"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+seq = 4
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2022-05-23"
+seq = 5
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2022-05-23"
+seq = 6
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2022-05-23"
+seq = 7
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2022-05-23"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[roll_calls]]
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25522468&GUID=2F2CADFB-56A8-4133-845C-6CF70A0915F6"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

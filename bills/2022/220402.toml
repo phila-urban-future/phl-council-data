@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220402"
+file_year = "2022"
+final_action = "2022-05-05"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Authorizing Council’s Special Committee on Child Separation in Philadelphia to hold public hearings regarding its final report of findings and recommendations."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641739&GUID=C8AEBE63-7B2D-4EBC-B024-06C0DCBF1711&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2022
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Special Committee on Child Separation In Philadelphia"
+date = "2022-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25493953&GUID=0AD9B996-6ACA-463C-8E15-46205EEAF410"
+seq = 0
+
+[[actions]]
+action = "REPORT ISSUED"
+body = "Special Committee on Child Separation In Philadelphia"
+date = "2022-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25563589&GUID=C982F454-0357-47F2-A95C-D1ADF3B1C7F7"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Special Committee on Child Separation In Philadelphia"
+date = "2022-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25563590&GUID=476C41F3-A0CF-4D67-8545-BF8FABE7EA53"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25000216&GUID=782017AD-CAC0-4C87-B993-80E4630C24E5"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038702&GUID=2DB4E7B2-D76F-40B8-8B54-9A350F35EBD5"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-03"
+file_number = "220088"
+file_year = "2022"
+final_action = "2022-02-10"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3215, 3217, 3221, 3223 Shelbourne Street; 901, 905 E. Westmoreland Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5437781&GUID=95DBAE3E-30B9-4EE3-A84A-B748B8D0027F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24324039&GUID=E7A441DB-B687-4F7B-A087-003BF6AAF8D1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355402&GUID=7D489615-ED33-4BD3-9858-F69A16FDF3BA"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-09"
+file_number = "220582"
+file_year = "2022"
+final_action = "2022-06-16"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to 2342 North Twenty-seventh street, 2344 North Twenty-seventh street, 2346 North Twenty-seventh street, and 2348 North Twenty-seventh street located in the Fifth Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5688760&GUID=D4627E27-C01C-4ECF-AF7D-A27CFA712DB4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646189&GUID=898B856C-9328-4663-A74B-0992D6575ED3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671825&GUID=16ACA657-9B81-46B0-9ED1-4EE0E5F5F699"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

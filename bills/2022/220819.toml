@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-06"
+file_number = "220819"
+file_year = "2022"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Housing, Neighborhood Development, and the Homeless to hold public hearings examining MV Realty of Pennsylvania LLC and their Homeowner Benefits Agreement and the impact these agreements may have on Philadelphia homeowners."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5866057&GUID=A8C9BDBD-A148-43C2-BDEB-0FD0FBCD57FD&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2022
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2022-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26898032&GUID=84F23B64-9AB6-4E28-BF9C-6692003F917C"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2022-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26959222&GUID=2FE2E9E9-DAC2-4B44-AE02-79CC24458112"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2022-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26959223&GUID=CA9DF7D6-7417-4C81-83F3-2133DDC28C3B"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26430456&GUID=7848D96B-D6AA-499B-AD10-7EF0D40FE863"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26469360&GUID=D2174443-8B57-4EBB-B97A-F3A6D6704C95"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

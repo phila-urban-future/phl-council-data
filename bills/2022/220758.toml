@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-22"
+file_number = "220758"
+file_year = "2022"
+final_action = "2022-09-29"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1834, 1837, 1840, 1846 and 1848 S. Allison Street, 4322 Lancaster Avenue, 767, 769 and 771 Pallas Street, 5517 Paschall Avenue, 3909 Wallace Street, 642 N. 39th Street and 713 N. 43rd Street in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5848969&GUID=4D0B4480-2D13-46DD-94DB-4521EF2D6099&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358081&GUID=54E9FD7A-66A2-4F89-841A-543F27313DCF"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26358934&GUID=EDD317A6-48DF-44A3-A9A2-2ED8E69E0C5F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

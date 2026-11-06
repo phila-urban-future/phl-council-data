@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-23"
+file_number = "220635"
+file_year = "2022"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to The Philadelphia Home Rule Charter relating to the creation of the Prison Oversight Board; and authorizing the appropriate officers to publish notice and to make arrangements for the special election; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5709187&GUID=170946C8-1365-4E96-9B72-D025C5C00551&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25815622&GUID=BED9ED82-4562-4C6E-9613-CF9119283887"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3

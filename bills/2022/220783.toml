@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-29"
+file_number = "220783"
+file_year = "2022"
+final_action = "2022-11-17"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1952 S. Redfield Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5858975&GUID=AB3ACF48-0DAB-4CF6-99C0-F535F0C9D76F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26709156&GUID=F678C0A7-0B7B-4194-A316-EDCABA4D9CC9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26426991&GUID=02FBB6D9-4E2B-47F5-A802-FCAECEC3B6BE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

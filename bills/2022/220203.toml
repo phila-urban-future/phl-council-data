@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-03"
+file_number = "220203"
+file_year = "2022"
+final_action = "2022-03-10"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to various properties located in the Third Councilmanic District, including on the following streets: Brandywine street, Olive street, Melon street, N. Shedwick street, Wallace street, N. 33rd street, and N. 35th street, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5475799&GUID=34E384C6-96A5-420B-A21D-149DFF8DC26F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555406&GUID=034EE342-9BFE-49BA-B4C8-7787C7F9720B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617188&GUID=817F185D-B59E-45F5-A1FE-39A1A910959E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

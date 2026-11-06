@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-16"
+file_number = "220604"
+file_year = "2022"
+final_action = "2022-06-23"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house numbers and street addresses as 1535 North Thirty-third street, 1601 North Thirty-third street, 1603 North Thirty-third street, 1605 North Thirty-third street, 1607 North Thirty-third street, 3201-3207 West Oxford street, 3216 West Oxford street, and 3225-3231 West Oxford street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Habitat for Humanity Philadelphia, Inc"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5699344&GUID=D1FB2970-3ECA-4CB7-9A4F-AB5BCEED90BB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714410&GUID=271DDA60-106A-48EB-837E-5AB45EDA4F6A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25740177&GUID=F194291A-0AB0-4A47-9457-1A85447F5597"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

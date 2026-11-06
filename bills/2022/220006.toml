@@ -1,0 +1,161 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-20"
+file_number = "220006"
+file_year = "2022"
+final_action = "2022-02-24"
+index_terms = ["TAX CREDITS"]
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ENACTED"
+title = "Amending Chapter 19-4000, entitled “Income Inequality Initiative - Earned Income Tax Credit,” by requiring employers to provide notification to workers regarding the availability of certain additional federal and City tax benefit programs and extending the Department of Revenue’s notification and reporting requirements to such additional tax benefit programs; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5387289&GUID=78A6DC33-A3EB-424E-868C-A28DB223FAEE&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24610050&GUID=F9426CF6-EE13-40F5-AC8B-D225492E1FD2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415078&GUID=1FBBC55E-C957-4CCA-863D-8A311947D3E6"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481824&GUID=2EA8B7A7-2439-4811-8E84-6929C6AEA1E0"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481859&GUID=7D92CA07-23AD-45A5-A5CF-3AC1F386DDCB"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-02-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24481873&GUID=A3E1E681-B4E6-4433-B561-BDEF719B8A04"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2022-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24357896&GUID=687A6487-B758-4830-9A76-277590FEB65F"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2022-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24403598&GUID=E6C96043-2E6A-4353-921B-DD9F27C77A87"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2022-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24403599&GUID=66D1E051-215F-471B-B3B2-FED8E546FE61"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2022-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24403604&GUID=10873B54-47BD-4613-BF1D-6C9E4AF59D2E"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2022-02-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24415078&GUID=1FBBC55E-C957-4CCA-863D-8A311947D3E6"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 7

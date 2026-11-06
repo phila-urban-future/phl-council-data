@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-23"
+file_number = "220651"
+file_year = "2022"
+final_action = "2022-09-15"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Confirming approval of Resolution No. 210976, adopted December 9, 2021, authorizing the Philadelphia Land Bank to dispose of 1739 S. 5th Street; 1919 S. 6th Street; 2612 S. 9th Street; 411, 418, 424, 432-34, 624, 626 Cantrell Street; 424, 426 Mercy Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5709203&GUID=8BA93190-E9CD-487F-9A18-F6940A386ED2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25768464&GUID=E8AC7DB3-E8E5-4C86-9D24-4E8EB8A3DD0D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25815636&GUID=39101876-A600-4094-A929-886674E43C2E"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

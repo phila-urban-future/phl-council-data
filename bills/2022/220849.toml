@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-20"
+file_number = "220849"
+file_year = "2022"
+final_action = "2022-10-27"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1510, 1512, 1514, 1520-26, 1530, 1532-34, 1538, 1540, 1542, 1548, 1552, 1554, 1556, 1558, 1563 N Darien Street, 1526, 1528, 1540 N. 8th Street, 1501-13, 1529, 1545, 1549, 1551 N. 9th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5892365&GUID=DD796984-908E-4427-B5C4-2884E9573998&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26567923&GUID=66A2604B-3E2B-466A-A305-5CB52B357740"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26582964&GUID=FC433764-A279-4445-B0C6-148FD45EE6A7"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

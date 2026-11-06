@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-23"
+file_number = "220636"
+file_year = "2022"
+index_terms = ["BODY ARMOR", "PUBLIC SAFETY"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Adding a new Section 9-649 of The Philadelphia Code, entitled “Sale of Body Armor,” to require sellers of body armor to maintain and submit records regarding sales to Philadelphia residents; and adding a new Section 10-843 of The Philadelphia Code, entitled “Possession, Sale, and Transfer of Body Armor,” to require Philadelphia residents to register certain body armor with the City; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5709188&GUID=88B4A245-3A50-429B-8EF3-671C5243F780&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25815626&GUID=E71C8C0F-7477-4F8E-85E8-AE5E5A007DAE"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 10 (inferred from title)"
+src = "inferred"
+title_num = "10"
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0

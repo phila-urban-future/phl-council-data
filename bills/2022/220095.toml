@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2022-02-03"
+file_number = "220095"
+file_year = "2022"
+final_action = "2022-02-10"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Calling on the City of Philadelphia to explore ways to assist residents in maintaining the infrastructure of their property."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5437788&GUID=87605DF7-268C-44DD-B4A0-E96C97546992&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24324044&GUID=285A8C10-1086-4E13-9FB3-89D320AB05C2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24355412&GUID=4C3313E3-E40C-4731-AB8B-D6879CA415EF"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

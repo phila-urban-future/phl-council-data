@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-10-06"
+file_number = "220822"
+file_year = "2022"
+final_action = "2022-10-13"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 239 N. Paxon Street; 5804 Hazel Avenue in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5866060&GUID=E979FFB7-4511-4867-A5D4-A96952B7AFED&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26444989&GUID=539142CE-E309-4207-B6EF-43F5209F2372"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26469364&GUID=CEABBC42-2981-4C21-9930-09CD0B5FB4F4"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

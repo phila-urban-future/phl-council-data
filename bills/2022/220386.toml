@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220386"
+file_year = "2022"
+final_action = "2022-05-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the Fifth Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641723&GUID=329227F6-1688-4678-AE06-C58EB8EC3A5A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25011341&GUID=E43A1043-401D-4FED-ACF8-FD60DC0A0953"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038684&GUID=519A37CC-41C0-432B-BDAD-7315D93F719F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

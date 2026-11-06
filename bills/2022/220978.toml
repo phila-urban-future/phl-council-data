@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-12-08"
+file_number = "220978"
+file_year = "2022"
+final_action = "2022-12-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to various properties located in the Fifth Councilmanic District, including on the following streets: Clifford street, Cecil B. Moore avenue, North Darien street, Morse street, North Eighth street, North Ninth street, North Tenth street and North Thirty-first street, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5962039&GUID=6BD9B891-1D7E-454E-A6B6-C9F9267CBB48&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932555&GUID=6B7EFCCC-E72A-46B9-9DF9-D63D0BA818FC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26949314&GUID=43DE6FA5-4C19-4500-AE6C-B237BFB292D1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

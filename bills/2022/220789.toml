@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-09-29"
+file_number = "220789"
+file_year = "2022"
+final_action = "2022-10-06"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2843-2861 Janney Street and 2842-2860 Weikel Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5858981&GUID=EAD2980F-2FE6-4660-8ED7-AE3A5ED7B86A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26401364&GUID=44693994-FB23-44BB-AAF7-CE4B04BC9C6C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26427001&GUID=59F30972-CCAB-411A-9F4D-6C8875A52D0F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

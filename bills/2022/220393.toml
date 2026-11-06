@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-05"
+file_number = "220393"
+file_year = "2022"
+final_action = "2022-05-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1543 S. Dover Street, 1545 S. Dover Street, 1547 S. Dover Street, 1549 S. Dover Street, 1551 S. Dover Street, 1553 S. Dover Street, 1554 S. Dover Street, 1555 S. Dover Street, 1540-54 S. Myrtlewood Street, and 1546 S. 30th Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5641730&GUID=F7262E44-F495-4B90-8B63-3B97923CF605&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25011347&GUID=C5BBAA56-316C-4E95-8DCB-5A00968A6B45"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25038692&GUID=07EF4CCC-D446-4D06-9F4A-BE2F0C51E7F7"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

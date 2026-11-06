@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-27"
+file_number = "220055"
+file_year = "2022"
+final_action = "2022-02-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1001 W. Arizona Street, 1003 W. Arizona Street, 1005 W. Arizona Street, 1005 W. Cumberland Street, 1007 W. Arizona Street, 1009 W. Arizona Street, 1011 W. Arizona Street, 1013 W. Arizona Street, 1019 W. Arizona Street, 1021 W. Cumberland Street, 2325 N. 10th Street, 2335 N. 10th Street, 2337 N. 10th Street, 2346 N. 10th Street, 2347 N. 10th Street, 2419 N. 10th Street, 2440 N. Delhi Street, 2444 N. Delhi Street, 924 W. York Street, 932 W. York S"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5396416&GUID=B8CFA909-4F06-4B23-93A7-024DDF84CD1D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24115934&GUID=AA3A8990-4E74-4170-9978-AE2A7FF06C47"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24144351&GUID=E13964EA-8D48-4316-8BAB-165648641F6D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

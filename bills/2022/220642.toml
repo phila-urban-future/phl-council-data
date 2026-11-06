@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-23"
+file_number = "220642"
+file_year = "2022"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "gym"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter to provide for the creation of an independent Prison Oversight Board, and to provide for the composition, powers, and duties of the Board; and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5709194&GUID=0A743A99-1705-42C6-BD42-047FD70E4729&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25815623&GUID=04C0467E-D5EA-402E-8316-3A0B2E719920"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3

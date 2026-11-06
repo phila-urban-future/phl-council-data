@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-12-15"
+file_number = "221022"
+file_year = "2022"
+final_action = "2022-12-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing City Council’s Committee on Fiscal Stability and Intergovernmental Cooperation to hold public hearings to discuss the status of the City’s recovery from the COVID-19 pandemic."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5969583&GUID=525E4A76-1197-4B52-B7E9-B30023CF0817&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26965715&GUID=90555830-9F10-4496-BFE5-ECDDD20F6B16"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27014186&GUID=BC75F241-00C6-42BA-BF5B-1443CF85D9D3"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

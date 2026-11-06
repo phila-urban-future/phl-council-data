@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-04-21"
+file_number = "220339"
+file_year = "2022"
+final_action = "2022-04-28"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Debra McCarty to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5562954&GUID=233F75AD-02E4-4C69-B06A-345ACB3B0FEB&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24903459&GUID=C9F2D9EF-0867-4CD4-9FF0-FC89226434FB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-04-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24936497&GUID=CBCE713D-78CD-4691-9C85-4CFC65C0921D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

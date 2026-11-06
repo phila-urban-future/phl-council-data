@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-09"
+file_number = "220598"
+file_year = "2022"
+final_action = "2022-06-16"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Supporting the Coordinating Entity of the United States Semi quincentennial in Philadelphia (PHILADELPHIA250)."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5688776&GUID=CAFE401B-0EEC-4B41-A41D-7C8061157949&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646203&GUID=ED7586BD-B0AF-4460-8837-EA235216DC91"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671848&GUID=DCFBC1DA-3369-4EBF-9E2E-31650462A012"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

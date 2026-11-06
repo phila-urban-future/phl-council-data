@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2022-04-28"
+file_number = "220368"
+file_year = "2022"
+final_action = "2022-04-28"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing hearings regarding the operations of Philadelphia Gas Works, including but not limited to, its facilities, workforce and the sustainability and diversification of its products and services."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5570936&GUID=A0D46F2E-07DD-4770-B0F1-728E1DDDDB99&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24948107&GUID=A5889B67-EE92-4F1C-B816-54070C911DBD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24987800&GUID=5A503A6F-9C49-419A-9EF7-6D46DCD08AA7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

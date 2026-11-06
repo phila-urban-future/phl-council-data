@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-03-03"
+file_number = "220209"
+file_year = "2022"
+final_action = "2022-03-10"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing and commemorating the 500th Anniversary of the arrival of Christianity in the Philippines with the theme “Gifted to Give.”"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5475805&GUID=40663981-33D2-4C2E-A355-7C8A930E5959&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555411&GUID=D6EC778E-476F-4CC5-9C6D-62B0B6207B73"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617196&GUID=9F0C9E0C-5B45-4F54-A175-CCFC4AFA73B8"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

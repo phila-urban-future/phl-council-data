@@ -1,0 +1,113 @@
+committee = "Committee on Finance"
+file_created = "2022-05-26"
+file_number = "220510"
+file_year = "2022"
+final_action = "2022-06-23"
+index_terms = ["AGREEMENTS", "CITY TREASURER"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment agreement with Citizens Bank of Pennsylvania for provision of payroll banking services to the City, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5663696&GUID=63A11698-CB3D-4917-982B-E26C78CFD794&Options=Advanced&Search="
+work_kind = "contract"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-06-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25782713&GUID=7C87877B-4A62-433A-88E2-7797C11F05A8"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714775&GUID=891C98B3-CDAE-43DA-AA2C-2739CEA10C4F"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25732151&GUID=25699F39-CFEB-4D93-A912-96CF8E0F420E"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25740070&GUID=B803B80E-12E5-413E-9C32-77300C98266A"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25740145&GUID=8C555B5B-F126-4F3D-8120-0917B49CA670"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25546966&GUID=93892416-8673-4847-A069-7E8D1D4ABA3E"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25653794&GUID=22362E78-9E35-4F9D-898B-078EAD8810C7"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25653795&GUID=3F944E31-C8D0-4E0F-AFA9-8BC1610759C1"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+seq = 8
+
+[[roll_calls]]
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714775&GUID=891C98B3-CDAE-43DA-AA2C-2739CEA10C4F"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

@@ -1,0 +1,43 @@
+committee = "CITY COUNCIL"
+file_created = "2022-01-27"
+file_number = "220047"
+file_year = "2022"
+index_terms = ["ETHICS"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Amending Chapter 20-600 of The Philadelphia Code (“Standards of Conduct and Ethics”) to amend definitions, further address conflict of interest and related rules, and revise disqualification and notification rules, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5396408&GUID=6313B0FC-C117-4FE7-BB17-27CF88E51E77&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24144359&GUID=DA3AF985-D349-45E4-8980-3DC198637FD7"
+seq = 0
+
+[[code_sections]]
+section_ref = "20-600 - Standards of Conduct and Ethics"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2

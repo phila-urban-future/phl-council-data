@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2022-05-19"
+file_number = "220460"
+file_year = "2022"
+final_action = "2022-05-26"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2453 N. Carlisle Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5657769&GUID=25CAFAE3-A8CA-48BF-87F2-D3A1430B8816&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25507874&GUID=752EC628-3524-4EA1-B05D-3D8ACECA9D65"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

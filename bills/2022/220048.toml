@@ -1,0 +1,43 @@
+committee = "Committee of the Whole"
+file_created = "2022-01-27"
+file_number = "220048"
+file_year = "2022"
+index_terms = ["PUBLIC FINANCING OF CAMPAIGNS"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = "Amending Title 20 of The Philadelphia Code, entitled “Officers and Employees,” to add a Chapter establishing a system for public financing of political campaigns and to make other conforming changes; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5396409&GUID=57C25914-A561-498F-89E1-9F04016DE095&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2022
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24144360&GUID=12FEA918-3C4C-4EBC-840D-14B3EDDC4B54"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2

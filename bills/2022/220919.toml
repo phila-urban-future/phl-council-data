@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2022-11-17"
+file_number = "220919"
+file_year = "2022"
+final_action = "2022-12-15"
+index_terms = ["ZONING", "Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designation of certain areas of land located within an area bounded by Henry Avenue, Roosevelt Boulevard Extension, Scotts Lane, and Indian Queen Lane."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5942245&GUID=150338B6-9070-4DEB-A97E-47F9245CBB19&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-01-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27136730&GUID=CFA89F99-3259-4D38-939B-B11DB5C321BC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932572&GUID=40366BA3-29B7-4CFD-87C8-47EE400E8337"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947242&GUID=3220138A-DC3F-41DE-BE19-98F1B1398378"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947410&GUID=2885D370-A692-4B8D-A7D9-E93D6F71B794"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26947430&GUID=A6E4E5F9-8A92-459A-82F5-A7E7D59657FE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26818500&GUID=2F64BB47-718D-417A-9B70-EC5E2A1AED15"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2022-12-06"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-11-17"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2022-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26932572&GUID=40366BA3-29B7-4CFD-87C8-47EE400E8337"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

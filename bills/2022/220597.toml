@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2022-06-09"
+file_number = "220597"
+file_year = "2022"
+final_action = "2022-06-16"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Also naming South 13th Street, between Spruce and Locust Streets, as “Jeff Guaracino Way” for his lifelong commitment to Philadelphia and the surrounding counties."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5688775&GUID=E8563669-26B4-4071-B14C-DF647983FD0E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646202&GUID=EEBC9F05-9345-440B-8034-5F191293E8A8"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25671847&GUID=6A3575C5-E0FB-4043-A8D8-F5B1F47E725C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2

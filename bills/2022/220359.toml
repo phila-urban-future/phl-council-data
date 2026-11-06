@@ -1,0 +1,81 @@
+committee = "Committee on Finance"
+file_created = "2022-04-28"
+file_number = "220359"
+file_year = "2022"
+final_action = "2022-05-26"
+index_terms = ["ENERGY CONSERVATION", "STREET LIGHTING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City of Philadelphia to enter into a guaranteed energy savings contract for the evaluation and implementation of energy conservation and efficiency measures designed to reduce energy, or other measurable consumption or operating costs of the City’s municipal street lighting system, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5570927&GUID=74FB370A-E358-4761-8531-D15E78A5A62F&Options=Advanced&Search="
+work_kind = "contract"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25609300&GUID=144194C8-DCA4-4A6C-A389-A9C860AD0F9E"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2022-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25507914&GUID=8B16627E-EB16-4BD0-B395-7920308C113C"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25507917&GUID=2E34958E-D5FF-48CF-9CC0-475E3680B6B0"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25508118&GUID=6F447C8C-B20E-4554-BF78-12E0D0791634"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24987796&GUID=C90C9017-F5D0-4500-9FC4-76A36C5C3BA7"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2022-05-18"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2022-05-18"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2022-05-18"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2022-04-28"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
