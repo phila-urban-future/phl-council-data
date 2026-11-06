@@ -6,10 +6,12 @@ listed_date = "2000-11-15"
 members_present = ["blackwell", "clarke_darrell", "krajewski", "mariano", "nutter", "ortiz", "reynolds_brown", "rizzo"]
 transcript_key = "9044392-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9044392?docType=30&FileName=li111500.pdf"
 
 [[motions]]
 file_numbers = ["000102", "000278-AA", "000540", "000545", "000555", "000612"]
+legistar_action_matched = ["000102", "000278-AA", "000540", "000545", "000555", "000612"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000102", "000278-AA", "000540", "000545", "000555", "000602", "000612"]
+legistar_action_matched = ["000102", "000278-AA", "000540", "000545", "000555", "000602", "000612"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000545"]
+legistar_action_matched = ["000545"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

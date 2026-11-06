@@ -6,10 +6,12 @@ listed_date = "2000-03-21"
 members_present = ["cohen", "dicicco", "ortiz", "reynolds_brown", "rizzo"]
 transcript_key = "3334360-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3334360?docType=30&FileName=ss032100.pdf"
 
 [[motions]]
 file_numbers = ["000117", "000118"]
+legistar_action_matched = ["000117", "000118"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000118", "000119"]
+legistar_action_matched = ["000118", "000119"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000119", "000120-A"]
+legistar_action_matched = ["000119", "000120-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000117", "000118", "000119", "000120-A"]
+legistar_action_matched = ["000117", "000118", "000119", "000120-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

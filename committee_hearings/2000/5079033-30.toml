@@ -6,6 +6,7 @@ listed_date = "2000-06-12"
 members_present = ["clarke_darrell", "cohen", "dicicco", "goode", "mariano", "nutter", "ortiz", "rizzo", "verna_anna"]
 transcript_key = "5079033-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5079033?docType=30&FileName=ss061200.pdf"
 
 [[motions]]
@@ -62,6 +63,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000279", "000281", "000339", "000340"]
+legistar_action_matched = ["000279", "000281", "000339", "000340"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -115,6 +117,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000401"]
+legistar_action_matched = ["000401"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

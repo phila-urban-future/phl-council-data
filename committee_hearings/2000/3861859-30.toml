@@ -6,10 +6,12 @@ listed_date = "2000-05-16"
 members_present = ["clarke_darrell", "dicicco", "kenney", "longstreth", "nutter", "verna_anna"]
 transcript_key = "3861859-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3861859?docType=30&FileName=ru051600.pdf"
 
 [[motions]]
 file_numbers = ["000216"]
+legistar_action_matched = ["000216"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

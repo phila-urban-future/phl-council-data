@@ -6,10 +6,12 @@ listed_date = "2000-04-26"
 members_present = ["blackwell", "dicicco", "goode", "kenney", "nutter", "o_neill", "reynolds_brown", "tasco"]
 transcript_key = "2985434-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2985434?docType=30&FileName=fi042600.pdf"
 
 [[motions]]
 file_numbers = ["000165"]
+legistar_action_matched = ["000165"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

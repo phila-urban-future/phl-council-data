@@ -6,10 +6,12 @@ listed_date = "2000-11-29"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "longstreth", "miller", "nutter", "reynolds_brown", "rizzo"]
 transcript_key = "9965192-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9965192?docType=30&FileName=pp112900.pdf"
 
 [[motions]]
 file_numbers = ["000553", "000585"]
+legistar_action_matched = ["000553", "000585"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

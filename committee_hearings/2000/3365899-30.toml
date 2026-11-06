@@ -6,10 +6,12 @@ listed_date = "2000-09-21"
 members_present = ["clarke_darrell", "dicicco", "krajewski", "mariano", "nutter"]
 transcript_key = "3365899-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3365899?docType=30&FileName=ap092100.pdf"
 
 [[motions]]
 file_numbers = ["000539"]
+legistar_action_matched = ["000539"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

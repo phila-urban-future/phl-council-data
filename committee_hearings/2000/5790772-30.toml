@@ -6,10 +6,12 @@ listed_date = "2000-03-22"
 members_present = ["dicicco", "kenney", "krajewski", "longstreth", "mariano", "miller", "nutter", "o_neill", "ortiz", "rizzo", "tasco", "verna_anna"]
 transcript_key = "5790772-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5790772?docType=30&FileName=ap032200.pdf"
 
 [[motions]]
 file_numbers = ["000012"]
+legistar_action_matched = ["000012"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -78,6 +80,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000012"]
+legistar_action_matched = ["000012"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -146,6 +149,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000012", "000013"]
+legistar_action_matched = ["000012", "000013"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

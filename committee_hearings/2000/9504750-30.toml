@@ -6,6 +6,7 @@ listed_date = "2000-06-15"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "nutter", "o_neill", "ortiz", "reynolds_brown", "tasco"]
 transcript_key = "9504750-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9504750?docType=30&FileName=fi061500.pdf"
 
 [[motions]]
@@ -72,6 +73,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000344"]
+legistar_action_matched = ["000344"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2000-06-14"
 members_present = ["blackwell", "cohen", "kenney", "nutter", "o_neill", "tasco"]
 transcript_key = "4906563-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4906563?docType=30&FileName=fi061400.pdf"
 
 [[motions]]
 file_numbers = ["000028"]
+legistar_action_matched = ["000028"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000028"]
+legistar_action_matched = ["000028"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000225"]
+legistar_action_matched = ["000225"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000226"]
+legistar_action_matched = ["000226"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000227"]
+legistar_action_matched = ["000227"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

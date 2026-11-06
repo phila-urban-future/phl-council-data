@@ -6,10 +6,12 @@ listed_date = "2000-06-14"
 members_present = ["dicicco", "mariano", "nutter", "ortiz", "rizzo"]
 transcript_key = "3889931-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3889931?docType=30&FileName=li061400.pdf"
 
 [[motions]]
 file_numbers = ["000348"]
+legistar_action_matched = ["000348"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000348"]
+legistar_action_matched = ["000348"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000348", "000350"]
+legistar_action_matched = ["000348", "000350"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000351"]
+legistar_action_matched = ["000351"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000217"]
+legistar_action_matched = ["000217"]
 motion = "other"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000217", "000348", "000350", "000351"]
+legistar_action_matched = ["000217", "000348", "000350", "000351"]
 motion = "amend"
 outcome = "carried"
 seq = 6

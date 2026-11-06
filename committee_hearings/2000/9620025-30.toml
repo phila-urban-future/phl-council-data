@@ -6,10 +6,12 @@ listed_date = "2000-03-07"
 members_present = ["blackwell", "dicicco", "kenney", "nutter", "tasco"]
 transcript_key = "9620025-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9620025?docType=30&FileName=fi030700.pdf"
 
 [[motions]]
 file_numbers = ["000020", "000106"]
+legistar_action_matched = ["000020", "000106"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["000106"]
+legistar_action_matched = ["000106"]
 motion = "amend"
 outcome = "unknown"
 seq = 2

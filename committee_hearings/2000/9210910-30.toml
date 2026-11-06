@@ -6,6 +6,7 @@ listed_date = "2000-11-15"
 members_present = ["clarke_darrell", "cohen", "krajewski", "miller", "ortiz", "reynolds_brown", "rizzo"]
 transcript_key = "9210910-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9210910?docType=30&FileName=ps111500.pdf"
 
 [[motions]]
@@ -52,6 +53,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["000659-A"]
+legistar_action_matched = ["000659-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
