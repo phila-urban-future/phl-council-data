@@ -1,0 +1,120 @@
+committee = "Committee on Finance"
+file_created = "2026-05-14"
+file_number = "260512"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["CAPITAL BUDGET"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Approving the amendment of the Fiscal Year 2026 Capital Budget providing for expenditures for the capital purposes of the Philadelphia Gas Works (including the supplying of funds in connection therewith) subject to certain constraints and conditions and acknowledging the receipt of the Revised Forecast of Capital Budgets for Fiscal Years 2027 through 2031, as amended."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8028815&GUID=ACA67238-198F-447B-A382-C816E408EB8F&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37102866&GUID=86FBF0FB-EA9B-4987-9594-2BF2F639A898"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962502&GUID=990D32CE-42BB-44AC-B466-E23C1F4179EB"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908787&GUID=D3E7C0CE-794A-4317-87C8-7E5B779728CC"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955140&GUID=8BBEA1D3-9F70-4CDB-A3BD-8565EDB8E1F8"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955141&GUID=2F0FB023-2591-4297-BEE9-CFA8B6EB7328"
+seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36842844&GUID=38FF3808-4154-4B92-8D44-EF7735B59E55"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36920265&GUID=63ACB7D9-F8BC-4820-8980-CD7A3714F4AF"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36920266&GUID=6BDCD65D-0EDA-469D-A7B0-BF18D3DB90C4"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36920267&GUID=2BD0D785-89F0-4204-B03E-B87BDF014FE9"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 9
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962502&GUID=990D32CE-42BB-44AC-B466-E23C1F4179EB"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

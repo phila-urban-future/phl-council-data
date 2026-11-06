@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260040"
+file_year = "2026"
+final_action = "2026-01-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1437, 1438, 1539, 1544, 1546, and 1610 Ogden St; 863 N 15th St; 841, 845, and 851 N 16th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827720&GUID=AB90A84E-4C24-4468-9DE5-2D3318E491A9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35895806&GUID=9F382B48-00AA-44CC-9BE2-CB51C0310B87"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849045&GUID=98A0F326-9B9D-40F3-819D-6566867929EB"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

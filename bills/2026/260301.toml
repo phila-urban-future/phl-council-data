@@ -1,0 +1,102 @@
+committee = "Committee on Rules"
+file_created = "2026-04-09"
+file_number = "260301"
+file_year = "2026"
+final_action = "2026-05-28"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "driscoll"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Milnor Street, Cottman Avenue, Cottman Avenue (Extended), the Delaware River, Unruh Avenue (Extended), Unruh Avenue, Wissinoming Street, and New State Road."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7977169&GUID=60F4D8B6-D946-4131-902C-FBDAEB9D15E3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36976927&GUID=4487C06A-B5E6-4E60-9B67-6989909D1772"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838191&GUID=7CF579AC-32D8-478A-8DD3-132F54F831E4"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36520357&GUID=A2446BE0-0563-45AD-A9C8-1C11CB7D3724"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-09"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838191&GUID=7CF579AC-32D8-478A-8DD3-132F54F831E4"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "prime"
+seq = 0

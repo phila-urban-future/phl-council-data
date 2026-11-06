@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260588"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1802, 1804, 1808, 1810, 1812, 1824, 1826, 1828, 1830, 1831, 1835, 1837, 1839, 1850 N. Ringgold Street, 1812, 1839, 1844 N. Taylor Street, 2411, 2427 W. Montgomery Avenue located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042696&GUID=C23F8948-CBB1-4189-A536-6A233AC90101&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906877&GUID=AC468951-9E06-4952-A902-63D75FDFC123"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870367&GUID=9FE44B35-B9C6-4DDC-850F-F3F79422701D"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

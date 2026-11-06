@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-19"
+file_number = "260244"
+file_year = "2026"
+final_action = "2026-04-09"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Also naming the intersection of 40th and Chestnut Street as “Darcenia Burrell Way” to honor the life and legacy of Darcenia V. Burrell and her lasting contributions to the community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7956005&GUID=AF6EBF2F-D9EC-45A9-8D0D-6281BBC74679&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36479611&GUID=231703F5-58B9-4A62-BDB1-7938BD479AEC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36381312&GUID=0F577043-84E4-4960-817C-273280D488D7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2

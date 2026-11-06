@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-15"
+file_number = "260853"
+file_year = "2026"
+index_terms = ["FEES", "FINES & PENALTIES"]
+outcome = "pending"
+prime_sponsor = "young"
+status = "IN COUNCIL"
+title = "Amending Chapter 12-2800 of The Philadelphia Code, entitled “Administrative Adjudication of Parking Violations,” to reauthorize an amnesty program for fines, fees and penalties on parking violations; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8289305&GUID=B39F0138-91B8-4463-99AC-7F42186C132A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2026-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37933688&GUID=9C93C197-BD8D-4BF9-8F3A-84F0D9820AB1"
+seq = 0
+
+[[code_sections]]
+section_ref = "12-2800 - Administrative Adjudication of Parking Violations"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

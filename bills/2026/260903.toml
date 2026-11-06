@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-22"
+file_number = "260903"
+file_year = "2026"
+final_action = "2026-10-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 5415 Florence Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297133&GUID=A014F576-3A4D-4558-9886-FF739F865A8B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999509&GUID=1D89AB9F-1BC1-41D6-9859-32B23F42F8EE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-10-22"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

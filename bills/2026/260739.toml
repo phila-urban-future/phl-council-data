@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260739"
+file_year = "2026"
+final_action = "2026-09-24"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 916, 920, 922, 924 W. Auburn Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217469&GUID=09AB43E3-7B57-42C8-A443-377DC7E13933&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37680172&GUID=4E83EC00-315B-40CB-BC20-13B521BAA968"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661541&GUID=79B403B5-C5F6-45A9-B7A4-4F176D48B172"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

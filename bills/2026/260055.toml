@@ -1,0 +1,105 @@
+committee = "Committee on Rules"
+file_created = "2026-01-29"
+file_number = "260055"
+file_year = "2026"
+final_action = "2026-03-19"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” by revising and clarifying certain provisions and making technical changes to text that has expired, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7861898&GUID=680FE71F-D21E-43CD-90A0-4995F5376D06&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36453155&GUID=99EF8A17-A74A-478F-977F-01DD63591679"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322533&GUID=14538CA0-7B25-41CE-BB06-A246001EE41E"
+result = "Pass"
+seq = 1
+tally = "14:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36296184&GUID=9628FB6A-6293-4C5A-84DE-1D95DF83C7F3"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36307558&GUID=86B5E3B9-4491-4576-BFA8-2E13345150B6"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36307560&GUID=ED984902-0A82-4A5E-91B4-D27A58EEF5EE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35916875&GUID=D63E1F02-E957-4F8E-A71F-505FC0FB5F36"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322533&GUID=14538CA0-7B25-41CE-BB06-A246001EE41E"
+tally = "14:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

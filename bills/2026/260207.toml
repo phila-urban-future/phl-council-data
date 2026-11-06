@@ -1,0 +1,118 @@
+committee = "Committee on Rules"
+file_created = "2026-03-12"
+file_number = "260207"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by I-76, the Schuylkill Expressway Ramp, Hartranft Street, and the Conrail Right-of-Way."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7948839&GUID=4F913303-69FF-43DA-AE14-3CC2110E2AE0&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103139&GUID=DD303186-84D3-4CA8-BFD5-F4453A7AD91D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906892&GUID=E99AB7ED-016B-461D-950C-DD92E35AF834"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838175&GUID=0A2653CD-82E4-4383-BB9D-73C1FE82E762"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36872564&GUID=F9A53DA1-EA4B-43E2-B4AE-AC3574B620DB"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36872565&GUID=D5C23348-525C-4B3B-8925-3DFED0561FA9"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316170&GUID=831A650B-5BE5-49C9-A1FE-D90BC95BEF38"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-15"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-15"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-15"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+seq = 9
+
+[[code_sections]]
+section_ref = "14-106 - Zoning Districts and Official Map"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906892&GUID=E99AB7ED-016B-461D-950C-DD92E35AF834"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

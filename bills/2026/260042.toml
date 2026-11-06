@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260042"
+file_year = "2026"
+final_action = "2026-01-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1403, 1409, 1415, 1428, 1436, 1441 N. 17th Street, 1624, 1626 Jefferson Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827722&GUID=7A698D08-4068-48E5-82CA-259B3E43B3C8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35895808&GUID=141B1B1A-870F-452C-AB7C-8D44108941E0"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849047&GUID=4F1EF3F6-C513-4679-BBF8-18527B24823A"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

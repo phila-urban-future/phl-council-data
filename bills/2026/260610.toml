@@ -1,0 +1,47 @@
+committee = "Committee of the Whole"
+file_created = "2026-06-04"
+file_number = "260610"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Committee of the Whole to conduct hearings to explore new revenue proposals to address the School District of Philadelphia’s historic underfunding."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8059437&GUID=3CDE9864-5CE5-4D54-B9B3-B6C1D5F7E476&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2026
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36942387&GUID=BAEA95B5-5FE2-413B-AB75-D49927B357D3"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36943127&GUID=B486952D-8447-4562-89BB-D9B5D5A3BF55"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2

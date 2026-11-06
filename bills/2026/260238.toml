@@ -1,0 +1,106 @@
+committee = "Committee on Rules"
+file_created = "2026-03-19"
+file_number = "260238"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ludlow Street, South 41st Street, West Girard Avenue, and North 48th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7955673&GUID=38C94F3E-C36C-497C-A938-BF64E6C7BA22&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37683997&GUID=E9E1B580-6CC0-40FE-A93A-4E84BB0992CE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906893&GUID=FD0B6E25-4217-4B69-BB4C-05612DA6E291"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36381306&GUID=3D437165-830B-4804-8FDF-2DD5C0296809"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906893&GUID=FD0B6E25-4217-4B69-BB4C-05612DA6E291"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

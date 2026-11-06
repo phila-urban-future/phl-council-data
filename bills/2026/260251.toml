@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-19"
+file_number = "260251"
+file_year = "2026"
+final_action = "2026-03-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1601, 1605, 1616, 1618, 1620 N. 16th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7956026&GUID=46154B64-49AD-4A32-B6B0-21E887BB960D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36386404&GUID=DE0ECA52-F99E-49B6-8A9E-B3A71D42E5A2"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36381319&GUID=C5F3644A-489C-4742-8D01-8786A6B1017A"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

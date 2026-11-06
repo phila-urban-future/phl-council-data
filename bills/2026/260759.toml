@@ -1,0 +1,57 @@
+committee = "Committee on Rules"
+file_created = "2026-09-24"
+file_number = "260759"
+file_year = "2026"
+index_terms = ["ZONING", "Zoning Maps"]
+outcome = "pending"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COUNCIL - SECOND READING"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, 28th Street, Reed Street, and Newkirk Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237646&GUID=D4F5570B-E04D-4457-9027-BA6034A5D75B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739438&GUID=1E441B75-FB95-4286-A67A-DD05CD5F8D4F"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 2
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 3
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+seq = 4
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

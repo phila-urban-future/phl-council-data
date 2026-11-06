@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260576"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["ENERGY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Sonté Reavis as a member of the Board of the Philadelphia Energy Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042557&GUID=FC7E06DC-F933-45C9-8E4C-3E413BE29EEE&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906874&GUID=88D19CF8-003E-489A-B23B-74F3A0DD7CAC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870355&GUID=017D6648-F329-45FA-ACA4-3D23E85E06A5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

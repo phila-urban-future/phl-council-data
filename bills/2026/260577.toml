@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260577"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1304 and 1310 S 28th St; and 1314-20 S 28th St (including 1313-23 S Newkirk St) located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042558&GUID=C4F768EE-89EE-4823-BFA8-862F94548EA7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906875&GUID=183BD9E2-26A4-48D0-A408-06C769DA305A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870356&GUID=774008B8-58F5-4079-A6DE-D27DD10D9184"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

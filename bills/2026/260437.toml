@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-30"
+file_number = "260437"
+file_year = "2026"
+final_action = "2026-05-07"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Extending approval of the 2025-2026 Housing Opportunities Made Easy (H.O.M.E.) Program Annual Program Statement and Budget, which addresses expenditures by various agencies in the first year of the H.O.M.E. Program, to constitute approval of spending in Fiscal Year 2027, pursuant to that same Program Statement and Budget."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7999107&GUID=44AD025B-4A90-49EB-82C0-165DE9C0BB58&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36664414&GUID=D3781376-BC4C-43FE-BE20-F03954D232EE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

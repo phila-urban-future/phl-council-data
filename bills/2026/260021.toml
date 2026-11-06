@@ -1,0 +1,105 @@
+committee = "Committee on Finance"
+file_created = "2026-01-22"
+file_number = "260021"
+file_year = "2026"
+final_action = "2026-03-19"
+index_terms = ["FINANCE, TAXES AND COLLECTIONS"]
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ENACTED"
+title = "Amending Chapter 19-1700 of The Philadelphia Code, entitled “Finance, Taxes, and Collections,” to amend excluded transactions to the realty transfer tax, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827109&GUID=64326F1A-22DE-4D4C-A6B1-381D902A5D9B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36453153&GUID=6B10C9A6-71BE-4545-B7A5-5442E5156A17"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322531&GUID=1E457B79-6136-4091-85D9-029518B60112"
+result = "Pass"
+seq = 1
+tally = "14:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36245258&GUID=C9F79F28-54A2-406B-B364-DD17DA7D1F61"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257422&GUID=9135DC88-D8F2-4036-993A-BB8FD07F27E0"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257423&GUID=77710A4F-CD8A-4E5B-B593-3B0F74920B6E"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849026&GUID=5373E27E-1D2B-45A9-A2A1-BFCAB91882D3"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1700 - Review, Refunds and Compromises"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322531&GUID=1E457B79-6136-4091-85D9-029518B60112"
+tally = "14:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0

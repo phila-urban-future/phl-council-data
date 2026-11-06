@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260574"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["ENERGY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Matthew Bowman as a member of the Board of the Philadelphia Energy Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042555&GUID=28A749A3-052C-4FF4-A41D-2FFF97286926&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906872&GUID=1DBCCBEC-9259-4ADD-AD76-6973E61A73B7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870353&GUID=8DAB066C-C481-4AD1-BAAC-2C28B87F613A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

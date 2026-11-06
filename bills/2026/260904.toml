@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-22"
+file_number = "260904"
+file_year = "2026"
+final_action = "2026-10-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 322 N. 41st Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297134&GUID=A42FDD12-F5FC-4069-A8CF-046EAF48F561&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999510&GUID=5EF901FD-3656-489D-B68C-E0BF07E2740D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-10-22"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

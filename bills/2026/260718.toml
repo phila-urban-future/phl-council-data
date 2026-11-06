@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260718"
+file_year = "2026"
+final_action = "2026-09-24"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4203 Leidy Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217409&GUID=A32C63EF-3AB2-4A5A-AB2E-E094B55E0D7D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37680166&GUID=AC9D98C6-8175-4C97-9497-214800097CCA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661520&GUID=33789BFB-1C21-414C-912D-134800AEBC6C"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2026-05-14"
+file_number = "260536"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["OVERLAY ZONING DISTRICT", "ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” to amend certain provisions of Chapter 14-500, entitled “Overlay Zoning Districts,” by creating the “/WCS, West Chestnut Street Overlay District,” all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8029016&GUID=74600C19-890F-4C48-8550-5DF2D7DB5531&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103137&GUID=9E10B4A7-697A-49A1-8163-BEF887932A2F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962521&GUID=096632C8-D309-4F65-8D2B-5D3B6F458BB8"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908810&GUID=E4B7067B-61F4-4FF5-A690-911EB4FE3BD8"
+seq = 2
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954910&GUID=962E0509-F7C3-41EE-89FD-B035AD7A0085"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954911&GUID=2CBF2326-8E04-4A1F-8594-C3126A10F767"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962521&GUID=096632C8-D309-4F65-8D2B-5D3B6F458BB8"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

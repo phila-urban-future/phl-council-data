@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-01"
+file_number = "260826"
+file_year = "2026"
+final_action = "2026-10-08"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2751 Kensington Avenue located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8259606&GUID=E3419243-5E61-4688-9E9E-A2531D41159C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823045&GUID=9F7EEB08-D686-46FC-BEEE-8E4B3AC73BEA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822215&GUID=DBF4D631-2F7E-4A1F-A7A0-FEE3150752F9"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

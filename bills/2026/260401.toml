@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-23"
+file_number = "260401"
+file_year = "2026"
+final_action = "2026-04-30"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Urging the United States Congress and the Trump Administration to provide comprehensive fertility care, including In Vitro Fertilization (IVF), under TRICARE in the National Defense Authorization Act (NDAA)."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992832&GUID=381EDC02-7AD7-4C24-BB49-172D97835C22&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36629620&GUID=8EDC6DD9-1363-4640-8A50-59C924BA70DD"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611594&GUID=22076F69-2F74-4177-B5FA-31AE0D89F909"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 4

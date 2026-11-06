@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2026-05-14"
+file_number = "260520"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["TRANSIT STATION"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 14-600 of The Philadelphia Code, entitled “Use Regulations,” to allow Transit Station use in Commercial zoning districts, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8028961&GUID=3BCF0254-FAFB-459D-A947-085102EBA07D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37026502&GUID=E9E6D252-CFE2-4AFF-893D-47996D65CA6F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962507&GUID=8279F361-4C90-471C-BC7D-7CCA6D8D383B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908806&GUID=DFBD4C31-4981-4686-9741-E1DE744035FA"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954902&GUID=3A54F318-AE6E-4C8E-81A1-195E27CF16A2"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954903&GUID=2CC66FFF-AD2B-4A1A-94DA-9D3B03462986"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-600 - Use Regulations"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962507&GUID=8279F361-4C90-471C-BC7D-7CCA6D8D383B"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

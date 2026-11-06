@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-23"
+file_number = "260408"
+file_year = "2026"
+final_action = "2026-04-30"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1707 Ridge Avenue located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992848&GUID=2F0F5238-9021-42AE-9F05-A1289C5E5E15&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36629625&GUID=2E264067-1575-46BA-9274-753070F55097"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611601&GUID=D428699B-65D8-4427-80DF-D654184093AE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

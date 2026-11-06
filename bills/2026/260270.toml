@@ -1,0 +1,80 @@
+committee = "Committee on Law and Government"
+file_created = "2026-03-26"
+file_number = "260270"
+file_year = "2026"
+final_action = "2026-06-11"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Proposing an amendment to the Philadelphia Home Rule Charter to provide for the creation of Creative Philadelphia and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7961577&GUID=BD2631D4-0B85-462B-AD46-C8D319E96094&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962445&GUID=02FA3097-E1A7-4A2E-A0D2-B8D791999A1A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873025&GUID=27ED34BD-9035-4196-883B-742A72F1A4A0"
+seq = 1
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36420091&GUID=75BE1D95-217D-4983-B4B6-CADED5824855"
+seq = 2
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 3
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-03-26"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4

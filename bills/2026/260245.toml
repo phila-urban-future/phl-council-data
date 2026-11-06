@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-19"
+file_number = "260245"
+file_year = "2026"
+final_action = "2026-03-26"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Also naming the 5100 Block of Chester Avenue as “Paul Ellis Hill Way” to honor the life, legacy, and community impact of Paul Ellis Hill in the Kingsessing neighborhood."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7956020&GUID=2B41D74D-E153-423A-BAFE-0532B1C4095D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36386403&GUID=E1266770-4737-4015-929F-36D70ED6F168"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36381313&GUID=F20D7295-B08B-4DDB-962D-6791DC76061D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3

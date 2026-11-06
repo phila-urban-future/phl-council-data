@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-23"
+file_number = "260402"
+file_year = "2026"
+final_action = "2026-04-30"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 214 Hermit Street in the 4th Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992833&GUID=EF8D8598-AF20-46BE-943B-21F8599D04A8&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36629621&GUID=C7599960-16D5-41C6-8ABC-0DBAADD6CF07"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611595&GUID=BE12A875-A1ED-4A86-9F44-7D19A9BEFD4A"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-405 - Transfer of Title from the City of Philadelphia"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

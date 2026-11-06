@@ -1,0 +1,102 @@
+committee = "Committee on Rules"
+file_created = "2026-04-09"
+file_number = "260297"
+file_year = "2026"
+final_action = "2026-05-28"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Spruce Street, 34th Street, Civic Center Boulevard, and University Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7977059&GUID=E0BC0EF3-38BF-4979-BEED-5B865F49AE97&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36976926&GUID=F80FDB86-3CD6-49F1-A7CC-9592E418BF0B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838190&GUID=67D6C19B-144D-4DA3-996E-85424B25D7EF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36520353&GUID=56B33ADE-0531-46BA-9465-AB738D25D1DA"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-09"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838190&GUID=67D6C19B-144D-4DA3-996E-85424B25D7EF"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260582"
+file_year = "2026"
+final_action = "2026-06-04"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Adopting the 2026 Hazard Mitigation Plan as the official hazard mitigation plan of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042584&GUID=0F7F32A3-28D0-454F-95AB-A4AF0F3972DD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906876&GUID=03434779-B943-4425-89DE-0168820D928E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870361&GUID=CD684B4D-B5BF-4118-B470-11C85BF6840C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-06-04"
+file_number = "260614"
+file_year = "2026"
+final_action = "2026-09-17"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4152, 4154, and 4220 Viola Street; 4153 and 4157 Leidy Ave; 1703 and 1711 North 42nd Street; and 1129, 1135, and 1137 North 41st Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8059561&GUID=92C35952-48F5-4E27-BA0D-A075D0E63006&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37579707&GUID=CF1EFEC4-0172-45CC-A90D-7BA7D922969E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36942391&GUID=7A217AB5-943F-44AE-B866-9FF926741C7F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

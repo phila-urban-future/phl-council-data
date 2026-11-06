@@ -1,0 +1,111 @@
+committee = "Committee on Rules"
+file_created = "2026-02-05"
+file_number = "260073"
+file_year = "2026"
+final_action = "2026-03-19"
+index_terms = ["ENCROACHMENT", "SIDEWALK CAFES"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 9-208 of The Philadelphia Code, entitled “Sidewalk Cafés,” and Section A-301.1.5 of Title 4, Subcode “A” (“The Philadelphia Administrative Code”) of The Philadelphia Code, entitled “Zoning and Use Registration Permits,” by removing expired provisions related to outdoor entertainment at sidewalk cafés, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7868996&GUID=08020531-1B88-4252-BA35-49685B25C19E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36453265&GUID=45C8B403-D6E8-43AE-B7F0-A1A1D5DCD590"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322534&GUID=DDE48EA5-781A-43AF-865E-DE46DBC247DB"
+result = "Pass"
+seq = 1
+tally = "14:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36296185&GUID=7989CE18-D451-4C16-B63E-54C8F71EAA0A"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36307562&GUID=AD793916-656C-4194-B2DB-D2FAA113741C"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36307564&GUID=F3DDFEEB-E5F5-4401-9DBB-D5EC7718D8DE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35974675&GUID=AA9AFCE1-21A5-4C4E-8051-D2E72B660807"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-03-10"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-02-05"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-208 - Sidewalk Cafes"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322534&GUID=DDE48EA5-781A-43AF-865E-DE46DBC247DB"
+tally = "14:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 1

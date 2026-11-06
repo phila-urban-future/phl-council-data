@@ -1,0 +1,86 @@
+committee = "Committee on Streets and Services"
+file_created = "2026-01-22"
+file_number = "260026"
+file_year = "2026"
+final_action = "2026-05-07"
+index_terms = ["BICYCLES"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of parking on Columbia Avenue, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827114&GUID=672A1138-0F3F-4AE9-9F89-CDD7F88679F2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873198&GUID=5969D008-9434-496A-85A0-A1FA149A0E4A"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36629608&GUID=6D9057C8-4517-42D7-84CC-A740202FB002"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36651234&GUID=9CD79A46-0C33-41A5-AEF4-3D438BD89A64"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36651235&GUID=F0FFAFA2-37FB-4EC2-8BB0-53A859F3238F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849031&GUID=97AFB1F5-C82A-4423-82A0-5E6DB162BB67"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-04-27"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-04-27"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-04-27"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-701 - Bicycle Lanes"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

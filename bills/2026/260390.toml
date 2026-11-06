@@ -1,0 +1,114 @@
+committee = "Committee on Streets and Services"
+file_created = "2026-04-23"
+file_number = "260390"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["FARMERS MARKETS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Chapter 9-200 of The Philadelphia Code, entitled “Commercial Activities on Streets” to make certain changes to permissible locations for farmers’ markets, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992203&GUID=D79665E2-BAA5-483C-8787-29ABB5E5648B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37102395&GUID=754F81E9-B78C-4078-85AB-CA3604A5DEC3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962443&GUID=CA996D87-7B28-4810-8208-125A3B88B868"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906853&GUID=895690F3-5C95-4B83-B5C5-9320129DB2C7"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955291&GUID=73CE0DB5-45BB-49BC-A564-72EA560EC71E"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955292&GUID=53BE7453-C3E8-472B-9FBD-B973E6F0FAEE"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611583&GUID=0CC8B940-FF41-4AE3-9986-3080AA785FEA"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-200 - Commercial Activities on Streets"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962443&GUID=CA996D87-7B28-4810-8208-125A3B88B868"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 1

@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-14"
+file_number = "260545"
+file_year = "2026"
+final_action = "2026-05-28"
+outcome = "passed"
+prime_sponsor = "o_rourke"
+status = "ADOPTED"
+title = "Urging the Trump Administration to remove Cuba from the list of State Sponsors of Terrorism and urging Congress to vote to end all economic sanctions against Cuba."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8030458&GUID=A58721BF-239A-4BD6-88E4-8E6B9097DD38&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838181&GUID=96E4218B-E65A-42B1-BD78-490B44F39F27"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 4

@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-12"
+file_number = "260219"
+file_year = "2026"
+final_action = "2026-03-19"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing Councilmember Gauthier to intervene, on behalf of and as representative of City Council, in the appeal against the Zoning Board of Adjustment with respect to 4283 Viola Street."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7949133&GUID=0B2C07BB-9C32-490D-90EF-4D89AD3D8067&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36322523&GUID=9E965388-AFE6-41C6-B628-090C518D6143"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316182&GUID=3CE1240F-71FA-4FA3-AF77-801DC6EA2166"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

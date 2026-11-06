@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2026-04-09"
+file_number = "260302-A"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lippincott Street, 20th Street, Toronto Street, and 22nd Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7977182&GUID=44857657-E42A-4DBB-B4F0-83543A887394&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103219&GUID=84003417-AEFB-4ACF-9AB3-8053957B8C52"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36911355&GUID=D1C264C0-CC11-425A-99E4-B81F007E24D5"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838192&GUID=AE8C3BE8-B9E4-4186-90AC-2FDE6A9D160D"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36531286&GUID=108E10B4-37E7-451F-838A-3DE9FBE90F05"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-09"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36911355&GUID=D1C264C0-CC11-425A-99E4-B81F007E24D5"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

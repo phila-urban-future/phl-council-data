@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2026-03-12"
+file_number = "260211"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Erie Avenue, Front Street, Lippincott Street, and 2nd Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7948857&GUID=72E4C89D-691A-4116-9DD5-8E7286D53030&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37101316&GUID=8FE0103C-D392-4319-AE21-ACD2A9943ED8"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962474&GUID=84CD8B4D-F04A-455D-9EE2-E4BDADE4817A"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908794&GUID=199B88EF-1FD0-4471-8EE9-50888529973F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954886&GUID=01DD7FF2-8E6E-497F-9A3A-2CD5FEFCCBB3"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954887&GUID=2F584E81-3FF0-4A62-B1BC-FD69F9C652C5"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316174&GUID=C6FDCB06-D66A-426A-A8E9-4370F31A97C2"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962474&GUID=84CD8B4D-F04A-455D-9EE2-E4BDADE4817A"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

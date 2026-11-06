@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-29"
+file_number = "260938"
+file_year = "2026"
+outcome = "pending"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COUNCIL - FINAL PASSAGE"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1306 South 28th Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303671&GUID=461B7DFA-0C31-443C-9A01-B86AC9A413BE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

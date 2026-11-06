@@ -1,0 +1,199 @@
+committee = "Committee of the Whole"
+file_created = "2026-01-29"
+file_number = "260058"
+file_year = "2026"
+final_action = "2026-04-23"
+index_terms = ["DISCRIMINATION"]
+outcome = "passed"
+prime_sponsor = "landau"
+status = "ENACTED"
+title = 'Amending Chapter 9-1100 of The Philadelphia Code, entitled "Fair Practices Ordinance: Protections Against Unlawful Discrimination," to add protections against discrimination on the basis of citizenship and immigration status, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7861987&GUID=6E5C2B9F-47B2-4589-B18B-F7E55737A65A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36714161&GUID=CBFB484A-8B5F-478A-946B-38BB35BFDBCA"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36585001&GUID=0398497F-387B-4B2D-9953-9027084755BA"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36535718&GUID=066472CD-0A59-413C-AEA7-491241401F68"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36535719&GUID=211E8341-101E-4FC9-AC99-9BE81AF9EB65"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36548469&GUID=BE562F20-B1E6-441B-B1D5-C6124965490C"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36266953&GUID=12A15FE7-64E9-441D-896E-7DA7221FAB58"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35916878&GUID=BAAF20A4-0EB5-4AC5-94A5-D1640D5F9CEE"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+seq = 7
+
+[[actions]]
+action = "Referred"
+body = "COUNCIL PRESIDENT"
+date = "2026-03-05"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+seq = 9
+
+[[code_sections]]
+section_ref = "9-1100 - Fair Practices"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36585001&GUID=0398497F-387B-4B2D-9953-9027084755BA"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Absent"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 14

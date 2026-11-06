@@ -1,0 +1,130 @@
+committee = "Committee on Streets and Services"
+file_created = "2026-05-07"
+file_number = "260461"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["SIDEWALK CAFES"]
+outcome = "passed"
+prime_sponsor = "landau"
+status = "ENACTED"
+title = "Amending Section 9-208 of The Philadelphia Code, entitled “Sidewalk Cafés,” to authorize additional locations for sidewalk cafés, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8006952&GUID=A37BC0D9-A609-49CE-BCF4-8D4FE2508C59&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37102580&GUID=E8778518-204E-4A50-A016-DF138271FA94"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962493&GUID=473B49BB-5A1F-4DB4-A559-E06ED285A730"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906855&GUID=CDB71EDB-2932-4FD6-A50E-8CD6C4F9B75F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955295&GUID=F96BD5A4-D274-4DD4-81A9-5BE2E4226CDE"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955296&GUID=04F19E0D-82D2-48A7-B3CB-4D60E4E3C4E0"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-208 - Sidewalk Cafes"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962493&GUID=473B49BB-5A1F-4DB4-A559-E06ED285A730"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

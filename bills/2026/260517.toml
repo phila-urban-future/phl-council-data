@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2026-05-14"
+file_number = "260517"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["TRANSIT-ORIENTED DEVELOPMENT OVERLAY DISTRICT", "ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by revising certain provisions of Section 14-513, entitled, “/TOD, Transit-Oriented Development Overlay District” to rename it “/TOC, Transit Oriented Communities Overlay District,” to expand its applicability radius, and amending various sections to make changes to applicable use, dimensional and parking standards, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8028958&GUID=F991C343-6D5B-4335-AA29-F977A5871608&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37026499&GUID=0FBF4983-BF47-4A2F-AEF9-385F0A2EDBAE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962504&GUID=CE3261C0-FCA5-4D51-9E3C-735AEB53D47D"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908803&GUID=AC99016E-5593-4E56-A090-E529A8527B2D"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954896&GUID=46C8B100-3037-4C6F-B523-9AB7A7B939EE"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954897&GUID=325C12DC-44B5-4A79-8655-A5B807BCF9FE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-513 - /TOD, Transit-Oriented Development Overlay District, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962504&GUID=CE3261C0-FCA5-4D51-9E3C-735AEB53D47D"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

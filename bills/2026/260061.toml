@@ -1,0 +1,204 @@
+committee = "Committee of the Whole"
+file_created = "2026-01-29"
+file_number = "260061"
+file_year = "2026"
+final_action = "2026-04-23"
+index_terms = ["IMMIGRATION"]
+outcome = "passed"
+prime_sponsor = "brooks"
+status = "ENACTED"
+title = "Amending Title 10 of The Philadelphia Code, entitled “Regulation of Individual Conduct and Activity,” and amending Title 11 of The Philadelphia Code, entitled “Streets,” to prohibit immigration enforcement on City and City-related property and facilities, to prohibit immigration enforcement in the right-of-way and provide for civil enforcement of violations, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7862147&GUID=CBD3955E-0794-47EB-AB1D-8651B11371A5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36714249&GUID=BF58E7C6-811D-4936-94DB-571A3A963BF3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36585004&GUID=06312ED0-70F6-4B2B-B09E-D684BC471683"
+result = "Pass"
+seq = 1
+tally = "15:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36535769&GUID=773D3B30-34ED-4AD9-90F5-CD578B55EBC5"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36535770&GUID=79B781CF-7191-4FBF-91B3-822CBD05DCDE"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36548472&GUID=D9C23C92-0EF3-4094-AD4F-C9C8E66D1C3B"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36266956&GUID=99C244D5-AD3D-4116-9A9D-674EB9948369"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35916881&GUID=A4F832C9-FBB0-432E-8548-9194D71F9C73"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+seq = 7
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2026-04-13"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "COUNCIL PRESIDENT"
+date = "2026-03-05"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY, Title 11 - STREETS"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2026-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36585004&GUID=06312ED0-70F6-4B2B-B09E-D684BC471683"
+tally = "15:1"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Absent"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Nays"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 14

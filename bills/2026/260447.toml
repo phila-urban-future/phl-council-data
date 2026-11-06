@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-30"
+file_number = "260447"
+file_year = "2026"
+final_action = "2026-05-07"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the reappointment of Abby Pozefsky to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7999182&GUID=E9CA781A-5004-4F57-85CD-9B513C5E6A2A&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36664424&GUID=88B5E938-A2D3-47AD-ADDE-B848D37FB6A5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

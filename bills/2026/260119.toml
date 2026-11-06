@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-02-19"
+file_number = "260119"
+file_year = "2026"
+final_action = "2026-02-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3902, 3906 W. Girard Avenue, 3911-15 Cambridge Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7922919&GUID=268CDF5E-B253-4E42-B800-A945AEF62982&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36182712&GUID=85DEC062-C5C3-4515-A41C-3B886AF2F806"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36161447&GUID=48B0A85F-B41D-4C09-B634-6646F8EE47F0"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

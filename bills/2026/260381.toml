@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2026-04-23"
+file_number = "260381"
+file_year = "2026"
+final_action = "2026-09-17"
+index_terms = ["MURALS", "ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by adding a new chapter to require specific permit applicants to provide notice of the presence of particular murals on the property to the Department of Licenses and Inspections, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992168&GUID=7DD766AF-B238-418F-A3E7-1B80444A0DA8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37800301&GUID=8B628C3B-9373-4349-A1B3-B98C472B8223"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37579711&GUID=D16C0B7A-4126-4155-817D-E2026A8B310E"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908797&GUID=F9641F12-9208-428A-9E0C-12F62A045A0F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954892&GUID=80CB8E1E-ECFE-4D72-ACCF-3421990918F4"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36954893&GUID=B623B866-7D59-482D-998A-E17CDE4BC7CF"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611574&GUID=35F7A959-AA3F-4270-81C4-DF6E9A14FAF8"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-06-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37579711&GUID=D16C0B7A-4126-4155-817D-E2026A8B310E"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Absent"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

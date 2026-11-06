@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-28"
+file_number = "260593"
+file_year = "2026"
+final_action = "2026-06-04"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Layla Bibi to serve on the Zoning Board of Adjustment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042701&GUID=D191AADE-B08F-4537-BCC8-3F83268DC180&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906881&GUID=DC2ABCDC-19F7-425C-A381-797659848F64"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36872073&GUID=F30BA6D1-CFDA-4A2B-8D70-5BF2B4054FC1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1

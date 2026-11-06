@@ -1,0 +1,111 @@
+committee = "Committee on Law and Government"
+file_created = "2026-05-07"
+file_number = "260458"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["BONDS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 17-103 of The Philadelphia Code, entitled “Bonds Relating to Procurement Contracts” to amend requirements related to performance and payment bonds on certain contracts and providing for disclosure and monitoring of the bond acquisition cost, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8006949&GUID=136652B3-8D94-4FBC-8E7C-3C46157AE009&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103220&GUID=5850E080-1211-469B-9529-348CDED20569"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906905&GUID=A2C33F48-6F74-4BC9-BEAE-87754C213F03"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36849754&GUID=89ED53BD-4D56-44F6-A66C-D1486B4B8262"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873017&GUID=9DE01D0B-0456-498C-92E8-1803A313E53E"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873018&GUID=B4F64A1D-FE71-400F-9657-17DE5E1BB600"
+seq = 4
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 5
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 6
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+seq = 8
+
+[[code_sections]]
+section_ref = "17-100 - Procurement Contracts"
+src = "legistar"
+title_num = "17"
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906905&GUID=A2C33F48-6F74-4BC9-BEAE-87754C213F03"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260720"
+file_year = "2026"
+final_action = "2026-09-17"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Authorizing the Committee on Legislative Oversight to hold hearings on the structure of the Philadelphia Law Department and to consider the separation of the department’s functions between the Administration and City Council."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217411&GUID=5A5E0FD3-8312-4CD2-BD7A-4DD29C2B6C90&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2026
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661522&GUID=F96E5760-1DF2-4725-AE1F-F133A8B6AA1E"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661562&GUID=A85BB30B-A65C-4890-AF2E-A897BFC9A970"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3

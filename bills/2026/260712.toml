@@ -1,0 +1,69 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260712"
+file_year = "2026"
+final_action = "2026-09-17"
+outcome = "passed"
+prime_sponsor = "phillips"
+status = "ADOPTED"
+title = "Authorizing the Committee on Legislative Oversight and the Committee on Streets and Services to hold hearings examining the City of Philadelphia’s “ticket-to-tow” requirement under Section 9-605(11) of The Philadelphia Code, including its effectiveness, fairness, transparency, enforcement, and impact on private property owners, vehicle owners, towing companies, and City agencies."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217397&GUID=008DE3EB-7021-4AA1-99C6-CF82061D8FF0&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2026
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661514&GUID=7C06B84B-F414-4126-9177-8E37B168B791"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661558&GUID=7622268A-CE26-4F1B-AC82-EB80AF5342B0"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 5

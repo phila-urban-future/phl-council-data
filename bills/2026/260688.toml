@@ -1,0 +1,43 @@
+committee = "Committee on Rules"
+file_created = "2026-09-17"
+file_number = "260688"
+file_year = "2026"
+index_terms = ["RETAIL SALES", "USE REGULATIONS"]
+outcome = "in-or-held-committee"
+prime_sponsor = "gilmore_richardson"
+status = "IN COMMITTEE"
+title = "Amending Section 14-601 of The Philadelphia Code, entitled “Use Categories” by making changes to the retail sales use category definitions, and amending Section 14-602, entitled “Use Tables” by making changes to the use tables to reflect the updated retail sales use category definitions, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216631&GUID=6A3BAA0D-608C-411C-ACA1-4FD297E78ADA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661490&GUID=FEAF53C9-0499-4719-A175-E8ABE97277CE"
+seq = 0
+
+[[code_sections]]
+section_ref = "14-600 - Use Regulations, 14-602 - Use Tables"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

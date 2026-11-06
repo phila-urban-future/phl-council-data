@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2026-10-01"
+file_number = "260825"
+file_year = "2026"
+final_action = "2026-10-08"
+outcome = "passed"
+prime_sponsor = "o_rourke"
+status = "ADOPTED"
+title = "Honoring the Citywide Tenant Union of the Philadelphia Democratic Socialists of America and tenants, tenant leaders, and tenant organizers at the Emerson and Florence Gardens, who are organizing to end rental junk fees and secure basic tenants’ rights and protections in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8259605&GUID=E2A7C250-32DA-41F3-969F-70314264DCD2&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823044&GUID=DE186767-49B9-4287-8CD1-860654917D89"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822214&GUID=91CDBB12-A467-4355-98A5-49A8DD343AA3"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 3

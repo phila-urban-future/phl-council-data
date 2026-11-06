@@ -1,0 +1,125 @@
+committee = "Committee on Finance"
+file_created = "2026-05-14"
+file_number = "260521"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["RETIREMENT CODE"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," by modifying the circumstances when certain City of Philadelphia employees are entitled to service-connected death benefits, all under certain terms and conditions'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8028962&GUID=48F4E1D3-87B8-45C6-BBF4-556A51960684&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37684300&GUID=621CC0F1-9519-4CA8-8804-211DEC2A9B42"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962508&GUID=36B38B01-1BA2-44AE-BE1C-8724A3FDF9AD"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36908789&GUID=7A9D2529-CDCA-407E-932C-F888FAD2F113"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955144&GUID=3819D82F-B8DA-4C9B-8FAF-E5CEFF699797"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955145&GUID=596B99E1-7DCB-4158-9008-338DEE93A416"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36842846&GUID=8C838506-084A-41D8-B1C2-164CA42B8EFF"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36925726&GUID=C3D6DD97-0C24-4CFB-A0CE-840557E62045"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36925727&GUID=AFD5D983-9ED7-46D3-A33F-36C2B0DB1579"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36925728&GUID=AADA2159-7D2A-4A42-939B-C97EA87353E2"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 22 - PUBLIC EMPLOYEES RETIREMENT CODE"
+src = "legistar"
+title_num = "22"
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962508&GUID=36B38B01-1BA2-44AE-BE1C-8724A3FDF9AD"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-06-04"
+file_number = "260619"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 214 Hermit Street located in the 4th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8059624&GUID=03693B4F-E2E8-43F0-94A2-F8ACCA610A70&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962450&GUID=8F52B16D-59B8-4B15-B50B-975B00BE7EF3"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36942396&GUID=B4A24CF0-0705-428B-819C-4BAA810AA1E6"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

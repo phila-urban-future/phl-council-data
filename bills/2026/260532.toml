@@ -1,0 +1,101 @@
+committee = "Committee on Streets and Services"
+file_created = "2026-05-14"
+file_number = "260532"
+file_year = "2026"
+final_action = "2026-06-11"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "Authorizing various encroachments in the vicinity of 1639 South 10th Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8029012&GUID=75A89630-D872-4197-BD4A-893E73030572&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103094&GUID=2581DF4F-6FB9-4B9C-9CC6-2DDAE7B58E87"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962517&GUID=4F6639BF-6BF0-4C9B-BCE0-45F4366E7495"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906859&GUID=079A676E-1F2F-4B0E-B4CA-C18DC5CE166F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955303&GUID=061AF838-171D-4EE3-B0FD-473201072658"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36955304&GUID=9CF5526C-3392-430B-BD9E-CEDE51626D31"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-06-01"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 8
+
+[[roll_calls]]
+date = "2026-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36962517&GUID=4F6639BF-6BF0-4C9B-BCE0-45F4366E7495"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

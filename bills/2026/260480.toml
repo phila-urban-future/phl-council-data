@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2026-05-07"
+file_number = "260480"
+file_year = "2026"
+final_action = "2026-05-14"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Supporting the proposed Sam Worley Elderly Tax Relief Act, legislation to exempt qualifying long-term elderly homeowners from school, county, and municipal property taxes on their primary residences in Pennsylvania."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8007560&GUID=E949E297-449E-4D22-9723-19FD8770EE04&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

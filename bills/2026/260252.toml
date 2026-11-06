@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-19"
+file_number = "260252"
+file_year = "2026"
+final_action = "2026-03-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3001 Martha Street, now subdivided resulting in the creation of twenty (20) individual parcels known as 3011, 3013, 3015, 3017, 3019, 3021, 3023, 3025, 3027, 3029, 3031, 3033, 3035, 3037, 3039, 3041, 3043, 3045, 3047 and 3049 Martha Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7956027&GUID=A4E0DB9E-E72F-40DB-AC71-6A963E445187&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36386405&GUID=3B8D7106-2CE5-4245-9E60-7A6E1DE80855"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36381320&GUID=A5A45A02-BD7A-43C5-AFA7-D603CB2521BA"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

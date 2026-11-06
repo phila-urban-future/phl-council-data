@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260039"
+file_year = "2026"
+final_action = "2026-01-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1909 N. Van Pelt Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827661&GUID=8F904760-370B-4DB5-99FC-2286F4058878&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35895805&GUID=C265CC4B-AE47-41FE-B3BA-216C09F62E80"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849044&GUID=455C6780-11D1-48F5-B23A-3133ED199B75"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

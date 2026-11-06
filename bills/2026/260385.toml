@@ -1,0 +1,108 @@
+committee = "Committee on Technology and Information Services"
+file_created = "2026-04-23"
+file_number = "260385"
+file_year = "2026"
+final_action = "2026-06-04"
+index_terms = ["INFORMATON TECHNOLOGY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing the Chief Information Officer, on behalf of the City, to enter into a multi-year agreement to purchase support for mainframe and database software protocols and applications, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7992198&GUID=3F5C4035-0DCD-428A-915A-D9B93B30C7B2&Options=Advanced&Search="
+work_kind = "contract"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37025247&GUID=CA6AB501-AA3D-4D4B-B635-00644B81E2DB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906895&GUID=E04AD1D7-7A63-4949-8A98-E702BDF61A27"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36849769&GUID=9C93C0D6-09DC-4D5C-AF11-435D81359798"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873053&GUID=13D6CEF1-A439-4DE0-9AAB-B64718D1B1D3"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873054&GUID=80180BE2-DDC5-4AA8-8129-6B78CB123317"
+seq = 4
+
+[[actions]]
+body = "Committee on Technology and Information Services"
+date = "2026-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36611578&GUID=218E5B8D-5C6C-45F5-B441-B53B64344369"
+seq = 5
+
+[[actions]]
+body = "Committee on Technology and Information Services"
+date = "2026-05-26"
+seq = 6
+
+[[actions]]
+body = "Committee on Technology and Information Services"
+date = "2026-05-26"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-04-23"
+seq = 8
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906895&GUID=E04AD1D7-7A63-4949-8A98-E702BDF61A27"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1

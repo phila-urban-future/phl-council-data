@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260036"
+file_year = "2026"
+final_action = "2026-01-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2039 E. Fletcher Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827658&GUID=B76AEC77-A028-47A4-850A-C5AC4BA3FB22&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35895803&GUID=75BD9956-5812-4C66-AFBE-C139DE0E11BC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849041&GUID=3FEE6831-A28E-4B26-95F7-478D0F79E4DC"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

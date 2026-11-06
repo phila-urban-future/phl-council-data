@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260044"
+file_year = "2026"
+final_action = "2026-02-05"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Expressing the City Council’s priorities for the Pennsylvania Department of Transportation’s 95 Revive Project from Center City to South Philadelphia"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827724&GUID=724B760D-EE02-44E5-BFEC-AC0317FC5F60&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35930489&GUID=8E18548D-1AD7-416A-843B-9739573642DB"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849049&GUID=A29F55CC-613A-4634-B165-3AEC7BCF3604"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3

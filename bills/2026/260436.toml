@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2026-04-30"
+file_number = "260436"
+file_year = "2026"
+final_action = "2026-05-07"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the appointment of William Snyder, Jr., as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7999071&GUID=1A8D182B-295F-4DA5-AB41-C89C2C4054D2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36664413&GUID=52C4BAA9-5CF8-4413-BBA1-59506FC46616"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-04-30"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

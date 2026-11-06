@@ -1,0 +1,101 @@
+committee = "Committee on Rules"
+file_created = "2026-03-12"
+file_number = "260212"
+file_year = "2026"
+final_action = "2026-05-28"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by McKinley Street, Leonard Street, Devereaux Avenue, and Bustleton Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7948858&GUID=6FBF7A8F-73D2-4EF3-8A97-1FD7EC392335&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36976924&GUID=CDD61CA2-3047-413D-B2A2-2B3FFAA77AEB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838187&GUID=100B44F3-64CC-4FE5-8165-B9A6BC501F28"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36316175&GUID=EA7A7874-E2DD-4CA3-A1E2-06883F4BFA40"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-14"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-106 - Zoning Districts and Official Map"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36838187&GUID=100B44F3-64CC-4FE5-8165-B9A6BC501F28"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

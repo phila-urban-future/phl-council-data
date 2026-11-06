@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2026-03-26"
+file_number = "260269"
+file_year = "2026"
+final_action = "2026-04-09"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1212 South 17th Street; 1511 South 20th Street; 1904 South 23rd Street; 1216 South 31st Street; 1911 Gerritt Street; 1932 and 2044 Titan Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7961576&GUID=24C95701-434D-4E31-921D-64FE5BD4E446&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-04-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36479612&GUID=02FC573A-8B0A-4AEF-B097-410B53B9469A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36420090&GUID=85E4D623-4136-4FE9-BB4D-E7DDDD812134"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

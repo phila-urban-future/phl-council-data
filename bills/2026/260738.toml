@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260738"
+file_year = "2026"
+final_action = "2026-09-24"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly to enact House Bill 1678 to tax digital advertising receipts and provide additional property-tax relief for eligible senior households."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217468&GUID=04A20262-5A08-428C-9848-6F2FE1124439&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37680171&GUID=CCBD2ACE-C004-4D91-ABF8-C1B563D045CA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661540&GUID=CC554F5C-B370-49FD-ACD3-27FC97044475"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2

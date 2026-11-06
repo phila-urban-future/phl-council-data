@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-01-22"
+file_number = "260041"
+file_year = "2026"
+final_action = "2026-01-29"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1802-04 N. Franklin Street, 1803, 1807-25 N. 8th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7827721&GUID=701C197D-492C-44E3-92EA-DD2165D32A5C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35895807&GUID=94CAF39C-00A4-49C8-B4FD-8FF51E33247C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35849046&GUID=247C9AB0-9F77-4BA3-B06B-494708EB3F80"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

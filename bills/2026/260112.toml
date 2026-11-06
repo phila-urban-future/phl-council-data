@@ -1,0 +1,109 @@
+committee = "Committee on Finance"
+file_created = "2026-02-19"
+file_number = "260112"
+file_year = "2026"
+final_action = "2026-03-12"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing, generally, the continued issuance and sale by the City of Philadelphia of Gas Works Revenue Notes of the City, prescribing the forms of notes and providing for their execution and payment, pledging certain revenues of the Gas Works as security, adopting a rate covenant and directing the imposition and collection of rates and charges sufficient to comply therewith, prescribing the conditions precedent to the issuance of specific series of notes, including a resolution passed by the Bond Committee providing for establishment of credit support for notes, providing for designation of"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7922844&GUID=407DBA80-F676-4D50-92EF-74D35F6529E0&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36421328&GUID=B4D737C2-8AFB-4F48-807D-F1FA8D7DF4B6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36271789&GUID=9B67B4F5-07B2-4A3D-81F4-5689A3DFFB08"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36245259&GUID=E746ABFA-5734-4F4C-8FBE-07C58FBA9F6F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257424&GUID=3485B124-8ADF-4F3A-9A0C-C25B1FEA6A4A"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257425&GUID=AA574D03-4099-4BF1-82BF-362EB4DD1B2A"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36161435&GUID=64CD9719-0E7C-4241-8ECB-7C7B121357ED"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2026-02-19"
+seq = 8
+
+[[roll_calls]]
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36271789&GUID=9B67B4F5-07B2-4A3D-81F4-5689A3DFFB08"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

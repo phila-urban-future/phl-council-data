@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260749"
+file_year = "2026"
+final_action = "2026-09-24"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1941-47 E. Huntingdon Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217500&GUID=0B83874B-E26D-4B7A-A742-E8BCCDB426E7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37680177&GUID=B0C6BB09-7AF1-4177-9F96-A9ADCB5C964F"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661551&GUID=FCCA7FE1-96C5-4846-80EA-1141FAA86EDB"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

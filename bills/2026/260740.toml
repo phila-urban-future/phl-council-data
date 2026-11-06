@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-09-17"
+file_number = "260740"
+file_year = "2026"
+final_action = "2026-09-24"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 855 N. Orkney Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8217477&GUID=B970FC3D-5B4A-458A-BC42-8AC284DCA7EB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37680173&GUID=1CD128D7-5309-4E91-A1A1-47D7B81FE90A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661542&GUID=1826A9A8-20EC-4D23-BB16-83CB61644CEE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

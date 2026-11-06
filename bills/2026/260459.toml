@@ -1,0 +1,115 @@
+committee = "Committee on Law and Government"
+file_created = "2026-05-07"
+file_number = "260459"
+file_year = "2026"
+final_action = "2026-06-04"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 17-109 of The Philadelphia Code, entitled “Local Bidding Preferences,” by establishing a new category of bid preference for businesses that are both local and small, and amending definitions, certification, goal setting and reporting requirements, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8006950&GUID=3D0FE84A-75EE-40DB-A6B2-0F2942BB4B24&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37103221&GUID=887FDBA2-A934-4121-8451-41A31526DEC0"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906906&GUID=2606C9AB-B8E5-4A36-B7E8-1686097A78B8"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36849755&GUID=F740A83F-A231-4B90-9E1C-DF924F1E6E64"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873019&GUID=CCBDFBEB-1B97-4D6A-A803-BEE4EE8AF8AE"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-05-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36873020&GUID=0ECF3D49-8249-4D6B-BD24-06E2C50EE805"
+seq = 4
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 5
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 6
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 7
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2026-05-27"
+seq = 8
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-05-07"
+seq = 9
+
+[[code_sections]]
+section_ref = "17-109 - Naming of Facilities in Connection with Certain Contracts"
+src = "legistar"
+title_num = "17"
+
+[[roll_calls]]
+date = "2026-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36906906&GUID=2606C9AB-B8E5-4A36-B7E8-1686097A78B8"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

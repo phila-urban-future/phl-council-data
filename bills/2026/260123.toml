@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2026-02-19"
+file_number = "260123"
+file_year = "2026"
+final_action = "2026-02-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 515-33 W. Cumberland Street, 2502, 2504, 2506, 2508, 2511-21, 2543-51 N. Fairhill Street, 2506-22, 2524, 2526, 2534-42 N. Reese Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7922923&GUID=1C3D5F0E-2A54-4B2B-B936-747ABEB2D15D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2026-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36182714&GUID=071D901D-6B00-4114-9799-91BBC1CF3884"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36161455&GUID=C77AD11E-CF44-4B47-8902-64A6A19A38A2"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0
