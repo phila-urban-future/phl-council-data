@@ -6,10 +6,12 @@ listed_date = "2017-11-01"
 members_present = ["blackwell", "domb", "green_derek", "johnson_kenyatta", "jones", "oh", "parker", "quinones_sanchez", "reynolds_brown", "taubenberger"]
 transcript_key = "3196734-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3196734?docType=30&FileName=ce110117.pdf"
 
 [[motions]]
 file_numbers = ["170726"]
+legistar_action_matched = ["170726"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

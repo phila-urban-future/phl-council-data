@@ -6,10 +6,12 @@ listed_date = "2017-11-17"
 members_present = ["domb", "johnson_kenyatta", "jones", "oh", "reynolds_brown"]
 transcript_key = "9342386-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9342386?docType=30&FileName=ce111717.pdf"
 
 [[motions]]
 file_numbers = ["170849-A"]
+legistar_action_matched = ["170849-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["170849-A"]
+legistar_action_matched = ["170849-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

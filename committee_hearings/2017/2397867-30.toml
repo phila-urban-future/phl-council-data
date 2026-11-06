@@ -6,10 +6,12 @@ listed_date = "2017-04-27"
 members_present = ["blackwell", "domb", "greenlee", "henon", "johnson_kenyatta", "o_neill", "parker", "quinones_sanchez"]
 transcript_key = "2397867-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2397867?docType=30&FileName=ap042717.pdf"
 
 [[motions]]
 file_numbers = ["170332"]
+legistar_action_matched = ["170332"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

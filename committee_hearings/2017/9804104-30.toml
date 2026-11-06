@@ -6,10 +6,12 @@ listed_date = "2017-04-03"
 members_present = ["bass", "blackwell", "henon", "squilla", "taubenberger"]
 transcript_key = "9804104-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9804104?docType=30&FileName=ho040317.pdf"
 
 [[motions]]
 file_numbers = ["160077"]
+legistar_action_matched = ["160077"]
 motion = "hold"
 outcome = "carried"
 seq = 1

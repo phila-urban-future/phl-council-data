@@ -6,10 +6,12 @@ listed_date = "2017-12-14"
 members_present = ["blackwell", "clarke_darrell", "domb", "green_derek", "greenlee", "henon", "jones", "oh", "reynolds_brown"]
 transcript_key = "5585350-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5585350?docType=30&FileName=wh121417.pdf"
 
 [[motions]]
 file_numbers = ["171062", "171063", "171064", "171065", "171070", "171071"]
+legistar_action_matched = ["171062", "171063", "171064", "171065", "171070", "171071"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

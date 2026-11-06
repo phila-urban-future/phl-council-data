@@ -6,10 +6,12 @@ listed_date = "2017-11-28"
 members_present = ["domb", "greenlee", "henon", "jones", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "3922964-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3922964?docType=30&FileName=li112817.pdf"
 
 [[motions]]
 file_numbers = ["170955-A"]
+legistar_action_matched = ["170955-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160768"]
+legistar_action_matched = ["160768"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160768", "170898", "170903", "170955-A"]
+legistar_action_matched = ["160768", "170898", "170903", "170955-A"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 3

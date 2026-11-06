@@ -6,10 +6,12 @@ listed_date = "2017-04-03"
 members_present = ["bass", "henon", "johnson_kenyatta", "jones", "taubenberger"]
 transcript_key = "7812061-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7812061?docType=30&FileName=pr040317.pdf"
 
 [[motions]]
 file_numbers = ["161060"]
+legistar_action_matched = ["161060"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170263"]
+legistar_action_matched = ["170263"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170291"]
+legistar_action_matched = ["170291"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

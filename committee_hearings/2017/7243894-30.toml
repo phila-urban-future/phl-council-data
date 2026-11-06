@@ -6,11 +6,13 @@ listed_date = "2017-05-01"
 members_present = ["bass", "blackwell", "domb", "greenlee", "henon", "oh", "parker", "quinones_sanchez", "reynolds_brown", "squilla"]
 transcript_key = "7243894-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7243894?docType=30&FileName=fi050117.pdf"
 
 [[motions]]
 file_numbers = ["161061"]
+legistar_action_matched = ["161061"]
 motion = "hold"
 outcome = "carried"
 seq = 1
@@ -69,6 +71,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170015"]
+legistar_action_matched = ["170015"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -127,6 +130,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170015"]
+legistar_action_matched = ["170015"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -185,6 +189,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170016"]
+legistar_action_matched = ["170016"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -243,6 +248,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170205"]
+legistar_action_matched = ["170205"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -301,6 +307,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170308"]
+legistar_action_matched = ["170308"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -359,6 +366,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170329"]
+legistar_action_matched = ["170329"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -417,6 +425,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170329"]
+legistar_action_matched = ["170329"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -475,6 +484,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170330"]
+legistar_action_matched = ["170330"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -533,6 +543,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170330"]
+legistar_action_matched = ["170330"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10

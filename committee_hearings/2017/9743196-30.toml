@@ -6,10 +6,12 @@ listed_date = "2017-09-13"
 members_present = ["greenlee", "henon", "jones", "quinones_sanchez", "reynolds_brown", "squilla", "taubenberger"]
 transcript_key = "9743196-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9743196?docType=30&FileName=ru091317.pdf"
 
 [[motions]]
 file_numbers = ["170675"]
+legistar_action_matched = ["170675"]
 motion = "without_recommendation"
 outcome = "carried"
 seq = 1

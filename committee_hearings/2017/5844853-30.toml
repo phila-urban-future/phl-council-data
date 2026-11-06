@@ -6,10 +6,12 @@ listed_date = "2017-12-04"
 members_present = ["green_derek", "johnson_kenyatta", "reynolds_brown"]
 transcript_key = "5844853-30"
 transcript_room_committee = "Legislative Oversight"
+transcript_room_committee_id = "1319612"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5844853?docType=30&FileName=lo120417.pdf"
 
 [[motions]]
 file_numbers = ["170794", "170795", "170796", "170797", "170798", "170799", "170800"]
+legistar_action_matched = ["170794", "170795", "170796", "170797", "170798", "170799", "170800"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

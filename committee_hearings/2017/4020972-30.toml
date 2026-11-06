@@ -6,10 +6,12 @@ listed_date = "2017-11-16"
 members_present = ["bass", "blackwell", "greenlee", "henon", "oh", "reynolds_brown", "squilla"]
 transcript_key = "4020972-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4020972?docType=30&FileName=fi111617.pdf"
 
 [[motions]]
 file_numbers = ["160111-A"]
+legistar_action_matched = ["160111-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["160111-A"]
+legistar_action_matched = ["160111-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

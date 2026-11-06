@@ -6,10 +6,12 @@ listed_date = "2017-03-22"
 members_present = ["domb", "greenlee", "johnson_kenyatta", "quinones_sanchez", "squilla"]
 transcript_key = "314711-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/314711?docType=30&FileName=li032217.pdf"
 
 [[motions]]
 file_numbers = ["170165", "170167"]
+legistar_action_matched = ["170165", "170167"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170091-A", "170164", "170165", "170166", "170167"]
+legistar_action_matched = ["170091-A", "170164", "170165", "170166", "170167"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

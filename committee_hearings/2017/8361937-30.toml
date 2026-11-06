@@ -6,6 +6,7 @@ listed_date = "2017-12-05"
 members_present = ["bass", "greenlee", "henon", "johnson_kenyatta", "jones", "parker", "quinones_sanchez", "squilla", "taubenberger"]
 transcript_key = "8361937-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8361937?docType=30&FileName=ru120517.pdf"
 
 [[motions]]
@@ -116,6 +117,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170821", "170960", "170987", "170997-A"]
+legistar_action_matched = ["170821", "170960", "170987", "170997-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3

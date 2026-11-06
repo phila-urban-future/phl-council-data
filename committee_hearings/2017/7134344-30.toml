@@ -6,10 +6,12 @@ listed_date = "2017-02-21"
 members_present = ["clarke_darrell", "greenlee", "henon", "johnson_kenyatta", "jones", "taubenberger"]
 transcript_key = "7134344-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7134344?docType=30&FileName=ru022117.pdf"
 
 [[motions]]
 file_numbers = ["170017"]
+legistar_action_matched = ["170017"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

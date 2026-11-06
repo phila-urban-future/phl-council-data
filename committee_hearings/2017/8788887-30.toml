@@ -6,10 +6,12 @@ listed_date = "2017-11-14"
 members_present = ["bass", "blackwell", "greenlee", "squilla", "taubenberger"]
 transcript_key = "8788887-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8788887?docType=30&FileName=ss111417.pdf"
 
 [[motions]]
 file_numbers = ["170723", "170905"]
+legistar_action_matched = ["170723", "170905"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170363", "170713", "170723", "170820", "170823", "170824", "170825", "170826", "170850-AA", "170851", "170855", "170905", "170961"]
+legistar_action_matched = ["170363", "170713", "170723", "170820", "170823", "170824", "170825", "170826", "170850-AA", "170851", "170855", "170905", "170961"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

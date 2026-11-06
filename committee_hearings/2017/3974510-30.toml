@@ -6,10 +6,12 @@ listed_date = "2017-06-14"
 members_present = ["blackwell", "domb", "green_derek", "greenlee", "gym", "henon", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "3974510-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3974510?docType=30&FileName=pp061417.pdf"
 
 [[motions]]
 file_numbers = ["170287", "170358", "170397", "170437", "170506", "170507", "170508", "170511", "170513", "170557", "170593"]
+legistar_action_matched = ["170287", "170358", "170397", "170437", "170506", "170507", "170508", "170511", "170513", "170557", "170593"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170559-A"]
+legistar_action_matched = ["170559-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

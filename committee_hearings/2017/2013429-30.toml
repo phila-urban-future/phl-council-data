@@ -6,10 +6,12 @@ listed_date = "2017-11-06"
 members_present = ["blackwell", "domb", "gym", "oh", "taubenberger"]
 transcript_key = "2013429-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2013429?docType=30&FileName=ho110617.pdf"
 
 [[motions]]
 file_numbers = ["170827"]
+legistar_action_matched = ["170827"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["170827"]
+legistar_action_matched = ["170827"]
 motion = "favorable_rule_suspension"
 outcome = "failed"
 seq = 2

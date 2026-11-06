@@ -6,10 +6,12 @@ listed_date = "2017-06-07"
 members_present = ["clarke_darrell", "domb", "o_neill", "parker", "quinones_sanchez", "taubenberger"]
 transcript_key = "1652139-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1652139?docType=30&FileName=lc060717.pdf"
 
 [[motions]]
 file_numbers = ["170366"]
+legistar_action_matched = ["170366"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["170366"]
+legistar_action_matched = ["170366"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

@@ -6,10 +6,12 @@ listed_date = "2017-09-19"
 members_present = ["blackwell", "domb", "green_derek", "henon", "jones", "parker", "reynolds_brown", "taubenberger"]
 transcript_key = "690295-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/690295?docType=30&FileName=ce091917.pdf"
 
 [[motions]]
 file_numbers = ["161106"]
+legistar_action_matched = ["161106"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["161106"]
+legistar_action_matched = ["161106"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

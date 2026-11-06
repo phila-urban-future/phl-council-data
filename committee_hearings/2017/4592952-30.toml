@@ -6,10 +6,12 @@ listed_date = "2017-06-21"
 members_present = ["bass", "blackwell", "domb", "greenlee", "henon", "oh", "parker"]
 transcript_key = "4592952-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4592952?docType=30&FileName=fi062117.pdf"
 
 [[motions]]
 file_numbers = ["170623"]
+legistar_action_matched = ["170623"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
