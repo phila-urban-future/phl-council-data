@@ -6,10 +6,12 @@ listed_date = "2023-11-21"
 members_present = ["gilmore_richardson", "johnson_kenyatta", "jones", "squilla"]
 transcript_key = "9512559-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9512559?docType=30&FileName=ce112123.pdf"
 
 [[motions]]
 file_numbers = ["230109"]
+legistar_action_matched = ["230109"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

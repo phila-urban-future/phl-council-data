@@ -6,10 +6,12 @@ listed_date = "2023-06-06"
 members_present = ["bass", "brooks", "gauthier", "harrity", "johnson_kenyatta", "jones"]
 transcript_key = "3166387-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3166387?docType=30&FileName=pr060623.pdf"
 
 [[motions]]
 file_numbers = ["221016"]
+legistar_action_matched = ["221016"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230324"]
+legistar_action_matched = ["230324"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230461"]
+legistar_action_matched = ["230461"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230461"]
+legistar_action_matched = ["230461"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

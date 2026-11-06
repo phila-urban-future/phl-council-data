@@ -6,10 +6,12 @@ listed_date = "2023-03-20"
 members_present = ["brooks", "johnson_kenyatta", "jones", "phillips", "squilla", "vaughn"]
 transcript_key = "4425932-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4425932?docType=30&FileName=tr032023.pdf"
 
 [[motions]]
 file_numbers = ["230108"]
+legistar_action_matched = ["230108"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

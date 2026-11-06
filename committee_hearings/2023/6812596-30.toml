@@ -6,10 +6,12 @@ listed_date = "2023-12-06"
 members_present = ["driscoll", "harrity", "o_neill", "phillips", "vaughn"]
 transcript_key = "6812596-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6812596?docType=30&FileName=te120623.pdf"
 
 [[motions]]
 file_numbers = ["230701"]
+legistar_action_matched = ["230701"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

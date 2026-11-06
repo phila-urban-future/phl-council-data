@@ -6,10 +6,12 @@ listed_date = "2023-11-27"
 members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "jones", "squilla"]
 transcript_key = "6750216-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6750216?docType=30&FileName=ho112723.pdf"
 
 [[motions]]
 file_numbers = ["230776"]
+legistar_action_matched = ["230776"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2023-10-25"
 members_present = ["bass", "johnson_kenyatta", "jones", "squilla", "thomas"]
 transcript_key = "3365696-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3365696?docType=30&FileName=fi102523.pdf"
 
 [[motions]]
 file_numbers = ["230654"]
+legistar_action_matched = ["230654"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

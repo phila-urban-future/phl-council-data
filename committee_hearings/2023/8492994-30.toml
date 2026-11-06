@@ -6,10 +6,12 @@ listed_date = "2023-06-08"
 members_present = ["bass", "brooks", "gilmore_richardson", "harrity", "jones", "o_neill", "phillips", "squilla"]
 transcript_key = "8492994-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8492994?docType=30&FileName=lg060823.pdf"
 
 [[motions]]
 file_numbers = ["230411"]
+legistar_action_matched = ["230411"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230411", "230430"]
+legistar_action_matched = ["230411", "230430"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230430"]
+legistar_action_matched = ["230430"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230005"]
+legistar_action_matched = ["230005"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230005"]
+legistar_action_matched = ["230005"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230435"]
+legistar_action_matched = ["230435"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

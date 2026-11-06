@@ -6,11 +6,13 @@ listed_date = "2023-11-14"
 members_present = ["bass", "gilmore_richardson", "jones", "o_neill", "phillips", "squilla"]
 transcript_key = "8024606-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8024606?docType=30&FileName=lg111423.pdf"
 
 [[motions]]
 file_numbers = ["230740"]
+legistar_action_matched = ["230740"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -34,6 +36,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230740"]
+legistar_action_matched = ["230740"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -57,6 +60,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230750"]
+legistar_action_matched = ["230750"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -80,6 +84,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230750"]
+legistar_action_matched = ["230750"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

@@ -6,10 +6,12 @@ listed_date = "2023-02-21"
 members_present = ["gilmore_richardson", "jones", "o_neill", "phillips"]
 transcript_key = "4997224-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4997224?docType=30&FileName=lg022123.pdf"
 
 [[motions]]
 file_numbers = ["220736"]
+legistar_action_matched = ["220736"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

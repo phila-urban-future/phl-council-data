@@ -6,10 +6,12 @@ listed_date = "2023-06-13"
 members_present = ["bass", "johnson_kenyatta", "jones", "squilla", "thomas"]
 transcript_key = "8079015-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8079015?docType=30&FileName=fi061323.pdf"
 
 [[motions]]
 file_numbers = ["230408"]
+legistar_action_matched = ["230408"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230408"]
+legistar_action_matched = ["230408"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230418"]
+legistar_action_matched = ["230418"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230419"]
+legistar_action_matched = ["230419"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230419"]
+legistar_action_matched = ["230419"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230449"]
+legistar_action_matched = ["230449"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -208,6 +215,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230450"]
+legistar_action_matched = ["230450"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -241,6 +249,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230451"]
+legistar_action_matched = ["230451"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -274,6 +283,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230452"]
+legistar_action_matched = ["230452"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -307,6 +317,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230453"]
+legistar_action_matched = ["230453"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10

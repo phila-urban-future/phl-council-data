@@ -6,10 +6,12 @@ listed_date = "2023-12-05"
 members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "squilla", "thomas"]
 transcript_key = "7462472-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7462472?docType=30&FileName=ss120523.pdf"
 
 [[motions]]
 file_numbers = ["230781", "230848", "230853", "230862"]
+legistar_action_matched = ["230781", "230848", "230853", "230862"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230602", "230763", "230769", "230772", "230775", "230777", "230781", "230784", "230828", "230834", "230836", "230841", "230842", "230843", "230848", "230849", "230852", "230853", "230856", "230860", "230861", "230862", "230863"]
+legistar_action_matched = ["230602", "230763", "230769", "230772", "230775", "230777", "230781", "230784", "230828", "230834", "230836", "230841", "230842", "230843", "230848", "230849", "230852", "230853", "230856", "230860", "230861", "230862", "230863"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

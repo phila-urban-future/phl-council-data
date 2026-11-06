@@ -6,10 +6,12 @@ listed_date = "2023-03-27"
 members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "o_neill", "squilla"]
 transcript_key = "4029463-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4029463?docType=30&FileName=ru032723.pdf"
 
 [[motions]]
 file_numbers = ["220940"]
+legistar_action_matched = ["220940"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230007"]
+legistar_action_matched = ["230007"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230080"]
+legistar_action_matched = ["230080"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230107"]
+legistar_action_matched = ["230107"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

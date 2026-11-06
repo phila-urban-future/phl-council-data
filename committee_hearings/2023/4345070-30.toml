@@ -6,10 +6,12 @@ listed_date = "2023-03-09"
 members_present = ["johnson_kenyatta", "jones", "squilla", "thomas"]
 transcript_key = "4345070-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4345070?docType=30&FileName=fi030923.pdf"
 
 [[motions]]
 file_numbers = ["230079"]
+legistar_action_matched = ["230079"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230104"]
+legistar_action_matched = ["230104"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230105"]
+legistar_action_matched = ["230105"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

@@ -6,6 +6,7 @@ listed_date = "2023-11-30"
 members_present = ["gilmore_richardson", "johnson_kenyatta", "jones", "lozada", "o_neill", "thomas"]
 transcript_key = "6461200-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6461200?docType=30&FileName=ap113023.pdf"
 
 [[motions]]
@@ -91,6 +92,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230765"]
+legistar_action_matched = ["230765"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -119,6 +121,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230765"]
+legistar_action_matched = ["230765"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -147,6 +150,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230766"]
+legistar_action_matched = ["230766"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -175,6 +179,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230766"]
+legistar_action_matched = ["230766"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -203,6 +208,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230767"]
+legistar_action_matched = ["230767"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -231,6 +237,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230767"]
+legistar_action_matched = ["230767"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -259,6 +266,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["230768"]
+legistar_action_matched = ["230768"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10

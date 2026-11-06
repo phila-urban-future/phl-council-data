@@ -6,10 +6,12 @@ listed_date = "2023-02-15"
 members_present = ["driscoll", "gauthier", "harrity", "lozada", "squilla"]
 transcript_key = "7236698-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7236698?docType=30&FileName=pp021523.pdf"
 
 [[motions]]
 file_numbers = ["220419"]
+legistar_action_matched = ["220419"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["220419"]
+legistar_action_matched = ["220419"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["220845"]
+legistar_action_matched = ["220845"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["220845"]
+legistar_action_matched = ["220845"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

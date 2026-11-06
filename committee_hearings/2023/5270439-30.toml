@@ -6,10 +6,12 @@ listed_date = "2023-05-22"
 members_present = ["johnson_kenyatta", "jones"]
 transcript_key = "5270439-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5270439?docType=30&FileName=ru052223.pdf"
 
 [[motions]]
 file_numbers = ["230276"]
+legistar_action_matched = ["230276"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230318"]
+legistar_action_matched = ["230318"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230318"]
+legistar_action_matched = ["230318"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -74,6 +78,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230308"]
+legistar_action_matched = ["230308"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -97,6 +102,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230308"]
+legistar_action_matched = ["230308"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -120,6 +126,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230308"]
+legistar_action_matched = ["230308"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -143,6 +150,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230319"]
+legistar_action_matched = ["230319"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -166,6 +174,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["230319"]
+legistar_action_matched = ["230319"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -189,6 +198,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230302"]
+legistar_action_matched = ["230302"]
 motion = "amend"
 outcome = "carried"
 seq = 9
@@ -212,6 +222,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230302"]
+legistar_action_matched = ["230302"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 10
@@ -235,6 +246,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230322"]
+legistar_action_matched = ["230322"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -258,6 +270,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230323"]
+legistar_action_matched = ["230323"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12

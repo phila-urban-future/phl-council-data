@@ -6,10 +6,12 @@ listed_date = "2023-04-24"
 members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "vaughn"]
 transcript_key = "2114493-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2114493?docType=30&FileName=en042423.pdf"
 
 [[motions]]
 file_numbers = ["230127"]
+legistar_action_matched = ["230127"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2023-03-01"
 members_present = ["clarke_darrell", "gilmore_richardson", "jones", "o_neill", "phillips", "squilla"]
 transcript_key = "2888532-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2888532?docType=30&FileName=lg030123.pdf"
 
 [[motions]]
 file_numbers = ["230106"]
+legistar_action_matched = ["230106"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230115-A"]
+legistar_action_matched = ["230115-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230115-A"]
+legistar_action_matched = ["230115-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

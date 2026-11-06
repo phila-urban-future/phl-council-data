@@ -6,10 +6,12 @@ listed_date = "2023-04-13"
 members_present = ["bass", "gauthier", "harrity", "johnson_kenyatta", "jones", "thomas"]
 transcript_key = "3113867-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3113867?docType=30&FileName=pr041323.pdf"
 
 [[motions]]
 file_numbers = ["220969"]
+legistar_action_matched = ["220969"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

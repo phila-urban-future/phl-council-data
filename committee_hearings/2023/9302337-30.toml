@@ -6,10 +6,12 @@ listed_date = "2023-10-18"
 members_present = ["brooks", "clarke_darrell", "driscoll", "gauthier", "gilmore_richardson", "harrity", "jones", "lozada", "o_neill", "phillips", "squilla", "vaughn"]
 transcript_key = "9302337-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9302337?docType=30&FileName=wh101823.pdf"
 
 [[motions]]
 file_numbers = ["200253-A"]
+legistar_action_matched = ["200253-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["200253-A"]
+legistar_action_matched = ["200253-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

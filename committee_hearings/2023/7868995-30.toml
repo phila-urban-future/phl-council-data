@@ -6,10 +6,12 @@ listed_date = "2023-11-21"
 members_present = ["bass", "driscoll", "lozada", "thomas"]
 transcript_key = "7868995-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7868995?docType=30&FileName=ph112123.pdf"
 
 [[motions]]
 file_numbers = ["230649"]
+legistar_action_matched = ["230649"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -33,6 +35,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["230649"]
+legistar_action_matched = ["230649"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

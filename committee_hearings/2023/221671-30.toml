@@ -6,10 +6,12 @@ listed_date = "2023-04-24"
 members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "jones", "squilla"]
 transcript_key = "221671-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/221671?docType=30&FileName=ho042423.pdf"
 
 [[motions]]
 file_numbers = ["221017"]
+legistar_action_matched = ["221017"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["221017"]
+legistar_action_matched = ["221017"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["221018"]
+legistar_action_matched = ["221018"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["221018"]
+legistar_action_matched = ["221018"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["221018"]
+legistar_action_matched = ["221018"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

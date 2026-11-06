@@ -6,10 +6,12 @@ listed_date = "2023-03-30"
 members_present = ["gilmore_richardson", "jones", "lozada", "o_neill", "thomas"]
 transcript_key = "2068005-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2068005?docType=30&FileName=ap033023.pdf"
 
 [[motions]]
 file_numbers = ["230150"]
+legistar_action_matched = ["230150"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["230150"]
+legistar_action_matched = ["230150"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

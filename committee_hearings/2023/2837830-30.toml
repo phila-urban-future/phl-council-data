@@ -6,10 +6,12 @@ listed_date = "2023-11-30"
 members_present = ["brooks", "gauthier", "lozada", "phillips", "squilla", "thomas"]
 transcript_key = "2837830-30"
 transcript_room_committee = "Education"
+transcript_room_committee_id = "8254439"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2837830?docType=30&FileName=ed113023.pdf"
 
 [[motions]]
 file_numbers = ["220905"]
+legistar_action_matched = ["220905"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["220905"]
+legistar_action_matched = ["220905"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
