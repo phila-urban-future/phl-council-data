@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070571"
+file_year = "2007"
+final_action = "2007-06-14"
+index_terms = ["MALT BEVERAGES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Confirming the appointment of Vivienne Crawford, Esquire to the Malt and Brewed Beverage Hearing Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231627&GUID=7F10B5BC-93AF-4EBB-839E-B3AC3DB98184&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2007
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372135&GUID=D35A43A0-4B41-4AB5-8941-59610F4FE0E0"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372136&GUID=5A1D28BF-2DF3-4C01-A3BB-6511331C5237"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372139&GUID=B281D271-62A1-4975-9F24-3AA46CFE5067"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

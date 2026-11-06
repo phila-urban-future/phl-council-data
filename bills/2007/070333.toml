@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2007-04-26"
+file_number = "070333"
+file_year = "2007"
+index_terms = ["WATER AND SEWER"]
+outcome = "died"
+prime_sponsor = "greenlee"
+status = "LAPSED"
+title = 'Amending Title 13 of The Philadelphia Code, entitled "Water and Sewer," by adding a new Chapter regarding termination of water and sewer service and prohibiting the Water Department from terminating such service on weekends and holidays for non-payment of bills, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231389&GUID=532C5DD2-EC07-429C-A2B3-F2C4142C10E0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370334&GUID=C193D145-E632-4E21-9D42-10D3976930F6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370335&GUID=58D9FB91-E192-4E45-A588-6619BF806943"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 13 - WATER AND SEWER"
+src = "legistar"
+title_num = "13"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0

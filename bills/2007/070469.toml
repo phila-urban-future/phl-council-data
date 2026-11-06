@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2007-05-24"
+file_number = "070469"
+file_year = "2007"
+outcome = "died"
+prime_sponsor = "kelly"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, relating to "Zoning and Planning", by amending Chapter 14-1400, entitled "Parking and Loading Facilities", by exempting mechanical access parking garages from certain requirements, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231525&GUID=CFA0B169-BB5C-432B-9684-3F1F427CD61F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370932&GUID=49FFE040-0B73-4413-94E5-DFE520FB4AB4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370933&GUID=B0C9DE94-8E1E-4B76-8C79-51E93742DC85"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1400 - Parking and Loading Facilities, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "prime"
+seq = 0

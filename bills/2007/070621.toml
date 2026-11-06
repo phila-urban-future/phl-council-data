@@ -1,0 +1,120 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070621"
+file_year = "2007"
+final_action = "2007-06-14"
+outcome = "passed"
+prime_sponsor = "rizzo"
+status = "ADOPTED"
+title = 'Rescinding Philadelphia City Council Resolution 070551 "Urging Philadelphia to Adopt Status as a Pro-Choice City" as adopted by Philadelphia City Council on June 7, 2007.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231677&GUID=F5C4CFC0-A6F9-491C-8550-CC653FE927B6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2007
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372283&GUID=D58F929D-AAE9-4CD4-AFCA-A892B9C42B79"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372285&GUID=D98FB766-6371-400C-BD53-A9A6EA6D0B71"
+result = "Pass"
+seq = 1
+tally = "13:4"
+
+[[roll_calls]]
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372285&GUID=D98FB766-6371-400C-BD53-A9A6EA6D0B71"
+tally = "13:4"
+
+[roll_calls.votes]
+blackwell = "Nays"
+campbell = "Ayes"
+clarke_darrell = "Nays"
+dicicco = "Ayes"
+goode = "Ayes"
+greenlee = "Nays"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Nays"
+rizzo = "Ayes"
+savage = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Savage"
+member_id = "savage"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Campbell"
+member_id = "campbell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 10

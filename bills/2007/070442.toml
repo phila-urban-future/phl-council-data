@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+file_created = "2007-05-24"
+file_number = "070442"
+file_year = "2007"
+index_terms = ["FIREARMS"]
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by adding a new Section to prohibit the possession or acquisition of firearms by persons charged with certain criminal offenses, during the pendency of such charges, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231498&GUID=20378139-9020-45B9-A94B-2CED286E51C4&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370849&GUID=BB751075-45C6-44D4-9C16-41259FC1EDAB"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6370850&GUID=301041F6-2D36-48C1-A38F-C945A2CB7A32"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 10 (inferred from title)"
+src = "inferred"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

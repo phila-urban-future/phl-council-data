@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-12-13"
+file_number = "071125"
+file_year = "2007"
+final_action = "2007-12-13"
+index_terms = ["ELLSWORTH URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Ellsworth Urban Renewal Area, Unit No. 2, designated as Parcel No. 5C and also sometimes identified by house number and street address as 2025 Federal street; and authorizing the Redevelopment Authority to execute the redevelopment contract with AJK Investments, LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232180&GUID=D577863E-4571-46FD-85BA-97951B9AFABC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375195&GUID=4DAC18EC-1872-401E-BEFC-6F43EA709B78"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375196&GUID=D1425DC6-0678-49D5-B72F-ECEF8BD8097A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375197&GUID=D4AA646D-5C9E-4AF3-8438-080AFB90FBB7"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

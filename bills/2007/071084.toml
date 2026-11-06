@@ -1,0 +1,40 @@
+committee = "Committee on Appropriations"
+file_created = "2007-11-29"
+file_number = "071084"
+file_year = "2007"
+index_terms = ["GENERAL FUND"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2008 from the Grants Revenue Fund, the Director of Finance - Provision for Other Grants to the General Fund, the City Representative and the Director of Commerce."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232139&GUID=55B02EA9-7C3A-4E5B-B060-677E0C72F897&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374326&GUID=0D2AB0F9-F006-45FC-B94B-C8F3678B23A7"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374327&GUID=8CAABF5B-D170-4E66-8FF9-CEE56D45F76F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1

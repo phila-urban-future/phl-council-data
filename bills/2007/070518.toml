@@ -1,0 +1,127 @@
+committee = "CITY COUNCIL"
+file_created = "2007-05-31"
+file_number = "070518"
+file_year = "2007"
+final_action = "2007-05-31"
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Urging that Flags at all City Owned Facilities be Flown Half-Mast Until all U.S. Troops Come Home from Iraq."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231574&GUID=5231B308-CF03-4097-B1AC-89F922B493C7&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371066&GUID=F345660F-4E8B-4AC9-9077-7254725F27A4"
+result = "Pass"
+seq = 0
+tally = "13:4"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371067&GUID=3B5DAB1F-F5FF-4A9D-8C39-A027A262541D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371068&GUID=4A874F65-7F9A-47C1-B89D-AE7D7345E433"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2007-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371066&GUID=F345660F-4E8B-4AC9-9077-7254725F27A4"
+tally = "13:4"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+campbell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Nays"
+miller = "Ayes"
+o_neill = "Nays"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+savage = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Campbell"
+member_id = "campbell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Savage"
+member_id = "savage"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 10

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070586"
+file_year = "2007"
+final_action = "2007-06-14"
+index_terms = ["MALT BEVERAGES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Confirming the appointment of Asia Cooney to the Malt and Brewed Beverage Hearing Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231642&GUID=E0A1F7B6-8485-4BEB-B726-A72D0C2DA86F&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372189&GUID=1AE0CEA1-0B75-4C4B-BEB4-508E8A8C0613"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372190&GUID=70E0621E-5ADA-4A61-8B20-2137BA9A3AEC"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372191&GUID=ADB21CE7-AD6F-4D3F-8501-25E15288B4DC"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

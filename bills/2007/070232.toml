@@ -1,0 +1,32 @@
+committee = "CITY COUNCIL"
+file_created = "2007-03-29"
+file_number = "070232"
+file_year = "2007"
+index_terms = ["PARKS"]
+outcome = "died"
+prime_sponsor = "campbell"
+status = "LAPSED"
+title = 'Amending Title 21 of the Philadelphia Code, entitled, "MISCELLANEOUS," by amending certain provisions all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231288&GUID=A9517EE4-C0F8-47BD-8087-2685BDE03CAE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369832&GUID=F1ABE156-39EB-4957-AADA-FD321071B8F1"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "21-500 - Special Ordinances, 21-502 - Parks and Playgrounds in the Fourth Councilmanic District, Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Campbell"
+member_id = "campbell"
+role = "prime"
+seq = 0

@@ -1,0 +1,39 @@
+committee = "Committee on Education"
+file_created = "2007-02-15"
+file_number = "070092"
+file_year = "2007"
+index_terms = ["MINORS", "TRUANCY"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 12-1100 of The Philadelphia Code, entitled "Miscellaneous Regulations and Penalties," by adding a new Section, entitled "Prohibited Operation by Truant Minors," prohibiting minors who have been determined to be truants from driving in Philadelphia under the age of 18, and providing for penalties, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231148&GUID=9C19BCEC-822B-49F3-85D5-24DA3AF86ABB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369037&GUID=45046BFA-9F09-442E-9BE8-46D45D84528C"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369038&GUID=5EDE7E15-13C7-4223-8CE1-4FE843161872"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-1100 - Miscellaneous Regulations and Penalties, 12-1129 - Prohibited Operation by Truant Minors"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

@@ -1,0 +1,38 @@
+committee = "Committee on Law and Government"
+file_created = "2007-03-29"
+file_number = "070222"
+file_year = "2007"
+outcome = "died"
+prime_sponsor = "greenlee"
+status = "LAPSED"
+title = 'Amending Title 21 of The Philadelphia Code, entitled "Miscellaneous," by adding a new Chapter providing for notice requirements whenever any deed, mortgage, lien or other legal instrument connected with real property is presented for recording, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231278&GUID=B7D604C2-C4B7-4571-AF54-3EEE57A8FB95&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369815&GUID=5A6ADFC1-3D5A-452B-84A6-EE376088829F"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369816&GUID=CD37D6F3-E87F-4791-86C7-1B60937B3309"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0

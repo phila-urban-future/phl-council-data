@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2007-11-29"
+file_number = "071091"
+file_year = "2007"
+final_action = "2007-11-29"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Calling on the Pennsylvania Society to cease holding its annual event in New York City and relocate the event to the state of Pennsylvania on a rotating basis between various geographic areas."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232146&GUID=343D4C35-84B8-44CC-B7BE-6058D599F5FC&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2007
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374523&GUID=677B89DA-8DE6-4E9D-8E08-40EB38015102"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374539&GUID=8A350683-ECC1-4F4C-A0EA-8C734E240565"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374540&GUID=4E97BF34-E06D-4129-9263-6BEF552574BD"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2007-11-29"
+file_number = "071088"
+file_year = "2007"
+final_action = "2007-11-29"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 070539, entitled "An Ordinance amending Section 9-627 of The Philadelphia Code, entitled 'Commercial Establishments on Residential Blockfaces,' to extend the scope of the ordinance to include certain establishments located on corner lots, to require certain establishments to display a poster indicating that the establishment is subject to the terms of this Ordinance and to increase the penalties for violations of the ordinance, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232143&GUID=37A1BD2F-528F-4403-8DEF-CE7BBE34B4E9&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2007
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374418&GUID=592423EA-33B1-4D49-86C0-D4862DD51AF9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374419&GUID=A7F95E33-4CDD-4932-A5BB-70113027E453"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6374420&GUID=45D32CFD-0E21-477D-9B3F-232F1421A4F0"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

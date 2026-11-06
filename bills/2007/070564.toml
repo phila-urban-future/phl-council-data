@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070564"
+file_year = "2007"
+final_action = "2007-06-14"
+index_terms = ["KINGSESSING URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Kingsessing Urban Renewal Area, designated as Parcel No. 37 also sometimes identified by respective house number and street address as 2123 Rear South Fifty-eighth street; authorizing the Redevelopment Authority to execute the redevelopment contract with Sandra Dubose and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231620&GUID=2113191A-0E97-4450-BB39-9457AB069F8C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2007
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372102&GUID=0607C63E-86C4-4287-8253-ABEBA016AEED"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372103&GUID=F0FAF79A-081B-46F4-AE37-BCF7EBEC9A30"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372123&GUID=E7D713DA-65CE-43B2-B9EC-9CA7584C65E8"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

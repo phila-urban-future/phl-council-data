@@ -1,0 +1,38 @@
+committee = "Committee on the Environment"
+file_created = "2007-06-14"
+file_number = "070555"
+file_year = "2007"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "Philadelphia Building Construction and Occupancy Code," to require that certain buildings have cool roofs, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231611&GUID=A78CD6E4-D817-4EB4-8557-58D62DAC8153&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372094&GUID=00B47701-DC12-47E5-B445-379CC0F184DA"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372095&GUID=73ECE556-F585-44BE-911C-FD058092364C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

@@ -1,0 +1,32 @@
+committee = "CITY COUNCIL"
+file_created = "2007-03-29"
+file_number = "070234"
+file_year = "2007"
+index_terms = ["ANIMALS"]
+outcome = "died"
+prime_sponsor = "campbell"
+status = "LAPSED"
+title = 'Amending Chapter 10 of the Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," by amending certain provisions all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231290&GUID=59F89531-81FC-44F0-B8C4-33BD30706D11&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369821&GUID=5F720C61-8BB0-4315-9BD1-7F1447870B37"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-100 - Animals"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Campbell"
+member_id = "campbell"
+role = "prime"
+seq = 0

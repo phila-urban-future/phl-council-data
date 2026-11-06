@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070585"
+file_year = "2007"
+final_action = "2007-06-14"
+index_terms = ["MALT BEVERAGES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Confirming the appointment of John Campbell to the Malt and Brewed Beverage Hearing Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231641&GUID=4B8FFEB3-48F0-4DD1-B8AC-2F3EFA67954C&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372140&GUID=F5BB118E-198C-42A6-9414-432D3A74A954"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372170&GUID=739AB48C-63AC-41A9-A607-6B1FD48714D7"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372171&GUID=71366B8B-29A3-4D10-8579-F32E86B95982"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-14"
+file_number = "070598"
+file_year = "2007"
+final_action = "2007-06-14"
+index_terms = ["WIRELESS PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Council President to appoint Fred Barnett to serve on the Board of Directors of Wireless Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231654&GUID=A7A78AEC-EE1A-421A-A67F-0D4AEBD4E3E2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372213&GUID=1BA4E6E8-8125-4E75-AC8B-A297B10FD872"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372214&GUID=471193D9-A7DA-4AA6-A6C1-7B25122CB3F3"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372215&GUID=B4B533A9-A315-4E74-90AF-EE3FAF25E4D0"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

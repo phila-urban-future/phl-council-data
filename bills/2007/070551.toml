@@ -1,0 +1,109 @@
+committee = "CITY COUNCIL"
+file_created = "2007-06-07"
+file_number = "070551"
+file_year = "2007"
+final_action = "2007-06-07"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Urging Philadelphia to adopt status as a Pro-Choice City."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231607&GUID=52D6818D-4282-4B58-B19E-F4FA29260EE4&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371290&GUID=BC2FCC9A-A860-4BC4-8B78-1E073D0503DF"
+result = "Pass"
+seq = 0
+tally = "9:8"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371291&GUID=2C5EDED8-56D7-4CC4-B4BD-E1189BE8227A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371292&GUID=6AC5F246-01A9-4AB2-BAEE-4AA81B230E40"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2007-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6371290&GUID=BC2FCC9A-A860-4BC4-8B78-1E073D0503DF"
+tally = "9:8"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+campbell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Nays"
+miller = "Ayes"
+o_neill = "Nays"
+ramos = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+savage = "Ayes"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 7

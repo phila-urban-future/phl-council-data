@@ -1,0 +1,44 @@
+committee = "Committee on the Environment"
+file_created = "2007-06-14"
+file_number = "070557"
+file_year = "2007"
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Chapter 17-100 of The Philadelphia Code, entitled "Procurement Contracts," by adding a new section requiring that contracts for new construction or major renovations of buildings, paid for with public funds, contain a provision requiring that such construction or renovation achieve energy and design standards in accordance with the requirements of the Leadership in Energy and Environmental Design (LEED) Rating System, developed by the Green Building Council, or meet equivalent standards, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231613&GUID=CD98DC4F-4672-41A9-9CA8-391FA68DE773&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2007
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372097&GUID=0355C53A-040B-4F05-AC3A-6588180F6F91"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6372098&GUID=E9F91B8A-7956-4029-B4B4-F2E83F07CFD2"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "17-100 - Procurement Contracts"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

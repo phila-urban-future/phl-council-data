@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2007-04-12"
+file_number = "070279"
+file_year = "2007"
+final_action = "2007-04-12"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Forty-fourth and Sixtieth Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 1"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1231335&GUID=005F25E0-CA74-41ED-A7CA-E25602543A16&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2007
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2007-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369960&GUID=E8291242-A241-4E34-9A21-F3520CF3AF74"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2007-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369961&GUID=8D636153-798D-4D2D-8045-290998293DCC"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2007-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6369962&GUID=5D10E27B-6C67-4448-8BE3-D33DC8F24477"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
