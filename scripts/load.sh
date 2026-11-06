@@ -19,7 +19,7 @@ msg=${2:-"Legistar harvest $(date -u +%Y-%m-%d)"}
 max=${MAX_DELETES:-25}
 axi="npx -y gitsheets-axi@2.11.0"
 plan=build/plan
-sheets="members bills committee_hearings bill_text"
+sheets="members bills committee_hearings bill_text meetings"
 
 python3 "$(dirname "$0")/plan_load.py" "$src" "$plan"
 for sheet in $sheets; do

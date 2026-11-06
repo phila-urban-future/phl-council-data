@@ -92,13 +92,17 @@ def members(src: str) -> list[dict]:
             "council_terms": r["council_terms"],
             "president_terms": r["president_terms"],
             "first_seen": iso(r["first_seen"]), "last_seen": iso(r["last_seen"]),
+            "term_evidence": r.get("evidence"),
         }
         out.append(clean(rec))
-    srcs = {r["slug"]: r["source"] for r in rows(os.path.join(src, "data", "council_members.csv"))}
+    cm = {r["slug"]: r for r in rows(os.path.join(src, "data", "council_members.csv"))}
     for rec in out:
         old = next((k for k, v in RENAME.items() if v == rec["member_id"]), rec["member_id"])
-        if srcs.get(old):
-            rec["source"] = urllib.parse.quote(srcs[old], safe=":/#?&=%")
+        c = cm.get(old, {})
+        if c.get("source"):
+            rec["source"] = urllib.parse.quote(c["source"], safe=":/#?&=%")
+        if c.get("note"):
+            rec["note"] = c["note"]
     return out
 
 
@@ -118,8 +122,10 @@ def bills(src: str) -> list[dict]:
         for v in votes.get(fn, []):
             r = rc.setdefault(v["history_url"], {
                 "date": iso(v["action_date"]), "tally": v["tally"],
-                "history_url": v["history_url"], "votes": {}})
+                "history_url": v["history_url"], "votes": {}, "legistar_names": {}})
             r["votes"][mid(v["member_id"])] = v["vote"]
+            if v["legistar_name"]:
+                r["legistar_names"][mid(v["member_id"])] = v["legistar_name"]
         cs = {(c["title_num"], c["section_ref"], c["src"]) for c in codes.get(fn, [])}
         rec = {
             "file_number": fn, "file_year": file_year(fn), "year": int(l["year"]),
@@ -151,16 +157,22 @@ def hearings(src: str) -> list[dict]:
             "seq": int(r["motion_seq"]), "motion": r["motion"],
             "outcome": r["outcome"], "vote_basis": r["vote_basis"],
             "turn": int(r["turn"]) if r["turn"] else None,
-            "file_numbers": set(), "participants": set()})
+            "file_numbers": set(), "legistar_action_matched": set(),
+            "participants": set()})
         if r["file_number"]:
             m["file_numbers"].add(r["file_number"])
+            if r["legistar_action_matched"] == "true":
+                m["legistar_action_matched"].add(r["file_number"])
         m["participants"].add((mid(r["member_id"]), r["role"], r["presence_basis"]))
+    tr_ids = {f'{r["transcript_id"]}-{r["doc_type"]}': r["committee_id"]
+              for r in rows(os.path.join(src, "data", "committee_transcripts_manifest.csv"))}
     out = []
     for h in rows(f"{P}/committee_hearings.csv"):
         ms = []
         for seq in sorted(mot.get(h["transcript_key"], {})):
             m = mot[h["transcript_key"]][seq]
             m["file_numbers"] = sorted(m["file_numbers"])
+            m["legistar_action_matched"] = sorted(m["legistar_action_matched"])
             m["participants"] = [clean({"member_id": a, "role": b, "presence_basis": c})
                                  for a, b, c in sorted(m["participants"])]
             ms.append(clean(m))
@@ -169,6 +181,7 @@ def hearings(src: str) -> list[dict]:
             "date_source": h["date_source"], "listed_date": iso(h["listed_date"]),
             "committee": h["committee"],
             "transcript_room_committee": h["transcript_room_committee"],
+            "transcript_room_committee_id": tr_ids.get(h["transcript_key"]),
             "file_name": h["file_name"], "url": h["url"],
             "members_present": sorted({mid(x) for x in h["caption_present"].split()}),
             "unresolved_labels": sorted({x for x in h["unresolved_labels"].split("|") if x.strip()}),
@@ -191,13 +204,43 @@ def bill_text(src: str) -> list[dict]:
             "certified_version": d.get("certified_version"),
             "has_certified_copy": d.get("has_certified_copy"),
             "certified_copy_url": cc,
+            "versions": d.get("versions") or None,
+            "attachments": [{"name": a["name"], "url": a["url"]}
+                            for a in d.get("attachments", [])] or None,
             "sections_amended": sorted(set(d.get("sections_amended") or [])),
             "sections_cited": sorted(set(d.get("sections_cited") or [])),
             "n_additions": d.get("n_additions"), "n_deletions": d.get("n_deletions"),
+            "italic_runs": d.get("italic_runs"), "strike_runs": d.get("strike_runs"),
             "retrieved": iso(d.get("retrieved", "")), "sha256": d.get("sha256"),
             "url": d["url"], "text": d["markup"],
         }
         out.append(clean(rec))
+    return out
+
+
+def meetings(src: str) -> list[dict]:
+    P = os.path.join(src, "data", "processed")
+    items = collections.defaultdict(list)
+    for r in rows(f"{P}/agenda_items.csv"):
+        items[r["meeting_id"]].append(clean({
+            "seq": int(r["seq"]) if r["seq"] else None, "file_number": r["file_number"],
+            "section": r["section"], "type": r["type"], "sponsor": r["sponsor"],
+            "title": r["title"], "action": r["action"], "result": r["result"],
+            "first_seen_utc": r["first_seen_utc"]}))
+    out = []
+    for m in rows(f"{P}/meetings.csv"):
+        out.append(clean({
+            "meeting_id": m["meeting_id"], "body": m["body"],
+            "meeting_date": iso(m["meeting_date"]), "meeting_time": m["meeting_time"],
+            "location": m["location"], "status": m["status"], "note": m["note"],
+            "agenda_printed_on": iso(m["agenda_printed_on"]),
+            "agenda_sha256": m["agenda_sha256"],
+            "has_minutes": {"true": True, "false": False}.get(m["has_minutes"]),
+            "detail_url": m["detail_url"], "agenda_url": m["agenda_url"],
+            "first_seen_utc": m["first_seen_utc"],
+            "agenda_first_seen_utc": m["agenda_first_seen_utc"],
+            "items": items.get(m["meeting_id"], []),
+        }))
     return out
 
 
@@ -208,7 +251,8 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     for name, fn in [("members", members), ("bills", bills),
-                     ("committee_hearings", hearings), ("bill_text", bill_text)]:
+                     ("committee_hearings", hearings), ("bill_text", bill_text),
+                     ("meetings", meetings)]:
         recs = fn(a.src)
         with open(os.path.join(a.out, f"{name}.ndjson"), "w", encoding="utf-8") as fh:
             for r in recs:

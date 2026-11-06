@@ -30,6 +30,8 @@ SHEETS = {
                                       f'{r["hearing_date"][:4]}/{r["transcript_key"]}')),
     "bill_text": ("bill_text", "md",
                   lambda r: (r["file_year"], f'{r["file_year"]}/{r["file_number"]}')),
+    "meetings": ("meetings", "toml",
+                 lambda r: (r["meeting_date"][:4], f'{r["meeting_date"][:4]}/{r["meeting_id"]}')),
 }
 
 

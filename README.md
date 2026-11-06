@@ -3,8 +3,9 @@
 Every Bill, Resolution, Privileged Resolution and Communication filed with
 Philadelphia City Council since 2000. That's 26,983 items, with their
 sponsors, action histories, full-Council roll calls, the Clerk's subject
-tags, the Philadelphia Code sections they amend, the text of enacted bills,
-and member participation in committee hearings. Each record is a plain-text
+tags, the Philadelphia Code sections they amend, the text and attachments of
+enacted bills, member participation in committee hearings, and Council and
+committee agendas. Each record is a plain-text
 file you can read, diff and cite.
 
 Published by the **Center for Philadelphia's Urban Future**. The data is
@@ -18,7 +19,8 @@ harvested from [phila.legistar.com](https://phila.legistar.com) and
 | [`bills/`](bills) `YYYY/<file_number>.toml` | Legistar file number, with its sponsors, actions, roll calls, index terms and Code sections | 26,983 |
 | [`members/`](members) `<member_id>.toml` | Council member since 2000 | 50 |
 | [`committee_hearings/`](committee_hearings) `YYYY/<transcript_key>.toml` | committee hearing transcript, with each motion and who took part | 3,602 |
-| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked | 1,096 |
+| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked, plus links to its attachments | 1,096 |
+| [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 31 |
 | [`analysis/`](analysis) | scripts for "who legislates with whom" | |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
@@ -46,8 +48,8 @@ python scripts/build_csv.py        # Python 3.11+, no dependencies -> csv/*.csv
 ```
 
 That writes `legislation`, `sponsors`, `votes`, `actions`, `index_terms`,
-`code_sections`, `members`, `committee_hearings`, `committee_participation`
-and `bill_text` CSVs. Read them with DuckDB, R, pandas or a spreadsheet.
+`code_sections`, `members`, `committee_hearings`, `committee_participation`,
+`bill_text`, `bill_attachments`, `meetings` and `agenda_items` CSVs. Read them with DuckDB, R, pandas or a spreadsheet.
 Each weekly release attaches the same CSVs, if you'd rather not clone.
 
 To query the records directly:
@@ -81,7 +83,7 @@ conclusions from any of this.
 
 ## License
 
-- **Data** (`bills/`, `members/`, `committee_hearings/`, `bill_text/`, and
+- **Data** (`bills/`, `members/`, `committee_hearings/`, `bill_text/`, `meetings/`, and
   CSVs built from them) is licensed under
   [Creative Commons Attribution 4.0](LICENSE-DATA) (CC BY 4.0). Credit
   *"Center for Philadelphia's Urban Future, Philadelphia City Council

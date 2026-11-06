@@ -53,6 +53,8 @@ scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
   `member_id` to `Ayes`, `Nays`, `Absent`, `Abstain`, `Present` or
   `Excused`. A bill can have several roll calls (amendments,
   reconsideration). Each is keyed by its Legistar `history_url`.
+  `legistar_names` keeps the name Legistar printed for each member on that
+  roll call, so the `member_id` assignment can be checked.
 - **Nearly everything is unanimous.** About 1.4% of member votes are Nays.
   For "who votes with whom," use only *contested* roll calls (at least one
   Nay). `analysis/network.py` does this and counts only Aye/Nay in the
@@ -72,6 +74,10 @@ scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
 - `hearing_date` comes from the transcript's own caption where it has one
   (`date_source = caption`). The site's listing date is sometimes wrong and is
   kept as `listed_date`.
+- `legistar_action_matched` on a motion lists the file numbers for which
+  Legistar also shows a committee action on the hearing date. A file number in
+  `file_numbers` but not here was taken up in the transcript without a
+  matching Legistar entry.
 
 ## Index terms and Code sections
 
@@ -90,9 +96,25 @@ strikethrough, written `[-deleted-]`. `source = certified_copy_pdf` means the
 web text was missing or a different version from the certified copy, so the
 certified PDF was read instead. `sections_amended` lists the Code headings a
 bill reprints. `sections_cited` lists sections only named in prose.
+`attachments` links every file Legistar attaches to the bill (the certified
+copy, amended versions, exhibits, maps), and `versions` lists its Legistar
+version numbers, both in Legistar's order. The text is stored exactly as
+retrieved, including the original Windows line endings.
+
+## Agendas
+
+`meetings/` starts in October 2026, when the hourly agenda watch began. Each
+record is one Council session or committee meeting with its agenda items in
+order. `agenda_first_seen_utc` is when the agenda was first seen posted,
+accurate to within an hour, which is useful for checking notice periods.
+Items stay on a record even if a later version of the agenda drops them.
 
 ## Not included (yet)
 
 - An issue-area rollup of the index terms (housing, transportation, etc.), which is still under review.
 - Zoning remapping geometry.
-- The harvester itself.
+- The harvester itself, and its bookkeeping: when each item was first and
+  last seen by the harvest, content hashes, and the agenda watch's event log.
+- Attachments for bills that were not enacted. Legistar has them on each
+  detail page, but the harvest has only collected them for enacted bills so
+  far.
