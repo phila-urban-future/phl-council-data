@@ -6,10 +6,12 @@ listed_date = "2002-12-12"
 members_present = ["clarke_darrell", "kenney", "nutter", "reynolds_brown", "verna_anna"]
 transcript_key = "9009886-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9009886?docType=30&FileName=pp121202.pdf"
 
 [[motions]]
 file_numbers = ["020742"]
+legistar_action_matched = ["020742"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

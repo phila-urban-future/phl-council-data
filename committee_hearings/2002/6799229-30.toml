@@ -5,10 +5,12 @@ hearing_date = "2002-06-05"
 listed_date = "2002-06-05"
 transcript_key = "6799229-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6799229?docType=30&FileName=pp060502.pdf"
 
 [[motions]]
 file_numbers = ["020380", "020381"]
+legistar_action_matched = ["020380", "020381"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020316", "020381", "020383"]
+legistar_action_matched = ["020316", "020381", "020383"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020316", "020383", "020384"]
+legistar_action_matched = ["020316", "020383", "020384"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020384"]
+legistar_action_matched = ["020384"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020316", "020384"]
+legistar_action_matched = ["020316", "020384"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020316"]
+legistar_action_matched = ["020316"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6

@@ -6,10 +6,12 @@ listed_date = "2002-04-30"
 members_present = ["dicicco", "mariano", "miller", "nutter", "ortiz", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "8879898-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8879898?docType=30&FileName=ph043002.pdf"
 
 [[motions]]
 file_numbers = ["020165"]
+legistar_action_matched = ["020165"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

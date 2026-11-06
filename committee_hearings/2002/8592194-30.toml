@@ -5,10 +5,12 @@ hearing_date = "2002-06-04"
 listed_date = "2002-06-04"
 transcript_key = "8592194-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8592194?docType=30&FileName=pp060402.pdf"
 
 [[motions]]
 file_numbers = ["020312"]
+legistar_action_matched = ["020312"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020347"]
+legistar_action_matched = ["020347"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

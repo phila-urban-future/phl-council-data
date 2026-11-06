@@ -6,10 +6,12 @@ listed_date = "2002-10-16"
 members_present = ["clarke_darrell", "kenney", "nutter", "o_neill", "ortiz", "verna_anna"]
 transcript_key = "9046040-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9046040?docType=30&FileName=ru101602.pdf"
 
 [[motions]]
 file_numbers = ["020166-A"]
+legistar_action_matched = ["020166-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020431"]
+legistar_action_matched = ["020431"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020486"]
+legistar_action_matched = ["020486"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

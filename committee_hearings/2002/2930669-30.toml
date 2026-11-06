@@ -6,10 +6,12 @@ listed_date = "2002-01-31"
 members_present = ["dicicco", "goode", "mariano", "tasco"]
 transcript_key = "2930669-30"
 transcript_room_committee = "Transportation"
+transcript_room_committee_id = "2012771"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2930669?docType=30&FileName=tr013102.pdf"
 
 [[motions]]
 file_numbers = ["010340"]
+legistar_action_matched = ["010340"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

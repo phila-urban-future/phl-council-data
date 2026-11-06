@@ -6,10 +6,12 @@ listed_date = "2002-06-05"
 members_present = ["clarke_darrell", "cohen", "dicicco", "kenney", "miller", "nutter", "o_neill"]
 transcript_key = "5423059-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5423059?docType=30&FileName=ru060502.pdf"
 
 [[motions]]
 file_numbers = ["020253", "020274"]
+legistar_action_matched = ["020253", "020274"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020274", "020279"]
+legistar_action_matched = ["020274", "020279"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020279", "020282"]
+legistar_action_matched = ["020279", "020282"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020282", "020284"]
+legistar_action_matched = ["020282", "020284"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020284", "020315"]
+legistar_action_matched = ["020284", "020315"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020315", "020317"]
+legistar_action_matched = ["020315", "020317"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020317", "020345"]
+legistar_action_matched = ["020317", "020345"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -311,6 +319,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020345", "020346"]
+legistar_action_matched = ["020345", "020346"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -354,6 +363,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020283-A", "020346"]
+legistar_action_matched = ["020283-A", "020346"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -397,6 +407,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020283-A"]
+legistar_action_matched = ["020283-A"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -440,6 +451,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020283-A"]
+legistar_action_matched = ["020283-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11

@@ -6,10 +6,12 @@ listed_date = "2002-10-01"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "kenney", "nutter", "o_neill", "ortiz", "rizzo", "tasco", "verna_anna"]
 transcript_key = "7109450-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7109450?docType=30&FileName=fi100102.pdf"
 
 [[motions]]
 file_numbers = ["020490"]
+legistar_action_matched = ["020490"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020491"]
+legistar_action_matched = ["020491"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["010746", "020491", "020493"]
+legistar_action_matched = ["010746", "020491", "020493"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -184,6 +188,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020537-A"]
+legistar_action_matched = ["020537-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -242,6 +247,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020538-A"]
+legistar_action_matched = ["020538-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 5
@@ -300,6 +306,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020577"]
+legistar_action_matched = ["020577"]
 motion = "favorable"
 outcome = "carried"
 seq = 6

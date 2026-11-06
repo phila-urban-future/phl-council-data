@@ -6,10 +6,12 @@ listed_date = "2002-06-11"
 members_present = ["clarke_darrell", "dicicco", "goode", "ortiz", "rizzo", "verna_anna"]
 transcript_key = "7577684-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7577684?docType=30&FileName=ph061102.pdf"
 
 [[motions]]
 file_numbers = ["010598"]
+legistar_action_matched = ["010598"]
 motion = "recess"
 outcome = "carried"
 seq = 1

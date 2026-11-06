@@ -6,10 +6,12 @@ listed_date = "2002-06-06"
 members_present = ["blackwell", "cohen", "dicicco", "kenney", "nutter", "o_neill", "tasco"]
 transcript_key = "1172836-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1172836?docType=30&FileName=fi060602.pdf"
 
 [[motions]]
 file_numbers = ["020275"]
+legistar_action_matched = ["020275"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020275", "020285"]
+legistar_action_matched = ["020275", "020285"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

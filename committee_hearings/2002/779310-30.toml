@@ -6,10 +6,12 @@ listed_date = "2002-04-24"
 members_present = ["blackwell", "cohen", "dicicco", "kenney", "nutter"]
 transcript_key = "779310-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/779310?docType=30&FileName=fi042402.pdf"
 
 [[motions]]
 file_numbers = ["020146", "020228"]
+legistar_action_matched = ["020146", "020228"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

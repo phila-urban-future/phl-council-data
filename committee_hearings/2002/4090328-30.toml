@@ -6,10 +6,12 @@ listed_date = "2002-05-08"
 members_present = ["blackwell", "cohen", "dicicco", "nutter", "ortiz", "rizzo"]
 transcript_key = "4090328-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4090328?docType=30&FileName=lg050802.pdf"
 
 [[motions]]
 file_numbers = ["010719"]
+legistar_action_matched = ["010719"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

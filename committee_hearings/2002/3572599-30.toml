@@ -6,10 +6,12 @@ listed_date = "2002-11-21"
 members_present = ["blackwell", "cohen", "dicicco", "nutter", "rizzo", "tasco"]
 transcript_key = "3572599-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3572599?docType=30&FileName=fi112102.pdf"
 
 [[motions]]
 file_numbers = ["020481"]
+legistar_action_matched = ["020481"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020675"]
+legistar_action_matched = ["020675"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

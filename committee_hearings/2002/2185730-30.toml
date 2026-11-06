@@ -6,10 +6,12 @@ listed_date = "2002-12-12"
 members_present = ["blackwell", "clarke_darrell", "cohen", "kenney", "krajewski", "miller", "nutter", "ortiz", "tasco", "verna_anna"]
 transcript_key = "2185730-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2185730?docType=30&FileName=wh121202.pdf"
 
 [[motions]]
 file_numbers = ["020761-A"]
+legistar_action_matched = ["020761-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["020761-A"]
+legistar_action_matched = ["020761-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

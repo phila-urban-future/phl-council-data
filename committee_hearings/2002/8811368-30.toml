@@ -5,10 +5,12 @@ hearing_date = "2002-04-25"
 listed_date = "2002-04-25"
 transcript_key = "8811368-30"
 transcript_room_committee = "Fiscal Stability"
+transcript_room_committee_id = "4022261"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8811368?docType=30&FileName=fs042502.pdf"
 
 [[motions]]
 file_numbers = ["020059"]
+legistar_action_matched = ["020059"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020059"]
+legistar_action_matched = ["020059"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

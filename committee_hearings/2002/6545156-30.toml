@@ -6,10 +6,12 @@ listed_date = "2002-12-12"
 members_present = ["blackwell", "clarke_darrell", "goode", "krajewski", "mariano", "miller", "nutter", "o_neill", "ortiz", "rizzo"]
 transcript_key = "6545156-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6545156?docType=30&FileName=ap121202.pdf"
 
 [[motions]]
 file_numbers = ["020735"]
+legistar_action_matched = ["020735"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

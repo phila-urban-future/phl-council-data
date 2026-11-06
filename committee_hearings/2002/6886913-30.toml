@@ -5,10 +5,12 @@ hearing_date = "2002-05-30"
 listed_date = "2002-05-30"
 transcript_key = "6886913-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6886913?docType=30&FileName=ap053002.pdf"
 
 [[motions]]
 file_numbers = ["020276", "020343"]
+legistar_action_matched = ["020276", "020343"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020276", "020343", "020344"]
+legistar_action_matched = ["020276", "020343", "020344"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020276", "020343", "020344"]
+legistar_action_matched = ["020276", "020343", "020344"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

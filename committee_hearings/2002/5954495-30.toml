@@ -6,10 +6,12 @@ listed_date = "2002-03-06"
 members_present = ["blackwell", "dicicco", "goode", "nutter", "tasco"]
 transcript_key = "5954495-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5954495?docType=30&FileName=fi030602.pdf"
 
 [[motions]]
 file_numbers = ["020047"]
+legistar_action_matched = ["020047"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020047"]
+legistar_action_matched = ["020047"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020048"]
+legistar_action_matched = ["020048"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

@@ -5,10 +5,12 @@ hearing_date = "2002-05-15"
 listed_date = "2002-05-15"
 transcript_key = "1090790-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1090790?docType=30&FileName=pp051502.pdf"
 
 [[motions]]
 file_numbers = ["010631", "020094"]
+legistar_action_matched = ["010631", "020094"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -27,6 +29,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020094", "020202"]
+legistar_action_matched = ["020094", "020202"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -40,6 +43,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["020202", "020203"]
+legistar_action_matched = ["020202", "020203"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -53,6 +57,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["010631", "020094", "020202", "020203"]
+legistar_action_matched = ["010631", "020094", "020202", "020203"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

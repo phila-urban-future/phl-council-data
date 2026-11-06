@@ -6,10 +6,12 @@ listed_date = "2002-09-11"
 members_present = ["blackwell", "clarke_darrell", "kenney", "krajewski", "miller", "nutter", "reynolds_brown", "rizzo"]
 transcript_key = "1864248-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1864248?docType=30&FileName=pp091102.pdf"
 
 [[motions]]
 file_numbers = ["020378"]
+legistar_action_matched = ["020378"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
