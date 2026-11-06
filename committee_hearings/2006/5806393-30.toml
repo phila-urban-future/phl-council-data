@@ -6,10 +6,12 @@ listed_date = "2006-06-08"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "krajewski", "miller", "ramos", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "5806393-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5806393?docType=30&FileName=ho0608a6.pdf"
 
 [[motions]]
 file_numbers = ["060466"]
+legistar_action_matched = ["060466"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060466"]
+legistar_action_matched = ["060466"]
 motion = "other"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060501"]
+legistar_action_matched = ["060501"]
 motion = "other"
 outcome = "carried"
 seq = 3

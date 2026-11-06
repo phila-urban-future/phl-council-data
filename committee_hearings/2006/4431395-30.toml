@@ -5,10 +5,12 @@ hearing_date = "2006-06-12"
 listed_date = "2006-06-12"
 transcript_key = "4431395-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4431395?docType=30&FileName=lg061206.pdf"
 
 [[motions]]
 file_numbers = ["060448"]
+legistar_action_matched = ["060448"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -27,6 +29,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["060433-A"]
+legistar_action_matched = ["060433-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -45,6 +48,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["060518"]
+legistar_action_matched = ["060518"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -58,6 +62,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060507", "060518"]
+legistar_action_matched = ["060507", "060518"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -71,6 +76,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060507"]
+legistar_action_matched = ["060507"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -84,6 +90,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060295", "060507"]
+legistar_action_matched = ["060295", "060507"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -97,6 +104,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060295"]
+legistar_action_matched = ["060295"]
 motion = "favorable"
 outcome = "carried"
 seq = 7
@@ -115,6 +123,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["060287"]
+legistar_action_matched = ["060287"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8

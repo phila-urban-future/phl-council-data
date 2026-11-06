@@ -6,10 +6,12 @@ listed_date = "2006-10-16"
 members_present = ["goode", "kelly", "kenney", "rizzo"]
 transcript_key = "4386015-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4386015?docType=30&FileName=lg101606.pdf"
 
 [[motions]]
 file_numbers = ["060617"]
+legistar_action_matched = ["060617"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060617"]
+legistar_action_matched = ["060617"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060638"]
+legistar_action_matched = ["060638"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -94,6 +98,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060638"]
+legistar_action_matched = ["060638"]
 motion = "favorable"
 outcome = "unknown"
 seq = 4

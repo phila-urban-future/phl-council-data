@@ -5,10 +5,12 @@ hearing_date = "2006-12-14"
 listed_date = "2006-12-14"
 transcript_key = "4888742-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4888742?docType=30&FileName=wh121406.pdf"
 
 [[motions]]
 file_numbers = ["060064"]
+legistar_action_matched = ["060064"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060065"]
+legistar_action_matched = ["060065"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060906"]
+legistar_action_matched = ["060906"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060907"]
+legistar_action_matched = ["060907"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

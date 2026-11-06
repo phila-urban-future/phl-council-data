@@ -6,10 +6,12 @@ listed_date = "2006-05-03"
 members_present = ["clarke_darrell", "dicicco", "kelly", "kenney", "krajewski", "miller", "o_neill", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "5089338-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5089338?docType=30&FileName=te0503b6.pdf"
 
 [[motions]]
 file_numbers = ["060160"]
+legistar_action_matched = ["060160"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060160"]
+legistar_action_matched = ["060160"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

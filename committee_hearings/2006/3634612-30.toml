@@ -6,10 +6,12 @@ listed_date = "2006-06-08"
 members_present = ["clarke_darrell", "dicicco", "krajewski", "miller", "ramos", "rizzo"]
 transcript_key = "3634612-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3634612?docType=30&FileName=ss060806.pdf"
 
 [[motions]]
 file_numbers = ["060500"]
+legistar_action_matched = ["060500"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

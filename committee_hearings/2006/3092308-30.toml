@@ -6,10 +6,12 @@ listed_date = "2006-12-04"
 members_present = ["campbell", "clarke_darrell", "goode", "miller", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "3092308-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3092308?docType=30&FileName=ce120406.pdf"
 
 [[motions]]
 file_numbers = ["060855-A"]
+legistar_action_matched = ["060855-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060855-A"]
+legistar_action_matched = ["060855-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

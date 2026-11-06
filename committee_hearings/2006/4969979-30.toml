@@ -6,10 +6,12 @@ listed_date = "2006-10-23"
 members_present = ["dicicco", "goode", "kelly", "krajewski", "ramos"]
 transcript_key = "4969979-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4969979?docType=30&FileName=lc102306.pdf"
 
 [[motions]]
 file_numbers = ["060695"]
+legistar_action_matched = ["060695"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060695"]
+legistar_action_matched = ["060695"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 2

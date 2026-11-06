@@ -6,10 +6,12 @@ listed_date = "2006-10-05"
 members_present = ["clarke_darrell", "dicicco", "goode", "miller", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "4504880-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4504880?docType=30&FileName=ce100506.pdf"
 
 [[motions]]
 file_numbers = ["060630"]
+legistar_action_matched = ["060630"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

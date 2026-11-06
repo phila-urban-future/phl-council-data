@@ -6,10 +6,12 @@ listed_date = "2006-02-22"
 members_present = ["blackwell", "clarke_darrell", "goode", "kelly", "kenney", "krajewski", "miller", "nutter", "ramos", "rizzo"]
 transcript_key = "6309464-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6309464?docType=30&FileName=ap022206.pdf"
 
 [[motions]]
 file_numbers = ["060047"]
+legistar_action_matched = ["060047"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -68,6 +70,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060048"]
+legistar_action_matched = ["060048"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -126,6 +129,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060049"]
+legistar_action_matched = ["060049"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -184,6 +188,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051139"]
+legistar_action_matched = ["051139"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -242,6 +247,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051139"]
+legistar_action_matched = ["051139"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

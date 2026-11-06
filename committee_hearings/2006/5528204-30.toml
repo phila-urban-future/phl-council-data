@@ -5,10 +5,12 @@ hearing_date = "2006-04-24"
 listed_date = "2006-04-24"
 transcript_key = "5528204-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5528204?docType=30&FileName=ru042406.pdf"
 
 [[motions]]
 file_numbers = ["050341-AA"]
+legistar_action_matched = ["050341-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050341-AA"]
+legistar_action_matched = ["050341-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["051062", "060260-A"]
+legistar_action_matched = ["051062", "060260-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060088", "060115"]
+legistar_action_matched = ["060088", "060115"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060115"]
+legistar_action_matched = ["060115"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -79,6 +85,7 @@ role = "abstain"
 
 [[motions]]
 file_numbers = ["060115", "060182"]
+legistar_action_matched = ["060115", "060182"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -97,6 +104,7 @@ role = "abstain"
 
 [[motions]]
 file_numbers = ["060140", "060182"]
+legistar_action_matched = ["060140", "060182"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -110,6 +118,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060140", "060142"]
+legistar_action_matched = ["060140", "060142"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -123,6 +132,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060142", "060162"]
+legistar_action_matched = ["060142", "060162"]
 motion = "favorable"
 outcome = "carried"
 seq = 9
@@ -136,6 +146,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060162"]
+legistar_action_matched = ["060162"]
 motion = "favorable"
 outcome = "carried"
 seq = 10

@@ -6,10 +6,12 @@ listed_date = "2006-05-04"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "kelly", "kenney", "krajewski", "miller", "nutter", "o_neill", "ramos", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "7182794-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7182794?docType=30&FileName=wh050406.pdf"
 
 [[motions]]
 file_numbers = ["060001-A"]
+legistar_action_matched = ["060001-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -93,6 +95,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060001-A"]
+legistar_action_matched = ["060001-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -176,6 +179,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060002-A"]
+legistar_action_matched = ["060002-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -259,6 +263,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060002-A"]
+legistar_action_matched = ["060002-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -342,6 +347,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060003-A"]
+legistar_action_matched = ["060003-A"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -425,6 +431,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060003-A"]
+legistar_action_matched = ["060003-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -508,6 +515,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060004"]
+legistar_action_matched = ["060004"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -591,6 +599,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060089"]
+legistar_action_matched = ["060089"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 8
@@ -674,6 +683,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060006"]
+legistar_action_matched = ["060006"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -757,6 +767,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060008"]
+legistar_action_matched = ["060008"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -840,6 +851,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060014"]
+legistar_action_matched = ["060014"]
 motion = "amend"
 outcome = "carried"
 seq = 11
@@ -923,6 +935,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060014"]
+legistar_action_matched = ["060014"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 12

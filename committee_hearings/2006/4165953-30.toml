@@ -6,10 +6,12 @@ listed_date = "2006-04-25"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "kelly", "ramos", "reynolds_brown", "rizzo"]
 transcript_key = "4165953-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4165953?docType=30&FileName=fi042506.pdf"
 
 [[motions]]
 file_numbers = ["060185"]
+legistar_action_matched = ["060185"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051105"]
+legistar_action_matched = ["051105"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051105", "060181"]
+legistar_action_matched = ["051105", "060181"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

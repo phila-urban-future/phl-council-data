@@ -6,10 +6,12 @@ listed_date = "2006-12-06"
 members_present = ["blackwell", "dicicco", "goode", "greenlee", "kelly", "kenney", "rizzo"]
 transcript_key = "802214-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/802214?docType=30&FileName=lg120606.pdf"
 
 [[motions]]
 file_numbers = ["060699"]
+legistar_action_matched = ["060699"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060716-AA"]
+legistar_action_matched = ["060716-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060716-AA"]
+legistar_action_matched = ["060716-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060682"]
+legistar_action_matched = ["060682"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060706"]
+legistar_action_matched = ["060706"]
 motion = "favorable"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060684"]
+legistar_action_matched = ["060684"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060704"]
+legistar_action_matched = ["060704"]
 motion = "favorable"
 outcome = "carried"
 seq = 7

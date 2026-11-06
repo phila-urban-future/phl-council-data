@@ -6,10 +6,12 @@ listed_date = "2006-06-08"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "krajewski", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "6491749-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6491749?docType=30&FileName=ho0608b6.pdf"
 
 [[motions]]
 file_numbers = ["060475"]
+legistar_action_matched = ["060475"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

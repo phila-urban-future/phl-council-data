@@ -5,10 +5,12 @@ hearing_date = "2006-03-06"
 listed_date = "2006-03-06"
 transcript_key = "3070468-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3070468?docType=30&FileName=fi030606.pdf"
 
 [[motions]]
 file_numbers = ["050661", "060011"]
+legistar_action_matched = ["050661", "060011"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

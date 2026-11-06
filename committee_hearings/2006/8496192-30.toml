@@ -5,10 +5,12 @@ hearing_date = "2006-12-05"
 listed_date = "2006-12-05"
 transcript_key = "8496192-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8496192?docType=30&FileName=li120506.pdf"
 
 [[motions]]
 file_numbers = ["060636-A", "060850"]
+legistar_action_matched = ["060636-A", "060850"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["060636-A"]
+legistar_action_matched = ["060636-A"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

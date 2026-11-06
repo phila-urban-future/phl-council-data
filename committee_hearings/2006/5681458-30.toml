@@ -6,10 +6,12 @@ listed_date = "2006-06-08"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "krajewski", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "5681458-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5681458?docType=30&FileName=ap0608b6.pdf"
 
 [[motions]]
 file_numbers = ["060475"]
+legistar_action_matched = ["060475"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

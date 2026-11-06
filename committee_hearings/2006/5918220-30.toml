@@ -6,10 +6,12 @@ listed_date = "2006-05-25"
 members_present = ["clarke_darrell", "kelly", "krajewski", "o_neill", "ramos", "reynolds_brown", "rizzo"]
 transcript_key = "5918220-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5918220?docType=30&FileName=li052506.pdf"
 
 [[motions]]
 file_numbers = ["050790"]
+legistar_action_matched = ["050790"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060091"]
+legistar_action_matched = ["060091"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060161"]
+legistar_action_matched = ["060161"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060161"]
+legistar_action_matched = ["060161"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060161", "060339"]
+legistar_action_matched = ["060161", "060339"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060340"]
+legistar_action_matched = ["060340"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["060346"]
+legistar_action_matched = ["060346"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

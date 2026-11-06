@@ -6,10 +6,12 @@ listed_date = "2006-10-19"
 members_present = ["goode", "kelly", "kenney", "rizzo"]
 transcript_key = "9501452-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9501452?docType=30&FileName=lg101906.pdf"
 
 [[motions]]
 file_numbers = ["060629"]
+legistar_action_matched = ["060629"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

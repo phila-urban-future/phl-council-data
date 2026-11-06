@@ -5,10 +5,12 @@ hearing_date = "2006-03-27"
 listed_date = "2006-03-27"
 transcript_key = "6120224-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6120224?docType=30&FileName=ph032706.pdf"
 
 [[motions]]
 file_numbers = ["060050"]
+legistar_action_matched = ["060050"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1
