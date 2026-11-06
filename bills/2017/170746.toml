@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-14"
+file_number = "170746"
+file_year = "2017"
+final_action = "2017-09-21"
+index_terms = ["PHILADELPHIA WATER", "SEWER AND STORM WATER RATE BOARD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Rasheia Johnson to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3154783&GUID=187C6552-8B41-45FA-9E2F-557945652911&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14117749&GUID=67EB1896-7B6F-430A-AD79-59FC29885B4F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14124962&GUID=5293776E-2B06-4B4D-B5E9-203ADE7AF212"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

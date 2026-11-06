@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2017-04-20"
+file_number = "170377"
+file_year = "2017"
+final_action = "2017-04-20"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Celebrating the life and honoring the memory of Darrell Zaslow, a zealous advocate for families and rental property owners and an honorable citizen of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3031832&GUID=E03502AD-8AAC-47B6-8E92-11740842E8BF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531909&GUID=9215EE45-E1DE-4D51-B070-44D06B7A30F3"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531929&GUID=A688C2BC-465B-41EF-843B-5622DD57DF70"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4

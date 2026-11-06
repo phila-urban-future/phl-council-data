@@ -1,0 +1,145 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-09-21"
+file_number = "170795"
+file_year = "2017"
+final_action = "2017-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 6-200 of The Philadelphia Code, entitled "Preventive Medicine," by repealing Section 6-207 (relating to premarital examinations), all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3160648&GUID=39B1800C-F763-4D18-82CD-57B48D6BEFA1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14668103&GUID=46730F8E-283A-4E63-8022-3414158BA36E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540159&GUID=3DB0FAF6-A761-4C88-A1A0-950BAE534806"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542583&GUID=1F4DF517-481A-49EE-9290-F338DBB7C36B"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542594&GUID=221E0B7C-DAEE-46A9-B5E0-C715FBB11714"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542944&GUID=3A35305E-0F78-41B5-A6F4-C6D4B9EC6DCB"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14435337&GUID=7499CC6E-1648-4236-ABF8-E61A9055C5FA"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508339&GUID=EE5A975B-A536-489C-B83F-987CC470062F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508340&GUID=8E7E6C15-3AEA-4D57-BD48-1600411ED300"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14164025&GUID=93096367-43CC-4A8E-8339-0B97607CBF09"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "6-200 - Preventive Medicine"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540159&GUID=3DB0FAF6-A761-4C88-A1A0-950BAE534806"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5

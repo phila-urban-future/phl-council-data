@@ -1,0 +1,140 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-12-14"
+file_number = "171119"
+file_year = "2017"
+final_action = "2018-03-01"
+index_terms = ["MOTOR BUS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Chapter 9-400 of The Philadelphia Code, entitled "Carriers," by repealing certain provisions relating to motor buses, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294890&GUID=66844503-BBDE-44C2-AF2A-BF07DB4F6623&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981368&GUID=6A1406EE-C6BA-4AC1-89B4-536DE13F3A8B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857778&GUID=38DCE1EC-A84F-4965-84A1-3E3C7CDD54B9"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885703&GUID=CEF8F9EF-5AD8-4020-92CB-22E8F17F6F21"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885704&GUID=BE51C65E-A7AE-4F06-8B94-038532436503"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885810&GUID=F89187B1-E819-40A1-AD9E-2CC695470B10"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14797518&GUID=4110550D-34A0-4A56-8E88-1E4C49D61FC7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850312&GUID=4F4BF76E-72D4-4928-A72F-FE251D949BD1"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850313&GUID=9B735D92-4F25-47D9-8B88-E5B7F71B1676"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607087&GUID=35701F94-1C7B-4B80-89A3-71A7E5FD3D19"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-400 - Carriers"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857778&GUID=38DCE1EC-A84F-4965-84A1-3E3C7CDD54B9"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4

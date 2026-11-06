@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2017-01-26"
+file_number = "170005"
+file_year = "2017"
+final_action = "2017-04-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by North Broad Street, Girard Avenue, Ridge Avenue and Cecil B Moore Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2947958&GUID=9369D44B-295A-4BAA-A72F-1B464E134369&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583468&GUID=0F580898-47A3-4261-9514-BDADFC6E9D21"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13447866&GUID=B45D8D59-059C-48F3-A31E-F62DDB31F4F9"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13467261&GUID=3DAECBB5-45FE-4DA8-94A9-3E43F56084F9"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13467262&GUID=913F37AC-483E-4F09-A410-64C3D924D2B3"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13467748&GUID=F76C3F93-A0A1-428E-81D7-6782312EB498"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13251278&GUID=BC2FE87B-85EE-4D16-BF96-78D7EAC83854"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13426627&GUID=8A6F52C9-DDC8-4C59-8673-68BE903FA54D"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13426629&GUID=24532E31-C4A9-4876-A8B6-57F27C038D44"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13157528&GUID=A12BFE0E-EFF0-48CB-9BC4-3635CFBE9D94"
+seq = 8
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee on Rules"
+date = "2017-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13251262&GUID=1267E5EA-8183-42C2-B5FD-D13EB6ADD41A"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063921&GUID=2E602560-E9BB-4757-8E3D-9B3B44C96B25"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13447866&GUID=B45D8D59-059C-48F3-A31E-F62DDB31F4F9"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

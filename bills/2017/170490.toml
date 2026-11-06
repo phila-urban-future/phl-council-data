@@ -1,0 +1,114 @@
+committee = "CITY COUNCIL"
+file_created = "2017-05-11"
+file_number = "170490"
+file_year = "2017"
+final_action = "2017-05-18"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Supporting House Bill 1302 which would prohibit Pennsylvania law enforcement agencies from using state resources to investigate, interrogate, detain, or arrest people for immigration enforcement purposes."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3046128&GUID=D935755C-1DF5-4BA5-B867-02FB688D8E1C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13617663&GUID=A8145E7A-5325-4BA8-8F3A-5AD54F59247B"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13640359&GUID=2D482D5F-51B3-4FE6-88E6-59B8E0A52E71"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13617663&GUID=A8145E7A-5325-4BA8-8F3A-5AD54F59247B"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 9

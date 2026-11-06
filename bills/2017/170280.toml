@@ -1,0 +1,36 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2017-03-23"
+file_number = "170280"
+file_year = "2017"
+index_terms = ["FIRE CODE"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Title 4 of The Philadelphia Code, Subcode "F" (The Philadelphia Fire Code), by requiring building owners to have certain tests performed on fire dampers, smoke dampers and smoke control systems; to require such tests be performed by qualified persons; and to provide for penalties for violations of such code requirements.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2990618&GUID=9DCB3910-AC9E-4FD3-BA4B-7EF3C4474133&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13401108&GUID=FB7F9E23-FD97-4691-9ADC-705C12E4BBF1"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = 'SUBCODE "F" - (THE PHILADELPHIA FIRE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

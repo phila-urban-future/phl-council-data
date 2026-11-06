@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-28"
+file_number = "170838"
+file_year = "2017"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Special Committee on Criminal Justice Reform to hold hearings regarding the role of a bail fund in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3165480&GUID=6521C9DC-18F9-469A-AFEA-EB1AE0088416&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2017
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Special Committee on Criminal Justice Reform"
+date = "2017-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14334465&GUID=AF31B94F-020B-4A4A-8E76-210F4F3745A5"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Special Committee on Criminal Justice Reform"
+date = "2017-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14414253&GUID=63A06D88-5D67-4A54-8035-081673D28B17"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Special Committee on Criminal Justice Reform"
+date = "2017-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14414254&GUID=A149772D-686B-4A51-B32E-2A09E1254B18"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14241937&GUID=5626E3C8-2D70-4463-9085-C8B38C52F289"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14242257&GUID=96A60163-77CA-42DF-AF36-6FCA81F476C6"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2

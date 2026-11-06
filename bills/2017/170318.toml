@@ -1,0 +1,70 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-30"
+file_number = "170318"
+file_year = "2017"
+final_action = "2017-04-06"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the Pennsylvania state legislature to reject H.B. 741, which seeks to reintroduce certain mandatory minimum sentences in the Commonwealth of Pennsylvania."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3010653&GUID=205364A2-D1BF-4005-8185-E9C4457474FA&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13419168&GUID=4D502850-5EA9-434F-B801-45878C9B9438"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13419402&GUID=51AAD7B3-86E0-4D75-9147-ED860DAF27B2"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 6

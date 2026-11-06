@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2017-10-05"
+file_number = "170852"
+file_year = "2017"
+index_terms = ["DEMOLITION", "PHILADELPHIA COUNTY DEMOLITION FUND"]
+outcome = "died"
+prime_sponsor = "greenlee"
+status = "LAPSED"
+title = 'Amending Section 19-1403 of The Philadelphia Code, entitled "Imposition of Tax," by creating a Philadelphia County Demolition Fund to increase and encourage economic development by demolishing blighted properties within the City, imposing a fee when a deed or mortgage is recorded, and related items; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3180912&GUID=EC5FC982-57A6-41CA-A1AE-37C754DEDC2A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14260839&GUID=2E890CED-1A64-4B3A-971C-B5872841DBD7"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1403 - Imposition of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

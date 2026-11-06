@@ -1,0 +1,83 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-22"
+file_number = "170699"
+file_year = "2017"
+final_action = "2017-06-22"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Expressing sincere gratitude to the United States Senators who are standing in opposition to legislation that would strip healthcare from millions of Americans and hundreds of thousands of Pennsylvanians and calling upon these Senators to use every means at their disposal to prevent its passage, including withholding consent for any waiver of rules and using the process of filibuster by amendment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088299&GUID=C64E9902-FB98-4694-94C7-3F3C45AD00FB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845337&GUID=D3AD7403-DEBD-42B9-BC28-5EB07FB7AC3A"
+result = "Pass"
+seq = 0
+tally = "15:2"
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845415&GUID=2F4D267D-DA82-4705-9485-A688B4310493"
+seq = 1
+
+[[roll_calls]]
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845337&GUID=D3AD7403-DEBD-42B9-BC28-5EB07FB7AC3A"
+tally = "15:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4

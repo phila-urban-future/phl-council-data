@@ -1,0 +1,46 @@
+committee = "Committee on Rules"
+file_created = "2017-01-26"
+file_number = "170009"
+file_year = "2017"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "WITHDRAWN"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Silverwood Street, Gay Street, Baker Street, and Carson Street; and to adopt a Master Plan for the former St. Mary of the Assumption Catholic Church and adjacent parcels; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2947962&GUID=30A863EE-CB1C-46EF-B20A-06D7DC1EDFE5&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13905437&GUID=85959445-DC7E-4D5E-9CFA-5AC63710ACD1"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13905438&GUID=47008AD9-160E-427E-864E-720E694B96D6"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063945&GUID=473AB2EC-5059-4945-AF68-FF31EAE26C18"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

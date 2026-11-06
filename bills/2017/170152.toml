@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-16"
+file_number = "170152"
+file_year = "2017"
+final_action = "2017-02-23"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Urging the U.S. Senate to vote no on the resolutions of disapproval that will block U.S. Department of Labor rules governing automatic-enrollment, payroll-deduction programs for states and cities, thus preventing these entities from helping millions of people save for retirement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2962644&GUID=17D53143-2726-436B-91FC-D574EFE4A024&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13146104&GUID=2D87C92B-4DA7-4F68-9EE9-5E45B62AE52D"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13165725&GUID=35CD1F03-2AC6-445B-A304-5904206A0AED"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13146104&GUID=2D87C92B-4DA7-4F68-9EE9-5E45B62AE52D"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 11

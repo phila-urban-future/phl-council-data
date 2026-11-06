@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2017-11-16"
+file_number = "170990"
+file_year = "2017"
+final_action = "2017-12-14"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Oxford Street, 22nd Street, Jefferson Street, and 24th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3214023&GUID=47A85746-C63F-4E59-A2E4-86501EE9EEA6&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14669081&GUID=F46CFE12-EB48-451B-BF59-90FF44A512F3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540189&GUID=D1924158-3738-47A3-B712-3CCEB7AEC014"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542147&GUID=F7B59C40-94CE-4ACE-B1EA-CEC49340992E"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542195&GUID=5FD77C61-9863-437E-B268-0AF804EB2334"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542630&GUID=9DD6AAAB-2461-47BF-8B69-973F1EA64DA8"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14430437&GUID=2E7EA64B-54C1-48DF-9F41-75061A963636"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14513459&GUID=96DDA52B-B7C2-48AD-8EEF-F2C201735D96"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14513460&GUID=E015339D-8C05-411E-9AE6-5896553D1256"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14474653&GUID=C0736999-E1B4-4412-87D0-DBDCEA35172E"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540189&GUID=D1924158-3738-47A3-B712-3CCEB7AEC014"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2017-03-30"
+file_number = "170310"
+file_year = "2017"
+final_action = "2017-05-11"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Aramingo Avenue, Cambria Street, Frankford Avenue, the Railroad Right-of-Way, Kensington Avenue and Lehigh Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3010645&GUID=6ECD0399-8D7A-4737-9320-7564948FD57E&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13674255&GUID=88840A9C-5235-46B4-B266-79907E57F60D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583756&GUID=046ECB94-3E7F-4959-9342-096574E9F7D4"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596303&GUID=0A87F770-17D6-4E73-8461-F40669FBD2BB"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596304&GUID=5A6689B0-91D8-4C96-91AE-8C007BD87F53"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596377&GUID=122A77A9-33FF-4A06-8E29-668B7F17F9FC"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13458793&GUID=D82D1B7B-42BE-4D34-A0C8-E040ED922AB5"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13553031&GUID=ADB52461-37AE-4175-8A4B-258379E01C90"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13553032&GUID=02C53BF0-B3B6-43A3-B8BE-01B19E7D6CD0"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13419393&GUID=9BD83F76-F2A1-40E7-A7AB-4086CC4C2FEB"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583756&GUID=046ECB94-3E7F-4959-9342-096574E9F7D4"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

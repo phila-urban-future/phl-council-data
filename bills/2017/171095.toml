@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-12-07"
+file_number = "171095"
+file_year = "2017"
+final_action = "2017-12-14"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 641 E. Clearfield Street located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3288586&GUID=47AEE9FD-C45B-4F29-9770-E210E79DFC45&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540124&GUID=327E296F-1E3C-4897-8B0F-12B28C0372E2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14543266&GUID=2A12995C-8116-4704-A7E0-D40AD5CE9A52"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2017-10-05"
+file_number = "170853"
+file_year = "2017"
+index_terms = ["LANDLORD AND TENANT"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = """Amending Chapter 9-800 of The Philadelphia Code, entitled "Landlord and Tenant - Rent Control," by requiring that tenants of rental units be provided with a written disclosure of the Landlord's Rental License Information at the time of and accompanying their lease; and make technical changes, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3180927&GUID=11642F19-A81F-4AD6-85CB-D84B79639CCB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14260838&GUID=C20A09EA-C684-4ED6-A720-36CE2A36F23D"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-800 - Landlord and Tenant-Rent Control"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

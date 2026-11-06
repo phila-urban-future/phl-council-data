@@ -1,0 +1,146 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-09-21"
+file_number = "170794"
+file_year = "2017"
+final_action = "2017-12-14"
+index_terms = ["FOOD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 6-300 of The Philadelphia Code, entitled "Food," by repealing Section 6-305 (relating to milk, milk products and milk derivatives); and making conforming amendments to other provisions of Chapter 6-300, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3160646&GUID=F432C7D0-0657-4215-8904-2CEB49B560CE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14668102&GUID=ECA3B856-65AE-4834-9E23-2EC971A71352"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540160&GUID=EF80D89C-F4CF-4375-A0AF-E0981BA50507"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542584&GUID=89FAFCD3-B5AF-4FF1-A567-CB688784DC0D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542585&GUID=9E4D8130-7423-40FF-BF14-8E821985F7FC"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542945&GUID=AB18418A-D2E0-4315-8852-EB424613A171"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14435338&GUID=03DA20D7-5163-4942-9BC1-B1B46B11DE02"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508337&GUID=CCDC3AD0-0EE8-40EA-9A98-E96AA4A1AD50"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508338&GUID=F0468A3D-42F5-4233-9214-339DA8236D7A"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14164026&GUID=01700743-D85E-4770-AC03-CB9583A7BE40"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "6-300 - Food"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540160&GUID=EF80D89C-F4CF-4375-A0AF-E0981BA50507"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5

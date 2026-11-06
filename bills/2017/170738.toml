@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-14"
+file_number = "170738"
+file_year = "2017"
+final_action = "2017-09-21"
+index_terms = ["PHILADELPHIA REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Authorizing an agreement between the Philadelphia Redevelopment Authority (the "PRA") and the City for the PRA to act as the City's agent for the redevelopment of 400 N. Broad Street and 1501 N. Callowhill Street, under certain terms and conditions."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3154775&GUID=B24A686A-A41F-4E55-8783-95DEDDEEB374&Options=Advanced&Search="
+work_kind = "contract"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14117753&GUID=8E9F693E-683B-4833-B340-3EDEE6EB1059"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14124972&GUID=BF84BE0D-D457-4C12-824B-353DBA423DF0"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

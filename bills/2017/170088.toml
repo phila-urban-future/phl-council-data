@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2017-02-02"
+file_number = "170088"
+file_year = "2017"
+index_terms = ["RECORDING OF DEEDS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 2-200, entitled "Recording of Deeds," to prohibit the recording of any deed or instrument transferring title to real estate if delinquent payments are owed to the City; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2954146&GUID=B232F3E7-2164-45E6-9EBD-BB108518BA0E&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13098495&GUID=44BCCD3B-D7D5-4724-8702-F30DA02367B9"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

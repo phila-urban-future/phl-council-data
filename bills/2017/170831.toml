@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-28"
+file_number = "170831"
+file_year = "2017"
+final_action = "2017-09-28"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Hereby declaring the week of October 1st through October 8th as the second annual "Philadelphia Legacy Week," which will be set aside to commemorate major contributions by Philadelphia individuals and institutions.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3165462&GUID=E93DDCF8-FE48-4C02-989F-8661CF418ECF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14241506&GUID=A47768E1-1EA0-4AD2-AD2A-86A1FC58E471"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14242255&GUID=6F9CDADC-1583-43FE-A0A5-48CF6FF0C9B0"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 5

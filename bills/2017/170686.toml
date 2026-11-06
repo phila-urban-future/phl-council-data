@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-22"
+file_number = "170686"
+file_year = "2017"
+final_action = "2017-06-22"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = 'Urging the United States Congress to pass H.R. 2655 titled, "Small Business Innovation Protection Act of 2017".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088286&GUID=72039B0B-EC59-4B36-8DE8-B14FC6BDFC99&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845364&GUID=D073913B-A012-4234-8DC7-B50F6F1D2E5F"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845402&GUID=17AB9857-E13F-479F-8702-4466E3D2035B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3

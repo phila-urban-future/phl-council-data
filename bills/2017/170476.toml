@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2017-05-11"
+file_number = "170476"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, the Delaware Expressway, Laurel Street, Canal Street, and Poplar Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3046114&GUID=F183AF2F-3E83-4667-A77C-F850034D5F22&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-07-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13904205&GUID=88DA91D8-FBFC-47E6-837E-2E98EA12A2FE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776449&GUID=7F6E9209-47B3-44E0-8025-3D42B1CA6F70"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790872&GUID=7E67BE55-9FB9-4F9C-B392-F3E8A0F4DABE"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790873&GUID=F9C4DB3F-3FA7-40B6-9632-CF74C8731ED6"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790923&GUID=5ACD2CFF-503A-4F57-A21F-900015AC0EA8"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13649227&GUID=FC4E69CD-D0A2-4A4B-A518-ED6549AA6855"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751483&GUID=FC600AB5-6D6F-4098-B490-D7B54BE8C789"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751484&GUID=18E0CB3E-6BFE-4807-AC0D-2AF231C5F8FE"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13640330&GUID=3E060270-0870-4ED3-9242-45B2E10CBDE7"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776449&GUID=7F6E9209-47B3-44E0-8025-3D42B1CA6F70"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

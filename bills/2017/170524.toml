@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2017-05-18"
+file_number = "170524"
+file_year = "2017"
+final_action = "2017-05-18"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 170265, entitled "An Ordinance To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Devereaux Avenue (extended), Keystone Street, Princeton Avenue, Keystone Street, Cottman Avenue (extended), Milnor Street, Bleigh Avenue (extended), and the Delaware River," for the purpose of reconsideration by the Council of the vote by which said bill passed Council.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3053684&GUID=8B877753-62B8-4B56-AF9A-7E3F898A0F3F&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "Introduced and Moved to Be Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13654928&GUID=B3DAC3AA-4AC4-4BEA-AEAC-6EE0059713C9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13654952&GUID=F790C12D-BEF7-4936-A8B9-1C526226398C"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

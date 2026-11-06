@@ -1,0 +1,92 @@
+committee = "CITY COUNCIL"
+file_created = "2017-11-30"
+file_number = "171072-A"
+file_year = "2017"
+final_action = "2017-12-07"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Requesting the Mayor of Philadelphia, the Pennsylvania General Assembly, and the Governor of Pennsylvania to Act to Restore Control Over the Philadelphia Parking Authority and its Revenues to the City of Philadelphia"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3268904&GUID=BE6D0DD4-E6E9-49AB-9274-500A874C8111&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14499572&GUID=A8FF14E1-1B63-42E3-B32F-79C955499C25"
+seq = 0
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542033&GUID=7D064221-72D0-4311-B0BC-1CB41B75CE95"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542036&GUID=455C3BDC-AFAB-4817-8707-0EED7D4D1A45"
+result = "Pass"
+seq = 2
+tally = "15:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14523136&GUID=E0DB9F9D-47C1-4F1F-BE2A-899EEC5176AA"
+result = "Pass"
+seq = 3
+
+[[roll_calls]]
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542036&GUID=455C3BDC-AFAB-4817-8707-0EED7D4D1A45"
+tally = "15:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Abstain"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-05-25"
+file_number = "170577"
+file_year = "2017"
+final_action = "2017-06-08"
+index_terms = ["PHILADELPHIA WATER", "SEWER AND STORM WATER RATE BOARD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Lee Huang to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3059160&GUID=CD83D28B-A7FF-4F4F-A7DC-16D31657D0BB&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13674580&GUID=DBAE5EB8-14F1-4427-B5C4-9EEC96CEB771"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13693953&GUID=D8CF1CD0-DA07-4048-A192-3A02B5880F09"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

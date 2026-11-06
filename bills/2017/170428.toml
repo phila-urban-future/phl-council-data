@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2017-05-04"
+file_number = "170428"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Diamond Street, Tenth Street, Berks Street, Eleventh Street, Norris Street, and Marvine Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3041285&GUID=EF6032CE-7A06-44EE-BDE6-4A1E31629F18&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-06-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13815191&GUID=E03E3ACA-BB08-4130-AF85-D903A4CC46A8"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776424&GUID=FE809454-C366-41F0-9DD7-E3855D20E9D3"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790862&GUID=4DD2FF0E-B3C6-4F52-8F30-9D1B74B9F0AF"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790863&GUID=E92CE4D1-3BF9-4181-B833-FFA221B6E6FC"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790930&GUID=926386F2-E36F-46B3-B99A-63024FE05156"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13649234&GUID=B636AFFD-585A-42AC-8646-71DC897878BD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751473&GUID=DFD92757-FEC3-44BF-AF80-E98927EAB1F6"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751474&GUID=A0D8E722-41E3-4EBE-9B7D-EB15D9E48D49"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596412&GUID=CAF644F4-CEBE-4FC1-9141-431BF0910EEE"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776424&GUID=FE809454-C366-41F0-9DD7-E3855D20E9D3"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

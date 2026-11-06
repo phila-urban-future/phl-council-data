@@ -1,0 +1,70 @@
+committee = "CITY COUNCIL"
+file_created = "2017-10-19"
+file_number = "170913"
+file_year = "2017"
+final_action = "2017-10-26"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Affirming the right of people with disabilities to technology and information access."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3192512&GUID=8952B332-6762-48A4-B973-3BB65B46C629&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14305545&GUID=C4267617-13B2-4ABC-A269-B87D174C3E65"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14325446&GUID=1A15A2EE-A750-422F-9498-47312DE9B5EF"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 6

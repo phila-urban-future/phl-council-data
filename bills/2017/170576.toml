@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-05-25"
+file_number = "170576"
+file_year = "2017"
+final_action = "2017-06-08"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Adopting the 2017 Hazard Mitigation Plan as the official hazard mitigation plan of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3059159&GUID=5C12DE4E-59EA-447C-9BEF-ADF2963FA935&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13674581&GUID=54830D73-127A-44C1-B17C-EA6078C0B2E8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13693947&GUID=87399793-5629-4C40-B264-8DF101E7A003"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 5

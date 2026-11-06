@@ -1,0 +1,85 @@
+committee = "Committee on Law and Government"
+file_created = "2017-06-22"
+file_number = "170680"
+file_year = "2017"
+index_terms = ["PUBLIC FUNDING OF POLITICAL CAMPAIGNS"]
+outcome = "died"
+prime_sponsor = "green_derek"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," to add a Chapter establishing a system for public financing of political campaigns; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088280&GUID=6E0D9B54-B4BA-48D4-AEC1-73925AF92C12&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2017-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14284189&GUID=E780428A-CEBB-4285-B14E-9931A52028E1"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2017-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14317748&GUID=3380BD2D-EA82-4FC8-A709-31C824FFA7E0"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Law and Government"
+date = "2017-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14317749&GUID=0D4D8241-0CD5-4A7C-941C-A2A0C31141D5"
+seq = 2
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2017-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14126331&GUID=EC3CDF52-C6E0-4C35-B8EE-9BC0FEE83AE7"
+seq = 3
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee on Law and Government"
+date = "2017-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14146575&GUID=4A977621-319B-4B17-A97C-6B831790A8D5"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845345&GUID=6273E250-44D1-4CBA-9619-FFBB06EE2986"
+result = "Pass"
+seq = 5
+
+[[code_sections]]
+section_ref = "Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

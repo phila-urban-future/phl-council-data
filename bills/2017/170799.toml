@@ -1,0 +1,145 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-09-21"
+file_number = "170799"
+file_year = "2017"
+final_action = "2017-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 6-400 of The Philadelphia Code, entitled "Miscellaneous Standards and Requirements," by repealing Section 6-401(2)(b) (relating to radiation), all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3160652&GUID=2EA0E329-77F0-44F1-A358-9B35B23B0F59&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-01-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14668345&GUID=B2BB98E3-ADE5-4033-9BC8-531B576D5C56"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540155&GUID=455AD56E-03B6-4E10-9AB2-889E735FA615"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542586&GUID=6FDC3053-893A-41D9-AD36-7AD685B97A02"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14542587&GUID=75C3AF39-8F96-4807-A6DF-DB8F306B2CBE"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14543210&GUID=27E59621-7D18-4E69-AFE0-5AC6B799D652"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14435333&GUID=C93F8BAF-75DB-469E-BC71-EF8CA1506789"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508347&GUID=7F339F6B-CF2D-4CF5-A463-172F6E88F624"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2017-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14508348&GUID=B585D8AC-D877-4BE6-AA0E-E7EED4FD3EC5"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14164031&GUID=4A69EE28-E3E2-4E69-B249-973A1DB5E967"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "6-400 - Miscellaneous Standards and Requirements"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540155&GUID=455AD56E-03B6-4E10-9AB2-889E735FA615"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5

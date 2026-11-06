@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-01-26"
+file_number = "170037"
+file_year = "2017"
+final_action = "2017-02-02"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the Fifth Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2947990&GUID=987C8FD8-8172-4D76-A417-573C40E6CA8A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063906&GUID=1477F46E-D6FE-46ED-98D7-A9B57ECDF3D8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063935&GUID=689A4279-689F-43D1-A780-B5A77E3AC78C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-04-27"
+file_number = "170417"
+file_year = "2017"
+final_action = "2017-04-27"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Celebrating the 20th Anniversary of "Theatre Exile" and honoring Joe Canuso who help found and developed Theatre Exile and continues to contribute to the Philadelphia cultural environment today.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3035702&GUID=CD68D8CF-1BC7-4137-AF51-A2040FD231CB&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13561231&GUID=6E073FC2-9014-433E-91FA-C738CDA55D5D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13561235&GUID=11385D12-15FE-44DF-98C1-E4B694B2E17E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

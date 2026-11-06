@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-14"
+file_number = "170764"
+file_year = "2017"
+final_action = "2017-09-14"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 170519: "An Ordinance amending Chapter 19-1300 of The Philadelphia Code, entitled 'Real Estate Taxes,' by creating a tax foreclosure diversion program that requires housing counseling assistance, updating tax installment payment agreements to help taxpayers with financial hardships, and other related items; all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3154801&GUID=11F5820C-29C9-4388-8F68-AD5CBCD7448A&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14135318&GUID=FD8830AE-27EB-4C30-9B0F-74CDBDF3614F"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14135320&GUID=2931292F-FCDB-49C2-811B-6FEE271E7515"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-16"
+file_number = "170147"
+file_year = "2017"
+final_action = "2017-02-23"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 1415 Orange street; and authorizing the Redevelopment Authority to execute the redevelopment contract with V & B Properties LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2962628&GUID=2202CE09-A379-4038-9C57-7380CB704E32&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13146107&GUID=B75C3961-C6E0-4A9D-9A13-146BE023C229"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13165453&GUID=4BF6209F-19AA-42AB-97D8-6FDFE2E42CA9"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

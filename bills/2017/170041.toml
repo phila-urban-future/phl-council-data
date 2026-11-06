@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2017-01-26"
+file_number = "170041"
+file_year = "2017"
+final_action = "2017-02-09"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Urging state legislators to comply with the requirements of the federal REAL ID Act, allowing Pennsylvania residents to continue to use state issued driver's licenses for domestic air travel and access to federal facilities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2947994&GUID=EDFCB24A-A322-490E-8908-63A5D38D995E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13088395&GUID=461D4BC5-70E4-425C-AF31-3F5972C23E20"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063941&GUID=BF528489-9734-4ED4-9C5A-F40101B7CE65"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13070850&GUID=B6DD98C7-C2F3-4712-81ED-29E05F10E7DC"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4

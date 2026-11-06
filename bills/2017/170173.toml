@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-23"
+file_number = "170173"
+file_year = "2017"
+final_action = "2017-02-23"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring one of Philadelphia's most prominent African-American doctors, Dr. Beverly G. Coleman, Director of Fetal Imaging at Children's Hospital of Philadelphia, in further commemoration of Black History Month."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2968634&GUID=5F4C16E5-DCE5-4518-94B1-ED9D6B402FA6&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13199270&GUID=B68C50E4-54B8-40A6-9EED-B88844E61FBA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13199282&GUID=4F8613BA-CEF2-401E-98A2-23B55EA169FB"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3

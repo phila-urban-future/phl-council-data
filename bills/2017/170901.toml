@@ -1,0 +1,164 @@
+committee = "Committee on Finance"
+file_created = "2017-10-19"
+file_number = "170901"
+file_year = "2017"
+final_action = "2018-04-05"
+index_terms = ["TAX EXEMPTIONS FOR LONGTIME OWNER-OCCUPANTS OF RESIDENTIAL PROPERTIES"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Chapter 19-3900 of The Philadelphia Code, entitled "Tax Exemptions for Longtime Owner-Occupants of Residential Properties," to extend the availability of exemptions and making related changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3192456&GUID=336C51D3-33E5-4ABD-89F4-69D6B224102C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15136889&GUID=7CCAFE1B-4D08-45E1-A34D-4D5EADF80ECB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15004002&GUID=B02DB94C-999C-41CB-A827-BAD2ECAF78D2"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15044209&GUID=225A1A1A-F055-4DB4-BBB6-50A034A9BA1F"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15044210&GUID=3160A033-5808-4B7F-B9F6-C9328F463B55"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15044389&GUID=440EAF2A-B376-4CA8-A670-D3C9D5A9F460"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2018-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14917351&GUID=C5AECA21-D9BA-4AF2-BAA8-6E64D0870D14"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2018-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981532&GUID=98C75CD3-7074-497C-8AF3-64A53F9CC312"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2018-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981533&GUID=A2108C50-8F6B-458F-B69A-374260D2A99B"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14325423&GUID=362A9ABC-4D0C-4B56-9C09-9D1C270C8743"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2018-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15004002&GUID=B02DB94C-999C-41CB-A827-BAD2ECAF78D2"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 8

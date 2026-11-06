@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-15"
+file_number = "170654"
+file_year = "2017"
+final_action = "2017-06-15"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = """To commemorate and honor the life and legacy of Baltazar "Bal" Pinguel, a former political prisoner who braved imprisonment and death threats to challenge authoritarian regimes in the Philippines and around the globe and became a tireless activist for peace and justice and a radical voice for a democratic people's movement."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3085732&GUID=D1805548-9D84-4288-8938-A679C96812EF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790997&GUID=99133C3B-FA1B-4109-B0A9-350774862E79"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13791017&GUID=77573403-D1F6-4AAD-89EA-A960EF99C77F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0

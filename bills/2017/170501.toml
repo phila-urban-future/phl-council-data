@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2017-05-18"
+file_number = "170501"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Cottman Avenue, Crispin Street, Frankford Avenue, Cheltenham Avenue, Bustleton Avenue and Roosevelt Boulevard."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3053661&GUID=BEAC3826-204E-435C-B06E-8351C73B636D&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-07-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13918443&GUID=D450D35D-5779-4EC8-80A7-0033E91909EF"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776457&GUID=CBCC8D88-399E-4054-A9A3-CE9C5A047533"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790828&GUID=3BF00551-0937-4B27-91EA-130D0290400E"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790849&GUID=84002F79-C6B8-44B9-99A4-5FBB473EDCB4"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790955&GUID=BEBDFA79-7D62-4C2A-BC74-12CC0E9DE6A5"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13649222&GUID=338BD01E-44F6-41B2-92A7-3D46E36852AE"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751495&GUID=C8ED3EC9-5BF5-4359-9474-B0A7CFFE4E35"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751496&GUID=AF6E908E-9BF4-4F24-8AB1-DCAC07C8B1B3"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13654912&GUID=A6696444-4908-4219-B479-8D1404F4681F"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776457&GUID=CBCC8D88-399E-4054-A9A3-CE9C5A047533"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

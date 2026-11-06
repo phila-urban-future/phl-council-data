@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-02"
+file_number = "170222"
+file_year = "2017"
+final_action = "2017-03-02"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Honoring and recognizing Imhotep Charter men's basketball team for winning the 2017 Philadelphia Public League Championship title."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2978222&GUID=2271ABE7-BF2A-4D82-B242-D2DC81989D55&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243497&GUID=2FCAE48F-DE88-4F09-B9E3-1CC5A23B564A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243506&GUID=338AACEF-3604-4527-9865-29A1AADDC027"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4

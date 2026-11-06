@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-16"
+file_number = "170154"
+file_year = "2017"
+final_action = "2017-02-23"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of certain properties located in the First Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2962703&GUID=CB84B78F-711E-4152-BFE9-FD67DC64A3E3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13146103&GUID=D134B066-AD4F-4989-A25F-3D474C26585C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13165726&GUID=2E1B7DAA-1F8C-4940-8BDD-5C1DFFD726F4"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

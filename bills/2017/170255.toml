@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-09"
+file_number = "170255"
+file_year = "2017"
+final_action = "2017-03-09"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Declaring March 6-10, 2017, National School Breakfast Week in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2980812&GUID=7BD9355A-0916-42EC-BF78-7868FBB63F94&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13287811&GUID=8FEC86DD-4870-4C6E-B4AA-269E601F322B"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13287819&GUID=2FD04E31-5E8D-4E9E-824F-5E696E7AD913"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 5

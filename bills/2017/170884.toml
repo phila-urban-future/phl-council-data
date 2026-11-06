@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-10-12"
+file_number = "170884"
+file_year = "2017"
+final_action = "2017-10-19"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = 'Also naming the 8100 Block of Fairfield Street as "Dr. Angelo DiBello Place" in honor of Dr. Angelo DiBello, and to commemorate his more than sixty years of medical service to people of Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3186715&GUID=92CD95D5-6927-4F7F-BA5D-118A5A241AB9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14272293&GUID=985BD267-5A25-461B-9B94-A3BE13DD3382"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14292914&GUID=C2EDAA42-8E1F-4B84-91FD-DE3AF8AFC8D8"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3

@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2017-06-22"
+file_number = "170672"
+file_year = "2017"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending parking requirements in certain districts, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088272&GUID=50BE1A23-4636-4891-B41D-00DC2957833B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845359&GUID=6686E99B-6A48-4EE1-AF0A-A3511C480650"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

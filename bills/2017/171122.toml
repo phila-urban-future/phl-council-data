@@ -1,0 +1,140 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-12-14"
+file_number = "171122"
+file_year = "2017"
+final_action = "2018-03-01"
+index_terms = ["SAFETY"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ENACTED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by repealing certain provisions relating to excavations and obstructions, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294893&GUID=498A882D-60E1-4AEF-8042-777539927FE8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981371&GUID=E23301DA-9CC3-41EC-9867-0893E51B12E9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857775&GUID=A2FD33F3-FD49-4362-BF7C-75C301662E27"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885708&GUID=782A8956-4D91-4281-BB6A-3EAE96D3677B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885709&GUID=A1647D54-D20A-44CA-BE01-47AE7FE10A00"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885807&GUID=0E6E82C6-B7B6-48D1-88B1-6B8AFCDEAE41"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14797515&GUID=920D76B9-697D-47A6-A78C-CA6EFA2AD9D9"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850318&GUID=B2BBEB06-47F1-482A-8FE2-EAF5414F835A"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850319&GUID=E9D28756-2BE8-4D4F-99B2-4CBE15915469"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607123&GUID=BD0EFA18-B462-4CC3-97D9-10567A365ABC"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "10-800 - Safety"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857775&GUID=A2FD33F3-FD49-4362-BF7C-75C301662E27"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2017-04-27"
+file_number = "170412"
+file_year = "2017"
+final_action = "2017-05-04"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the Pennsylvania State Legislature to adopt Senate Bill 1134, which seeks to enhance conviction integrity in the Commonwealth of Pennsylvania by ensuring access to post-conviction DNA testing."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3035697&GUID=2146F0E8-8A72-476F-BD94-E5E79177A3E3&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13552971&GUID=620C7E98-820F-4B2A-8C97-9F1A4537A50D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13561227&GUID=030CBABA-A3A0-4E83-969D-5F786C39EA46"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

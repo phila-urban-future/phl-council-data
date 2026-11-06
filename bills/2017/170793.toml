@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2017-09-21"
+file_number = "170793"
+file_year = "2017"
+final_action = "2018-02-15"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, Oxford Street, American Street, Master Street, 6th Street, and Girard Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3160645&GUID=2645DD5D-226C-41A3-804D-8A6706936976&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14903587&GUID=2FEFA2A8-32A3-4EF8-8DAD-378435B31A17"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14776291&GUID=4B0DF5B7-08CA-45B6-B2E7-78E1EE038EAC"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14485057&GUID=4A864B81-889F-47B0-9298-C3CB75350CCC"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14485058&GUID=F3BE4640-02BB-4581-8C33-E1074B061B47"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14485329&GUID=5F068CE6-FE41-4C0F-BDC5-2EA61762BD64"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14249304&GUID=1942CBD5-00A6-4449-9CCD-D59D0BE54A38"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14347451&GUID=30F3CDE5-80C4-4E5E-A6BE-AA8D6B23CE5F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14347452&GUID=FC3CD2E8-0ACA-415A-A1C6-4734A8985436"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14163919&GUID=68981C63-AF70-4C5D-8AE4-E0F4FAD4DEB7"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14776291&GUID=4B0DF5B7-08CA-45B6-B2E7-78E1EE038EAC"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

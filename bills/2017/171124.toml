@@ -1,0 +1,139 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-12-14"
+file_number = "171124"
+file_year = "2017"
+final_action = "2018-03-01"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ENACTED"
+title = 'Amending Chapter 9-600 of The Philadelphia Code, entitled "Services and Other Businesses," by repealing Section 9-630 (relating to sale of used cars), all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294895&GUID=647FF491-FBA7-4A01-8166-78E726701E5E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981441&GUID=E2EC09F2-7F94-4851-A77E-929BC41A673D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857773&GUID=DEED68B2-2D59-445D-9710-008A7150BECB"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885711&GUID=4FA19608-D6AB-4E86-871C-CCDFE75F3E7C"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885715&GUID=9A09882A-3928-4A2A-ADE1-C92F2AFA919F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885812&GUID=33AD62C0-233D-4BBD-B3C1-29E837185611"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14797513&GUID=266CD81A-78C2-4A0E-8B83-F3BD4535A497"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850322&GUID=27FD0B2B-C1C7-4EF8-AAAB-EAC2B2D46E47"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850323&GUID=FA5DD947-9469-4E1F-A706-9451D43139D7"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607121&GUID=C025CF71-6BD4-4702-A633-39D9E0FA3FDB"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-600 - Service and Other Businesses"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857773&GUID=DEED68B2-2D59-445D-9710-008A7150BECB"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-12-14"
+file_number = "171137"
+file_year = "2017"
+final_action = "2017-12-14"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Authorizing the City Council Committee on Public Safety to hold hearings examining the emerging trend of gang recruitment through social media, and the impact it has on "corner wars" occurring across many Philadelphia neighborhoods.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294908&GUID=79F236D3-C833-4BC5-B16E-9F18BF5A5076&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607090&GUID=A1C0CCCC-A1B3-4EE2-99CA-F80FC30906F8"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607152&GUID=5AF05D01-8191-42C4-90EC-5F96752225FA"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3

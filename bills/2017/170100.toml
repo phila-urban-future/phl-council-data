@@ -1,0 +1,102 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-02"
+file_number = "170100"
+file_year = "2017"
+final_action = "2017-02-09"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Condemning President Trump's Executive Order banning people from Muslim-majority nations from entering the United States as unconstitutional, unlawful, and un-American."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2954158&GUID=1AFC03D6-FED9-413A-88B4-B346DFE6EA49&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13088397&GUID=7268040C-B7E1-4684-AF9A-C728048A87FD"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13098504&GUID=8944C466-9E28-41CD-ACD0-C2005C85B38B"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13088397&GUID=7268040C-B7E1-4684-AF9A-C728048A87FD"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7

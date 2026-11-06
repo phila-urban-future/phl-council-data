@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-02"
+file_number = "170218"
+file_year = "2017"
+final_action = "2017-03-09"
+index_terms = ["PHILADELPHIA ENERGY AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Adam Agallaco as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2022."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2978218&GUID=FE1D88B5-9C99-4069-A6F1-68DD42A056BC&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13229844&GUID=995E875A-A64A-47EE-B208-39D7A97C2079"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243494&GUID=AA0775B4-2BFF-45F7-B7F2-EE3D2E83D825"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

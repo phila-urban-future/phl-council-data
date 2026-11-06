@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-22"
+file_number = "170705"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["REDEVELOPMENT AUTHORITY", "WHITMAN URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Whitman Urban Renewal Area, identified by house number and street address as 522-526 Cantrell street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Cantrell Place, LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088305&GUID=BDE08929-D548-46D3-95D6-B91F12E7AF16&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845330&GUID=D8F9A3E6-8179-4ED9-AC8F-FDB9F81926BE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845408&GUID=0CC6E46B-A556-4A76-9B2C-B784C13BAE09"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

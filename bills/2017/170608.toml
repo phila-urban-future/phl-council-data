@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-08"
+file_number = "170608"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["PHILADELPHIA WATER", "SEWER AND STORM WATER RATE BOARD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Wendell Anthony Ewing to the Philadelphia Water Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3076683&GUID=320DB285-8443-46CB-AC9B-6B9E742A7921&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776421&GUID=4CBA2161-CB52-4B7C-BFC7-F448F086A75E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13757265&GUID=C856D4E4-20A4-432E-AB9A-C8303F641A5B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

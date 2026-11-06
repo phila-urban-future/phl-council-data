@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-04-20"
+file_number = "170378"
+file_year = "2017"
+final_action = "2017-04-20"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = """Honoring and expressing solidarity with "Hands Around City Hall", an event being hosted in partnership between Women Organized Against Rape (WOAR) and the Mayor's Commission on Women, on April 28, 2017."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3031833&GUID=B7720358-6117-44FF-8959-F9D629F1D9BA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531914&GUID=DBA58DFA-A3FB-49DB-BE26-7C647739EF2D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531928&GUID=B43379C6-7353-4032-A490-6ED35B779BE2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 5

@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-22"
+file_number = "170698"
+file_year = "2017"
+final_action = "2017-06-22"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Recognizing the substantial contributions of Amy Laura Cahn, and the Garden Justice Legal Initiative she founded, to the City of Philadelphia and her dedication to the empowerment of communities through community control of land, sustainable and equitable urban gardening and farming, and the pursuit of environmental justice."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3088298&GUID=6D0A8F0F-8A8D-4B84-940B-4979FFCA74B9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845338&GUID=D8B47291-6560-4A03-AF47-0A857F765839"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13845416&GUID=DD21E03A-7175-4948-ABD9-E86DD2042130"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-15"
+file_number = "170640"
+file_year = "2017"
+final_action = "2017-06-22"
+index_terms = ["CECIL B. MOORE URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Cecil B. Moore Avenue Urban Renewal Area, identified by house numbers and street addresses as 1405 Jefferson street and 1407 Jefferson street; authorizing the Redevelopment Authority to execute the redevelopment contract with Temple Nests III LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3085718&GUID=038BC7B0-D4BF-425D-A55B-9088D2A2D4C7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13776410&GUID=40628220-7EB8-4113-833E-1774D59F021B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13790977&GUID=CA86B2E4-34D6-4F12-933D-7678912B88B4"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

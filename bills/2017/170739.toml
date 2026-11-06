@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-14"
+file_number = "170739"
+file_year = "2017"
+final_action = "2017-09-21"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of certain properties located in the Fifth Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3154776&GUID=C9619B41-3B03-4A34-BA31-6F830D7CDCE8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14117752&GUID=A4C29E7F-EF4F-4EAA-BB39-D41C00435CDA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14124971&GUID=05A8C9E4-573F-4252-80ED-4A976F8E923D"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

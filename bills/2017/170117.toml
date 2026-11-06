@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-09"
+file_number = "170117"
+file_year = "2017"
+final_action = "2017-02-16"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Calling on state legislators to reevaluate and increase the fines and penalties for passing a stopped trolley, in light of continued incidents of pedestrian related deaths in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2957517&GUID=5074CBC0-FB4F-4BDA-B4F4-B18CB035FD75&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13119963&GUID=22713887-143B-47C0-A8C3-E7E5D254F2FC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13127807&GUID=8D9F5025-669C-4087-85F8-3174D53DA771"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3

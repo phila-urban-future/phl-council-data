@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-06-08"
+file_number = "170601"
+file_year = "2017"
+final_action = "2017-06-08"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing Kevin Upshur and the Strawberry Mansion Learning Center for their outstanding work throughout the Strawberry Mansion Community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3076676&GUID=2D2B044B-272B-4321-92AD-5ABE782636B1&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13751573&GUID=DAEBA633-79C0-4607-8491-005B9D702550"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13757269&GUID=50520473-F4B2-4F9B-8B57-017A1C4BC164"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

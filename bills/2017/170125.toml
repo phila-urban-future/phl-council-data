@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-09"
+file_number = "170125"
+file_year = "2017"
+final_action = "2017-02-09"
+index_terms = ["LEAD HAZARD DISCLOSURE"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 160687-A, entitled "An Ordinance Amending Title 6 of The Philadelphia Code, entitled 'Health,' to require disclosure of lead hazards, including lead service lines, and making technical changes, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2957561&GUID=C6A563C0-104E-43CD-B45B-CB9AE3B31DDD&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13129603&GUID=31B3EAE0-84C4-4675-8D9F-BF4311C52728"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13129735&GUID=C0925D4F-E6BB-4F74-B473-86F6A2B3A53D"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 6 (inferred from title)"
+src = "inferred"
+title_num = "6"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

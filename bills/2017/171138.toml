@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2017-12-14"
+file_number = "171138"
+file_year = "2017"
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = "Authorizing Philadelphia to officially join the National Stepping Up Initiative, which focuses on reducing the number of individuals with mental illnesses in jail in counties across the country."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294909&GUID=E130F711-0AA3-42AA-8C12-620E944B3F30&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2018-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14729619&GUID=81ABFFCE-28F4-4CFC-B3D1-D5C6FC86C98F"
+seq = 0
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2018-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14793414&GUID=461AA16E-D708-449C-9F80-E0482CE82D3F"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607089&GUID=9B45FB72-2620-46C4-B8A1-C95FAA7E63EB"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3

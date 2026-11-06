@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-28"
+file_number = "170837"
+file_year = "2017"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Public Health & Human Services to hold hearings regarding board and leadership diversity among foundations and nonprofit organizations in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3165479&GUID=5A7E1ACD-B9D9-4047-971A-C41BD52F7D5A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2017
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Health and Human Services"
+date = "2018-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14983346&GUID=26D8F1D2-C3F7-483F-B385-75E7C25E5AD9"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Health and Human Services"
+date = "2018-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15044741&GUID=5B7F1833-5881-4E56-BD5D-D58601FC8CB2"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Health and Human Services"
+date = "2018-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15044742&GUID=0E9EA3F1-1125-4513-BBEB-A8699EF9F872"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14241934&GUID=599A3C81-0D4C-413B-B4EC-396EF4ECF203"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14242258&GUID=CD1AC87F-85DC-4A65-A2F9-B0CF7DEAE701"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3

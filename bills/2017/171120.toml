@@ -1,0 +1,139 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-12-14"
+file_number = "171120"
+file_year = "2017"
+final_action = "2018-03-01"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Chapter 9-700 of The Philadelphia Code, entitled "Amusement Businesses," by repealing Section 9-704 (relating to motion pictures), all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294891&GUID=886BBADC-DDEF-4F05-A1F0-A20E2C5FC931&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981369&GUID=9C7AF5F0-F91A-47A3-81CD-236F9C53E535"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857777&GUID=41E8F9CE-2744-4062-9DCD-B354DB1B955E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885701&GUID=6102C122-1052-4D16-B6CE-F6DE3B2171FC"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885702&GUID=B14DF2A2-0422-4210-B62D-E425FE0794EE"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885809&GUID=B9EBBDD0-C525-4E48-BBC3-83751A3CBA72"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14797517&GUID=D930E1D9-3212-4ED8-BEA8-18001C365C89"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850314&GUID=5305A860-A508-4D63-BFDE-2F2C73D8416B"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850315&GUID=612B8D3E-E95A-4BC5-8869-6A07C1E1CE3C"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607086&GUID=6C226068-0A66-4285-8EE5-DA535774482F"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-700 - Amusement Businesses"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857777&GUID=41E8F9CE-2744-4062-9DCD-B354DB1B955E"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 4

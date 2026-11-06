@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2017-01-26"
+file_number = "170013"
+file_year = "2017"
+index_terms = ["ETHICS"]
+outcome = "died"
+prime_sponsor = "johnson_kenyatta"
+status = "LAPSED"
+title = 'Amending Section 20-606 of The Philadelphia Code, entitled "Board of Ethics," by adding a requirement that the Board of Ethics conduct mandatory ethics training for Council members during each Council term.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2947966&GUID=410FB21D-B3CF-484F-A1AA-6B6F605F2D15&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063918&GUID=0C97B529-C46C-463D-9568-E53091AC3AD1"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "20-606 - Board of Ethics"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2

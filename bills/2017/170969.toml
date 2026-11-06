@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2017-11-02"
+file_number = "170969"
+file_year = "2017"
+final_action = "2017-11-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and honoring Philadelphia Eagles Safety Malcolm Jenkins for his advocacy in helping to reform the Criminal Justice System."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3202309&GUID=21120A6F-1CE2-44BF-A90C-8376212CDB6A&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14417657&GUID=B475666B-DC0B-4693-AE12-255B39AE85D1"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14417832&GUID=213B09BA-0D32-480D-974D-EC956C03606C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 5

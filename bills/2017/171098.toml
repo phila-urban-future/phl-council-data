@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-12-07"
+file_number = "171098"
+file_year = "2017"
+final_action = "2017-12-14"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon the Kenney administration to support the rights of public sector workers threatened in Janus v. AFSCME, Council 31 soon to be heard by the U.S. Supreme Court."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3288762&GUID=36B8CB1D-5FBB-4B15-B141-AFCDB20A326C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14540123&GUID=DF360B48-0E28-49E2-B5FE-E6BAA0C0259D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14543263&GUID=E49BF1F7-27C5-4070-AD69-1A25F64896F8"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3

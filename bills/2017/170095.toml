@@ -1,0 +1,72 @@
+committee = "Committee on the Environment"
+file_created = "2017-02-02"
+file_number = "170095"
+file_year = "2017"
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = "Authorizing City Council's Committee on the Environment to hold public hearings to investigate the current and future state of Philadelphia's environment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2954153&GUID=824EF619-849E-434F-8116-E249D33729EB&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2017
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on the Environment"
+date = "2017-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13251238&GUID=AF7E4AE3-BFBD-4C2B-B15A-ABB6862499CF"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on the Environment"
+date = "2017-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13292904&GUID=2733F204-F656-4077-AB26-A1045B1D2B91"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on the Environment"
+date = "2017-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13292905&GUID=3730100A-F274-4EE7-94E1-9F0D40F6D21F"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13098498&GUID=238BA0EF-6676-42ED-B340-C50C06BC0A46"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13098510&GUID=BB89893D-36C0-4061-9685-412B90C0B586"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 3

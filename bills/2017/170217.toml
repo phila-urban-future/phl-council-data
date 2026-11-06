@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-02"
+file_number = "170217"
+file_year = "2017"
+final_action = "2017-03-09"
+index_terms = ["PHILADELPHIA ENERGY AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the reappointment of E. Mitchell Swann as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2021."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2978217&GUID=258B385D-C7D9-40E6-BAC9-45E62067B22A&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13229845&GUID=A17CDC3E-355C-4CC9-8CFF-71BDBC40E383"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243495&GUID=CE0B2394-0ECD-494D-9676-BBC83F00A7FD"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

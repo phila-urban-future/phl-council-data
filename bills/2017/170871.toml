@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2017-10-05"
+file_number = "170871"
+file_year = "2017"
+final_action = "2017-10-05"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Honoring and recognizing Einstein Medical Center Philadelphia, formerly the Jewish Hospital, on receiving a historical marker to commemorate its illustrious history."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3180956&GUID=C1FA97C9-0C6B-498F-8914-A185438925CF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14260834&GUID=F123E940-F40E-4154-BC2A-E04BB00FE6CD"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14261140&GUID=C22804E3-642D-4C32-970C-594D3120211D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3

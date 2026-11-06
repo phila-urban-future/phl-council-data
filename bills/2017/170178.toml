@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-23"
+file_number = "170178"
+file_year = "2017"
+final_action = "2017-03-02"
+outcome = "passed"
+prime_sponsor = "parker"
+status = "ADOPTED"
+title = "Urging Congress to vote in favor of H.R. 922, the Rehabilitation of Historic Schools Act of 2017, which amends the Internal Revenue Code of 1986 to allow rehabilitation expenditures for public school buildings to qualify for rehabilitation credit, which would help the School District of Philadelphia with addressing its nearly 12,000 outstanding repairs that total almost $5 billion."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2968639&GUID=B42F62EE-824D-40C6-B993-179ACE59F97F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13178280&GUID=07D6EB9C-F46A-4CCD-A8B8-55708AFA2C76"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13199259&GUID=0D9CACB7-1306-437F-B3A1-A8C38B967211"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4

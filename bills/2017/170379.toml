@@ -1,0 +1,96 @@
+committee = "CITY COUNCIL"
+file_created = "2017-04-20"
+file_number = "170379"
+file_year = "2017"
+final_action = "2017-04-27"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Recognizing every person's fundamental right to earn a living, regardless of immigration status, and affirming the City of Philadelphia's commitment to protect and secure a safe and dignified workplace for all."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3031834&GUID=10C9E3AF-4C3D-4656-A640-46D2FC7613F2&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531827&GUID=9387E219-19F0-4508-8D2D-22B4B8172EEB"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531913&GUID=CC7D6FA8-237C-4BA1-82B4-AEFDFE497CFE"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2017-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13531827&GUID=9387E219-19F0-4508-8D2D-22B4B8172EEB"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 6

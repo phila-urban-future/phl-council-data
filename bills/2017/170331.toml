@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2017-04-06"
+file_number = "170331"
+file_year = "2017"
+final_action = "2017-05-11"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lehigh Avenue, 20th Street, Sedgley Avenue, and 22nd Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3015921&GUID=60341E81-E9C0-44DA-A14F-2CDBD2AD84B5&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13674257&GUID=4C6B98F0-0FC5-46B1-8717-3CBF9DE167E6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583755&GUID=5C3B5669-8DD7-4948-93BC-EE6F958CAF19"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596301&GUID=2A77F1AD-FE34-416F-9EDE-788ADA52C179"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596302&GUID=BEF5BB98-53B4-4E4F-AAE4-AB162A12CF82"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596376&GUID=44BA2351-DCE9-42AE-B7B7-B6724C1B88D4"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13458792&GUID=CB3E0122-9FD2-4EB3-8EF4-1E948AE27E0D"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13553033&GUID=BC8833A6-E685-452D-A683-22B1E3113030"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13553034&GUID=64E9CB84-46C0-4FEA-9DBE-15A091A4F6CD"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13468013&GUID=78B1337B-2F54-4304-A1CC-35A88D5FDA82"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583755&GUID=5C3B5669-8DD7-4948-93BC-EE6F958CAF19"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2

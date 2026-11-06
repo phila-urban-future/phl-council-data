@@ -1,0 +1,139 @@
+committee = "Committee on Legislative Oversight"
+file_created = "2017-12-14"
+file_number = "171127"
+file_year = "2017"
+final_action = "2018-03-08"
+outcome = "passed"
+prime_sponsor = "taubenberger"
+status = "ENACTED"
+title = 'Repealing Chapter 13-700 of The Philadelphia Code, entitled "Garbage Disposal Units," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3294898&GUID=9783F526-2FCD-4D23-85B8-A62C49562E3F&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=15004885&GUID=C24A7543-6D47-4420-8D52-43CA4255445F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14900169&GUID=879A8AAF-F198-429C-AAF2-7B06E49FEC2E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885712&GUID=911C3388-BEF5-4190-81BB-B7CA4F84F3FA"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885806&GUID=8814E885-B7CA-42BD-A6E5-F75C87180947"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14885815&GUID=E3D3565B-907A-47A1-BFFB-8A6CDCB49F4C"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14797511&GUID=982E1A01-9B0D-4B02-BADD-7CC327E1FBCD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850328&GUID=FD26C565-4666-4C74-986E-EAFB0DA028C7"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Legislative Oversight Committee"
+date = "2018-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14850329&GUID=0F03D64E-BA15-466F-A024-65DBD408FC95"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14607085&GUID=7F781EA6-8787-49FB-87D1-4CC798A556D6"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "13-700 - Garbage Disposal Units"
+src = "legistar"
+title_num = "13"
+
+[[roll_calls]]
+date = "2018-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14900169&GUID=879A8AAF-F198-429C-AAF2-7B06E49FEC2E"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

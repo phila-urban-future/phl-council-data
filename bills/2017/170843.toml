@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-09-28"
+file_number = "170843"
+file_year = "2017"
+final_action = "2017-09-28"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Congratulating and honoring the Pennsylvania Horticultural Society and the Philadelphia Flower Show on winning the Grand Pinnacle Gold award for best overall event In The World from the International Festival and Events Association."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3165485&GUID=6846A107-5320-466A-BF90-5551619C3247&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14242019&GUID=3237E4D1-356B-476D-9824-B3033C0A0E86"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-09-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14242263&GUID=2C0DA7AF-78E1-441D-8FB8-CA5059429AF1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

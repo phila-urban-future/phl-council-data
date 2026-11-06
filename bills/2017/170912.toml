@@ -1,0 +1,78 @@
+committee = "CITY COUNCIL"
+file_created = "2017-10-19"
+file_number = "170912"
+file_year = "2017"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee of the Whole to hold hearings regarding Philadelphia's Amazon HQ2 proposal."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3192491&GUID=EA7321A3-48DF-43F6-96BB-925BF939A610&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2017
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2017-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14510865&GUID=0CF07EA2-41E6-480B-8824-6D29382E49DE"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2017-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14543493&GUID=FEC98D66-B17A-4953-A520-5B1680908849"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2017-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14543494&GUID=07F00B87-EF02-4E23-AADC-A95D1C6E2488"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14325447&GUID=D801F632-EE65-4983-9D1C-B3C502790237"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14325473&GUID=081BF6D0-3C5F-4BEC-A12C-3AEE1735B02D"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4

@@ -1,0 +1,122 @@
+committee = "CITY COUNCIL"
+file_created = "2017-11-02"
+file_number = "170962"
+file_year = "2017"
+final_action = "2018-03-01"
+index_terms = ["HONOR BOXES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 9-200 of The Philadelphia Code, entitled "Commercial Activities on Streets," by amending Section 9-211, entitled "Boxes for Distribution of News and Printed Material," relating to the regulation of newspaper boxes on the public sidewalk, by including certain areas in the vicinity of Northern Liberties to be subject to the provisions of this section.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3202284&GUID=9AFC5695-4DC6-4A54-B17A-C026889B27CC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2018
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2018-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14981366&GUID=B3AB0482-4794-41C4-A06F-A20A9961F6E3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857615&GUID=11A2E15D-7E0B-40C1-8911-90AF873EAC12"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14849280&GUID=F7316AEC-BDDE-40BA-B196-0536D373F64B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14849281&GUID=8B08034D-5CA3-4871-99EE-06222E74C19C"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2018-02-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14855171&GUID=439C0D4E-8937-493C-9D2B-7B0A96C4F11F"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2018-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14773025&GUID=C079E1CA-C109-4768-AA4A-2E97C31B632C"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2018-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14803513&GUID=7FF162D0-5B9C-463A-950A-A2B684906634"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2018-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14803514&GUID=10DDBEF8-DF22-46F0-9B0A-0A168C21EC30"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14417826&GUID=ECAF8C2E-994A-4C3F-B45B-394A67EC6027"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-200 - Commercial Activities on Streets, 9-211 - Boxes for the Distribution of Printed Material"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2018-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14857615&GUID=11A2E15D-7E0B-40C1-8911-90AF873EAC12"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

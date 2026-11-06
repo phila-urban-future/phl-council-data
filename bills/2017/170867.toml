@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2017-10-05"
+file_number = "170867"
+file_year = "2017"
+final_action = "2017-10-12"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon the Congress of the United States to immediately reauthorize the Children's Health Insurance Program."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3180952&GUID=32459A59-520C-4552-A022-27C94B018759&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14236269&GUID=D9EDD4B4-1CDD-41EA-AD36-608B7C903763"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=14261108&GUID=B24261FF-4303-44D2-BBFA-08D7B0CE5163"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Taubenberger"
+member_id = "taubenberger"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 4

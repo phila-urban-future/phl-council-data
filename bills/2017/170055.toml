@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2017-01-26"
+file_number = "170055"
+file_year = "2017"
+final_action = "2017-02-02"
+index_terms = ["HUD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling for the adoption and implementation the 2016 Assessment of Fair Housing report recently submitted to the U.S. Department of Housing and Urban Development to meet the goals of the Affirmatively Furthering Fair Housing rule."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2948008&GUID=A77FA871-F0E8-4580-9B46-71FB94F66A0A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063899&GUID=702045F8-B351-4633-9277-791797558C88"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063965&GUID=841D5A33-C2B6-478B-81AC-8D88E4DEA50E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1

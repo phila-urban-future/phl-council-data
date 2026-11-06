@@ -1,0 +1,76 @@
+committee = "CITY COUNCIL"
+file_created = "2017-03-30"
+file_number = "170319"
+file_year = "2017"
+final_action = "2017-04-06"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the Pennsylvania state legislature to reject S.B. 166 due to the bills' negative impact on the ability of public sector unions to effectively advocate on behalf of their membership."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3010654&GUID=A3515861-9865-41E3-BCD5-DA26D6FE7B17&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13419167&GUID=4C950C85-0415-4F28-8BC8-AE5E0D939FD0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13419409&GUID=3C2D821A-E405-495A-A0F2-C114287FBA59"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7

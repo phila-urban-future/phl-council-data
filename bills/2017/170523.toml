@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2017-05-18"
+file_number = "170523"
+file_year = "2017"
+final_action = "2017-05-18"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Recognizing May 14, 2017 to May 21, 2017 as National Police week in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3053683&GUID=04AAE818-80B8-41F8-A97D-EAB9D034279E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13654929&GUID=CB7446F5-0F97-40DF-9987-77EDB8F601FF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-05-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13654953&GUID=93C60CF4-0B3F-4682-97F0-95B1CA86E892"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

@@ -1,0 +1,44 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2017-05-04"
+file_number = "170429"
+file_year = "2017"
+index_terms = ["FOOD ESTABLISHMENTS", "HEALTH CODE"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = 'Amending Title 6 of The Philadelphia Code, entitled "Health Code," by authorizing the Board of Health of the City of Philadelphia to regulate the operation and maintenance of food establishments, under certain terms and conditions, and by providing that applicants for certain licenses and permits must submit an attestation of compliance to the Department of Licenses & Inspections, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=3041286&GUID=20B9381E-12A3-41B7-B04B-79D87E868487&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2017
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-05-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13596409&GUID=CB2DB6F8-8627-4EC3-BEFC-3B99AC36B439"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 6 (inferred from title)"
+src = "inferred"
+title_num = "6"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2

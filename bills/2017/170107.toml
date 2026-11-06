@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2017-02-09"
+file_number = "170107"
+file_year = "2017"
+final_action = "2017-04-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Dauphin Street, 31st Street, Susquehanna Avenue, Ridge Avenue, and 32nd Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2957507&GUID=036A6F73-7E2A-462E-B160-90AF277003E2&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2017
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2017-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13583476&GUID=37D86A4C-212D-4948-9B6E-32D4B6013AC4"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13447860&GUID=7C877ACD-7598-433D-AB35-61169FFAC4A7"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13465448&GUID=3ACF4438-0EB4-4E94-9C0C-3991B7DD8CA3"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13467698&GUID=F17C88AB-D37D-4801-A90E-9D90EF6C5E6D"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2017-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13467794&GUID=F463C520-D2B1-4F48-AC08-F8B076A02432"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13251272&GUID=813B4B81-8840-4757-850C-10467E2E1F38"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13426650&GUID=5A7FF8FA-5E05-46DC-A4A4-E1BCD2902725"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2017-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13426651&GUID=25DA73FB-D195-40E9-8E35-DAE036FD898D"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2017-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13157523&GUID=46EE1E3A-D344-4F7B-B6CF-025A770A5068"
+seq = 8
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee on Rules"
+date = "2017-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13251267&GUID=7892124D-036F-4C7C-8A64-B3484ADBB326"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2017-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13127812&GUID=5463DEF7-F90A-4E12-8015-038E8C669CA0"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2017-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13447860&GUID=7C877ACD-7598-433D-AB35-61169FFAC4A7"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+green_derek = "Ayes"
+greenlee = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+taubenberger = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2017-02-16"
+file_number = "170143"
+file_year = "2017"
+final_action = "2017-02-16"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Resolution congratulating and honoring the Pennsylvania Chapter of the National Coalition of 100 Black Women on the 31st Anniversary of the Madam CJ Walker Awards Luncheon and for the organization's commitment to the educational, political and economic empowerment of African American women throughout the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2962624&GUID=9BABEC2B-9033-42D2-8FDC-77003773C8CE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13165486&GUID=B9F2467F-1746-42DA-8873-4170C070CF69"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13165732&GUID=EC81295B-13CD-43A9-81F7-AF80CA6BE96A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2

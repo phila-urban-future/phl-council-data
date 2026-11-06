@@ -1,0 +1,62 @@
+committee = "CITY COUNCIL"
+file_created = "2017-01-26"
+file_number = "170051-A"
+file_year = "2017"
+final_action = "2017-03-09"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Approving the 2017 Strategic Plan, Performance Report, Acquisition Policies and Disposition Policies of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2948004&GUID=673D8F9F-BE2E-4870-B8AE-F251D258D73D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2017
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2017-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13229835&GUID=4E4F1893-CD42-4750-B9CF-27D62F625C0A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13178284&GUID=B56A2F99-9872-4750-8616-A39D06BC8541"
+seq = 1
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243462&GUID=66EE273B-DCFE-4F68-BFC2-DB9637FC5570"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2017-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13243463&GUID=01025353-5FDE-4328-BB75-6C78041E034C"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2017-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=13063960&GUID=07DA7439-478D-4788-BB20-8519BE0A1610"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
