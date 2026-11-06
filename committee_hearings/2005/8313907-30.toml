@@ -6,10 +6,12 @@ listed_date = "2005-05-11"
 members_present = ["goode", "miller", "o_neill", "ramos", "reynolds_brown", "tasco"]
 transcript_key = "8313907-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8313907?docType=30&FileName=ph051105.pdf"
 
 [[motions]]
 file_numbers = ["050166"]
+legistar_action_matched = ["050166"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

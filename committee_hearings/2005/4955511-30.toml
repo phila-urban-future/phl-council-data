@@ -5,6 +5,7 @@ hearing_date = "2005-03-01"
 listed_date = "2005-03-01"
 transcript_key = "4955511-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4955511?docType=30&FileName=lg030105.pdf"
 
 [[motions]]
@@ -26,6 +27,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040772-AA"]
+legistar_action_matched = ["040772-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -44,6 +46,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040771-A"]
+legistar_action_matched = ["040771-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -62,6 +65,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040772-AA"]
+legistar_action_matched = ["040772-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -85,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["040818"]
+legistar_action_matched = ["040818"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

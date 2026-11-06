@@ -6,10 +6,12 @@ listed_date = "2005-11-16"
 members_present = ["goode", "kelly", "kenney", "nutter", "rizzo"]
 transcript_key = "6642443-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6642443?docType=30&FileName=lg111605.pdf"
 
 [[motions]]
 file_numbers = ["040769", "040817", "050014", "050613", "051023", "051024"]
+legistar_action_matched = ["040769", "040817", "050014", "050613", "051023", "051024"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040769"]
+legistar_action_matched = ["040769"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050014"]
+legistar_action_matched = ["050014"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050613"]
+legistar_action_matched = ["050613"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051023"]
+legistar_action_matched = ["051023"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["051024"]
+legistar_action_matched = ["051024"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -208,6 +215,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["040817"]
+legistar_action_matched = ["040817"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7

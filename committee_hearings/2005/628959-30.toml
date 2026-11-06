@@ -5,10 +5,12 @@ hearing_date = "2005-05-25"
 listed_date = "2005-05-25"
 transcript_key = "628959-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/628959?docType=30&FileName=li052505.pdf"
 
 [[motions]]
 file_numbers = ["040595"]
+legistar_action_matched = ["040595"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -27,6 +29,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040595"]
+legistar_action_matched = ["040595"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -40,6 +43,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050203"]
+legistar_action_matched = ["050203"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -58,6 +62,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050203"]
+legistar_action_matched = ["050203"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -76,6 +81,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050204"]
+legistar_action_matched = ["050204"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -94,6 +100,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050204"]
+legistar_action_matched = ["050204"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -112,6 +119,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050266-A"]
+legistar_action_matched = ["050266-A"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -130,6 +138,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050266-A"]
+legistar_action_matched = ["050266-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -148,6 +157,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050267"]
+legistar_action_matched = ["050267"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -166,6 +176,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050342"]
+legistar_action_matched = ["050342"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 10

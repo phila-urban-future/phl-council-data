@@ -6,10 +6,12 @@ listed_date = "2005-05-03"
 members_present = ["blackwell", "clarke_darrell", "cohen", "miller", "ramos", "rizzo"]
 transcript_key = "3838130-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3838130?docType=30&FileName=ps050305.pdf"
 
 [[motions]]
 file_numbers = ["050071"]
+legistar_action_matched = ["050071"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

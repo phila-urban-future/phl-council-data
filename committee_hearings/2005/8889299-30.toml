@@ -6,10 +6,12 @@ listed_date = "2005-04-14"
 members_present = ["blackwell", "dicicco", "goode", "mariano", "verna_anna"]
 transcript_key = "8889299-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8889299?docType=30&FileName=fi041405.pdf"
 
 [[motions]]
 file_numbers = ["041079"]
+legistar_action_matched = ["041079"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

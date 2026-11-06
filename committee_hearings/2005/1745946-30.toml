@@ -6,10 +6,12 @@ listed_date = "2005-03-07"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "kenney", "mariano", "miller", "nutter", "o_neill", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "1745946-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1745946?docType=30&FileName=ph030705.pdf"
 
 [[motions]]
 file_numbers = ["050063-A"]
+legistar_action_matched = ["050063-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050063-A"]
+legistar_action_matched = ["050063-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

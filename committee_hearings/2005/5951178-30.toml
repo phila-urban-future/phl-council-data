@@ -6,10 +6,12 @@ listed_date = "2005-06-01"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "mariano", "miller", "nutter", "o_neill", "ramos", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "5951178-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5951178?docType=30&FileName=wh0601b5.pdf"
 
 [[motions]]
 file_numbers = ["050059"]
+legistar_action_matched = ["050059"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -93,6 +95,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050294"]
+legistar_action_matched = ["050294"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

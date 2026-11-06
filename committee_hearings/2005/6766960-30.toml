@@ -5,10 +5,12 @@ hearing_date = "2005-06-09"
 listed_date = "2005-06-09"
 transcript_key = "6766960-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6766960?docType=30&FileName=ss060905.pdf"
 
 [[motions]]
 file_numbers = ["050569"]
+legistar_action_matched = ["050569"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050572"]
+legistar_action_matched = ["050572"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050573"]
+legistar_action_matched = ["050573"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050574"]
+legistar_action_matched = ["050574"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

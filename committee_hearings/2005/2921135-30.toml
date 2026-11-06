@@ -6,10 +6,12 @@ listed_date = "2005-04-21"
 members_present = ["blackwell", "dicicco", "goode", "kenney", "mariano", "miller", "reynolds_brown", "rizzo", "verna_anna"]
 transcript_key = "2921135-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2921135?docType=30&FileName=wh0421a5.pdf"
 
 [[motions]]
 file_numbers = ["050004"]
+legistar_action_matched = ["050004"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050005"]
+legistar_action_matched = ["050005"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050006"]
+legistar_action_matched = ["050006"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

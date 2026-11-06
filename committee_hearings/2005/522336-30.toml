@@ -6,10 +6,12 @@ listed_date = "2005-03-07"
 members_present = ["clarke_darrell", "cohen", "goode", "mariano", "nutter"]
 transcript_key = "522336-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/522336?docType=30&FileName=lg030705.pdf"
 
 [[motions]]
 file_numbers = ["050107", "050120"]
+legistar_action_matched = ["050107", "050120"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050107", "050120"]
+legistar_action_matched = ["050107", "050120"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

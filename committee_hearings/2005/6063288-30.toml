@@ -5,10 +5,12 @@ hearing_date = "2005-04-07"
 listed_date = "2005-04-07"
 transcript_key = "6063288-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6063288?docType=30&FileName=ss040705.pdf"
 
 [[motions]]
 file_numbers = ["041070"]
+legistar_action_matched = ["041070"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -27,6 +29,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["041070"]
+legistar_action_matched = ["041070"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -45,6 +48,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["040851", "041070"]
+legistar_action_matched = ["040851", "041070"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -63,6 +67,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050136"]
+legistar_action_matched = ["050136"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -81,6 +86,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050136"]
+legistar_action_matched = ["050136"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -99,6 +105,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050137"]
+legistar_action_matched = ["050137"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -117,6 +124,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050137"]
+legistar_action_matched = ["050137"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -135,6 +143,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050138"]
+legistar_action_matched = ["050138"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -153,6 +162,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050138"]
+legistar_action_matched = ["050138"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -171,6 +181,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050141"]
+legistar_action_matched = ["050141"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -189,6 +200,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050141"]
+legistar_action_matched = ["050141"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11
@@ -207,6 +219,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050017"]
+legistar_action_matched = ["050017"]
 motion = "amend"
 outcome = "carried"
 seq = 12
@@ -225,6 +238,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050017"]
+legistar_action_matched = ["050017"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 13
@@ -243,6 +257,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050069"]
+legistar_action_matched = ["050069"]
 motion = "amend"
 outcome = "carried"
 seq = 14
@@ -261,6 +276,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050069"]
+legistar_action_matched = ["050069"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 15
@@ -279,6 +295,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050108"]
+legistar_action_matched = ["050108"]
 motion = "amend"
 outcome = "carried"
 seq = 16
@@ -297,6 +314,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050108"]
+legistar_action_matched = ["050108"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 17
@@ -315,6 +333,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050108", "050140"]
+legistar_action_matched = ["050108", "050140"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 18
@@ -333,6 +352,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050167"]
+legistar_action_matched = ["050167"]
 motion = "amend"
 outcome = "carried"
 seq = 19
@@ -351,6 +371,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050167"]
+legistar_action_matched = ["050167"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 20
@@ -369,6 +390,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050070", "050167"]
+legistar_action_matched = ["050070", "050167"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 21

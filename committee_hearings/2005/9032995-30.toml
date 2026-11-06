@@ -6,10 +6,12 @@ listed_date = "2005-10-26"
 members_present = ["blackwell", "dicicco", "goode", "ramos", "reynolds_brown", "tasco"]
 transcript_key = "9032995-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9032995?docType=30&FileName=fi102605.pdf"
 
 [[motions]]
 file_numbers = ["050471"]
+legistar_action_matched = ["050471"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

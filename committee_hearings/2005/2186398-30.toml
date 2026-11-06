@@ -6,10 +6,12 @@ listed_date = "2005-06-16"
 members_present = ["dicicco", "goode", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "2186398-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2186398?docType=30&FileName=ce061605.pdf"
 
 [[motions]]
 file_numbers = ["050337"]
+legistar_action_matched = ["050337"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

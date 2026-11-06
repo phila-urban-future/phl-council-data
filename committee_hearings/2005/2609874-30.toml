@@ -5,11 +5,13 @@ hearing_date = "2005-05-19"
 listed_date = "2005-05-19"
 transcript_key = "2609874-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 unresolved_labels = ["COUNCILMAN CLARKEE x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2609874?docType=30&FileName=wh051905.pdf"
 
 [[motions]]
 file_numbers = ["040767"]
+legistar_action_matched = ["040767"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -23,6 +25,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050236"]
+legistar_action_matched = ["050236"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -36,6 +39,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050190"]
+legistar_action_matched = ["050190"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

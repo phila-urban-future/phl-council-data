@@ -6,10 +6,12 @@ listed_date = "2005-12-06"
 members_present = ["clarke_darrell", "goode", "kenney", "miller", "ramos", "rizzo"]
 transcript_key = "6207998-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6207998?docType=30&FileName=ph120605.pdf"
 
 [[motions]]
 file_numbers = ["050865"]
+legistar_action_matched = ["050865"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 1

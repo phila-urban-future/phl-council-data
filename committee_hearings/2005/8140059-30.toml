@@ -6,10 +6,12 @@ listed_date = "2005-06-08"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "kenney", "miller", "nutter", "o_neill", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "8140059-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8140059?docType=30&FileName=fi060805.pdf"
 
 [[motions]]
 file_numbers = ["040876-AA", "040976"]
+legistar_action_matched = ["040876-AA"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -78,6 +80,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050369"]
+legistar_action_matched = ["050369"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -146,6 +149,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050369"]
+legistar_action_matched = ["050369"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -214,6 +218,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050506"]
+legistar_action_matched = ["050506"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -282,6 +287,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050506"]
+legistar_action_matched = ["050506"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

@@ -6,10 +6,12 @@ listed_date = "2005-06-06"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "kelly", "kenney", "mariano", "miller", "nutter", "reynolds_brown", "verna_anna"]
 transcript_key = "1529154-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1529154?docType=30&FileName=ru060605.pdf"
 
 [[motions]]
 file_numbers = ["050302", "050346"]
+legistar_action_matched = ["050302", "050346"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -73,6 +75,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050346"]
+legistar_action_matched = ["050346"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -136,6 +139,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050346", "050363"]
+legistar_action_matched = ["050346", "050363"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -199,6 +203,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050346", "050363", "050364"]
+legistar_action_matched = ["050346", "050363", "050364"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -262,6 +267,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050346", "050363", "050364", "050365"]
+legistar_action_matched = ["050346", "050363", "050364", "050365"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -325,6 +331,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050365", "050366"]
+legistar_action_matched = ["050365", "050366"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -388,6 +395,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050366", "050367"]
+legistar_action_matched = ["050366", "050367"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -451,6 +459,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050367", "050368"]
+legistar_action_matched = ["050367", "050368"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -514,6 +523,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050368", "050370"]
+legistar_action_matched = ["050368", "050370"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -577,6 +587,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050370", "050372"]
+legistar_action_matched = ["050370", "050372"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -640,6 +651,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050372", "050373"]
+legistar_action_matched = ["050372", "050373"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -703,6 +715,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050373"]
+legistar_action_matched = ["050373"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12
@@ -766,6 +779,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050380", "050381"]
+legistar_action_matched = ["050380", "050381"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 13
@@ -829,6 +843,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050381"]
+legistar_action_matched = ["050381"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 14
@@ -892,6 +907,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050382", "050386"]
+legistar_action_matched = ["050382", "050386"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 15
@@ -955,6 +971,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050386", "050414"]
+legistar_action_matched = ["050386", "050414"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 16
@@ -1018,6 +1035,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050414"]
+legistar_action_matched = ["050414"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 17

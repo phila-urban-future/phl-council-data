@@ -5,10 +5,12 @@ hearing_date = "2005-05-23"
 listed_date = "2005-05-23"
 transcript_key = "155038-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/155038?docType=30&FileName=fi052305.pdf"
 
 [[motions]]
 file_numbers = ["050295"]
+legistar_action_matched = ["050295"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -27,6 +29,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050297"]
+legistar_action_matched = ["050297"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -45,6 +48,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["050299"]
+legistar_action_matched = ["050299"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -63,6 +67,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050343"]
+legistar_action_matched = ["050343"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -81,6 +86,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["050343", "050416"]
+legistar_action_matched = ["050343", "050416"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

@@ -6,10 +6,12 @@ listed_date = "2005-03-31"
 members_present = ["clarke_darrell", "cohen", "kelly", "miller", "reynolds_brown", "verna_anna"]
 transcript_key = "1327058-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1327058?docType=30&FileName=ru0331b5.pdf"
 
 [[motions]]
 file_numbers = ["050058-A"]
+legistar_action_matched = ["050058-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

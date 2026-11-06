@@ -6,10 +6,12 @@ listed_date = "2005-05-04"
 members_present = ["dicicco", "goode", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "tasco"]
 transcript_key = "8824989-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8824989?docType=30&FileName=ce050405.pdf"
 
 [[motions]]
 file_numbers = ["050234"]
+legistar_action_matched = ["050234"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050234"]
+legistar_action_matched = ["050234"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

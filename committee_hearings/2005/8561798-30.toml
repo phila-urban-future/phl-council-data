@@ -6,10 +6,12 @@ listed_date = "2005-02-14"
 members_present = ["blackwell", "clarke_darrell", "cohen", "dicicco", "goode", "kenney", "miller", "nutter", "ramos", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "8561798-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8561798?docType=30&FileName=wh0214a5.pdf"
 
 [[motions]]
 file_numbers = ["050079"]
+legistar_action_matched = ["050079"]
 motion = "favorable"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050080"]
+legistar_action_matched = ["050080"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -156,6 +159,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["050081"]
+legistar_action_matched = ["050081"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

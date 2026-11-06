@@ -6,10 +6,12 @@ listed_date = "2005-09-15"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "kenney", "mariano", "miller", "o_neill", "reynolds_brown", "verna_anna"]
 transcript_key = "5262071-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5262071?docType=30&FileName=ru091505.pdf"
 
 [[motions]]
 file_numbers = ["050421"]
+legistar_action_matched = ["050421"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

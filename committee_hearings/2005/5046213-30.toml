@@ -6,10 +6,12 @@ listed_date = "2005-06-08"
 members_present = ["clarke_darrell", "kelly", "miller", "ramos", "rizzo", "tasco"]
 transcript_key = "5046213-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5046213?docType=30&FileName=pp060805.pdf"
 
 [[motions]]
 file_numbers = ["050513"]
+legistar_action_matched = ["050513"]
 motion = "amend"
 outcome = "carried"
 seq = 1
