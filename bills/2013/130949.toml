@@ -1,0 +1,52 @@
+committee = "Committee on Streets and Services"
+file_created = "2013-12-12"
+file_number = "130949"
+file_year = "2013"
+index_terms = ["PARKING METERS"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Section 12-1005 of The Philadelphia Code, entitled "Use of Parking Meters," by increasing the designated fee for one hour of parking required by that Section, to one (1) dollar.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1533609&GUID=76D7C9B1-9D29-4638-97F7-BDA6DA41D01B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2014-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7908763&GUID=CFC349C9-479B-4BFA-8709-7995AAE27FA3"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Streets and Services"
+date = "2014-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7926609&GUID=5A957824-B58C-4BE1-BF48-C45C1E5722C7"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7771765&GUID=A4D42296-7202-4B61-B4FB-F8EF074ADB7B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 12 (inferred from title)"
+src = "inferred"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

@@ -1,0 +1,50 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2013-03-07"
+file_number = "130159"
+file_year = "2013"
+index_terms = ["VACANT PROPERTY", "VACANT PROPERTY REVIEW COMMITTEE"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = 'Amending Chapter 16-400 of The Philadelphia Code, entitled "Vacant and Surplus Properties," to define the membership, powers, and duties of the Vacant Property Review Committee, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1318166&GUID=1584C42A-579A-45E4-BCC1-2AEC83D97351&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-03-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6793346&GUID=71C26CE9-6834-4462-8B83-31370AA5A101"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 3

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-02"
+file_number = "130364"
+file_year = "2013"
+final_action = "2013-05-02"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing the 250th Anniversary of Old St. Mary's Roman Catholic Church Philadelphia's oldest Catholic Church in continuous service."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1422858&GUID=A379CDA8-7414-4F6A-A7AD-E6EEC65A978A&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6977067&GUID=5F5EEFA4-8A9A-4AD9-8EB3-545BFA3212F3"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6977124&GUID=5494C750-28C9-40F5-8C12-703655EEFF56"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-09"
+file_number = "130400"
+file_year = "2013"
+final_action = "2013-05-09"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and celebrating Ready, Willing & Able for helping hundreds of men overcome poverty, addiction, and crime to become productive, contributing members of our community and responsible fathers to their children in the City of Brotherly Love by providing resources to men such as a transitional housing, recovery services, life skills and living wage employment that promotes healthy households and responsible fatherhood."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1426305&GUID=7FC8F943-668E-47EE-A5BF-CC2F1A8E17D0&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989581&GUID=F085D2AF-D16A-4FAB-89B8-9B4B8EC479D4"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989582&GUID=754D6ED3-1AC7-4241-AC7D-5798ECA828C4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

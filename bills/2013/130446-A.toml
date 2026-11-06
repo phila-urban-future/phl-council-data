@@ -1,0 +1,135 @@
+committee = "Committee of the Whole"
+file_created = "2013-05-23"
+file_number = "130446-A"
+file_year = "2013"
+final_action = "2013-06-13"
+index_terms = ["CIGARETTE TAX", "FINANCE, TAXES AND COLLECTIONS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by providing for a City cigarette tax and by authorizing the School District to provide for a School District cigarette tax, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1433204&GUID=7C348F8E-0820-47E3-A0F2-DA2E96512921&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7130724&GUID=78C2A15A-439B-4BC6-8522-14D1DEC6E4E2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075405&GUID=52364B36-D4AB-4C7F-9531-C74F15ABEF57"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085034&GUID=C5EB5ACD-5746-41CA-B6C3-0CC723E44AFA"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085035&GUID=97C77FBC-B1A7-418B-A132-E266CB8EE5A7"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086108&GUID=C40DFDD7-5A32-49DB-B37B-926C5F8BEDD2"
+seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086109&GUID=FAC46BE9-26DC-406B-962C-58ED1CCD9F4E"
+seq = 5
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086111&GUID=E7068099-6680-4349-B10C-186E33ABF273"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032509&GUID=F6417F3D-D87E-4457-93BC-FE43E6278EFC"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032510&GUID=730EA67C-DC0D-40A2-AFF0-7A55A2A1D45A"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179899&GUID=27E855F4-3E4E-4143-BCE6-E2E0C5ECE94E"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179997&GUID=D724A094-985B-447A-AED9-E4B4E5C0108E"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075405&GUID=52364B36-D4AB-4C7F-9531-C74F15ABEF57"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

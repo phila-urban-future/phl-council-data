@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2013-01-24"
+file_number = "130036"
+file_year = "2013"
+final_action = "2013-02-14"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Delano Stones to the Veterans' Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1274882&GUID=B162D703-DDF0-4D44-BA08-207FC3264234&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691595&GUID=F3A1C280-3F81-44FC-A1DD-A4D9BB497559"
+seq = 0
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691596&GUID=2AF2D1B9-28EC-42BA-ADBD-F26565AA8CFC"
+seq = 1
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; CONSIDERATION AT END OF CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696827&GUID=6AB12562-4494-481C-B9B4-2CCCD7B8C458"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6786348&GUID=2C27D87C-67B0-4E0F-B112-ED9404F8D86D"
+seq = 3
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6655032&GUID=47F53EA6-79FF-470F-BF8A-958C2F1C96F8"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2

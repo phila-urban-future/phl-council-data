@@ -1,0 +1,121 @@
+committee = "Committee on Finance"
+file_created = "2013-03-21"
+file_number = "130227"
+file_year = "2013"
+final_action = "2013-06-06"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements," by amending Section 19-201, entitled "City Depositories," by authorizing the City Treasurer to deposit funds in Bank of New York Mellon, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1323539&GUID=D55A5A06-C8A2-436B-8257-3DFFBB9FBA31&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7118052&GUID=4BB0A784-E924-4EB7-958B-E7712258E3F4"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7029054&GUID=D506F565-A3A7-446B-8FB7-0A77AF9334BB"
+result = "Pass"
+seq = 1
+tally = "15:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7036535&GUID=286A8E98-6E0F-44D8-AFF2-BC0CBCE22558"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7039098&GUID=647C7B29-3D84-4494-83D7-909B9C0B6217"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7039302&GUID=9E8FA835-6338-499F-8EFD-EA6E6068EA36"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6952940&GUID=184DB5DC-9653-476A-91B2-41BFEB467311"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6992218&GUID=93DDE84D-248A-44A4-B676-4716431D817C"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6992219&GUID=E41EB1D0-5391-4784-A48C-9B37B067A3E4"
+seq = 7
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2013-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6851248&GUID=94588B9F-5D3C-4813-891C-D32B8D0A21D9"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7029054&GUID=D506F565-A3A7-446B-8FB7-0A77AF9334BB"
+tally = "15:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Nays"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

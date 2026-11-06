@@ -1,0 +1,30 @@
+committee = "CITY COUNCIL"
+file_created = "2013-03-07"
+file_number = "130153"
+file_year = "2013"
+index_terms = ["CITY INCENTIVES FOR RAPID GROWTH AND EXPANSION", "VACANT PROPERTY"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "PLACED ON FILE"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by enacting a new Chapter, entitled "City Incentives for Rapid Growth and Expansion," providing for monetary incentives to encourage rapid development of vacant and abandoned property in the City, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1322868&GUID=68C8427C-8A66-4B52-80DA-4E9FF0FFB59F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

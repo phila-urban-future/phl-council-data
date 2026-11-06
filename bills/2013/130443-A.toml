@@ -1,0 +1,141 @@
+committee = "Committee of the Whole"
+file_created = "2013-05-23"
+file_number = "130443-A"
+file_year = "2013"
+final_action = "2013-06-13"
+index_terms = ["PROPERTY ASSESSMENT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 2-300 of The Philadelphia Code, entitled "Property Assessment," by further providing for the manner in which assessments are determined, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1432969&GUID=3ED1EA67-6EBE-4227-A9DE-93F1B9ADA560&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-09-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7308539&GUID=C9AC7F85-73B4-4410-A2AF-E34A60FD3976"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075406&GUID=6B22FE1B-191A-46C6-A168-E1F8DB7174A7"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085036&GUID=8B6BF039-EC86-42B0-A9A7-CCEEB444EB17"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085037&GUID=67A49858-2CB4-4764-A3AD-416F06519C43"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086100&GUID=A8B6C0AD-005A-4F15-AE43-31107EBBBB9C"
+seq = 4
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086101&GUID=E168D9A3-71AC-49D5-BEC5-A371C2032E61"
+seq = 5
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086103&GUID=8EC4AB73-56CF-4F14-B7C8-92527766E2D7"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032505&GUID=C9DA85EF-3660-4730-899B-04CD799954E8"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032506&GUID=7A229A8D-D3E2-4888-823A-476A28E4362F"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179901&GUID=9EB27850-6A4F-44A8-AF74-A7588747AAED"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179994&GUID=952EBF1C-9707-4221-9E4C-C709B5029418"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[roll_calls]]
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075406&GUID=6B22FE1B-191A-46C6-A168-E1F8DB7174A7"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2

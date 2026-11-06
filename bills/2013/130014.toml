@@ -1,0 +1,141 @@
+committee = "Committee on Public Safety"
+file_created = "2013-01-24"
+file_number = "130014"
+file_year = "2013"
+final_action = "2013-05-16"
+index_terms = ["BUILDING CODE", "FIRE CODE"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," by amending Subcode "F" ("The Philadelphia Fire Code"), by modifying a subsection providing for the types of premises identification required on new and existing buildings, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1275227&GUID=48651C3A-20E5-4261-8F35-87A5AA8FFBF4&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7072823&GUID=5E29F556-9949-4E0E-A6F3-493B471AB0B9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6982682&GUID=E1ACF7AF-0451-4684-86A4-BD71F6E34694"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6986534&GUID=E25F9F9F-307F-4FFD-B415-CE09B72283ED"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6986535&GUID=4CD797BD-EAC8-43AF-94A0-B62940C62405"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6986539&GUID=B618F042-2A18-46BA-9CA3-0450864E15A5"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2013-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6886476&GUID=F4D98810-69F6-4253-887D-964EDAD442C7"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2013-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6967638&GUID=0E1AAB07-7C87-4DC1-A9A6-ADB7E9745FD9"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Safety"
+date = "2013-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6967639&GUID=CF3F26FB-0F7B-4543-AB87-9307B0CE2386"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2013-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6883654&GUID=1791689F-FE90-4134-832C-8E8C4B1E76B3"
+seq = 8
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee on Public Safety"
+date = "2013-04-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887536&GUID=C2149BC6-692D-4FD4-BB65-BDC5D16BAF21"
+seq = 9
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2013-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6882698&GUID=08E25A4F-9ED8-4A67-A415-D4153B8A1822"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6655024&GUID=25C42F4D-D13F-4DD7-B772-9AB5A2305680"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = 'SUBCODE "F" - (THE PHILADELPHIA FIRE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6982682&GUID=E1ACF7AF-0451-4684-86A4-BD71F6E34694"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

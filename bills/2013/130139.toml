@@ -1,0 +1,45 @@
+committee = "Committee of the Whole"
+file_created = "2013-02-28"
+file_number = "130139"
+file_year = "2013"
+index_terms = ["SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "WITHDRAWN"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," to provide for the rate and computation of realty use and occupancy tax; and adding a new Chapter 19-3900 to The Philadelphia Code, entitled "Realty Use and Occupancy Tax," to provide for a City realty use and occupancy tax; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1307304&GUID=A20A71BD-82CF-4636-B884-F1CEFD9E918F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2013-03-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6793462&GUID=E1B00A77-B937-494A-B553-EC3EF4B1344A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6798133&GUID=C91658AD-FA3D-4977-A06E-81592D5D61BC"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

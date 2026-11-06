@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-02"
+file_number = "130365"
+file_year = "2013"
+final_action = "2013-05-02"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Honoring Center in the Park on its 45th Anniversary and recognizing its efforts to enhance the health and wellness of local older adults."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1422859&GUID=60B8F915-ABA2-493C-98D5-AB1C44CEDDF0&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6977089&GUID=C63FD424-3F58-4C5A-88C3-D7EBD67AD46A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6977129&GUID=7E37A883-1FE1-4DDF-BBDD-16B15E88745E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2

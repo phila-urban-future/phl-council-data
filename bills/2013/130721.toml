@@ -1,0 +1,143 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2013-10-10"
+file_number = "130721"
+file_year = "2013"
+final_action = "2013-12-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," by amending Subcode "A" (The Philadelphia Administrative Code), by authorizing the code official to gain access to enclosed and secured vacant lots for the purpose of abating violations, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1490411&GUID=76435770-C375-4F4E-B367-9459CA564875&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-01-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7896164&GUID=56D7EA4F-4B4E-4A31-8CB8-B6D48FC53523"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7615977&GUID=9C926974-6540-481F-9B99-68597F87EE6C"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7629368&GUID=45092ED1-F5E8-48BB-BF2D-A502304007D1"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7629371&GUID=F32E42A0-1182-4E95-84C9-C4612CC367DB"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7629531&GUID=705D7C9E-EE54-46DB-8677-E8A2DA11863E"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2013-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7570968&GUID=C4797C22-CBF3-4D0E-9F4B-DD3F3486AF5A"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2013-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7591605&GUID=FFF170F0-1B63-4CAC-923E-508AA6577B8B"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Licenses and Inspections"
+date = "2013-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7591606&GUID=F79FF457-E3A5-4B88-A7F0-0A44C675406F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2013-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7591607&GUID=9A7CD27B-9F09-4F58-804F-A9DA07160B3B"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7412935&GUID=2FB50443-E990-40AE-A772-2AC892F0B9D4"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = 'SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7615977&GUID=9C926974-6540-481F-9B99-68597F87EE6C"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Absent"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

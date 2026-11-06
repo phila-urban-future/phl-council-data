@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2013-02-07"
+file_number = "130095"
+file_year = "2013"
+final_action = "2013-02-14"
+index_terms = ["VETERANS", "VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Aronda Smith to the Veterans' Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1284096&GUID=313AEC30-4FF1-4A2B-90FB-0B935E5C1DF9&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691599&GUID=4F330737-C73A-426D-9FC4-0796217BA4A3"
+seq = 0
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691600&GUID=B172F96D-3CD5-4FBC-AE48-D86607C0FDC7"
+seq = 1
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; CONSIDERATION AT END OF CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696825&GUID=9BC4B317-555D-424E-93FC-2F93BC734394"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6786347&GUID=7251F2CD-B787-4E65-A13A-78D4A254C798"
+seq = 3
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6684198&GUID=1458693D-AB00-4AF6-919F-37569479E218"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

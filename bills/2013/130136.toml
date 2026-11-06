@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2013-02-28"
+file_number = "130136"
+file_year = "2013"
+final_action = "2013-04-18"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Spring Garden Street, 22nd Street, Pennsylvania Avenue, Hamilton Street, and 21st Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1307569&GUID=834B329B-4C68-47A2-B1F8-E6FF31382C0B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6960287&GUID=03ACE47B-F2B5-41B7-B0AA-9CA9ACFCA4C9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6877562&GUID=C065705B-2789-42F0-9BA7-8EDA206CEC34"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6886990&GUID=1A27DF59-A2D1-427E-A905-A84EE3DFE04D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6886991&GUID=49A52F37-954A-4047-83A3-F2B1517D02E8"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887095&GUID=5AF533EC-CE83-40CF-866F-4C7C07ADF90A"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6858657&GUID=EC4F0AA2-8606-4E61-B6B9-D467A879EE61"
+seq = 5
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6858658&GUID=EE312661-88AD-4A8E-B61D-94044DF96AB1"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6858659&GUID=75EA54B4-C1CC-47E1-8312-1AA9EF739DF3"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6791535&GUID=C696E75C-159C-48A9-8925-3744F16EA1C5"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2013-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6877562&GUID=C065705B-2789-42F0-9BA7-8EDA206CEC34"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

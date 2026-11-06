@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-09"
+file_number = "130401"
+file_year = "2013"
+final_action = "2013-05-09"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and celebrating The Berean Institute for their tireless efforts and contributions to the African-American community by providing education in vocational and business skills, on this the occasion of their 113th Anniversary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1426306&GUID=0EFC619B-6AC1-4CD4-B8DB-A8F25FA0D11D&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6986572&GUID=FA7CCD59-0657-4A05-B6AB-A9A42D34940A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989587&GUID=E7B35FA7-E684-4DF9-AF84-85CAFB7DEC6B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

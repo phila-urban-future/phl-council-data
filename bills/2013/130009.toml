@@ -1,0 +1,127 @@
+committee = "Committee on Finance"
+file_created = "2013-01-24"
+file_number = "130009"
+file_year = "2013"
+final_action = "2013-06-13"
+index_terms = ["BUSINESS INCOME AND RECEIPTS TAXES"]
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Income and Receipts Tax," as it relates to nonprofit activity, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1282570&GUID=A9DBD0E9-D5CD-4854-913D-0635C4B26777&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7130715&GUID=44E28064-55DF-4981-8B57-B311D404E25B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075424&GUID=5A7BE8FD-E7A0-47CB-892B-406EE4FF1A39"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085069&GUID=BCEE72CA-F0A0-4C44-84E5-18EEDEC7C87E"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085070&GUID=9E14EEBD-3AB1-4324-B755-077C789AE78B"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086123&GUID=6D7C2A61-4D4B-4159-B50C-97B60CCE37BC"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6984641&GUID=89CD893F-7642-49FA-A5A8-431923E2DB6C"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7024526&GUID=765FDFE5-A8F2-4FD5-B260-C7F4F7ADC6A0"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7024527&GUID=D062AE9A-DAC5-40CE-A3BB-3F67E8FC5C67"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6670483&GUID=B95CE217-86B8-4306-BFB1-10939E1A45ED"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-2600 - Business Income and Reciepts Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075424&GUID=5A7BE8FD-E7A0-47CB-892B-406EE4FF1A39"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

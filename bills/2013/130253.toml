@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2013-04-04"
+file_number = "130253"
+file_year = "2013"
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Title 9 of The Philadelphia Code, entitled "Regulation of Businesses, Trades and Professions," by adding a section requiring a license for the placement of drop-off bins intended to receive donations of clothing and household items and establishing maintenance requirements in connection with such bins, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1343923&GUID=AB0AFE73-E778-4EC3-BA2B-269804290882&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9507755&GUID=BB083751-D439-4826-998B-0C0A351F592B"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9546678&GUID=14EC80E6-7384-41E1-9FB1-905D90F56FF9"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Licenses and Inspections"
+date = "2015-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9546679&GUID=63A1C1F6-90D9-4F01-99F7-2C5C8A2E6384"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6869429&GUID=39EEA322-4E56-49F5-9637-A62D73ACE394"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

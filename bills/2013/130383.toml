@@ -1,0 +1,53 @@
+committee = "Committee on Rules"
+file_created = "2013-05-09"
+file_number = "130383"
+file_year = "2013"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Haines Street, 20th Street, Rittenhouse Street, and Limekiln Pike."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1426751&GUID=11C24290-01C8-448B-9843-C2E2F91ED6A8&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2013
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2013-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6986423&GUID=5DBA11DC-7DC6-40F5-9B4A-28B70626BFED"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2013-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7067103&GUID=FED113FC-3B9C-4FFB-8A3C-1292807FCFB8"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2013-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7067104&GUID=3E9E048C-0A8E-4A68-B5D0-CA3EFABC40E1"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989390&GUID=2790129D-6842-4642-B95C-AAC1224100BC"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

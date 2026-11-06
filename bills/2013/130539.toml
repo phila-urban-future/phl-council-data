@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2013-06-13"
+file_number = "130539"
+file_year = "2013"
+final_action = "2013-06-20"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 1347-1351 North Front street including 1352 North Lee street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Lutheran Social Mission Society of Philadelphia doing business as Lutheran Settlement House and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1445997&GUID=5D617FEB-69A1-4E36-88EE-7C9E88078E34&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7093456&GUID=792A5B06-8C26-4C59-9AD8-5A2DF2701D4C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7100880&GUID=0D10F83A-2BFF-4430-BF47-B2E17E5B835B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

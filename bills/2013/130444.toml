@@ -1,0 +1,121 @@
+committee = "Committee of the Whole"
+file_created = "2013-05-23"
+file_number = "130444"
+file_year = "2013"
+final_action = "2013-06-13"
+index_terms = ["WAGE AND NET PROFITS TAX"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-1500 of The Philadelphia Code, entitled "Wage and Net Profits Tax," by revising certain tax rates, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1432972&GUID=D6B981B2-4191-4A17-B5BE-1B7D09352D41&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7130723&GUID=ED5313AA-DF7F-47F8-AE1A-EC9D277EEBD2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075433&GUID=75EE5104-1C56-4969-A573-70BB8C300C29"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085048&GUID=383D26D5-43C0-47A1-BEC2-873CB7FF7A86"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085049&GUID=A1747A28-7B65-44B8-897A-A7A7C525A99E"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086112&GUID=5FF6E1A1-0E42-47BA-9C3A-C1ED4EFB564C"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032507&GUID=2B353F4D-5444-4644-8E82-A95BD10F82B2"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7032508&GUID=943A9A09-883E-44DC-8DF5-60B74ED3A537"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2013-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179900&GUID=6730D5E9-560F-4B1A-BE60-EEBF392927CA"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179998&GUID=77E23F96-B7AD-4329-B9D9-A864DBA81A11"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1500 - Wage and Net Profits Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075433&GUID=75EE5104-1C56-4969-A573-70BB8C300C29"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

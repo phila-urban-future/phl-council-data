@@ -1,0 +1,38 @@
+committee = "Committee on Commerce & Economic Development"
+file_created = "2013-03-21"
+file_number = "130223"
+file_year = "2013"
+index_terms = ["AIRPORT"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 18-200 of The Philadelphia Code, entitled "Airports," by providing that leases for certain concessions at Philadelphia International Airport shall include a provision requiring the lessee to exempt subtenants, that provide compensation to employees in accordance with the Philadelphia 21st Century Minimum Wage and Benefits Standard, from the requirement to use street pricing and by making technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1323521&GUID=0CAB5581-4679-4318-9EC5-50A56286C439&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6861952&GUID=ED8F60F7-6041-40E4-A912-72C15016DEE2"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "18-200 - Airports"
+src = "legistar"
+title_num = "18"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1

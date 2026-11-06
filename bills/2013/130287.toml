@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-04-11"
+file_number = "130287"
+file_year = "2013"
+final_action = "2013-04-11"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and supporting the Caribbean American Heritage Foundation of Pennsylvania in hosting the Caribbean Heritage Festival during June 14-16, 2013."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1347435&GUID=1C0F1EF1-72D3-4AA7-A550-1B8126424913&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887209&GUID=8B83C347-61B3-4E22-9C2A-79150DA6047C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6895453&GUID=87238440-1381-45EF-B188-8B16420E8454"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

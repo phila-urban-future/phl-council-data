@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2013-10-24"
+file_number = "130784"
+file_year = "2013"
+final_action = "2013-10-24"
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ADOPTED"
+title = 'Proclaiming the weeks of October 25, 2013 through November 2, 2013 as "State of Young Philly Week," and honoring Young Involved Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1500681&GUID=FA3612A3-E2CF-46C5-84FD-CEA23781B5B3&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7437610&GUID=E5F8F153-9A5A-4AA0-AC78-5C17946A7C8C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7444549&GUID=09B9F131-98FE-4965-908D-41F9FDCCAB93"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

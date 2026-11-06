@@ -1,0 +1,46 @@
+committee = "Committee on Labor and Civil Service"
+file_created = "2013-01-24"
+file_number = "130013"
+file_year = "2013"
+index_terms = ["RETIREMENT SYSTEM"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = "Amending Chapter 22-1000 of The Philadelphia Code concerning investments in the Philadelphia Retirement System to prohibit investments in companies that manufacture or distribute firearms or ammunition, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1275589&GUID=7191ADD8-ABA0-49DA-A776-D16BF07FB016&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6655025&GUID=1D70AA4D-EDAE-46B7-8FF4-28F07A01C1EC"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "22-1000 - INVESTMENTS"
+src = "legistar"
+title_num = "22"
+
+[[code_sections]]
+section_ref = "AND GUARANTEE"
+src = "legistar"
+
+[[code_sections]]
+section_ref = "ASSUMPTIONS"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-09"
+file_number = "130394"
+file_year = "2013"
+final_action = "2013-05-09"
+index_terms = ["TAXES"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = """Requesting that the Mayor return to Council Bill No. 120775-A, entitled "An Ordinance amending Title 19 of The Philadelphia Code, entitled 'Finance, Taxes and Collections,' to provide for a private right of action to enforce certain tax laws, including penalties for nonpayment, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1426282&GUID=FBEB98A4-A9D9-4E0A-8216-BDE76F7F0A4B&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989391&GUID=F1B6954D-67A8-4E5A-B244-C4FEA920DBBE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6989568&GUID=8937AF97-FCBA-4C59-9966-F8C2AD046730"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

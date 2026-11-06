@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2013-09-19"
+file_number = "130649"
+file_year = "2013"
+final_action = "2013-09-19"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = """Designating the week of Monday, October 7 through Monday, October 14, 2013 as "Christopher Columbus/Italian American Heritage Week" in the City of Philadelphia. This is done in celebration of the festivities commemorating Columbus' historic voyage to the New World and honoring Bobby Rydell as Grand Marshall of the 2013 Philadelphia Columbus Day Parade."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1481834&GUID=E2B5CD81-BB0A-4137-BFF8-68A1D0B63940&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-09-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7353795&GUID=34813134-8ADC-4D56-B954-473032947134"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-09-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7353879&GUID=367678F2-8766-49B8-A0A4-83A7C4A3ECE5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

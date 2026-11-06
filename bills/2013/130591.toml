@@ -1,0 +1,128 @@
+committee = "Committee on Finance"
+file_created = "2013-09-12"
+file_number = "130591"
+file_year = "2013"
+final_action = "2013-10-17"
+index_terms = ["PROPERTY ASSESSMENT"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = """Amending Section 19-1303 of The Philadelphia Code, entitled "Discounts and Additions to Tax," by tolling additions, interest and penalties when the assessed value of property is under appeal; limiting what the Department can bill for tax years under appeal; and requiring for the tax year under appeal payment of an amount at least equal to the prior year's tax; all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1469956&GUID=30ED3739-5CBF-4B53-8054-8C7AFF7C304C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2013-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7441681&GUID=3EA62886-3711-49F4-8131-EEC54D93B84D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7400179&GUID=36D58A1C-2BFE-4F2D-AF25-D6F22D7F13AD"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7408976&GUID=10E9F5DD-0CA6-41E0-9BB4-ACB07BC1C0C6"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7408975&GUID=54F75F01-172B-497B-87D7-52AE4D5A6E50"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7422907&GUID=BB3DC238-95E1-4B0A-8451-B59AE821BEB4"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2013-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7353140&GUID=CC40C2DF-BB97-4A95-9424-82A7E8131FFC"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2013-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7383651&GUID=7EB22491-E835-4661-9F9C-DE3397C0AD67"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2013-10-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7383652&GUID=674F8013-256C-4470-A3F8-81F957DEE2AE"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7320535&GUID=24D9D4E8-D590-4C3C-BEA2-71E593628209"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-1303 - Discounts and Additions to Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7400179&GUID=36D58A1C-2BFE-4F2D-AF25-D6F22D7F13AD"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2

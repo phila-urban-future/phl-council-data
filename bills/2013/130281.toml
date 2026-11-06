@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-04-11"
+file_number = "130281"
+file_year = "2013"
+final_action = "2013-04-18"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 3134 Page street; authorizing the Redevelopment Authority to execute the redevelopment contract with Ernestine Andrews and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1347408&GUID=F5841F4F-8520-470D-9DC8-0E9B3C08E851&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6877533&GUID=CE716225-FB82-4597-B59C-EF4DD896811F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887215&GUID=76EA0078-F656-4827-9938-F21F225806E8"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2013-04-11"
+file_number = "130282"
+file_year = "2013"
+final_action = "2013-04-18"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly to pass Senate Bill 637 and House Bill 923 which establish a minimum ratio of registered nurses to patients at Pennsylvania Hospitals."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1347421&GUID=33C22EE3-099E-40AE-9DCB-96A011679632&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6877537&GUID=6FFFB1B0-1B64-4A05-9F28-C157A9DF9DEC"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887214&GUID=BF20175D-6972-4FD3-BB3B-764499ADE53D"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2013-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6877537&GUID=6FFFB1B0-1B64-4A05-9F28-C157A9DF9DEC"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 11

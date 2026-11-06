@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2013-03-21"
+file_number = "130232"
+file_year = "2013"
+final_action = "2013-04-04"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = 'Urging the State Senate of Pennsylvania to enact SB 293, a measure that will repeal the legal ability of all municipalities to enter into financially risky qualified interest rate management agreements, commonly known as "swaps."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1324491&GUID=D32F8AA6-51A8-4B20-AADA-F0B8A8A6BFCA&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6811390&GUID=ED4D10C2-87F7-458C-A87A-200B9DFFE467"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6851207&GUID=ADB245B7-4790-4841-8721-E80158A8717F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

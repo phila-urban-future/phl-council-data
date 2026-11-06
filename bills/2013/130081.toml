@@ -1,0 +1,32 @@
+committee = "Committee on Finance"
+file_created = "2013-02-07"
+file_number = "130081"
+file_year = "2013"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," and Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by eliminating the homestead exclusion and making conforming changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1284164&GUID=0F00FD02-7D69-4F9A-8ADE-85025395926F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6684161&GUID=7C6F82EF-D3D5-43B0-A6BD-4F7F2A5A3F0C"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0

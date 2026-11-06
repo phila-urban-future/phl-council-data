@@ -1,0 +1,39 @@
+committee = "Committee of the Whole"
+file_created = "2013-01-24"
+file_number = "130031"
+file_year = "2013"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Approving the appointment of Fredi Eckhardt to the Veterans' Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1306770&GUID=6D43EE06-29C9-40B4-B818-772F1ECA6586&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6655026&GUID=A36D2148-7F20-484D-9EA8-C3D1FBF1AFCC"
+result = "Pass"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2

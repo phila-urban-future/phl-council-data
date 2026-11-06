@@ -1,0 +1,148 @@
+committee = "Committee on Finance"
+file_created = "2013-02-21"
+file_number = "130123"
+file_year = "2013"
+final_action = "2013-06-13"
+index_terms = ["OFFICE OF PROPERTY ASSESSMENT"]
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = 'Amending Section 2-305 of The Philadelphia Code, entitled "Office of Property Assessment; Chief Assessment Officer; Powers and Duties," by providing for standards for tax exemptions and for documentation requirements, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1288370&GUID=9267C632-6D35-4AB6-BCFE-B94930D1FF50&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-06-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7130717&GUID=DED5FC36-851D-4178-92BB-9336C4822263"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075423&GUID=D07A378A-4D6C-426D-A49C-51A58C565A67"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085067&GUID=72DC5506-7DA9-4534-9FAD-DEA48305CF0D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7085068&GUID=81997198-8858-4557-A8A0-01C988DE98A7"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7086122&GUID=35FCDFC1-074E-4584-A2F4-4BA1AAD3F0F3"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7024528&GUID=A423F30D-D165-42A8-8EF2-782885AFECCD"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179990&GUID=A1B648E0-AA34-4E7F-BC0D-6487F734559E"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6984640&GUID=F0D67351-E697-4DB4-BC34-AF5AF0099F43"
+seq = 7
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2013-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6898302&GUID=BBB576B9-67DA-4875-AA3F-05B35E2614D4"
+seq = 8
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2013-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6882213&GUID=0831029E-BC57-44AB-8E6C-F570476354F5"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2013-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6895040&GUID=6823E887-677A-47D7-8994-F097572A1B06"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6711821&GUID=1EA69501-6C1C-43CA-8B65-54E6BDA46208"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[roll_calls]]
+date = "2013-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7075423&GUID=D07A378A-4D6C-426D-A49C-51A58C565A67"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

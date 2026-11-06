@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-12-12"
+file_number = "130965"
+file_year = "2013"
+final_action = "2013-12-12"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Honoring Ralph's Italian Restaurant as the oldest Italian restaurant in the United States."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1533642&GUID=61D63CBD-831D-4EC2-BAE2-96482C52B715&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7771836&GUID=11DF019B-F580-46B7-BF5A-8F3670E2AF94"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7772060&GUID=84C02373-3BE2-447A-911A-41E648398CAE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

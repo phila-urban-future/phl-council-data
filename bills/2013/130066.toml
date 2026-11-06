@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2013-01-31"
+file_number = "130066"
+file_year = "2013"
+index_terms = ["CONTRACTS AND PROCUREMENT"]
+outcome = "died"
+prime_sponsor = "bass"
+status = "LAPSED"
+title = 'Amending Title 17 of The Philadelphia Code, entitled "Contracts and Procurement," by providing for an online publication of concession agreements and related information, and by requiring the preparation and distribution of certain reports concerning concessions; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1283267&GUID=53362F9B-D8C9-4AF8-8575-B5ABF5FC0EC3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6675283&GUID=5C2CC3F8-7E64-4339-81FD-F580F03EA725"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2

@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2013-09-26"
+file_number = "130671"
+file_year = "2013"
+final_action = "2013-09-26"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and celebrating the National Association for the Advancement of Colored People, Philadelphia Chapter, for their dedication to the youth, through their advocacy for education, nonviolence and community service."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1484337&GUID=30B37519-E4AD-410C-AB33-8F5CB17AC7E9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7374951&GUID=E5C1F468-2AB5-4669-9EAB-050D9EDA7834"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7381288&GUID=B5168EED-9213-42CA-A62F-F7605C79EAC9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2

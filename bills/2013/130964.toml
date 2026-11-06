@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-12-12"
+file_number = "130964"
+file_year = "2013"
+final_action = "2013-12-12"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing National Small Business Weekend."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1533641&GUID=4C470700-0ABE-4383-9910-D504298DB2CC&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7771922&GUID=3A1BE98A-E322-4A21-B225-A13BFACE3CA2"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7772058&GUID=B6AB8C22-4DD6-47AD-A1EE-F8725374F4AC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-10-24"
+file_number = "130778"
+file_year = "2013"
+final_action = "2013-10-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing the 30th anniversary of Glenwood Green Acres at 1801 W. Glenwood Avenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1500655&GUID=75579629-DD65-49C0-8355-EC3D4C95FA81&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7437619&GUID=DE0CA04F-5BE8-400D-AC83-B7630FACFA82"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7444543&GUID=86BFEC83-BDFE-497A-B38E-56BCD32579D0"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

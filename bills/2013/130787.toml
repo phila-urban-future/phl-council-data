@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2013-10-24"
+file_number = "130787"
+file_year = "2013"
+final_action = "2013-10-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = """Honoring Dominique "Dom" Streater for her extraordinary achievements in fashion design and her victory as the 2013 winner of Lifetime Television's Project Runway for Season 12."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1500684&GUID=A6AE8011-642D-4071-8C5B-350F287ADCB9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2013
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7437805&GUID=49040CFA-6FC4-41CA-B331-773108F9D6C9"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7444550&GUID=8DE36A87-4701-4DAA-8BF1-731FA28FECD1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

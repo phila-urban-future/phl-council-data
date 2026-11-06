@@ -1,0 +1,38 @@
+committee = "Committee on Law and Government"
+file_created = "2013-02-07"
+file_number = "130082"
+file_year = "2013"
+index_terms = ["POLITICAL CONTRIBUTIONS"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Chapter 20-1000 of The Philadelphia Code, entitled "Political Contributions and Expenditures," by further providing for disclosure of contributions and expenditures, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1284167&GUID=E8B726CD-4BD1-4540-AC00-A8E1A7D76CC6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6684160&GUID=275FCA69-99E3-4824-9E91-54DBCB630052"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "20-1000 - CAMPAIGN CONTRIBUTIONS AND EXPENDITURES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

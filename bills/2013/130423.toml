@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2013-05-16"
+file_number = "130423"
+file_year = "2013"
+final_action = "2013-05-23"
+index_terms = ["NORTH PHILADELPHIA REDEVELOPMENT AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the North Philadelphia Redevelopment Area, identified by house number and street address as 1314 North Twenty-eighth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Dorothy Gossar and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1428980&GUID=573BAF6A-7537-4C46-989F-F8F8BBD62186&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7118223&GUID=2475AC5C-F459-446A-9847-25BDE4D6CD15"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2013-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7179905&GUID=EA55EAD6-E9B6-4F7D-81F1-CC12C314174A"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

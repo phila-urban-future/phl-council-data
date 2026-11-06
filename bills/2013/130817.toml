@@ -1,0 +1,56 @@
+committee = "Committee on Rules"
+file_created = "2013-10-31"
+file_number = "130817"
+file_year = "2013"
+index_terms = ["FINES & PENALTIES", "SIGNS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by providing for and regulating advertising signs on North Broad Street in support of the Avenue North Renaissance District; amending Subcode "A" (The Philadelphia Administrative Code) to provide for penalties for violations; and making conforming amendments to other provisions of The Philadelphia Code, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1502924&GUID=9607FE01-FEE2-4AAC-A4D0-71B8C7E4A7CA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7923157&GUID=5BE4A98D-5378-41D6-85BD-F83E75C8A405"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2014-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7984212&GUID=25AF06A1-5BD5-4186-8E74-A95F78E4079C"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2013-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7553289&GUID=0D1AD0E3-9EB3-454C-9E27-842C05E03529"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = 'A-601 - FINES, SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
