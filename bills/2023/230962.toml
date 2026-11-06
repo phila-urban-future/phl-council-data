@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-14"
+file_number = "230962"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing Maggie O’Brien for her loyal and dedicated service in enhancing the lives of the citizens of the 5th Councilmanic District and the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6453454&GUID=1704AD4B-E857-46B0-9B62-F742DF19F140&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29414975&GUID=62A42C03-BB5F-42ED-A405-78C071A6C1E3"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29444789&GUID=57497F9D-7B82-46F6-87E7-105593222AD0"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,111 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230653"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["PLUMBING CODE"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending various provisions of Subcode “P” of Title 4 of The Philadelphia Code, entitled “The Philadelphia Plumbing Code,” by making additional additions, deletions and amendments to the City’s adoption of the 2018 edition of the “International Plumbing Code,” as published by the International Code Council, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365904&GUID=186F8C18-040E-43E9-B36B-0D3908D40006&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29445423&GUID=15D58B23-1F0D-489F-B869-87875FB9AEA9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29367062&GUID=EF95DFE8-6798-4E39-91C0-D935A3AE2060"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397238&GUID=8FBD65FE-585C-4D3F-8F46-8D04CF6A3F25"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397324&GUID=FE5D9AC6-CE94-41DE-9FEF-24D4FA5751D6"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29193261&GUID=DE2957CC-07E6-45A6-99E1-028437BF25E2"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29346047&GUID=3F8325F1-209A-4085-9301-F7BFBD1357FC"
+seq = 5
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Licenses and Inspections"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29346048&GUID=80DF8EEF-8899-4862-8B60-D22455918183"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29346050&GUID=9C403A2D-E0EB-42F9-95EE-CEBAB8D2678D"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29367062&GUID=EF95DFE8-6798-4E39-91C0-D935A3AE2060"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

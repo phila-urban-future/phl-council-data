@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230513"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling on PECO, Philadelphia Gas Works (PGW), and the Philadelphia Water Department (PWD) to make information about residential energy use and energy costs easily accessible for property owners in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261911&GUID=76BBC949-B64C-4B38-83B7-95AA380733ED&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

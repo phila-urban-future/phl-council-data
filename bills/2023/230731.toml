@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-19"
+file_number = "230731"
+file_year = "2023"
+final_action = "2023-10-26"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 5232 Chester Avenue, 5906 Market Street, 5908 Market Street, and 6025 Washington Avenue in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6388374&GUID=5012543F-A06C-47B2-A630-304D13A84210&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29042324&GUID=AD935DCB-C0A2-4AB7-A0B7-DC4E11695328"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070687&GUID=C472B138-DE01-4225-A6F7-209D5712CC11"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

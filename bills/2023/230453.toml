@@ -1,0 +1,79 @@
+committee = "Committee on Finance"
+file_created = "2023-05-25"
+file_number = "230453"
+file_year = "2023"
+final_action = "2023-06-22"
+index_terms = ["AGREEMENTS", "PICA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City to enter into an Intergovernmental Cooperation Agreement with the Pennsylvania Intergovernmental Cooperation Authority, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6229685&GUID=A5C52827-6E7E-4784-A605-E9982E2ECF58&Options=Advanced&Search="
+work_kind = "contract"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28323464&GUID=36BE8C0E-C0DE-4C08-920B-2A7C794437AC"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28185945&GUID=7040AFEB-F7A1-4BD6-8718-7B08BF6CC6DB"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28249284&GUID=2A5776C8-734C-4F4D-9BC5-D5ACC1FA300B"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28249285&GUID=C9E0422B-42D4-4CB0-AEC2-FBECA6CCC210"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2023-06-13"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2023-06-13"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2023-06-13"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

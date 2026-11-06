@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230516"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to 3107 Cecil B. Moore avenue and 2401 North Thirty-second street, located in the Fifth Councilmanic District, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261914&GUID=1F749409-8D10-444B-A825-F855D03EC561&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

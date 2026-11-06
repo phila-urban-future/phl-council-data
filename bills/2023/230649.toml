@@ -1,0 +1,134 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2023-09-28"
+file_number = "230649"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["HEALTH CODE"]
+outcome = "passed"
+prime_sponsor = "harrity"
+status = "ENACTED"
+title = "Amending Chapter 6-400 of The Philadelphia Code, to end the unlawful deportation of noncitizen patients by hospitals to the patients’ countries of origin without their consent."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365900&GUID=BF1FE8EB-1707-4F4F-8EE2-8E65EC2DDA00&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29445584&GUID=5B73FC50-763B-4B85-BF95-FDD732EDBE8C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366901&GUID=7F4AEDB9-81A5-4F7F-BA9A-DB54BABDD37F"
+result = "Pass"
+seq = 1
+tally = "14:1"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335775&GUID=0ADA9FD4-594A-4AE3-814D-239588F2273F"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335786&GUID=42A9FB45-92F1-4B59-AF8D-BEDCBD0FD2BF"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29336295&GUID=3ACD9B2D-DAF0-4494-B882-2E28BB1D37BA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Health and Human Services"
+date = "2023-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29185036&GUID=C392D66D-8A63-4339-B647-EA96E26CB495"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Health and Human Services"
+date = "2023-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29260031&GUID=740380EB-DCBD-40A2-8B14-3EA3AEE3F187"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Health and Human Services"
+date = "2023-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29260032&GUID=C8D4153B-46FA-485F-8FF1-BAEC9D82570F"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-28"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 6 (inferred from title)"
+src = "inferred"
+title_num = "6"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366901&GUID=7F4AEDB9-81A5-4F7F-BA9A-DB54BABDD37F"
+tally = "14:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Nays"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Vaughn"
+member_id = "vaughn"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 4

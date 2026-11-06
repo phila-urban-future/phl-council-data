@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-02"
+file_number = "230060"
+file_year = "2023"
+final_action = "2023-02-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Education to hold public hearings to examine the progress of the school safe corridor program, to understand its effect on violence reduction."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6014905&GUID=75343E48-5280-47C9-BABF-B4072097C047&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27251559&GUID=58E861DD-14CD-4D5C-B130-CEF28E4F8EE7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27271747&GUID=187A1F48-8E95-4C21-B541-A669505DDE90"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 4

@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2023-01-19"
+file_number = "230021"
+file_year = "2023"
+final_action = "2023-01-26"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Authorizing requests to the Law Department to represent City Council in an appeal from decisions of the Department of Licenses and Inspections to the Philadelphia Zoning Board of Adjustment or the License and Inspection Review Board and, if the Law Department declines to render such services to City Council, authorizing the retention of outside counsel to provide such services."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6000618&GUID=E3F55A67-0249-451E-ABD2-2074F4534824&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162735&GUID=05D8108D-C3C3-4E67-9931-48D05913FA1F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173354&GUID=0B2DAE78-0D24-4096-AC8F-6CC30D407B05"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

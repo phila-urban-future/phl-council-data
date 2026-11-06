@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-26"
+file_number = "230758"
+file_year = "2023"
+final_action = "2023-11-02"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1511-17 S. 55th Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6393743&GUID=3C6616DB-EB43-433C-8BC1-8A03A2804C03&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083700&GUID=739026BA-7D6E-4F24-B571-F1DDD457927D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29096513&GUID=2D8697DC-CBDE-4C91-A58A-875AB634D87B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

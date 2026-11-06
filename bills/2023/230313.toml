@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-20"
+file_number = "230313"
+file_year = "2023"
+final_action = "2023-04-27"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3418, 3420, and 3422 Kensington Avenue located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6176551&GUID=F46C3C8C-C10E-4598-8BB1-8CAD22554560&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-20"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

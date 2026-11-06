@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2023-01-19"
+file_number = "230022"
+file_year = "2023"
+final_action = "2023-01-19"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Commending and honoring Oliver St. Clair Franklin, CBE and Honorary Consul for his appointment as Commander of the British Empire by Queen Elizabeth II"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6000619&GUID=8523475E-E3BB-4F34-A1BC-A8F1A5F7BFE4&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173357&GUID=B81C4CD2-4749-49FC-92F9-E961203318FC"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173770&GUID=FC97A67A-0850-4CB4-8278-FB113CDB26C8"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 5

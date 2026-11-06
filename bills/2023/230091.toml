@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-09"
+file_number = "230091"
+file_year = "2023"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the joint City Council Committees on Public Safety and Education to hold public hearings to examine statistics for in-school violence protocols, student-to-student violence, parent-to-parent violence, and teacher safety."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6021509&GUID=51505AE0-1A1A-4AFE-8664-1D4D76D36355&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27519215&GUID=257E6455-DD4C-47CA-9049-B634E4F1B35C"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27622563&GUID=6EA628B1-51C2-4E1D-9EA2-CA83EACEA1A5"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27622564&GUID=C99FF003-EEE2-47C6-8491-D5D47103AC2F"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27294472&GUID=7FDC3C84-641B-4F8D-8FEF-B62850A8F0D2"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27330817&GUID=69DCC3DD-0102-4FA7-9962-402381652388"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2

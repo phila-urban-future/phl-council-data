@@ -1,0 +1,110 @@
+committee = "Committee on Rules"
+file_created = "2023-09-21"
+file_number = "230627"
+file_year = "2023"
+final_action = "2023-11-02"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by George Street, 2nd Street, Laurel Street, the Delaware Expressway, Spring Garden Street, and 3rd Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6358773&GUID=5ABE4C02-455B-4586-B01E-113125CFA914&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29245273&GUID=994B8F3E-38DE-4F30-89EF-FED6F534718D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083948&GUID=12A93F70-9654-481D-866F-D3733F6A5B8E"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097056&GUID=791BE285-E4BA-4720-9D11-994DED3840BE"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097069&GUID=36BBD545-DAC5-4F30-8824-67520FBA84A8"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097113&GUID=7375DA73-B9B2-4DB4-847A-EA4F559FE859"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903489&GUID=36CA0CBA-58E2-445C-BC02-48554E5F5EF0"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053398&GUID=DA98CD32-379C-42F7-81AF-AD5C5A3B53F5"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053399&GUID=D4C36F36-0851-44E7-A6C1-9A2D7C1AA649"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-21"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083948&GUID=12A93F70-9654-481D-866F-D3733F6A5B8E"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

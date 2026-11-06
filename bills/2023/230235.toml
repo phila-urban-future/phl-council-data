@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2023-03-23"
+file_number = "230235"
+file_year = "2023"
+final_action = "2023-03-23"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Honoring Philadelphia Police Commissioner Danielle M. Outlaw for being a pillar of the community, and for her exemplary work throughout the City of Philadelphia, and outstanding leadership during Women’s History month."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6104529&GUID=A195A1D9-537B-4382-8274-4D294C959BB0&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Vaughn"
+member_id = "vaughn"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 6

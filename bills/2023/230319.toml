@@ -1,0 +1,96 @@
+committee = "Committee on Rules"
+file_created = "2023-04-27"
+file_number = "230319"
+file_year = "2023"
+final_action = "2023-06-22"
+index_terms = ["OVERLAY ZONING DISTRICT"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning,” by revising Section 14-524, entitled “/FDO, Fourth District Overlay District,” to extend the boundaries of certain areas, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6188137&GUID=C3C4FCE5-C4B9-4AAA-BCF5-DDAC0A652EF8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "VETOED"
+body = "MAYOR"
+date = "2023-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28323429&GUID=024ABC01-851D-4544-A349-B97F202F6020"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27908552&GUID=2BFDFC2F-8247-4C94-81F1-6A824AB5811D"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28057163&GUID=80497330-2581-489D-BC38-6B5A968E1CEF"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28057164&GUID=B0A02042-C26A-4708-A6CB-2DCC9717E4A9"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28057190&GUID=1DD29099-5818-4428-8D4F-B19F0013CD11"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-05-22"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-05-22"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2023-05-22"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-05-22"
+seq = 9
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

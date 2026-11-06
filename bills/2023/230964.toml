@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-14"
+file_number = "230964"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing the Honorable Michelle Brownlee for her loyal and dedicated service in enhancing the lives of the citizens of the 5th Councilmanic District and the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6453456&GUID=30953C93-8AF0-403D-B2EA-3E63969F1E1E&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29414977&GUID=D74F1CB8-7B58-49B6-A81E-4D11C229E8FC"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29444791&GUID=F44254C0-C6DA-49A1-96FF-F6E79847E1A5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

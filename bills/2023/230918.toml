@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-07"
+file_number = "230918"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1755 W. Thompson Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6445551&GUID=5A22070F-1890-4964-996B-D274D9B097A6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366873&GUID=3BD46981-493C-457C-B400-32ADB9124207"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396653&GUID=BCB6964E-B488-4168-A294-7FD23F1D5C62"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,80 @@
+committee = "Committee on Rules"
+file_created = "2023-05-11"
+file_number = "230412"
+file_year = "2023"
+final_action = "2023-06-22"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by the Schuylkill River, Passyunk Avenue, 61st Street, Lindbergh Boulevard, Grays Avenue, 49th Street, Paschall Avenue, and Grays Ferry Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6203808&GUID=44A9A92C-5027-4E68-B35E-8264D217F6A0&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-07-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28614865&GUID=008C1889-FD6E-4FA1-AD45-B32321BB68CA"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28090609&GUID=1270FB02-B5D8-418C-B9A2-8F875800630B"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28257143&GUID=C5551A8D-B774-4471-A3E7-E9AEB4667DFD"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28257144&GUID=47D364AF-10D6-49F0-912E-47E399C31500"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28085191&GUID=8C5001CF-A08E-4A91-BF43-58C919C9C27D"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-07"
+file_number = "230919"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1010 W. Somerset Street, 1012 W. Somerset Street, 1014 W. Somerset Street, 1123 W. Somerset Street, 1220 W. Somerset Street, 1222 W. Somerset Street, 1224 W. Somerset Street, 2720 N. Warnock Street, 2726 N. Warnock Street, 2728 N. Warnock Street, 2729 N. Warnock Street, 2730 N. Warnock Street, 2738 N Warnock Street, 1135 W. Silver Street, 1137 W. Silver Street, 1139 W. Silver Street, 2830 N. 11th Street, 2834 N. 11th Street, 2836 N. 11th Street,"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6445552&GUID=81B65835-E882-44E0-94CF-4A930FC3AE1E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366874&GUID=37D391F9-BCB3-423D-8E76-4EA3641A2DFC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396654&GUID=71E82F5D-8B67-4FED-B328-A9E2F77D8B42"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

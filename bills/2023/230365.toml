@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-04"
+file_number = "230365"
+file_year = "2023"
+final_action = "2023-05-11"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Also naming the 6000 Block of Callowhill Street as “Bishop O. T. Jones Way”, in honor of the late Bishop Orzo Thurston Jones, Jr., who dedicated his life to serving his community and the Holy Temple Church of God in Christ."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6195857&GUID=43ADB5AC-E48B-4662-8054-E552339E9C3B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27944065&GUID=01CFFE7D-6239-43E4-BA9F-971555318588"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4

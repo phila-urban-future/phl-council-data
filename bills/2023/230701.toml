@@ -1,0 +1,99 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-12"
+file_number = "230701"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["AGREEMENTS", "CODIFICATION"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City Solicitor, on behalf of the City, to enter into a multi-year contract with a provider of codification, editing, and marketing services to produce printed and electronic versions of The Philadelphia Code and related services and material, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6380563&GUID=D9D02503-8AE0-4845-A8D9-9B93037C5635&Options=Advanced&Search="
+work_kind = "contract"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29445431&GUID=A11BCE7C-9B40-46F1-B38A-70C9380BE067"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29367066&GUID=2EB11B17-975B-4A42-ADE8-D149A1EF9888"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396781&GUID=85C415B3-D1F1-49DD-A954-AE16C11143EF"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397327&GUID=23554678-D4D3-487F-A67C-361D49A21F38"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Technology and Information Services"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29294950&GUID=9E4C06AA-340B-4A05-93E7-EE74798058F7"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Technology and Information Services"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29346794&GUID=8B78553F-6592-4D5D-8232-1F84DDE57042"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Technology and Information Services"
+date = "2023-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29346795&GUID=BC8D9FE7-2E37-44DB-BED0-2C6F88F59865"
+seq = 6
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29367066&GUID=2EB11B17-975B-4A42-ADE8-D149A1EF9888"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

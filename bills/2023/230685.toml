@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-05"
+file_number = "230685"
+file_year = "2023"
+final_action = "2023-10-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1324 S. Bancroft Street; 1213 S. Bonsall Street; 1202, 1223 S. Bucknell Street; 2117, 2221 Earp Street; 2007 Ellsworth Street; 2537 Oakford Street; 1818, 2229 Latona Street; 1730, 2014, 2114, 2236, 2426, 2532 Manton Street; 1545 S. Ringgold Street; 1506, 1511, S. Stillman Street; 1519, 1527, 1529 S. Taney Street; 1702 S. 20th Street; 1419 S. 22nd Street; 1230, 1303 S. 23rd Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6373200&GUID=41347985-D02A-4C3D-B083-EF19C498D436&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28946127&GUID=32E2F39E-975F-4487-829C-5DB399D161B6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28973751&GUID=D8E46FAF-8DD4-4180-840E-A01D266E0AB8"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

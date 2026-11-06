@@ -1,0 +1,111 @@
+committee = "Committee on Rules"
+file_created = "2023-09-21"
+file_number = "230630"
+file_year = "2023"
+final_action = "2023-11-02"
+index_terms = ["CONDEMNATION", "HOUSING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the Philadelphia Housing Authority to acquire fee simple title to certain properties located in the vicinity of 28th Street to the east, 29th Street to the west, Cumberland Street to the north, and York Street to the south, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6358781&GUID=077DDA9D-ADA9-4D3B-A120-76402DD644BC&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29281172&GUID=A590D392-BDF3-436E-A364-341FE90D6FCB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083951&GUID=0AC1D59A-2914-4DBC-8383-F9F0767B5F6F"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097059&GUID=52A77322-FAEA-4BE5-9BCA-FD83AF37CFB5"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097072&GUID=5D161DF0-93D9-4466-99A9-016ABD807996"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097116&GUID=4E4D1BD8-1209-4E7E-A5BF-5E14F11E6D65"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28947836&GUID=B657183F-93E3-4994-BDAD-20E3C69F49D4"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053404&GUID=546BF290-3A4E-4E7E-9470-8A1E0C2F2576"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053405&GUID=D543C841-110C-4BB5-9BFE-6AFB98D19016"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-21"
+seq = 8
+
+[[roll_calls]]
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083951&GUID=0AC1D59A-2914-4DBC-8383-F9F0767B5F6F"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-07"
+file_number = "230929"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 5803 Knox Street located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6445562&GUID=A3FF0F94-881E-4CC2-86CE-421051DC2430&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366883&GUID=886510C7-E77D-493F-9D9E-4E2FE98F3830"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396664&GUID=BA8C1D44-524B-4E04-9FDE-9ACC3378AACD"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-02"
+file_number = "230057"
+file_year = "2023"
+final_action = "2023-02-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Education to hold public hearings examine the levels of learning loss as well as attendance trends as a result of the COVID-19 Pandemic, and to understand how the School District of Philadelphia plans to address these issues."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6014902&GUID=2973E1E0-AED2-490E-A806-AA13D9B349BC&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27251556&GUID=933E430F-3A2D-4438-9939-F2C5DDF5FA88"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27271744&GUID=DB3A30A8-12F4-4B63-9B3D-E0BD806ACDB3"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 4

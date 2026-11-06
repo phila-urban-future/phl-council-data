@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-14"
+file_number = "230941"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing William Greenlee for his loyal and dedicated service in enhancing the lives of the citizens of the 5th Councilmanic District and the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6453433&GUID=1D059EAB-5A83-43E2-AF17-6CAB8C841292&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29414954&GUID=829C2F81-9A54-4508-8F1E-7652A255A900"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29444768&GUID=69CB9E40-1CA4-424A-A681-784FE7C8EC64"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

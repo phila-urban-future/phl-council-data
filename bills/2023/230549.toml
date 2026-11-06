@@ -1,0 +1,36 @@
+committee = "Committee on Appropriations"
+file_created = "2023-06-22"
+file_number = "230549"
+file_year = "2023"
+index_terms = ["APPROPRIATIONS"]
+outcome = "died"
+prime_sponsor = "o_neill"
+status = "LAPSED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2024 from the Grants Revenue Fund, certain or all City offices, departments, boards and commissions, to the General Fund, certain or all City offices, departments, boards and commissions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6270788&GUID=3E421F25-0C0F-4922-9253-FA3063CD5900&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2

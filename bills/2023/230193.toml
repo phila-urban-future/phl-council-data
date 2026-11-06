@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2023-03-09"
+file_number = "230193"
+file_year = "2023"
+final_action = "2023-03-16"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 911, 913, 915, 919, 921, 923, 925 W. Auburn Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6056026&GUID=7E10CC8F-2548-496B-B9BD-64086780629A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-16"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-09"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

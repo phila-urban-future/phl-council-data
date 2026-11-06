@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-14"
+file_number = "230939"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing Asia Cooney for her loyal and dedicated service in enhancing the lives of the citizens of the 5th Councilmanic District and the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6453431&GUID=4CB1A555-C30B-4BC0-AC1B-F8CE8CBCE192&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29414952&GUID=4BB4E80E-C7FB-4E75-ABEE-F75DE19D7564"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29444766&GUID=D54DE4E6-9DF8-4D85-9C2B-BCE5DDC8A36D"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

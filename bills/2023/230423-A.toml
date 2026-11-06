@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-11"
+file_number = "230423-A"
+file_year = "2023"
+final_action = "2023-06-08"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to execute and deliver to the Philadelphia Housing Authority a deed conveying fee simple title to 2338 N. 31st Street; 2340 N. 31st Street; 2408 N. 31st Street; 2410 N. 31st Street; 2412 N. 31st Street; 2500 N. 31st Street; 2401 N. 32nd Street; 2549 ½ N. 32nd Street (aka 2551 N. 32nd Street); 3230-38 Diamond Street; 3010 W. York Street; 3012 W. York Street; 3014 W. York Street; 3013 W. York Street; 3015 W. York Street; 3108 W. York Street; 3110 W. York Street; 3112 W. York Street; 3200 W. York Street; 3202 W. York Street; 3204 W. York Street; 3206 W. York"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6203818&GUID=952AB1BA-232B-4AD4-B1C0-769476779E98&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28085177&GUID=3942094E-FA42-4C98-8122-808AB95FAAFB"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

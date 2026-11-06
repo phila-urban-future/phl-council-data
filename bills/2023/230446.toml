@@ -1,0 +1,78 @@
+committee = "Committee on Rules"
+file_created = "2023-05-25"
+file_number = "230446"
+file_year = "2023"
+final_action = "2023-06-22"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 54th Street, Chester Avenue, 55th Street and Regent Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6229676&GUID=64A5F4AE-BD1D-464C-8EAB-29884138497E&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-07-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28608099&GUID=C3901335-812E-4C79-9085-17443DF1A5B1"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28091213&GUID=A2DDC984-D698-4837-A5FB-8573C087AB59"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28257153&GUID=F8569E4C-0D9A-4021-9E36-7CC9906AF997"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28257154&GUID=7773A71F-52F1-4A06-A6B4-BEC46AC2336E"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-06-14"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

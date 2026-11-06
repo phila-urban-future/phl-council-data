@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-30"
+file_number = "230905"
+file_year = "2023"
+final_action = "2023-12-07"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to execute and deliver to the Philadelphia Housing Authority a deed conveying fee simple title to 1517 N. 33rd Street in the Fifth Councilmanic District of the City of Philadelphia pursuant to Section 16-706 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6437589&GUID=AAE7191D-244F-4A1C-B700-DE7384E6A979&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29319674&GUID=AFA9C28A-F11E-42FB-8FF5-B5EF89409178"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335509&GUID=D7C2B0A4-6598-4380-8412-F04233F04E9B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

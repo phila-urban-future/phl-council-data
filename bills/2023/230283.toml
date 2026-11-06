@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-13"
+file_number = "230283"
+file_year = "2023"
+final_action = "2023-04-20"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Councilmember Mike Driscoll to the Philadelphia Gas Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6169259&GUID=9AD17704-1A96-4BF6-B3D1-E2EE677D204B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-20"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-13"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

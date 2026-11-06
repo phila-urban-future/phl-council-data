@@ -1,0 +1,88 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-16"
+file_number = "230108"
+file_year = "2023"
+final_action = "2023-03-30"
+index_terms = ["AGREEMENTS", "AIRPORT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the Procurement Commissioner, on behalf of the City, to enter into a concession agreement with Slice Wireless Solutions, Inc. for the operation, maintenance and expansion of a neutral-host radio, cellular and WiFi system and other wireless services, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6029119&GUID=98213E73-BA54-48E8-9A0D-E2AC493D70D6&Options=Advanced&Search="
+work_kind = "contract"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27809040&GUID=BB0B9B3D-44AB-48EA-8CF6-3768C9C3CB48"
+seq = 0
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27808888&GUID=FC804BD1-8AB7-4B98-B709-ECEC990263FE"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27454314&GUID=03456F7B-AF91-4440-9109-36DC8C689BAB"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27551736&GUID=B9B27360-6E78-4A0F-89FE-57338DA09348"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27551737&GUID=5021C4C7-6AD0-4B08-BB46-C7DF40205796"
+seq = 4
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27370153&GUID=6264B728-75F5-4969-B9F2-C16E8BDC566A"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Transportation and Public Utilities"
+date = "2023-03-20"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Transportation and Public Utilities"
+date = "2023-03-20"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Transportation and Public Utilities"
+date = "2023-03-20"
+seq = 8
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2023-02-16"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

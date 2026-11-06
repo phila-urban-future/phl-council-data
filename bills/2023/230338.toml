@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-27"
+file_number = "230338"
+file_year = "2023"
+final_action = "2023-05-04"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1739 S. 5th Street; 1919 S. 6th Street; 2612 S. 9th Street; 411, 418, 424, 432-34, 624, 626 Cantrell Street; 424, 426 Mercy Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6188180&GUID=5AA3E969-0F8A-43C6-B795-37510FDCB36F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

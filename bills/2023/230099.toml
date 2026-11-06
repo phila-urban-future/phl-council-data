@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-09"
+file_number = "230099"
+file_year = "2023"
+outcome = "died"
+prime_sponsor = "oh"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter providing for the creation of a Music Office, and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6021517&GUID=34BE948B-3021-462F-9D67-5FA9404AD1D4&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2023
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27330829&GUID=45964803-B789-4561-BC93-E389D3AFB990"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

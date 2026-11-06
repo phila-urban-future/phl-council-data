@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-04"
+file_number = "230375"
+file_year = "2023"
+final_action = "2023-05-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Appointing Elena Brennan to the Board of Directors for the South Street Headhouse District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6195869&GUID=A761C54A-1B86-4B87-BC80-FB532674452D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27944070&GUID=FFB2B785-0E2B-47ED-8DB3-299DB1DDE67A"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

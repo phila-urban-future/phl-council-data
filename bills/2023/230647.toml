@@ -1,0 +1,122 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230647"
+file_year = "2023"
+final_action = "2023-11-30"
+index_terms = ["RETAINING WALLS"]
+outcome = "passed"
+prime_sponsor = "phillips"
+status = "ENACTED"
+title = "Amending Subcode “A” (The Philadelphia Administrative Code) and Subcode “PM” (The Philadelphia Property Maintenance Code) of Title 4 and Chapter 9-3900 (“Property Licenses and Owner Accountability”) of The Philadelphia Code to modify prohibitions, remedies, including fines, and licensing and certification requirements related to shared retaining walls, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365898&GUID=E25A3231-6F2F-413A-A26B-00C55DE00346&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29421941&GUID=482F01E6-B0CE-427F-B2F0-C1ACCDEB3B16"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29237572&GUID=5DEFF697-50C6-41D2-8111-915DC1F5A868"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29299062&GUID=F851ED53-7384-41F5-8059-EEFAAEB926F0"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29299070&GUID=FB49FA6D-F09F-4349-B3D1-811C843E5444"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29300198&GUID=E597D7AB-6CEE-4A74-8C39-3F8815B726AA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097685&GUID=FA04172F-1D6E-440B-8664-C82E08EBF2C2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29190067&GUID=65993D78-E540-4E02-B42A-61D19580FB6E"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29190068&GUID=F8568313-28F3-424D-B4AA-83442A2B478B"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[roll_calls]]
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29237572&GUID=5DEFF697-50C6-41D2-8111-915DC1F5A868"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

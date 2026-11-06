@@ -1,0 +1,57 @@
+committee = "Committee on Rules"
+file_created = "2023-02-23"
+file_number = "230132"
+file_year = "2023"
+outcome = "died"
+prime_sponsor = "o_neill"
+status = "LAPSED"
+title = "Amending Chapter 14-600 of The Philadelphia Code (“Use Regulations”) to clarify that the sale of marijuana for recreational use is not included in the Medical Marijuana Dispensary use category, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6040606&GUID=397FF569-768F-4719-B7B5-1FF9FA8CEFFD&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27461179&GUID=8F2C3EDF-7BC9-4182-A04C-BEB0999042B0"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27608361&GUID=34BE7452-F6EE-43C1-844A-2318F6B23FFE"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27608362&GUID=889037CE-BCD1-46CF-904C-5022707E95F5"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2023-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27423319&GUID=6A80F229-69DD-4010-9B7C-C374BF2AE8C4"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

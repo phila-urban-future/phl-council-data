@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-12-07"
+file_number = "230928"
+file_year = "2023"
+final_action = "2023-12-14"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Approving the Third Amendment to Lease of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Independence Mall Urban Renewal Area, Unit No. 4, bounded generally by Eighth street, Vine street and Race street, also identified by house number and street address as 820 Vine street; and authorizing the Redevelopment Authority to execute the amendment to lease with E-Z Park, Inc. and to take such action as may be necessary to effectuate the amendment to lease."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6445561&GUID=B66D9912-6E85-450C-9C99-C8F44BC934E7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366882&GUID=95E731C4-9A9E-44D6-B297-60AFAFC2161C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396663&GUID=451BD9E3-60B0-4512-9619-C21D71F8E43E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

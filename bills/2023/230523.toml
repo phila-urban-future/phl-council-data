@@ -1,0 +1,56 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230523"
+file_year = "2023"
+final_action = "2023-06-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Public Safety to conduct hearings regarding the use of Unmanned Aircraft Systems, also known as drones, as an additional law enforcement tool that would enhance public safety in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261955&GUID=30FA3513-5641-4209-8F2D-05E54648E3AC&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2023-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28814417&GUID=1EF1ACAE-A00A-4B42-B2E6-D02FC992F754"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2023-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903425&GUID=0B7332B2-3D15-4582-AE26-8B8A5A4FFCDF"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Public Safety"
+date = "2023-09-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903426&GUID=6516D908-6C48-410D-A656-98874572DD25"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

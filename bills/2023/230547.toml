@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2023-06-22"
+file_number = "230547"
+file_year = "2023"
+final_action = "2023-11-02"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Mayfield Street, 6th Street, Indiana Avenue, and Marshall Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6270786&GUID=3E96177D-1B36-40CE-B720-04281BAB64B9&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29245121&GUID=AAF221C0-86EA-4E27-BF79-7D4354BB8C82"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083941&GUID=5A7D2194-A27C-401A-A384-949F4C9F815F"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097049&GUID=28363AF7-346E-40E5-A0EC-C8E44084F4D6"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097062&GUID=5200E51B-17E2-4C08-9066-50F2396065E4"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097076&GUID=6BEEF845-A099-4F96-BBAD-42FF57AF7147"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903482&GUID=139AFAA0-4981-4D9D-8974-1E716F2B4E2B"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053388&GUID=01675B78-5E2A-4867-B6A9-CF2F9275F073"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053389&GUID=5406F750-9D92-401F-9B7E-A9AA2B0D1877"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083941&GUID=5A7D2194-A27C-401A-A384-949F4C9F815F"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

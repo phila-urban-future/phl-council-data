@@ -1,0 +1,110 @@
+committee = "Committee on Rules"
+file_created = "2023-09-21"
+file_number = "230629"
+file_year = "2023"
+final_action = "2023-11-02"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Herman Street, Baynton Street, Walnut Lane, and Germantown Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6358775&GUID=C27FE143-93A2-448E-A4EB-500B2DB2E5E1&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29280535&GUID=3C69B8E7-920D-40EA-A654-0E4011F9041E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083950&GUID=B9C838C7-795F-4124-AB45-738D916750B3"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097058&GUID=402DB2E5-E0A0-4D31-B0CE-F847BBE4A1D1"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097071&GUID=2FCDDC87-7B6D-4AA5-BFAC-DC65360E422F"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097115&GUID=9EDDC21F-7BF6-4A81-9B51-B4590031BF3F"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903491&GUID=A8202EE7-DD20-4289-90E3-B5D22171AE81"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053402&GUID=A8072091-E247-4DBF-98B4-0BF235B2CE10"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053403&GUID=364A15EC-B724-4776-ACAD-A370DEB667A1"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-21"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083950&GUID=B9C838C7-795F-4124-AB45-738D916750B3"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230656"
+file_year = "2023"
+final_action = "2023-10-05"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4817 Old York Road located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365907&GUID=6D330A9C-0C43-42E0-8507-D3D551634D16&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28899111&GUID=5CF4F768-6762-4FE6-8762-81FB518342F8"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-28"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-09-28"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

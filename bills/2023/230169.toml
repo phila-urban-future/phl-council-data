@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2023-03-02"
+file_number = "230169"
+file_year = "2023"
+final_action = "2023-03-09"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing and ratifying Council President Clarke’s appeal, on behalf of and as representative of City Council, of the decision of the Zoning Board of Adjustment with respect to 1451 North Broad Street."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6048751&GUID=847E0603-84A2-485C-8D6B-AB8D4DBB1DF4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27482092&GUID=2D1AE063-0853-47AB-A027-1BF86E6BF5F6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-03-02"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

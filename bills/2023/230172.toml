@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2023-03-02"
+file_number = "230172"
+file_year = "2023"
+final_action = "2023-03-09"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Renaming the 4300 block of Broad Street to “Prince Hall Way” to recognize, honor, and celebrate the life and legacy of Prince Hall."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6048754&GUID=5BE07FAD-45CF-44CF-8B08-C3BB0FF87C98&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27482101&GUID=7C4B9250-99A7-4332-8B7F-5D76B5FC6FD5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-03-02"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 4

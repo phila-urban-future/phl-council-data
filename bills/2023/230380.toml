@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-04"
+file_number = "230380"
+file_year = "2023"
+final_action = "2023-05-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Appointing Taylor Jenkins to the Board of Directors for the South Street Headhouse District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6195874&GUID=DBB3F8A5-CF36-4BCF-99AE-8DB6BD0DF064&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27944075&GUID=E3EAD384-F70F-4B62-A14B-AD69034D0E68"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

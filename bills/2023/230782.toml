@@ -1,0 +1,105 @@
+committee = "Committee on Rules"
+file_created = "2023-11-02"
+file_number = "230782"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Clearfield Street, Witte Street, Ann Street, and Amber Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401097&GUID=4CDB6DCA-734A-49A4-B927-ABB615477050&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29511629&GUID=5793A013-3F9C-46B3-BF1A-4C20C18A60D0"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366914&GUID=6B2620EE-8A82-423A-862D-5BC8784DF287"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396700&GUID=B32E26F6-D1B6-4A39-AC01-17BD3BC83FB6"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397155&GUID=7D56590F-11CA-458B-AFCB-CE313FE74F45"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29193406&GUID=738B6342-4E9A-487E-B8C2-9D1D2C74BAE2"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327859&GUID=819C7DC3-D214-4564-A53E-4E9D812D0C59"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327860&GUID=D9334E3B-CB97-4274-8DF6-04BDFB1292F6"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132945&GUID=A8A2C486-C87B-4507-91C9-964ECBBD7623"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366914&GUID=6B2620EE-8A82-423A-862D-5BC8784DF287"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

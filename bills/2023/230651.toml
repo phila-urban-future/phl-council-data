@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230651"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Westminster Avenue, Mantua Avenue, 40th Street, Aspen Street, and 44th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365902&GUID=D29FBD13-84A9-4559-9B4E-5EB13DE2CB3C&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29508883&GUID=51C27A5D-EFE9-47EE-8524-7FBEEE2EFF42"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366906&GUID=27DED2F6-CC02-4B45-8060-B5FAA0B15E10"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396692&GUID=4A1ABB9C-8C7A-413E-BB54-C3B86ACA1E38"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397063&GUID=CC11F86D-D14E-4503-8F97-14F372828146"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29193397&GUID=FA508CA0-9C70-417D-BF01-A1060BEB0939"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327841&GUID=9304C3F8-FB9E-4618-977A-01AD7D6767EF"
+seq = 5
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327842&GUID=866A8912-A677-4E23-B8B2-376E789FA228"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327861&GUID=008D4F42-CCEF-48AC-9B6F-F80F1DC056F1"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28903494&GUID=1A2CCDC4-5039-42B1-8831-16A40FFD24EA"
+seq = 8
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053382&GUID=EBFEACFC-2122-46FE-A055-B0183A07AF4D"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2023-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29053383&GUID=79F07BE8-3E84-41E3-9417-8AFA4E904591"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366906&GUID=27DED2F6-CC02-4B45-8060-B5FAA0B15E10"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

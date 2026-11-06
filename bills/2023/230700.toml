@@ -1,0 +1,135 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-12"
+file_number = "230700"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["CRIME", "TRESPASS"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses Trades and Professions,” to add a new Chapter creating penalties for trespassing in retail establishments, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6380562&GUID=ABFDEF25-CB95-47E0-9119-9D9090D1A067&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29445430&GUID=3433A37E-6006-468E-94DD-A169A16719E4"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366904&GUID=C38D2D63-F4F2-495D-A0B3-11D588488840"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335778&GUID=F182F63F-CF7E-4BBE-89EB-B589BD4273B8"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335789&GUID=BF596A1A-9064-4641-9084-C5DB86EBDE6C"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29336545&GUID=438908FF-6C82-4DFD-B9F4-1E6AA5F3B6AA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Safety"
+date = "2023-11-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29193377&GUID=77BABA8A-8BB3-4E55-8B23-B464F7BD4870"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Safety"
+date = "2023-11-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29285120&GUID=96884B66-4E48-4B6D-A27D-5002A0EF1EB4"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Safety"
+date = "2023-11-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29285121&GUID=D4235A6B-371D-4D99-8333-740AA948526B"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366904&GUID=C38D2D63-F4F2-495D-A0B3-11D588488840"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 5

@@ -1,0 +1,86 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230530"
+file_year = "2023"
+final_action = "2023-06-15"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Committee on Commerce and Economic Development to conduct a hearing on the City of Philadelphia’s capacity to prepare individuals of all educational backgrounds for careers in the growing life sciences industry, with a focus on the cell and gene therapy subsector."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261962&GUID=D4B4C08E-5C24-470B-93E6-686EF2435BA5&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Commerce & Economic Development"
+date = "2023-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29333319&GUID=896E2803-9993-494B-9E35-AFFC868642CF"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Commerce & Economic Development"
+date = "2023-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29386935&GUID=7C10B41B-3931-427E-A02D-F308D1D37426"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Commerce & Economic Development"
+date = "2023-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29386936&GUID=4D4B1CDB-ABDF-4411-BC58-0C48D83A3512"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Vaughn"
+member_id = "vaughn"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 6

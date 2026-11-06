@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-02"
+file_number = "230059"
+file_year = "2023"
+final_action = "2023-02-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the City Council Committee on Education to hold public hearings to evaluate tracking for post-graduation pathways including college retention rates, career alternatives, military opportunities, and the school-to-prison pipeline."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6014904&GUID=2B212ED8-0381-460F-A586-CAFC69C88437&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27251558&GUID=EFF5485A-B34D-4FDD-8A4B-DC978E1BB184"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27271746&GUID=09BF5564-E9DE-4EB3-BAF8-AD17E92B47E1"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 4

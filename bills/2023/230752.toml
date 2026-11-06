@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-26"
+file_number = "230752"
+file_year = "2023"
+final_action = "2023-11-02"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the re-appointment of Matthew Stitt to the Board of the Philadelphia Energy Authority to serve in the term ending January 1, 2029."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6393737&GUID=E69C38D1-63B4-4A22-8596-F3B98D063E6A&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29083698&GUID=B933125A-18B7-40A4-80A1-9DF6F46C1327"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29096504&GUID=9946F130-31D6-41BF-9CAB-83C762B456FC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

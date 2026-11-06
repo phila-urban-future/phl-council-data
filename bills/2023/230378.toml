@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-04"
+file_number = "230378"
+file_year = "2023"
+final_action = "2023-05-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Appointing Samantha Shaw to the Board of Directors for the South Street Headhouse District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6195872&GUID=8E62FC35-D934-4C6A-A936-54649AB8EC8C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27944073&GUID=A1AF7CD9-A4DD-4D7E-AB4D-CE1D5D479A13"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

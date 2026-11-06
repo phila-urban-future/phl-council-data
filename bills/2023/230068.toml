@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-02"
+file_number = "230068"
+file_year = "2023"
+final_action = "2023-02-09"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Independence Mall Urban Renewal Area, Unit No. 4, identified by house number and street address as 217-253 North Ninth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with 800 Vine Senior Housing LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6014913&GUID=C5B1968C-FE54-42E3-A658-89FE8910953C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27256068&GUID=CA063255-D31E-46A9-A436-D72B6F859B64"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27271756&GUID=351E7477-8A55-4579-AE8F-34506475134F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

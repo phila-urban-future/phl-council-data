@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-02"
+file_number = "230794"
+file_year = "2023"
+final_action = "2023-11-16"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3358 Kensington Avenue located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401183&GUID=416DBD72-DD80-4F9E-8FA9-2C880C04B3D5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29131991&GUID=8F3455B5-89AF-4C3F-A53F-81A9CD84974B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132932&GUID=50868805-998B-47C1-AB95-CE377CC86F3F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

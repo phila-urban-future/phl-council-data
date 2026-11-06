@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-25"
+file_number = "230464"
+file_year = "2023"
+final_action = "2023-05-25"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing and celebrating the 2023 Philippine Independence Week Celebration from June 3rd to June 17th."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6229739&GUID=42B6375A-156A-4CED-90E1-9613296A77EA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-20"
+file_number = "230311"
+file_year = "2023"
+final_action = "2023-04-27"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing and ratifying Council President Clarke’s participation, on behalf of and as representative of City Council, in all proceedings relating to the decision of the Zoning Board of Adjustment with respect to 1600 East Berks Street."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6176549&GUID=D132F96C-3487-4D8D-AD00-DD1B8D4430C9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

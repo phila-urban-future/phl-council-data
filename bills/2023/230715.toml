@@ -1,0 +1,56 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-19"
+file_number = "230715"
+file_year = "2023"
+index_terms = ["DISPLACED CONTRACT WORKERS"]
+outcome = "died"
+prime_sponsor = "harrity"
+status = "WITHDRAWN"
+title = "Amending Chapter 9-2300 of The Philadelphia code to provide greater protections for displaced contract workers."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6388341&GUID=B6CBF4FF-5BBC-4A47-B9A3-57D2A6FA287D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070683&GUID=45AC263C-9E08-45A6-B625-055F58BB740E"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29071130&GUID=E66A1A04-5A5D-4292-9CC4-E133F4595462"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

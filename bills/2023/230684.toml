@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-05"
+file_number = "230684"
+file_year = "2023"
+final_action = "2023-10-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2609-27 Sears Street (including 1308-14 S 26th Street) located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6373199&GUID=744F8A38-28D4-4348-9C75-7F0D8F5822CA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28946126&GUID=594DA16E-CEBD-4889-AE09-817D8AA0DB0F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28973750&GUID=1F1BC96F-3919-4E93-BF01-A9677AEF1068"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

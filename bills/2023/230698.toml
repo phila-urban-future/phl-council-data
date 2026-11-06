@@ -1,0 +1,113 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-12"
+file_number = "230698"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["MASTER PLAN", "TEMPLE UNIVERSITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To approve amendments to the Temple University Master Plan in the area bounded by Norris Street, Broad Street, Montgomery Avenue and 15th Street related to Klein College of Media and Communications and Center for the Performing and Cinematic Arts building at 1830 N Broad Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6380560&GUID=EEFEA527-0581-44CB-9234-7330FA39566D&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29509087&GUID=A038B40B-F98E-482A-BB3B-E0F43F007EBB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366891&GUID=2279E78C-A900-4C55-BCBF-1735F4B8814C"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335765&GUID=792F2479-B924-4A02-B960-D742468917A1"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335780&GUID=CACC6E1B-EBB1-4D12-8A19-F003B6579F37"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29336285&GUID=0F478AF3-9E26-4760-BE6B-6A7EAA6C39C6"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29097695&GUID=11509582-BCDD-4DB1-9D61-B9BC6EC25E72"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29252199&GUID=775AD06E-3A36-4046-8BC8-7F7E6BC9E026"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2023-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29252200&GUID=D2956EB0-88BC-4FD7-BA26-B83DFDC594C3"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29252633&GUID=898B306C-FE00-403C-9197-05E3026EC482"
+seq = 8
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366891&GUID=2279E78C-A900-4C55-BCBF-1735F4B8814C"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

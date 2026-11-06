@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-23"
+file_number = "230138"
+file_year = "2023"
+final_action = "2023-03-02"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1728 Federal Street, 1213 S. Bonsall Street, 2114 Manton Street, 1303 S. 23rd Street & 1148 S. Cleveland Street in the Second Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6040612&GUID=0FA8705B-EDEC-4885-8552-B4C73F2F6843&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27394833&GUID=DBA1C7E6-EFAF-4E37-8CFE-D214BD627530"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27423317&GUID=8DEBC438-4D37-4A62-85E1-FE72B8285E7E"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

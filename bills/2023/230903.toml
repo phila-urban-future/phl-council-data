@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-30"
+file_number = "230903"
+file_year = "2023"
+final_action = "2023-12-07"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to execute and deliver to the Philadelphia Housing Authority a deed conveying fee simple title to 2342-48 North 27th Street a/k/a 2748 North 27th Street (assessed as 2342, 2344, 2346 and 2348 North 27th Street, 2704, 2706 and 2708 West York Street, and 2709 West Arizona Street) in the Fifth Councilmanic District of the City of Philadelphia pursuant to Section 16-706 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6437587&GUID=9EAA99F5-9268-428A-A1F9-4A88E591A246&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29319672&GUID=C7ACE300-CF61-4484-A40B-58923E3F9830"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29335507&GUID=EFBBF2B9-CBC5-4757-BD66-D7B149D26E3A"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

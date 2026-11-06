@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-27"
+file_number = "230336"
+file_year = "2023"
+final_action = "2023-04-27"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Welcoming The Golden Rule peace boat to Philadelphia. The Golden Rule peace boat is a sailing vessel that is touring the US to promote the Treaty on the Prohibition of Nuclear Weapons."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6188158&GUID=2D080D58-B531-4364-8055-783292CF9E4F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 3

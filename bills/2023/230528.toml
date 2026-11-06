@@ -1,0 +1,71 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230528"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Calling on the United States Congress to pass the Resources for Victims of Gun Violence Act, sponsored by Senator Bob Casey and Congressman Dwight Evans, and to ensure that victims and co-victims of gun violence have access to the resources and support necessary to recover from the impacts of gun violence."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261960&GUID=4D1D07E0-3B64-40C4-ADBD-FEF88BD4BAD0&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Vaughn"
+member_id = "vaughn"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 7

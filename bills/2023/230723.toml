@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-19"
+file_number = "230723"
+file_year = "2023"
+final_action = "2023-10-26"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3112 W. Dakota Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6388365&GUID=E8A9F737-3200-46D1-82D8-2EFEF6823A1B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29042320&GUID=8437E37D-716C-42DC-9D9D-0DB20A489E38"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070675&GUID=DC889820-18F4-42AE-A5A8-AFAC7BCFE43F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-04"
+file_number = "230374"
+file_year = "2023"
+final_action = "2023-05-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Appointing Edward Garcia to the Board of Directors for the South Street Headhouse District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6195867&GUID=F9A2472C-6DBB-4445-AFE1-9F6629898A0C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27944069&GUID=705219CF-7F0A-48D6-B6A0-9173CDE821DC"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-01-19"
+file_number = "230018"
+file_year = "2023"
+final_action = "2023-01-26"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2315, 2316, 2317, 2318, 2337, 2339, 2349 Greenwich Street; 1709, 1711, 1822R - 34, 1836 Point Breeze Avenue; 1555 S. Ringgold Street; 2445 Federal Street and 2329 Ellsworth Street located in the 2nd District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6000615&GUID=18EBBCDA-0239-44AF-A1C3-123E79BB897C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27162732&GUID=A7D71013-D8DA-46E8-919E-E9E5094C9C4D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-01-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27173346&GUID=75F1F519-BDBD-4504-BA48-40C36FAF43AB"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230522"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Rescinding the authorization granted to the Philadelphia Land Bank by Resolution No. 220749, adopted by City Council on September 29, 2022, to dispose of 1426-32 N. 27th Street, located within the 5th Council District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261954&GUID=B7D83FD9-959C-4DB4-9A5C-47EEECE6A07D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-08"
+file_number = "230496"
+file_year = "2023"
+final_action = "2023-06-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Also naming the 2200 block of 29th Street, as “Henry ‘Sly’ Schley Way” to honor the life and memory of renowned North Philly barbershop owner and barber, Henry Schley."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6254966&GUID=3738EF60-6064-42ED-931B-619F9CE6FF94&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

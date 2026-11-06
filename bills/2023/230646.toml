@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230646"
+file_year = "2023"
+index_terms = ["OVERHANGING OR ENCROACHING TREES"]
+outcome = "died"
+prime_sponsor = "phillips"
+status = "LAPSED"
+title = "Amending Title 4 of The Philadelphia Code, entitled “The Philadelphia Building Construction and Occupancy Code,” by amending Subcode “PM” (The Philadelphia Property Maintenance Code), to add restrictions and remedies regarding encroaching trees, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365856&GUID=5479D5B9-D9BF-4F4A-9352-0C5A303D9B9C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-01-26"
+file_number = "230046"
+file_year = "2023"
+final_action = "2023-02-02"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3001 Martha Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6006994&GUID=2673B20C-B06A-4306-9D5F-335721FDFF1D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27209298&GUID=07084F93-6FD1-4D4E-B583-962924EA147C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27234209&GUID=E83724F2-A3B0-4BD5-B5CC-5D346D64E562"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

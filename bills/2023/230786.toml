@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-02"
+file_number = "230786"
+file_year = "2023"
+final_action = "2023-11-16"
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ADOPTED"
+title = "Honoring and congratulating Marcus Morris on his trade to the Philadelphia 76ers, his hometown team."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401175&GUID=2E66468E-D7D6-41D7-8DCA-02848E913B7F&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29131990&GUID=4F4C5232-1186-4B85-ABED-982A7CCF8565"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132911&GUID=6436CB4D-C1BD-4936-8B78-FDF8EC8653D7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0

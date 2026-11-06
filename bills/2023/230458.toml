@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-25"
+file_number = "230458"
+file_year = "2023"
+final_action = "2023-06-08"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling for the creation of the Community-Temple Safety Partnership Zone and a Response Resource Task Force, as recommended in 21CP Solutions’ audit entitled “Recommendations for Community Safety at Temple University and the Temple University Police Department”, which would collaborate with the City of Philadelphia and neighborhood stakeholders to work toward safer neighborhoods for Temple University and all surrounding communities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6229672&GUID=680AD746-1D72-431B-B003-FDFE247ABB4F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

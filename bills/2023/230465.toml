@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2023-05-25"
+file_number = "230465"
+file_year = "2023"
+final_action = "2023-06-08"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 372, 702 Cantrell Street; 613, 625, 723 Mercy Street; 737 Tree Street; 535, 537, 602 Winton Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6229740&GUID=0DAB30D3-F8FF-49B6-B566-542A2AAEF9A7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-25"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1

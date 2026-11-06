@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-02"
+file_number = "230797"
+file_year = "2023"
+final_action = "2023-11-16"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2550 N. Lee Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401186&GUID=F3844987-E9DA-4EF1-9E08-3BF5599A8F52&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29131994&GUID=ECA14039-6E50-4D88-B7B9-270598431623"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132935&GUID=143EC980-65E6-4942-85A0-925CD21D4606"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

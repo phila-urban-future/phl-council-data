@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230518"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the Lease Amendment, Assignment and Assumption Agreement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Center City Redevelopment Area, identified as a portion of 2025-29 Chestnut street, including floors four through seven and a portion of the first floor; and authorizing the Redevelopment Authority to execute the Lease Agreement, Assignment and Assumption Agreement with MF Mid City LLC and to take such action as may be necessary to effectuate the Lease Amendment, Assignment and Assumption Agreement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261916&GUID=D1229156-23EC-485A-993B-AA8D2C34301C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

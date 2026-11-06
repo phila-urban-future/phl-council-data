@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-04-27"
+file_number = "230339"
+file_year = "2023"
+final_action = "2023-05-04"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Adopting the Report issued by Council’s Special Committee on Retention and Recruitment of Municipal Workers."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6188181&GUID=7F006387-BE59-4AD6-BB32-897BB9C5CB1E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-05-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-27"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

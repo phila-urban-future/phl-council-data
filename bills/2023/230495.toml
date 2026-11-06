@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-08"
+file_number = "230495"
+file_year = "2023"
+final_action = "2023-06-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 815 W. Firth Street in the Fifth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6254965&GUID=D559AE5B-50C8-479F-A81C-67C4922708A3&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-08"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

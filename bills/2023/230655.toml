@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2023-09-28"
+file_number = "230655"
+file_year = "2023"
+outcome = "died"
+prime_sponsor = "squilla"
+status = "LAPSED"
+title = "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors, by prohibiting street vending on certain portions of Girard Avenue; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6365906&GUID=A6C469A1-870A-48E0-9926-3E56089232C1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2023
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070885&GUID=4F196BC3-B0AD-4434-BA90-9803F3FF2F6A"
+seq = 0
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070924&GUID=0F3C69FB-467A-4AE9-A0EF-BF4BBBD30B40"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29070995&GUID=7A782F4D-327A-4D4C-BCEC-5226CE523DC5"
+seq = 2
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2023-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28964010&GUID=2A3E266F-2FC4-49BC-81D1-4EF6A689105C"
+seq = 3
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2023-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29016696&GUID=0CB1B6FE-3803-4711-8157-2982880F8B5F"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2023-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29016697&GUID=0792746F-6002-40BB-80C2-D47541A5133E"
+seq = 5
+
+[[code_sections]]
+section_ref = "9-203 - Street Vendors"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

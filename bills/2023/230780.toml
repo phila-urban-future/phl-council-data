@@ -1,0 +1,105 @@
+committee = "Committee on Rules"
+file_created = "2023-11-02"
+file_number = "230780"
+file_year = "2023"
+final_action = "2023-12-14"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "driscoll"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Emerald Street, Ontario Street, Braddock Street, and Cornwall Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401095&GUID=986D4C83-D078-4D70-87EF-215873CE991B&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-12-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29511628&GUID=AF3149DE-6430-4C94-A18B-38E4C5E99049"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366913&GUID=7C849801-F289-4437-93B9-294D547C2285"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29396699&GUID=816D9C32-14A8-4941-9370-875807174A54"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2023-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29397154&GUID=016E8CAD-C2F7-4FE1-A026-D9E73C904B2D"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29193405&GUID=A3D56A8D-3BDE-4871-9D91-838955A0673E"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327855&GUID=B2E01E5D-DB5C-4C84-AF1B-E65B79446383"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29327856&GUID=9C502DF3-6D74-4300-A0B1-19ADEB834495"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132943&GUID=7FA600F8-76F2-4A54-972D-C0EAA89D53FC"
+seq = 7
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2023-12-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29366913&GUID=7C849801-F289-4437-93B9-294D547C2285"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+vaughn = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "prime"
+seq = 0

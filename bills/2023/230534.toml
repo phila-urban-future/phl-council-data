@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2023-06-15"
+file_number = "230534"
+file_year = "2023"
+final_action = "2023-06-22"
+outcome = "passed"
+prime_sponsor = "driscoll"
+status = "ADOPTED"
+title = "Authorizing, in conjunction with the City Labor Department and the Office of the Mayor, a “Joint Task Force on Regulatory Reform” to reexamine the role and mission of the Philadelphia Department of Licenses and Inspections, and its enforcement of the “Philadelphia Building Construction and Occupancy Code” (Title 4), the “Regulation Of Businesses, Trades And Professions” (Title 9), and departmental regulations of businesses, trades, and professions; to recommend revisions to the Code and changes to facilitate more effective enforcement of the code and to clarify the missions of various Departme"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6261966&GUID=8BEDFF1B-9B01-4234-B18C-84FBACDF6502&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-22"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-06-15"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "prime"
+seq = 0

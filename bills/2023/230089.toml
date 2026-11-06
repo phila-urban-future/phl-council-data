@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-09"
+file_number = "230089"
+file_year = "2023"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the joint City Council Committees on Public Safety and Education to hold public hearings to examine the status of capital programs for infrastructure repair as well as for toxic hazard remediation in Philadelphia's public schools."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6021507&GUID=CE6E4455-9969-43AE-B7B7-D45C22F6C5CB&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2023
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27519213&GUID=E2D0D1E6-8ED3-4144-9E5D-CD20DFAF085E"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27622559&GUID=BDAB2E67-A8A9-42CA-816D-7266E887CC27"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Joint Committees on Public Safety & Education"
+date = "2023-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27622560&GUID=729FB859-6E3C-46EB-BBCA-AEB979C9D2E7"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27294469&GUID=1DDB81F8-0402-49C5-92D4-542F417EA071"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27330815&GUID=47DAD605-7402-4F6E-BAA1-C4F9F48112AA"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2

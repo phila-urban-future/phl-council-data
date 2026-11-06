@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2023-03-23"
+file_number = "230224"
+file_year = "2023"
+final_action = "2023-03-30"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Also naming the 1700 block of West Montgomery Avenue, as “Christopher Fitzgerald Way”, to honor the life and sacrifice of Temple University Police Sergeant, Christopher David Fitzgerald, who was tragically killed in the line of duty on February 18, 2023."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6104518&GUID=0CEDE5C1-12D9-412A-A9AB-6F0D90FA5F51&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-30"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-23"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

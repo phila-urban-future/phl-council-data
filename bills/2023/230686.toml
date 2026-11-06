@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-10-05"
+file_number = "230686"
+file_year = "2023"
+final_action = "2023-10-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1811, 2114, 2123 Fernon Street, 1930, 1932 Norwood Street, 1629, 1642, 1648, 1652 Point Breeze Avenue, 1824 S. 20th Street, 1835 S. 22nd Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6373201&GUID=0D1A1FB7-3266-4390-84F3-EA70E8D21D06&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28946128&GUID=695BC221-F0EA-471D-BAF6-E8EA1A67306D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-10-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=28973752&GUID=CCD7B838-BC89-4D53-87C5-5C655AD35B26"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

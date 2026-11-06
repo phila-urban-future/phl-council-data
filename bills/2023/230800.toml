@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2023-11-02"
+file_number = "230800"
+file_year = "2023"
+final_action = "2023-11-16"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 5232 Chester Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6401189&GUID=01BD1F1F-364A-48E5-A8B2-9A2D366E9B80&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2023
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2023-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29131996&GUID=97C90C6D-A3C7-4CFA-A649-8D94817E0195"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2023-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29132939&GUID=6D47327B-2AED-4F7E-958F-165BC4DB7362"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

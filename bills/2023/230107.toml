@@ -1,0 +1,80 @@
+committee = "CITY COUNCIL"
+file_created = "2023-02-16"
+file_number = "230107"
+file_year = "2023"
+final_action = "2023-04-13"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 63rd Street, Callowhill Street, Felton Street and Vine Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6029118&GUID=83ED98B7-96F3-47E1-A06D-0D2F5BD7CAC3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2023
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2023-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27911304&GUID=3C283CEA-E3B8-40E5-A58E-8E941AA56EDC"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27461178&GUID=95CD6BC9-F573-4310-8759-24D6EDD73ACB"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27608359&GUID=0AC0124B-E61A-4896-A8B3-37D4C87F16BF"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27608360&GUID=E3162FC4-6FA8-4FE7-BD0A-500816FEB10F"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2023-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27370150&GUID=2A34536E-15A9-43AC-8071-54C6113BF160"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2023-03-27"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2023-03-27"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2023-03-27"
+seq = 7
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2023-02-16"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
