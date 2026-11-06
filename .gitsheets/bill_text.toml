@@ -82,6 +82,14 @@ type = 'integer'
 [gitsheet.schema.properties.n_deletions]
 type = 'integer'
 
+[gitsheet.schema.properties.italic_runs]
+description = 'Italic (added-language) runs in the source HTML.'
+type = 'integer'
+
+[gitsheet.schema.properties.strike_runs]
+description = 'Strikethrough runs in the source HTML.'
+type = 'integer'
+
 [gitsheet.schema.properties.retrieved]
 type = 'string'
 format = 'date'

@@ -45,6 +45,14 @@ format = 'date'
 type = 'string'
 format = 'date'
 
+[gitsheet.schema.properties.term_evidence]
+description = 'How the first and last dates in this record were checked.'
+type = 'string'
+
+[gitsheet.schema.properties.note]
+description = 'Caveats about the term dates and their source.'
+type = 'string'
+
 [gitsheet.schema.properties.source]
 type = 'string'
 format = 'uri'

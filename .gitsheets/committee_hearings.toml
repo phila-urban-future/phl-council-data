@@ -52,9 +52,13 @@ description = 'Names in the transcript that could not be matched to a member.'
 type = 'array'
 items = { type = 'string' }
 
+[gitsheet.schema.properties.transcript_room_committee_id]
+description = "TranscriptRoom's id for the committee."
+type = 'string'
+
 [gitsheet.schema.properties.motions]
 type = 'array'
-items = { type = 'object', required = ['seq', 'motion'], additionalProperties = false, properties = { seq = { type = 'integer' }, motion = { type = 'string' }, outcome = { type = 'string' }, vote_basis = { enum = ['voice_unanimous', 'voice_dissent_recorded', 'roll_call'] }, turn = { type = 'integer' }, file_numbers = { type = 'array', items = { type = 'string' } }, participants = { type = 'array', items = { type = 'object', required = ['member_id', 'role'], additionalProperties = false, properties = { member_id = { type = 'string' }, role = { enum = ['mover', 'seconder', 'present', 'absent_at_roll', 'opposed', 'abstain', 'aye', 'nay'] }, presence_basis = { type = 'string' } } } } } }
+items = { type = 'object', required = ['seq', 'motion'], additionalProperties = false, properties = { seq = { type = 'integer' }, motion = { type = 'string' }, outcome = { type = 'string' }, vote_basis = { enum = ['voice_unanimous', 'voice_dissent_recorded', 'roll_call'] }, turn = { type = 'integer' }, file_numbers = { type = 'array', items = { type = 'string' } }, legistar_action_matched = { type = 'array', items = { type = 'string' } }, participants = { type = 'array', items = { type = 'object', required = ['member_id', 'role'], additionalProperties = false, properties = { member_id = { type = 'string' }, role = { enum = ['mover', 'seconder', 'present', 'absent_at_roll', 'opposed', 'abstain', 'aye', 'nay'] }, presence_basis = { type = 'string' } } } } } }
 
 [gitsheet.fields.members_present]
 sort = true

@@ -85,9 +85,9 @@ type = 'array'
 items = { type = 'object', required = ['seq'], additionalProperties = false, properties = { seq = { type = 'integer' }, date = { type = 'string', format = 'date' }, body = { type = 'string' }, action = { type = 'string' }, result = { type = 'string' }, tally = { type = 'string' }, history_url = { type = 'string', format = 'uri' } } }
 
 [gitsheet.schema.properties.roll_calls]
-description = 'Full-Council roll calls, one per recorded vote; votes maps member_id to Ayes/Nays/Absent/Abstain/Present/Excused.'
+description = 'Full-Council roll calls, one per recorded vote; votes maps member_id to Ayes/Nays/Absent/Abstain/Present/Excused, and legistar_names maps member_id to the name as Legistar printed it on the roll call.'
 type = 'array'
-items = { type = 'object', required = ['date', 'history_url', 'votes'], additionalProperties = false, properties = { date = { type = 'string', format = 'date' }, tally = { type = 'string' }, history_url = { type = 'string', format = 'uri' }, votes = { type = 'object', additionalProperties = { enum = ['Ayes', 'Nays', 'Absent', 'Abstain', 'Present', 'Excused'] } } } }
+items = { type = 'object', required = ['date', 'history_url', 'votes'], additionalProperties = false, properties = { date = { type = 'string', format = 'date' }, tally = { type = 'string' }, history_url = { type = 'string', format = 'uri' }, votes = { type = 'object', additionalProperties = { enum = ['Ayes', 'Nays', 'Absent', 'Abstain', 'Present', 'Excused'] } }, legistar_names = { type = 'object', additionalProperties = { type = 'string' } } } }
 
 [gitsheet.fields.sponsors]
 sort = ['seq']

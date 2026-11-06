@@ -1,0 +1,86 @@
+# City Council sessions and committee meetings from Legistar's calendar, one
+# record per meeting, with its agenda items in agenda order. Collected since
+# October 2026 by an hourly watch of the calendar (this month and next) and each
+# meeting's agenda PDF. A meeting stays after it leaves the calendar window,
+# and an item stays even if a later agenda drops it.
+[gitsheet]
+root = 'meetings'
+path = '${{ meeting_date: YYYY }}/${{ meeting_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['meeting_id', 'body', 'meeting_date', 'status']
+additionalProperties = false
+
+[gitsheet.schema.properties.meeting_id]
+description = "Legistar's meeting id."
+type = 'string'
+pattern = '^[0-9]+$'
+
+[gitsheet.schema.properties.body]
+description = 'CITY COUNCIL for a session, else the committee name.'
+type = 'string'
+
+[gitsheet.schema.properties.meeting_date]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.meeting_time]
+type = 'string'
+
+[gitsheet.schema.properties.location]
+type = 'string'
+
+[gitsheet.schema.properties.status]
+enum = ['scheduled', 'canceled']
+
+[gitsheet.schema.properties.note]
+description = 'Any note on the calendar entry.'
+type = 'string'
+
+[gitsheet.schema.properties.agenda_printed_on]
+description = 'Date printed on a committee agenda. Council agendas carry none.'
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.agenda_sha256]
+description = 'Hash of the agenda PDF as last retrieved.'
+type = 'string'
+
+[gitsheet.schema.properties.has_minutes]
+type = 'boolean'
+
+[gitsheet.schema.properties.detail_url]
+description = "Legistar's meeting page."
+type = 'string'
+
+[gitsheet.schema.properties.agenda_url]
+type = 'string'
+
+[gitsheet.schema.properties.first_seen_utc]
+description = 'The hourly check that first saw the meeting on the calendar.'
+type = 'string'
+
+[gitsheet.schema.properties.agenda_first_seen_utc]
+description = 'The hourly check that first saw the agenda posted: when it became public, to within an hour.'
+type = 'string'
+
+[gitsheet.schema.properties.items]
+description = 'Agenda items in agenda order. section is the agenda heading; "Introduced at session" items appear only on the meeting page. sponsor is as printed on the agenda; action and result fill in after the meeting.'
+type = 'array'
+
+[gitsheet.schema.properties.items.items]
+type = 'object'
+required = ['file_number']
+additionalProperties = false
+
+[gitsheet.schema.properties.items.items.properties]
+seq = { type = 'integer' }
+file_number = { type = 'string' }
+section = { type = 'string' }
+type = { type = 'string' }
+sponsor = { type = 'string' }
+title = { type = 'string' }
+action = { type = 'string' }
+result = { type = 'string' }
+first_seen_utc = { type = 'string' }
