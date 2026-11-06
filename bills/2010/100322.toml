@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-06"
+file_number = "100322"
+file_year = "2010"
+final_action = "2010-05-06"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Approving a one-year extension, until June 30, 2011, for the Zoning Code Commission's adoption and provision of a written report containing Zoning Code Proposals and a Zoning Map Revision Plan, as provided for in Section 4-1300 of the Philadelphia Home Rule Charter."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234464&GUID=E7FFBBC6-9834-4C79-8204-C4F6A421E000&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387660&GUID=C8DA48A9-91D3-4758-972B-BC0707525713"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387661&GUID=1D06CEF0-0123-437E-BAF1-C3BCBCC7E733"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387662&GUID=5F2DAA01-C2ED-4B0C-8AFA-D9275E879F48"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 1

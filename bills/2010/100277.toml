@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-04-22"
+file_number = "100277"
+file_year = "2010"
+final_action = "2010-04-22"
+index_terms = ["CITY AVENUE SPECIAL SERVICES DISTRICT"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Reappointing Howard Wurzak to the Board of Directors of the City Avenue Special Services District of Philadelphia and Lower Merion."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234419&GUID=0301E6A8-B2E5-43C2-AA76-40D4B9A5286C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387288&GUID=DFEF50B7-E665-450A-B00D-F030E67C4EDE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387289&GUID=A6F76E4C-3618-40B9-90C9-00F559125B30"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387292&GUID=EBB44879-AB37-4DA1-91C6-62704BA3742B"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

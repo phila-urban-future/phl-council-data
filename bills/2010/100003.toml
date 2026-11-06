@@ -1,0 +1,130 @@
+committee = "Committee on Rules"
+file_created = "2010-01-28"
+file_number = "100003"
+file_year = "2010"
+final_action = "2010-03-04"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "krajewski"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Marsden Street, Friendship Street, Keystone Street, and Tyson Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234145&GUID=57042D60-8CB6-4FFE-87FF-34E5761B3047&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386562&GUID=51C92CEF-29E9-45CE-8FA3-6E6464E24DD8"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386349&GUID=0FCE1686-8600-47A1-8167-FFDA6D30DCF3"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386223&GUID=325A0C4C-57D2-414E-8945-CD2447D95A1D"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386240&GUID=FA948205-675F-4A33-84FB-BE03598E9436"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386241&GUID=92EBC832-8F5F-450C-AE2C-AE0317EB2467"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386266&GUID=C4927A96-671E-4220-BE0C-F32394CD6BC9"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2010-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386032&GUID=3623BB29-DB04-459C-BECB-9C91D4958551"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2010-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386191&GUID=F14591E6-BA1B-42B2-A186-D34F2D4617E9"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2010-02-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386192&GUID=502E786D-0D7D-42FA-96A1-B74981A20A10"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385967&GUID=2DF29345-9CA1-4487-A3FE-1E89E4A168DF"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385968&GUID=13B15F9F-EB86-4C2D-B95B-A8D81B97FAC7"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2010-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386349&GUID=0FCE1686-8600-47A1-8167-FFDA6D30DCF3"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "prime"
+seq = 0

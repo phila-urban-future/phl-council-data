@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2010-10-28"
+file_number = "100735"
+file_year = "2010"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = 'Also naming Broad Street from Spruce Street to Pine Street as "Gamble and Huff Walk."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234878&GUID=81B65325-694F-47BD-9521-81ECFB92CECB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "Introduced, Read and Adopted"
+body = "CITY COUNCIL"
+date = "2010-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389603&GUID=EE5F180C-57B5-4937-81F2-4917CE257A36"
+result = "Pass"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

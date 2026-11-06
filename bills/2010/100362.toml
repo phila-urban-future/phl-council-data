@@ -1,0 +1,131 @@
+committee = "Committee on Finance"
+file_created = "2010-05-20"
+file_number = "100362"
+file_year = "2010"
+final_action = "2010-09-16"
+index_terms = ["BONDS", "SINKING FUND COMMISSION"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = "Authorizing the Bond Committee to sell bonds at public or private negotiated sale, to provide funds toward various capital municipal purposes; providing for appropriations to the Sinking Fund Commission for the payment of such bonds; authorizing agreements to provide credit or payment or liquidity sources for the bonds in connection with issuance of the bonds, and certain other actions; providing for obtaining the consent of the electors to increasing the indebtedness of the City; and fixing a day and providing for arrangements for holding the election for obtaining such consent."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234504&GUID=C355E685-246B-4745-B7F5-D25F01595C54&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389214&GUID=91056950-CF5D-4DDA-A0D3-6F7E6E78932F"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389116&GUID=04864EB1-59BC-4FB5-A32E-DF2EBF4FBB2A"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389206&GUID=B2A5BBC4-5CC7-453D-95C7-783FD7F76BD5"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388908&GUID=E8AB9DB7-B9F8-4D4A-B9B2-B85D897E26AD"
+seq = 3
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388602&GUID=F1A8372B-C1D1-439E-9B43-C0DE142A3263"
+seq = 4
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388874&GUID=BB7D4C59-EB3E-449A-976E-62653538DA75"
+result = "Pass"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388122&GUID=96FE45CC-2D3D-4531-B505-1B68330F7E44"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388543&GUID=2087ED2A-3F90-4092-8CA2-098D32EA8B4D"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388544&GUID=4DE7DD15-4138-4344-A172-E8A61713E24D"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387932&GUID=03E288C0-CC7A-4E49-A55F-60A4993B33B6"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387933&GUID=E98DCC20-A265-4F04-A825-9A33D2785328"
+result = "Pass"
+seq = 10
+
+[[roll_calls]]
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389206&GUID=B2A5BBC4-5CC7-453D-95C7-783FD7F76BD5"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

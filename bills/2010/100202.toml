@@ -1,0 +1,59 @@
+committee = "Committee of the Whole"
+file_created = "2010-03-25"
+file_number = "100202"
+file_year = "2010"
+index_terms = ["ANTI-OBESITY TAX CREDIT"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by providing for the "Anti-Obesity Tax Credit," under which qualifying businesses can receive a credit against the Business Privilege Tax for engaging in certain practices to curb obesity among consumers, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234344&GUID=14A6D24D-34BD-4166-815A-72DECB3E32B2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386730&GUID=69C3ECAB-7864-417D-AD65-6C19139D526D"
+seq = 0
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2010-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386785&GUID=1FC86D68-2382-493F-B672-9A724AE39E61"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386768&GUID=18CABA0C-4385-4EDA-9D2A-E62197D41345"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386769&GUID=09EE8FB0-E64A-4F94-A912-5F3A93D2B5AA"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

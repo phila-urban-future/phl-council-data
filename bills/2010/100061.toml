@@ -1,0 +1,64 @@
+committee = "Committee on Law and Government"
+file_created = "2010-02-04"
+file_number = "100061"
+file_year = "2010"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to The Philadelphia Home Rule Charter to create the position of Chief Information Officer, a member of the Mayor's Cabinet who shall direct an office to be known as the Division of Technology, and authorizing the appropriate officers to publish notice and to make arrangements for the special election."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234203&GUID=A1000E41-1D84-41BA-8F77-69B03B806CE5&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386100&GUID=9572F8D8-3029-4ECE-A82C-EDFAB57BB726"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386101&GUID=7B379AEF-3B44-49BD-99CD-D38838592455"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 5

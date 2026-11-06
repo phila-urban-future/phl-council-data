@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2010-03-11"
+file_number = "100167"
+file_year = "2010"
+final_action = "2010-03-11"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Calling on the Board of Revision of Taxes and the agencies that will replace the BRT if the voters of Philadelphia abolish it, to adopt regulations authorizing a property owner who is appealing an assessment to request an in-person inspection of the outside and inside of his or her property as part of the appeal process; and providing that a property owner who refuses to permit inspection of the inside of his or her property by an assessor shall be precluded from appealing the pending assessment of that property."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234309&GUID=C5E1E086-0340-4FD2-947E-20E037FC4D71&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386511&GUID=61AE1791-740D-4F23-9C3B-41ED1DA0C585"
+result = "Pass"
+seq = 0
+tally = "15:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386512&GUID=71BD2499-0033-4BEA-9622-5E822C36E08C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386513&GUID=C7F8762F-8208-418B-8E61-63DAA6717696"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386511&GUID=61AE1791-740D-4F23-9C3B-41ED1DA0C585"
+tally = "15:1"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 10

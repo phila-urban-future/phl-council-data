@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2010-03-25"
+file_number = "100207"
+file_year = "2010"
+final_action = "2010-03-25"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing, honoring and celebrating Dr. Craig B. Thompson and Dr. Joseph Straton for their admirable medical research with the Philadelphia Eagle DeSean Jackson's Foundation for Pancreatic Cancer."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234349&GUID=31B8C783-9633-470D-8DF3-022320A10956&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386757&GUID=91423D4D-4A84-46D5-ADA5-00EE6C58E1BD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386758&GUID=3CD18A8A-E4EC-45F4-91BB-46BF73E5D75A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386759&GUID=9AEDE82E-B338-4939-860A-00CBEF1E4737"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1

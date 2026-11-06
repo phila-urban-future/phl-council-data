@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2010-01-28"
+file_number = "100039"
+file_year = "2010"
+final_action = "2010-01-28"
+index_terms = ["TOWING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 090691-AA, entitled "An Ordinance amending Section 9-605 of The Philadelphia Code, entitled 'Towing,' and Section 12-2405, entitled 'Removal or Immobilization of Parked Vehicles; Notice,' to prohibit the towing of vehicles identified as reported stolen unless an attempt has been made by the Police to give the vehicle owner an opportunity to recover the vehicle before the vehicle is towed; and adding Section 10-839 to require the reporting of stolen vehicles to the Police; all under certain terms and conditions," for the purpose of reconsiderat"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234181&GUID=3C69C0B7-EBCE-4845-BB86-496B3F50326C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385942&GUID=07B84583-34D1-4992-BD97-23F80E81E70B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385943&GUID=446716F2-2929-42AC-9BA5-ADCB3C3DB4E1"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385945&GUID=1B5EF98D-0D17-4B75-B1AB-0A347E0682B6"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 10 (inferred from title)"
+src = "inferred"
+title_num = "10"
+
+[[code_sections]]
+section_ref = "Title 12 (inferred from title)"
+src = "inferred"
+title_num = "12"
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

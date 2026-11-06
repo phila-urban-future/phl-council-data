@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-06"
+file_number = "100323"
+file_year = "2010"
+final_action = "2010-05-06"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-seventh Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234465&GUID=57CD96E6-1AB8-46E7-906B-60CEDD6ED651&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387657&GUID=BBF60C57-7CA5-4965-BF20-CECEFCFCA2A6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387669&GUID=B6BFFE51-6994-4467-8BB2-FF84124AA05F"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387670&GUID=BD1F6A71-AB07-40FB-9F89-DE84965AD8F7"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387671&GUID=9B3DFA58-7AD9-4FCC-A166-9A6F68782137"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

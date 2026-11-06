@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2010-02-12"
+file_number = "100084"
+file_year = "2010"
+final_action = "2010-02-12"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = """Approving the University of Pennsylvania's Proposed Revision to its Institutional Development District Master Plan Pursuant to Chapter 14-1107(c) of The Philadelphia Code Relating to, "Zoning and Planning.""""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234226&GUID=66B5030F-3C43-4D86-AF33-2025A8AE244A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386168&GUID=B5FFFAA6-BB0E-4120-87E9-71356C9F1425"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386169&GUID=C65B94FE-1196-47DB-81BB-84355D01E004"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386170&GUID=BBB7BE08-5E52-4334-923A-299F32F91E5B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

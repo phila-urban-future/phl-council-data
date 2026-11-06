@@ -1,0 +1,161 @@
+committee = "Committee on Finance"
+file_created = "2010-04-08"
+file_number = "100223"
+file_year = "2010"
+final_action = "2010-06-17"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by creating the "Philadelphia Internship Tax Credit," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234365&GUID=3CCB7F3F-5D7E-4DE3-A078-3F1040E4C422&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389093&GUID=FF5B429D-6964-456F-9646-A455C160F224"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388950&GUID=E53D0946-5BD2-4DF2-A1A4-31E7AE5E3A23"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388650&GUID=D3010BAA-DDBF-4A92-8C50-D491FC49676F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388865&GUID=B90F9216-C6D5-40BE-882A-C181FC8108E1"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388866&GUID=DD0E197B-0525-426C-9A54-40D67515360A"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388889&GUID=5B7AF37F-8DA5-4FE6-8E3C-68C4BF81F0E4"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388119&GUID=A33007FF-169A-4EA9-95F6-3DCA0C69AF62"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388536&GUID=E9D0EAAB-5B6C-4303-B0AC-ADF1507E6EDA"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388537&GUID=1145518E-A030-4B98-9C66-19FA13A27DDE"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2010-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388538&GUID=0D02F1C5-2EA9-47EF-9106-50283801D81B"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386910&GUID=0C7F60EF-CCC3-469E-9754-6F717801B6FF"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386911&GUID=D3DC0F89-2E01-4D17-AD79-4F64B489C564"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388950&GUID=E53D0946-5BD2-4DF2-A1A4-31E7AE5E3A23"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4

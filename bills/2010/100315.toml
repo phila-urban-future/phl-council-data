@@ -1,0 +1,71 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-06"
+file_number = "100315"
+file_year = "2010"
+final_action = "2010-05-06"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Welcoming the new owners of the Philadelphia Inquirer and Daily News."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234457&GUID=2A3A254A-0D54-4251-B9E1-3749056A6DAE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387623&GUID=BD0DDF95-DE3C-4E57-9500-C31F94AEAE0D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387624&GUID=430F437D-739C-40EC-8DC5-F0069A4E2756"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387625&GUID=7D3A901E-30F8-44E0-8D55-689E9D00DEBE"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5

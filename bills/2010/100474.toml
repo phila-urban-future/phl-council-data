@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-06-10"
+file_number = "100474"
+file_year = "2010"
+final_action = "2010-06-10"
+index_terms = ["MUNICIPALITIES AUTHORITIES ACT"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 100163-A, entitled "An Ordinance Authorizing the City of Philadelphia to organize an authority to be known as The Philadelphia Energy Authority, pursuant to the terms of the 'Municipalities Authorities Act,' of 2001, June 19, P.L. 287, No. 22, as amended, under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234616&GUID=EA362217-EA84-4BC4-A975-0E4519E1A9ED&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388711&GUID=E1614AA3-E98D-4144-AE6D-E75F9446E430"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388712&GUID=5584A05B-AB40-4332-82E4-F95F229F6F8A"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388714&GUID=683D229A-D2DD-408C-82C8-6402FB79F90B"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

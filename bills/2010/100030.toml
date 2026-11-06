@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2010-01-28"
+file_number = "100030"
+file_year = "2010"
+final_action = "2010-01-28"
+index_terms = ["FEES", "LICENSES"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 090777, entitled "An Ordinance amending Title 9 of The Philadelphia Code, entitled 'Regulation Of Businesses, Trades And Professions,' to eliminate and revise various licensing and enforcement requirements, and to revise fees for various licenses and permits, including with respect to commercial vending activities on streets, telephone booths, newsstands, farmer's markets, solid fuels, garages, parking lots, auto sales lots, auto sales showrooms, valet parking, refuse collection vehicles, self-service laundries, massage businesses, dealers in"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234172&GUID=0FFD98CA-4570-42C2-983D-25217E0F51FA&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385926&GUID=501BE80D-6914-4E06-AC57-071B22AE4C0A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385927&GUID=9B51D44B-A5B8-44D0-BF90-C509B3BA8511"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385928&GUID=F05B86B3-08CB-4781-9EF5-CACCC1505064"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

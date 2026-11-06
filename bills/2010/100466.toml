@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2010-06-10"
+file_number = "100466"
+file_year = "2010"
+final_action = "2010-06-10"
+index_terms = ["KINGSESSING URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Kingsessing Urban Renewal Area, designated as Parcel No. 35 also sometimes identified by respective house number and street address as 2119 Rear South Fifty-eighth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Carolyn Thomas and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234608&GUID=FF2195E2-D110-4363-BCC1-3C5D74AD5793&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388614&GUID=465CE9D3-2734-49D8-BF1F-515F346E8DA8"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388615&GUID=37CB5FE6-B9D0-4631-B777-B3796CBA048B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388616&GUID=18C97B84-B9AF-4913-8CE1-A07735747846"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

@@ -1,0 +1,29 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-20"
+file_number = "100411"
+file_year = "2010"
+index_terms = ["CLERK OF QUARTER SESSIONS", "RETIREMENT CODE"]
+outcome = "died"
+status = "PLACED ON FILE"
+title = 'Transmitting a bill amending Title 2 of The Philadelphia Code, entitled "City-County Consolidation," by abolishing the Office of the Clerk of Quarter Sessions and reassigning its powers, functions and duties; amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," by providing for pension and retirement rights for certain employees of the Office; and making conforming, technical changes to The Philadelphia Code; all under certain terms and conditions, accompanied by an explanatory letter from the Deputy Mayor for Public Safety.'
+type = "COMMUNICATION"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234553&GUID=FEE497C7-49BA-455D-9F97-B10188C9D6AC&Options=Advanced&Search="
+work_kind = "communication"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388231&GUID=2D98BE2E-19C6-418F-BBC8-93E89568F9EF"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[code_sections]]
+section_ref = "Title 22 (inferred from title)"
+src = "inferred"
+title_num = "22"

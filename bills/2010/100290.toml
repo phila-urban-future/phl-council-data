@@ -1,0 +1,45 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2010-04-29"
+file_number = "100290"
+file_year = "2010"
+index_terms = ["JUNK DEALERS"]
+outcome = "died"
+prime_sponsor = "kelly"
+status = "LAPSED"
+title = 'Amending Section 9-613 of The Philadelphia Code, entitled "Junk Dealers," by establishing a license for junk dealers and revising penalties for violations; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234432&GUID=F23BDC8D-3BE2-4DF7-B84D-B0043F22A82C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387464&GUID=97FD6E82-D8AF-447D-9A23-14B61ABC8EBE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387465&GUID=0E3C0922-6A27-446E-B010-AA22E7A7B60A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-613 - Junk Dealers"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

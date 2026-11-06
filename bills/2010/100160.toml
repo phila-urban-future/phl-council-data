@@ -1,0 +1,72 @@
+committee = "Committee on Housing, Neighborhood Development and The Homeless"
+file_created = "2010-03-11"
+file_number = "100160"
+file_year = "2010"
+index_terms = ["COMMUNITY DEVELOPMENT"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Chapter 21-1100 of The Philadelphia Code, entitled "Community Development," by amending Section 21-1105, entitled "City Council Oversight and Plan Approval," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234302&GUID=F365171F-3B03-42D2-B8D7-5EBE1BC71FA0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2010-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388098&GUID=93F47B39-8239-4111-8A32-71422C71D06D"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2010-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388304&GUID=EB55980B-CEB9-4EF5-97D6-2FF20E3B679A"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2010-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388305&GUID=83EEF98F-E773-4A07-AAB6-959FDA739974"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386504&GUID=50AA2950-F584-4F9A-B88F-93376118448F"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386505&GUID=3635065D-2B7F-4F07-9620-0FDB15784022"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "21-1100 - Community Development"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2

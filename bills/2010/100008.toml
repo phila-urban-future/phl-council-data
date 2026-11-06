@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2010-01-28"
+file_number = "100008"
+file_year = "2010"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "died"
+prime_sponsor = "goode"
+status = "LAPSED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements," by amending Section 19-201, entitled "City Depositories," by authorizing the City Treasurer to deposit funds in Advance Bank, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234150&GUID=B540C383-3F8D-438E-AE3D-D757FE3288CE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386004&GUID=793B83AF-0BA8-4DA4-9599-2AF8F46DB657"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386005&GUID=BB8FF92E-0648-42E0-BD99-A9E8B616251A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

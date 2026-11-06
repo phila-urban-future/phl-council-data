@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-06-03"
+file_number = "100450"
+file_year = "2010"
+final_action = "2010-06-03"
+index_terms = ["OLD CITY URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Old City Urban Renewal Area, Unit No. 2 designated as Parcel No. 3, also sometimes identified by house number and street addresses as 149 South Hancock street; authorizing the Redevelopment Authority to execute the redevelopment contract with Igor Frayman and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234592&GUID=11A521D6-0C79-434B-B37E-2D081BFC95A9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388346&GUID=3BA5A6DF-5A30-4A03-ADF9-4BF70FC58A8A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388350&GUID=F3126C94-5CBD-4669-ACE1-714222990ADC"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388351&GUID=A9D8BD76-E432-4038-BB33-110B489B488E"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

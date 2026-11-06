@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-06-17"
+file_number = "100513"
+file_year = "2010"
+final_action = "2010-06-17"
+index_terms = ["REDEVELOPMENT AUTHORITY", "TIOGA URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Tioga Urban Renewal Area, designated as Parcel Nos. 83, 84, 85, 86, 87, 88 & 89 also sometimes identified by house numbers and street addresses for Parcel No. 83 as 2829 North Bailey street, for Parcel No. 84 as 2837 North Bailey street, for Parcel No. 85 as 2920 North Bailey street, for Parcel No. 86 as 3004 North Ringgold street, for Parcel No. 87 as 3149 North Taylor street, for Parcel No. 88 as 2903 North Twe"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234655&GUID=A85C24EC-F646-4C74-8803-C8E96B97FCD4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389047&GUID=7C98C258-9622-4342-8004-AEF20DC7DA73"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389048&GUID=1092CE84-4B7E-48E1-930F-DCFAA1D47F84"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389049&GUID=05F43246-9B88-4949-AD5A-2BFC84EC7479"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

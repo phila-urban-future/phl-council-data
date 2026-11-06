@@ -1,0 +1,137 @@
+committee = "Committee on Rules"
+file_created = "2010-04-08"
+file_number = "100222"
+file_year = "2010"
+final_action = "2010-06-17"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = """To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Hunting Park Avenue, Henry Avenue, Roberts Avenue, and Fox Street; and amending Sections 14-304 and 14-309 of The Philadelphia Code, entitled, respectively, "Area Shopping Center District" and "'C-3' Commercial," by providing for additional permitted uses; all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234364&GUID=F01500D5-3557-478F-A0E9-B9CC1C55413E&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-07-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389189&GUID=577973A0-676F-4B24-AD03-46439FC6D4EB"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388944&GUID=26A9B4CC-65DB-47EB-B181-DC442CE40D55"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388645&GUID=BFD2BBFE-371E-4205-A7A6-722A5A7049B5"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388850&GUID=89F01238-542E-4BAA-93E4-1EA50DB7162F"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388851&GUID=BCB13860-4925-4617-9820-32788C993839"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388882&GUID=E1FA9EE2-B227-45C3-98F8-F11D21C2B5C0"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387883&GUID=EF2F8420-6BBF-4998-B650-F237F216AAC8"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388361&GUID=E2F43760-B092-4574-9484-1D6FCBBC1113"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388364&GUID=87D476C2-45A2-4204-8CA8-3287DC9EB698"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388365&GUID=38B6937D-CB8D-488E-8AAE-7DA043B43A85"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386912&GUID=49821DF1-5E22-4760-BDB7-82CF4CCD2B09"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386913&GUID=DA60AD2C-F01C-4447-93E6-7C327D139A8A"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388944&GUID=26A9B4CC-65DB-47EB-B181-DC442CE40D55"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

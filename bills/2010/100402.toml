@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-20"
+file_number = "100402"
+file_year = "2010"
+final_action = "2010-05-20"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 090580-A, entitled "An Ordinance providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment of The Philadelphia Home Rule Charter confirming Council's power to enact ordinances that (i) require the City, City contractors and recipients of City financial assistance to provide their employees a minimum level of pay and benefits, and/or that require certain or all City contracts to include provisions mandating compliance with such a requir"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234544&GUID=E666BAA2-0D85-47E7-8BE4-38DBC6CC8A0A&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388060&GUID=61B79678-7A83-416D-BBE4-3D50E25B1125"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388061&GUID=51D9FBC1-17E0-4D71-94CC-669BB8253CB8"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388064&GUID=92BC8FA6-2F90-4913-A385-DE4D430893D9"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

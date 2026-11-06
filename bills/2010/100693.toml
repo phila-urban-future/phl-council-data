@@ -1,0 +1,32 @@
+committee = "CITY COUNCIL"
+file_created = "2010-10-21"
+file_number = "100693"
+file_year = "2010"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Honoring and Recognizing Luca Sena, The Penn's View Hotel and Panorama Restaurant on the occasion of their 20th Anniversary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234836&GUID=CE6EE246-5AF8-45C7-BF18-5D88E73A7F63&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "Introduced, Read and Adopted"
+body = "CITY COUNCIL"
+date = "2010-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389546&GUID=6F72A125-0AAD-40F8-9344-02DCC3E3D493"
+result = "Pass"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

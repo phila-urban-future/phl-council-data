@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2010-04-15"
+file_number = "100262"
+file_year = "2010"
+final_action = "2010-04-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Recognizing the importance of both the Pennsylvania Association of Staff Nurses and Allied Health Professionals (PASNAP) and Temple University Hospital, and urging both parties to achieve an agreement that is fair to all parties and that ensures the continuing delivery of quality care for patients."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234404&GUID=227B0934-A7EA-4F70-8555-96DCC7D8FB45&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387111&GUID=B8CAD204-1AC5-45B6-B501-93959ECEEF3B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387112&GUID=5E1C26F7-AE59-44DD-9816-6BD603415C0C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387113&GUID=48CC9499-C98E-42EB-A468-76CC4758BD71"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3

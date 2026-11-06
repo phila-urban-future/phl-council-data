@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2010-11-04"
+file_number = "100765"
+file_year = "2010"
+final_action = "2010-11-04"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 100636, entitled, "An Ordinance authorizing Thomas and Arlene Leschak, owners of Epicure Café, to construct, own and maintain an open-air sidewalk café at 3479 Bowman Street, aka 3401 Conrad Street, under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234908&GUID=EE944FD4-3B42-4F10-AEA4-018FAE2974DA&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389687&GUID=A429D4A4-71E6-46DA-9253-33CEDECFD3C4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389689&GUID=89B1DC0D-E3A6-46EA-9C79-99D330978267"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389690&GUID=09DCC45F-9D09-48F2-B363-88CB7C278BC8"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

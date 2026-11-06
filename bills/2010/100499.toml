@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2010-06-17"
+file_number = "100499"
+file_year = "2010"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = """To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Richmond Street, Cumberland Street, Beach Street, and Schirra Drive; and amending Section 14-304 of The Philadelphia Code, entitled "'C-3' Commercial District," all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234641&GUID=3ACD80A0-60E3-4DAF-8417-7B784A435487&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2010
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389052&GUID=28DE513E-537C-4447-B99A-4DB8EF2E106F"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389060&GUID=FB45E7F0-5A26-41EB-9855-62CFFF241B87"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

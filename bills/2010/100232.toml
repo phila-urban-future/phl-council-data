@@ -1,0 +1,71 @@
+committee = "CITY COUNCIL"
+file_created = "2010-04-08"
+file_number = "100232"
+file_year = "2010"
+final_action = "2010-04-08"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and Celebrating the life, legacy and contributions of George Schwartz, former City Council Member and President."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234374&GUID=983338F8-CCF8-4A0B-AEA2-DDDABD4ED145&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "ADOPTED BY STANDING VOTE"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386915&GUID=23DB742D-30D7-4AEF-96D9-819626757E3A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386916&GUID=5380598A-611B-488D-914A-ECD89392EF6F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386917&GUID=8DDCE830-99B9-45BB-ACD0-516031173386"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5

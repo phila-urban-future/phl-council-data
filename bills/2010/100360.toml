@@ -1,0 +1,140 @@
+committee = "Committee on Law and Government"
+file_created = "2010-05-20"
+file_number = "100360"
+file_year = "2010"
+final_action = "2010-09-30"
+index_terms = ["RETIREMENT CODE"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Title 2 of The Philadelphia Code, entitled "City-County Consolidation," by abolishing the Office of the Clerk of Quarter Sessions and reassigning its powers, functions and duties; amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," by providing for pension and retirement rights for certain employees of the Office; and making conforming, technical changes to The Philadelphia Code; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234502&GUID=FB6BDB59-C9B3-44F3-8AB4-EF14D34F6DDF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-10-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393566&GUID=8F1353CB-4E25-40D7-8D7C-CB24B21DA80B"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389359&GUID=DE348120-8C45-4284-8879-CA5DF1B3C580"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389301&GUID=238CD58F-C2AD-42F8-8199-2AFF4B5F6227"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389320&GUID=EE10343D-0AAF-46AF-993C-3EEE5C5A23E4"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389321&GUID=C4658F15-F2DC-494A-86F1-181EE8A8BB2E"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389323&GUID=569BAAC8-AEC4-499A-89AB-087DD7683A88"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2010-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389202&GUID=23F3FEBA-F2A2-4257-A21A-1D4814F6D816"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2010-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389261&GUID=15AA6C1B-CE84-4818-9F31-7D528F94F34F"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Law and Government"
+date = "2010-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389262&GUID=80144C6F-7A46-4107-811F-C9DAF7002B38"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387936&GUID=568299F2-3FF4-489F-970F-B8B6202C2B42"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387937&GUID=E4B1B277-B41B-40D8-B388-854365842FAA"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[code_sections]]
+section_ref = "Title 22 (inferred from title)"
+src = "inferred"
+title_num = "22"
+
+[[roll_calls]]
+date = "2010-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389359&GUID=DE348120-8C45-4284-8879-CA5DF1B3C580"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

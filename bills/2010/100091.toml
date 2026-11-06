@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2010-02-12"
+file_number = "100091"
+file_year = "2010"
+final_action = "2010-02-12"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Calling for the Planning Commission to investigate and determine means by which the City of Philadelphia can affect the placement of Satellite Dishes and Cable antenna on building facades."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234233&GUID=31082409-D02E-42F0-9F00-3A0BB0D2D92E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386183&GUID=7CB8DD4F-47D6-4CE1-9D48-38B747FC45A2"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386187&GUID=D28815A7-3E18-4A16-B470-6A4255C5C61B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386188&GUID=47DEC50E-B845-4523-8A36-D9F9B96499A7"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

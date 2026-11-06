@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2010-04-29"
+file_number = "100287"
+file_year = "2010"
+final_action = "2010-06-17"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lindbergh Boulevard, 58th Street, Eastwick Avenue (extended), and 61st Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234429&GUID=50DE95E8-438A-4B23-9E40-35EF49B7118A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-06-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389110&GUID=853AC2D9-870A-4656-A027-7FF066ECDE9F"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388945&GUID=FDC0D190-0315-4157-80B2-9F352F42A04F"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388646&GUID=C58C364C-8FD5-4CCA-91DA-11AB42B1F40C"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388849&GUID=487A4A99-0428-4FB1-BA0A-27D9EA4CB87A"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388860&GUID=FB89AF49-FA98-4BD3-BFEE-EC8ABBDBED67"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388881&GUID=A11D12A4-BC7A-4ED0-8A15-6898833EC87E"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387884&GUID=777244E8-00B8-4AA9-B2AF-44D1D9035CCA"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388366&GUID=91740DB1-999E-45BA-A783-A939E3A0C468"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2010-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388367&GUID=EC623D10-8E0B-4F97-8E2C-E9F1A501C242"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387470&GUID=FF15EB32-1B9F-4989-ABB3-0CB5EED77C0C"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387471&GUID=2116CE87-06CF-4E28-B3D3-6C79ED06E459"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388945&GUID=FDC0D190-0315-4157-80B2-9F352F42A04F"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

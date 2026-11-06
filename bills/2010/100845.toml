@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2010-12-02"
+file_number = "100845"
+file_year = "2010"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Amending Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, by providing an opportunity for public comment during Council meetings, and by making other conforming amendments."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234994&GUID=D05A42CB-4439-4FC3-BFF5-9005F86DB583&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390033&GUID=BBF88DF6-FF96-4CA8-AB15-C4B11FF2F531"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2010-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390073&GUID=7FF1F8ED-9591-41C3-9F26-BCD98D569956"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2010-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390201&GUID=9CB47564-A373-4F9C-A7EC-AE3CD1D247D0"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

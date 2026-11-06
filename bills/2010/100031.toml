@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2010-01-28"
+file_number = "100031"
+file_year = "2010"
+final_action = "2010-01-28"
+index_terms = ["BUILDING CODE"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 090841, entitled "An Ordinance amending Title 4 of The Philadelphia Code, entitled 'The Philadelphia Building Construction and Occupancy Code,' by adopting the '2009 Pennsylvania Uniformed Construction Code,' through adoption of the 2009 edition of certain International Codes as published by the International Code Council, with amendments thereto, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234173&GUID=6DE4C196-5BC5-44B1-BEAF-DBDCB1AD6624&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385933&GUID=7B915755-7E6A-4529-82D8-D5475E5C5AFD"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385934&GUID=7B17BAD0-27F9-4608-8A37-3649A5686F3B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385935&GUID=CF752821-15E4-462C-AD44-810D1D4984DB"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

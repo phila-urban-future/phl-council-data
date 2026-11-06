@@ -1,0 +1,107 @@
+committee = "CITY COUNCIL"
+file_created = "2010-02-12"
+file_number = "100083"
+file_year = "2010"
+final_action = "2010-02-12"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Congratulating the New Orleans Saints on winning the 2010 Super Bowl."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234225&GUID=1DC19376-78D8-4FE4-88DD-D38CFF411414&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386156&GUID=244C77BA-DD3F-4F31-9856-36BC589E3F43"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386157&GUID=D3AD2587-66C1-4433-8F2F-A2FB6CAF5EC7"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386161&GUID=C35431ED-1340-4014-AB98-6BB39C234E74"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 11

@@ -1,0 +1,39 @@
+committee = "Committee on the Environment"
+file_created = "2010-06-10"
+file_number = "100461"
+file_year = "2010"
+index_terms = ["STREET PAVING"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Section 11-505 of The Philadelphia Code, entitled "Sidewalk Paving and Other Improvements by Property Owners," by providing further specifications for sidewalk paving, in particular, requiring the use of Modular Pedestrian Pavement Systems when the City enters into contracts to pave sidewalks, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234603&GUID=622EA8C1-18C0-4ECC-9825-6AE8186A7640&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388612&GUID=88A4B053-90CA-4E68-867F-1DBE58BE5936"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388613&GUID=7BE81827-182E-4B68-B018-C2A1937FAB3C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "11-505 - Sidewalk Paving and Other Improvements"
+src = "legistar"
+title_num = "11"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

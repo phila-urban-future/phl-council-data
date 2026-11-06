@@ -1,0 +1,86 @@
+committee = "Committee of the Whole"
+file_created = "2010-03-25"
+file_number = "100198"
+file_year = "2010"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Section 19-1301 of The Philadelphia Code, entitled "Real Estate Taxes," by revising the real estate tax rate, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234340&GUID=AB1ADFAC-8FFC-4E0E-8B5C-BCDB2A1057AF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387205&GUID=7CADC031-D95E-454E-8BB1-74946EABF3C3"
+seq = 0
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2010-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387336&GUID=B8276AD4-D17D-4814-854F-B2BFEF33EB58"
+seq = 1
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387481&GUID=908CE249-94FF-4883-B0BB-27587FC44863"
+seq = 2
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386731&GUID=B49CCED6-7ED2-49C3-ACA6-FA20D8E26305"
+seq = 3
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2010-04-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386784&GUID=EC5D5237-3970-4EBD-A810-153E856E0E8F"
+seq = 4
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386766&GUID=C0B7C637-A0F7-45EC-8ACB-1D396E4E1DDE"
+seq = 5
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386767&GUID=64A4065B-80F0-487F-9B2D-45E2A60C09A7"
+result = "Pass"
+seq = 6
+
+[[code_sections]]
+section_ref = "19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

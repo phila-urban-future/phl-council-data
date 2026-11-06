@@ -1,0 +1,50 @@
+committee = "Committee on Finance"
+file_created = "2010-02-25"
+file_number = "100099"
+file_year = "2010"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Section 19-1303(3) of The Philadelphia Code, entitled "Authorization to Offer Exemptions from Real Estate Taxes on Improvements to Deteriorated Industrial, Commercial or Other Business Properties," by providing for additional abatements in certain depressed areas of the City, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234241&GUID=C7896A89-5D8F-4B87-8377-84089D920019&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386304&GUID=E6F09372-FE3C-427B-B1E5-A988041DA7BE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386308&GUID=D4B4B7F2-7E11-4A99-B764-411B51631140"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

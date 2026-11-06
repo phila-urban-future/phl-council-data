@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2010-06-17"
+file_number = "100500"
+file_year = "2010"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Title 2 of The Philadelphia Code, entitled "City-County Consolidation," by providing that a Sheriff shall no longer be elected, by abolishing the Office of the Sheriff, and by reassigning the powers, functions and duties of that Office to other City agencies; providing for submission of such amendment for the approval or disapproval of the qualified electors of the City of Philadelphia; fixing the date of a special election for such purpose; prescribing the form of ballot question to be voted on; authorizing the appropriate officers to publish notice and to make arrangements for the s'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234642&GUID=B0AAA288-38BB-4977-9AA6-25078AA91B72&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389058&GUID=6BAA1A8B-8EFE-49A4-8C98-02A706B48CD7"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389059&GUID=0807EAA7-0405-4FEE-BED9-A6544823948B"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

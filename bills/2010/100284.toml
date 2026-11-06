@@ -1,0 +1,136 @@
+committee = "Committee of the Whole"
+file_created = "2010-04-29"
+file_number = "100284"
+file_year = "2010"
+final_action = "2010-05-20"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ENACTED"
+title = 'Amending Section 19-1301 of The Philadelphia Code, entitled "Real Estate Taxes," by revising the real estate tax rate, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234426&GUID=8348CAD9-F56B-4D55-A6FA-825B84C32A97&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388142&GUID=85657C38-2475-4ACE-8FA8-5B0E754530E8"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388036&GUID=FD1E62BB-9D96-40A0-B764-485708BB4520"
+result = "Pass"
+seq = 1
+tally = "11:5"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387782&GUID=A7464E32-2FB1-4E3F-952E-27DC9CD4E5C9"
+seq = 2
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387393&GUID=E4F1142C-ECA4-46A7-92D9-26D86E7EA3CD"
+seq = 3
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387732&GUID=2DFE7719-5DDD-4351-999B-4DC32BF78CCE"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387847&GUID=2226690D-6542-4625-A8F1-0797B8030217"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387848&GUID=A8B9203B-2B41-4221-9841-25DB97476166"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387863&GUID=99B83390-C454-45AF-8E26-F65935281262"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387733&GUID=D8402427-8312-4934-B861-5E4D08BF7ED0"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387734&GUID=6BBC73C4-96A8-467C-9C71-658BC3A71315"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387455&GUID=B12978EA-09EF-4421-BBFC-CFA657A4AEAD"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387459&GUID=1C31EC78-43CE-4E77-8E55-CC240F414E12"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "19-1301 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2010-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6388036&GUID=FD1E62BB-9D96-40A0-B764-485708BB4520"
+tally = "11:5"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Nays"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Nays"
+miller = "Ayes"
+o_neill = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

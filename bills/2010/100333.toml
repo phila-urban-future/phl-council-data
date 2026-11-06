@@ -1,0 +1,39 @@
+committee = "Committee on Law and Government"
+file_created = "2010-05-13"
+file_number = "100333"
+file_year = "2010"
+index_terms = ["PROCUREMENT"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = """Amending Chapter 17-100 of The Philadelphia Code, entitled "Procurement Contracts," by providing for the City's reimbursement of a vendor's cost to retrofit vehicles to comply with City bid specifications mandating reduced diesel emissions, under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234475&GUID=8FB7B385-412D-48B0-AF14-84023FB12097&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387822&GUID=7B8A6BFC-79D9-46A7-BDB1-74F7C6F20405"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387823&GUID=DD810D5D-E7C7-4537-AB65-FB8CBE2641E6"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "17-100 - Procurement Contracts"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

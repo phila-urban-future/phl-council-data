@@ -1,0 +1,136 @@
+committee = "Committee on Rules"
+file_created = "2010-02-25"
+file_number = "100096"
+file_year = "2010"
+final_action = "2010-04-22"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 59th Street, Lancaster Avenue, 62nd Street, Woodbine Avenue, and Upland Way."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234238&GUID=B9957B87-D6F4-4149-B286-578B783707A3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387369&GUID=D45BB183-0637-4CE1-A8B6-BCA66B3418B3"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387245&GUID=A9A3E0B5-FB51-4158-9FDC-91CEB31164EF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387048&GUID=A871D333-DEB1-4398-9690-EDF34164EDA2"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387122&GUID=ED7F63B1-CBDC-4AC8-93EE-CDB0C43E65CB"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387123&GUID=E82A168F-ECCA-4A91-B6DA-A01758DB3A72"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-04-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387152&GUID=C8F794BE-C28F-4E0D-B40C-A1847C7C0E2D"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2010-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386601&GUID=DAF903A8-48EB-4C12-B177-AFF15F18313C"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2010-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386958&GUID=3B0DD0BE-B7E1-49B7-A44A-9E3689701CBE"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2010-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386959&GUID=04B11030-0B10-473B-9B9D-AE22CD7E7F71"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2010-04-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386960&GUID=F60CD006-86D4-4717-A86A-AE6CA24D856A"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386273&GUID=8182A742-6F56-48B3-946D-E380FE0573A9"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386300&GUID=C0562C8B-4C03-4040-A6C5-319749DADB86"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2010-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387245&GUID=A9A3E0B5-FB51-4158-9FDC-91CEB31164EF"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

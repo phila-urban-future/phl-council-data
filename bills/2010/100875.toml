@@ -1,0 +1,44 @@
+committee = "Committee on Public Safety"
+file_created = "2010-12-16"
+file_number = "100875"
+file_year = "2010"
+index_terms = ["POLICE ADVISORY COMMISSION"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Chapter 21-1200 of The Philadelphia Code, entitled "Police Advisory Board," by providing additional requirements for issuing annual reports and responding to complaints, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235023&GUID=5DF4700B-2C3A-462C-B540-E62E052BC969&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2010-12-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390404&GUID=C1327B12-70B4-4FA2-BDDB-380A5DDCB9BB"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "21-1200 - Police Advisory Board"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

@@ -1,0 +1,123 @@
+committee = "CITY COUNCIL"
+file_created = "2010-09-16"
+file_number = "100539"
+file_year = "2010"
+final_action = "2010-10-21"
+index_terms = ["TOWER CRANES"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Section 9-3300 of The Philadelphia Code, entitled "Erection, Use and Inspection of Tower Cranes," by revising the certification requirements for the operation, signaling and rigging of tower cranes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234682&GUID=F97E25D5-1B24-46B2-847E-90600970DB36&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389638&GUID=794162CE-BD83-4AA5-B5D6-F69F8FBE8A36"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389416&GUID=F04D913A-ED22-4E96-84F3-DBC0F0D9C5AB"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389508&GUID=4C39FB0D-460A-4443-B200-140DA07974EB"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389406&GUID=E5F15947-4DD5-417D-8166-804C3C53518A"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389407&GUID=4101FB16-620F-4F7B-B6E4-D0F9D62D76DB"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389412&GUID=B1C7775A-C0A4-42B5-8CDE-77B1BD9EFF47"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2010-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389305&GUID=2F16C084-F69D-4160-B877-04EA969B5C5D"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Licenses and Inspections"
+date = "2010-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389377&GUID=F8687F2F-9CAD-4245-B95A-8C3C1A09D5FC"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Licenses and Inspections"
+date = "2010-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389378&GUID=06DC44D3-ECC2-4DD2-8403-ABAEEFE178AC"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389218&GUID=F2D78749-8F3E-453B-BB1A-37EA8EACB65B"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[roll_calls]]
+date = "2010-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389508&GUID=4C39FB0D-460A-4443-B200-140DA07974EB"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

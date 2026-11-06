@@ -1,0 +1,142 @@
+committee = "Committee of the Whole"
+file_created = "2010-03-04"
+file_number = "100136"
+file_year = "2010"
+final_action = "2010-03-25"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = 'Amending Chapter 19-3500 of The Philadelphia Code, entitled "General Acute Care Hospital Assessment," by clarifying its applicability to High Volume Medicaid Hospitals, by revising due dates, by making changes to conform to amendments to State law, and making technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234278&GUID=6629B95A-1D45-40F8-B6B0-A1D63D50870D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2010-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386855&GUID=0F915832-79C3-4E39-8668-BD990BBF4AC5"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386584&GUID=8520B9C1-9CE6-4E4A-8626-A164551C3475"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386723&GUID=9926D3AC-166E-4580-8808-ECB3426385C0"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386633&GUID=40405722-712B-4A8D-B738-9BA3BBA252FE"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2010-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386634&GUID=54356965-520D-4B37-98E1-ADE1F3EA7C14"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2010-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386651&GUID=C98612C4-97E2-4402-8677-6C69264D58E5"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386387&GUID=00FBB3FE-38DB-45CF-B551-56062AB60F7A"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2010-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386576&GUID=D3618F83-0754-4235-ADDF-BE49427C28DF"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2010-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386577&GUID=EA4C1929-0B93-4471-8364-834B6C71574C"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2010-03-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386578&GUID=5B402DB2-552B-4F45-B059-34FDD993181B"
+seq = 9
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386429&GUID=205B619B-2035-4059-80AE-8E9BEE235B36"
+seq = 10
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386440&GUID=2AC91E52-E3A2-4E65-9BA2-E90476F6A108"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2010-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386723&GUID=9926D3AC-166E-4580-8808-ECB3426385C0"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

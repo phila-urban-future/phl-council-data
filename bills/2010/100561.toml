@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2010-09-16"
+file_number = "100561"
+file_year = "2010"
+final_action = "2010-09-16"
+outcome = "passed"
+prime_sponsor = "greenlee"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 100267-A, entitled "An Ordinance Amending Section 9-703 of The Philadelphia Code, entitled 'Special Assembly Occupancies,' by imposing various requirements on promoters of events at special assembly occupancies; all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234704&GUID=6E468D6C-06FA-4455-B303-791A0675017D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389266&GUID=7C32AEC8-E250-4C4C-B8D5-C000E9D2EE4D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389274&GUID=4E194057-35DF-4EC5-BE69-918940D83081"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-09-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389275&GUID=5610C6CB-AC6E-4FA2-817B-548F92B6D909"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0

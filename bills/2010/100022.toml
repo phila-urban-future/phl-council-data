@@ -1,0 +1,60 @@
+committee = "Committee of the Whole"
+file_created = "2010-01-28"
+file_number = "100022"
+file_year = "2010"
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "Confirming the appointment of Kenya Mann, Esq., as a member of the Board of Ethics, to serve in the term ending November 16, 2013."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234164&GUID=605B0483-D03C-4526-85CE-24730D2B7D90&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2010
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2010-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386235&GUID=59DD1912-79F1-4CD4-9EB6-E4DC12D34298"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2010-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386445&GUID=7FD7602A-558C-49C1-B3AF-99F4AD5DDA0B"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2010-03-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6386446&GUID=A203C730-131A-492A-8A48-62E8855E3536"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385989&GUID=71ECFF8C-ADE5-4D1D-9B8E-76496B882AE5"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-01-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385990&GUID=350D3394-3ADC-45E0-85A5-BBD55037ABF6"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

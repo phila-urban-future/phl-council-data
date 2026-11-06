@@ -1,0 +1,126 @@
+committee = "CITY COUNCIL"
+file_created = "2010-05-06"
+file_number = "100319"
+file_year = "2010"
+final_action = "2010-05-06"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Urging the City of Philadelphia to divest all business from the State of Arizona, until it repeals SB 1070, its discriminatory law targeting immigrants."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234461&GUID=87FA7EB5-D95E-42D0-AE33-1C5ED2F34E5D&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2010
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387651&GUID=0ED04725-1E4B-4F8A-AC16-4ABABEDCC6C6"
+result = "Pass"
+seq = 0
+tally = "14:3"
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387652&GUID=E090837E-C0C4-4A74-AB5C-9FD6C674D791"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2010-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6387651&GUID=0ED04725-1E4B-4F8A-AC16-4ABABEDCC6C6"
+tally = "14:3"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Nays"
+miller = "Ayes"
+o_neill = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 11

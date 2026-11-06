@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2010-10-07"
+file_number = "100651"
+file_year = "2010"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = """Amending Chapter 16-600 of The Philadelphia Code, entitled "Redevelopment Proposals and Contracts," by setting forth certain additional requirements for Council's approval of redevelopment proposals and redevelopment contracts submitted to Council for approval under the provisions of the Urban Redevelopment Law, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234794&GUID=E8D3E637-A1FA-4AA9-AAF0-BFA0FA67F0DB&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2010
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2010-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6389429&GUID=52D9AF20-003E-4E32-A490-08BC880819B1"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
