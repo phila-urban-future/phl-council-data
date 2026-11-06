@@ -51,6 +51,21 @@ type = 'boolean'
 type = 'string'
 format = 'uri'
 
+[gitsheet.schema.properties.versions]
+description = 'Legistar version numbers of the bill, in Legistar order.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.attachments]
+description = 'Every file Legistar attaches to the bill (certified copy, amended versions, exhibits, maps), in Legistar order.'
+type = 'array'
+
+[gitsheet.schema.properties.attachments.items]
+type = 'object'
+required = ['name', 'url']
+additionalProperties = false
+properties = { name = { type = 'string' }, url = { type = 'string', format = 'uri' } }
+
 [gitsheet.schema.properties.sections_amended]
 description = 'Code section headings the bill reprints.'
 type = 'array'
