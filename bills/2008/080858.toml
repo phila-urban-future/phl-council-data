@@ -1,0 +1,130 @@
+committee = "Committee of the Whole"
+file_created = "2008-11-06"
+file_number = "080858"
+file_year = "2008"
+final_action = "2008-12-04"
+index_terms = ["FEES"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Title 6 of The Philadelphia Code ("Health Code") by revising permitting provisions and license and permit fees related to asbestos work, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233074&GUID=F64381D4-BCB7-4ECF-98ED-E1C3E8F65B7A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2008-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380427&GUID=C90FBAC2-62DA-44DE-A61E-C54B209DEFB6"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380094&GUID=46D17C9A-B032-48CD-952A-014BD932EB4C"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380210&GUID=3CA4B1EB-9258-4E5F-81A8-A9FE0FE7582A"
+result = "Pass"
+seq = 2
+tally = "16:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380043&GUID=CC2460EA-2650-4D31-95C4-D97C3BB91A71"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380044&GUID=138DB78F-5959-4603-A236-74A70467CC7D"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380071&GUID=13D6876C-0C26-4B0D-9347-EF13C01C5699"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379724&GUID=D1887F6F-4328-42BF-8FF7-2D95D46BD7BE"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379954&GUID=6E67D1EA-6F2A-4BEA-B03D-681ABD551B98"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379955&GUID=5E6AD39E-662B-4FEF-A0C7-80777A3C5B70"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379738&GUID=353DD4ED-4893-4CC1-BFFA-CDB13ED42481"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379789&GUID=E34F2734-EF7B-4546-850C-2672A781AEC3"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "6-600 - Asbestos Projects, 6-602 - Licenses, Title 6 - HEALTH CODE"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380210&GUID=3CA4B1EB-9258-4E5F-81A8-A9FE0FE7582A"
+tally = "16:1"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

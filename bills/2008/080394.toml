@@ -1,0 +1,46 @@
+committee = "Committee of the Whole"
+file_created = "2008-04-10"
+file_number = "080394"
+file_year = "2008"
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = "Declaring the Council of the City of Philadelphia's intention to eliminate funding to the First Judicial District of Pennsylvania within the next four-year period and urging the Pennsylvania General Assembly to carry-out its constitutionally-mandated and court-ordered responsibility to fund the First Judicial District, as mandated by the Supreme Court of Pennsylvania."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232608&GUID=D340807B-5ECC-477F-A4A3-135ED465AC0B&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377207&GUID=DB616188-CDB5-420A-8371-78282AD7F7FA"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377208&GUID=E16C1C63-2278-4FE2-A210-F20FFF73194B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377209&GUID=BAB33A15-8370-4826-BD48-A0484FD025B8"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 1

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2008-05-01"
+file_number = "080448"
+file_year = "2008"
+final_action = "2008-05-01"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Recognizing April as Community College Month in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232662&GUID=373FDE11-F9F8-4E8C-BD42-0E79515FBBCE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377612&GUID=F1AAC396-581F-4813-9D02-F6ED98B083C0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377613&GUID=80EBFDF9-0A33-41BF-B602-8472E1DA0C23"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377614&GUID=6D35DD78-A18F-40D2-AFE4-7E8320E46040"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

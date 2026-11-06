@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2008-09-25"
+file_number = "080731"
+file_year = "2008"
+final_action = "2008-09-25"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-sixth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The P"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232947&GUID=35A356D3-D3A8-4FC8-AFEE-91D1C026BF88&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379094&GUID=0E26210A-864C-4782-9833-E97D9C197425"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379113&GUID=7D5118C6-A015-450F-958B-C29E7CD89A7C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379114&GUID=E9FF9944-749F-4D48-9FC4-BD98FA92F09B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

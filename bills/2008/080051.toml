@@ -1,0 +1,83 @@
+committee = "CITY COUNCIL"
+file_created = "2008-01-24"
+file_number = "080051"
+file_year = "2008"
+final_action = "2008-01-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Celebrating the life of Nelson Williams and honoring his contribution to the Wynnefield community and to Philadelphia youth."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232264&GUID=083A9515-C60C-4541-ACF6-6D6DC09E2639&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375439&GUID=53D32851-429A-43CA-B9F4-7E868BBA0583"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375440&GUID=9AC2376D-9DAD-46F4-94BF-6A7B4901F40C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375441&GUID=2DCBC0EB-5DBD-4A1B-85A3-14D7B34F1427"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 7

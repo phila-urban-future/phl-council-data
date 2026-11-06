@@ -1,0 +1,34 @@
+committee = "Committee of the Whole"
+file_created = "2008-04-10"
+file_number = "080379"
+file_year = "2008"
+index_terms = ["FIRST JUDICIAL DISTRICT", "OPERATING BUDGET"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Bill No. 080156, entitled "An Ordinance adopting the Operating Budget for Fiscal Year 2009," by eliminating funding to the First Judicial District of Pennsylvania.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232593&GUID=06B3BFB3-0458-40F5-B488-387F1BE0A09B&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377178&GUID=6F26740F-A7F0-4692-ACCB-971D97ADF034"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377179&GUID=7527C078-CA12-4ABB-939C-BC9A1A8C649E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0

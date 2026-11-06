@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2008-10-23"
+file_number = "080797"
+file_year = "2008"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = "Amending Section 19-2604, relating to tax rates, credits and alternative tax computation for the business privilege tax, by providing that a portion of the tax based upon gross receipts may be taken as a credit against the tax based upon net income, and making technical amendments to Section 19-1506 of The Philadelphia Code, relating to credits against the wage and net profits tax, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233013&GUID=E0C72239-91BE-4FBF-AFFD-89B613E752C6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379505&GUID=ABD86EAD-FDA0-4DF8-A08E-8495731DED41"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379506&GUID=8F00F38C-89B9-4D41-9DE3-1F2972D8968E"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2604 - Tax Rates, Credits, and Alternative Computation"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2

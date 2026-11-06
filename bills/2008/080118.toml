@@ -1,0 +1,128 @@
+committee = "CITY COUNCIL"
+file_created = "2008-02-04"
+file_number = "080118"
+file_year = "2008"
+final_action = "2008-02-04"
+index_terms = ["DIVERSITY PLANS", "PENNSYLVANIA CONVENTION CENTER AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Approving Diversity Plans for certain labor unions pursuant to Bill No. 070994-A (approved December 21, 2007), which authorized, under certain terms and conditions, the execution of an agreement among the Commonwealth, the Pennsylvania Convention Center Authority and the City for the Convention Center expansion project."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232331&GUID=5BB1ED4C-E6C3-4674-9953-DA27BA882F90&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375572&GUID=6790D867-61AA-4394-B3CF-31508B132B25"
+result = "Pass"
+seq = 0
+tally = "11:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375573&GUID=02E549C4-90C8-40DD-A557-0E43A4D7C396"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375574&GUID=841C4184-7A7A-40C8-9800-8C9FFF36F999"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375572&GUID=6790D867-61AA-4394-B3CF-31508B132B25"
+tally = "11:1"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Absent"
+goode = "Nays"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Absent"
+kenney = "Absent"
+krajewski = "Absent"
+miller = "Ayes"
+o_neill = "Absent"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 10

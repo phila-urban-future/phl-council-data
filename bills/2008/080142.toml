@@ -1,0 +1,40 @@
+committee = "Committee on Finance"
+file_created = "2008-02-07"
+file_number = "080142"
+file_year = "2008"
+index_terms = ["GAMBLING"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = "Declaring that certain areas of the City, specifically the area bounded by Delaware Avenue, Shackamaxon Street (Extended), the Delaware River, and Ellen Street (Extended) and the area bounded by Christopher Columbus Boulevard, (former) Reed Street, the Delaware River, and Tasker Street (Extended), as a result of the extraordinary act of the Pennsylvania Gaming Board in granting gaming licenses to those particular sites, are no longer found to be deteriorated under §19-1303(3) of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232355&GUID=F5041A4A-FABE-45EA-AE3A-9758A92BA749&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375664&GUID=E911819B-EB72-4736-AA38-19D8535A060A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375665&GUID=EE04C5C2-0BFC-489A-A97C-3A245C4AB46E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2

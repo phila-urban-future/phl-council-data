@@ -1,0 +1,133 @@
+committee = "CITY COUNCIL"
+file_created = "2008-12-04"
+file_number = "080939"
+file_year = "2008"
+final_action = "2008-12-04"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Urging Mayor Nutter to delay closing any City libraries to allow time for further analysis of the issue, to secure alternative funding sources, and to explore operational and administrative alternatives that would allow the Free Library of Philadelphia to maintain a physical presence at all of its current locations and authorizing the Committee on Education to hold hearings regarding the proposed library branch closures and alternatives thereto."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233155&GUID=163AF24B-D4C3-4B3E-BFDC-190620E89740&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380390&GUID=8397620B-3792-4CDB-A8ED-8D9FE76ABBBA"
+result = "Pass"
+seq = 0
+tally = "12:5"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380391&GUID=4F113EB4-D7C7-4E37-B864-64F20DEA379B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380392&GUID=8E1B3D20-A178-4618-B410-F7B6340D05B9"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380390&GUID=8397620B-3792-4CDB-A8ED-8D9FE76ABBBA"
+tally = "12:5"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Nays"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Nays"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Nays"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 11

@@ -1,0 +1,87 @@
+committee = "CITY COUNCIL"
+file_created = "2008-10-16"
+file_number = "080784"
+file_year = "2008"
+final_action = "2008-10-23"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Amending Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, by adding procedures for Council's consideration of bills that authorize the City to acquire, convey or lease to a third party any interest in real estate that includes park or recreation land or facilities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233000&GUID=5854A552-B288-46A7-BEC9-110B0AA1B3AF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379322&GUID=D10D1AE2-293A-45BC-869E-741436EA4BCA"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379374&GUID=BCAC4D10-FFD8-4A3C-984E-8AA802EC452B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S CALENDAR"
+body = "CITY COUNCIL"
+date = "2008-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379200&GUID=05FF4B7F-132F-46D5-BA8A-3878E7609ABA"
+seq = 2
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379296&GUID=345EF11D-8BEC-48A4-9811-A852A4726A80"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379297&GUID=F45F67F0-418A-47F1-B5AD-45BA4067B5CD"
+result = "Pass"
+seq = 4
+
+[[roll_calls]]
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379374&GUID=BCAC4D10-FFD8-4A3C-984E-8AA802EC452B"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

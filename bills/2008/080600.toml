@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2008-06-19"
+file_number = "080600"
+file_year = "2008"
+final_action = "2008-06-19"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Approving a two-year extension, until June 30, 2010, for the Zoning Code Commission's adoption and provision of a written report containing Zoning Code Proposals and a Zoning Map Revision Plan, as provided for in Section 4-1300 of the Philadelphia Home Rule Charter."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232815&GUID=4288E923-CCCE-4B2A-8D3D-595EBF16E240&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6378728&GUID=8DC6822E-4AB2-4A71-A85E-948E99776C48"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6378729&GUID=1C64C2BE-89BB-4791-A8BC-96230FF3D18F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6378730&GUID=2EF47DDB-A2F3-48FB-9DA1-4C135AFB30A3"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[code_sections]]
+section_ref = "Title 4 (inferred from title)"
+src = "inferred"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

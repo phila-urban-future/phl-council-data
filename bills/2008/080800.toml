@@ -1,0 +1,68 @@
+committee = "Committee on Finance"
+file_created = "2008-10-23"
+file_number = "080800"
+file_year = "2008"
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by providing for standards for actions to collect bail forfeitures, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233016&GUID=FD709F7B-1219-4ED1-8038-B8BD7B5EACA5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379518&GUID=E8445B13-8217-4DA9-B43B-6D201B82623A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379519&GUID=5EFB90A4-275C-4F07-80E0-8DAADDC477FD"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 5

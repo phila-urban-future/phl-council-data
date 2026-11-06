@@ -1,0 +1,39 @@
+committee = "Committee on Law and Government"
+file_created = "2008-01-31"
+file_number = "080104"
+file_year = "2008"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = "Proposing an amendment to the Philadelphia Home Rule Charter to create an independent Police Advisory Commission and provide for its funding, and to empower Council to provide by ordinance for the appointment, powers and duties of such Commission, and providing for the submission of the proposed amendment to the qualified electors of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232317&GUID=BA20E6DA-8831-4252-BA98-BD49E499C2CD&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375476&GUID=D2CC2EBF-42A2-42B7-B57E-26FF8F6A2AB3"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375477&GUID=FDE9C154-8261-4B42-8292-D1444142BF93"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

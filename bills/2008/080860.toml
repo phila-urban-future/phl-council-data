@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2008-11-06"
+file_number = "080860"
+file_year = "2008"
+index_terms = ["BURGLAR ALARMS"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Section 9-305 of The Philadelphia Code, entitled "Burglary, Theft and Robbery Alarm Systems," by increasing the penalties for false alarms, providing registration and equipment requirements for alarm businesses and alarm users and assigning and setting forth the duties of administration and enforcement of the Code, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233076&GUID=5872D40C-8624-4640-AE8E-711C741FC353&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379798&GUID=E961328C-BF2A-4077-8BD7-42F04F2B9C2D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379799&GUID=65DB8622-237C-4710-8BF4-4FBFB110CCD7"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-305 - Burglary, Theft and Robbery Alarm Systems"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0

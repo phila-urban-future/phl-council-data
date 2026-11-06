@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2008-11-20"
+file_number = "080913"
+file_year = "2008"
+final_action = "2008-11-20"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Executive Director of the Philadelphia City Planning Commission to apply for funding through the Commonwealth's Land Use Planning and Technical Assistance Program for the purposes of conducting a planning study in connection with the Hunting Park Industrial Park."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233129&GUID=F5E316E1-A454-444D-8905-9C51DF2101BD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380010&GUID=685BD22E-779B-4714-A6DC-FE2EEDF57D0E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380020&GUID=CE514079-D31D-4980-9578-7CBDFF6A13A3"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380021&GUID=12E4F2AA-E520-4F02-8EB2-DEC5C6B6BDAE"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

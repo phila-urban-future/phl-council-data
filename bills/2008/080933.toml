@@ -1,0 +1,45 @@
+committee = "Committee on Finance"
+file_created = "2008-12-04"
+file_number = "080933"
+file_year = "2008"
+index_terms = ["REALTY TRANSFER TAX"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-1400 of The Philadelphia Code, entitled "Realty Transfer Tax," by providing for a rebate of a portion of the tax paid on transactions during calendar year 2009, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233149&GUID=4BFCD990-FCC1-4B14-A260-B6C8F6496625&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380418&GUID=9DB54C84-78E3-43E3-ABD5-AE2A2C2062A1"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380419&GUID=63DA75CE-9DEB-40CE-8F16-A4CC8FA919F7"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1400 - Realty Transfer Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

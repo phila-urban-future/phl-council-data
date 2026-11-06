@@ -1,0 +1,130 @@
+committee = "Committee of the Whole"
+file_created = "2008-11-06"
+file_number = "080856"
+file_year = "2008"
+final_action = "2008-12-04"
+index_terms = ["BURGLAR ALARMS"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Section 9-305 of The Philadelphia Code, entitled "Burglary, Theft and Robbery Alarm Systems," by revising the amounts of certain fees and penalties and the number of permissible false alarms, providing for collection of fees by alarm companies, providing for administrative adjudication, and making related changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233072&GUID=77BCAF0F-7593-4A76-91C4-A28A482B309A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2008-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380426&GUID=DFD2D25D-3D6D-4B31-BD07-8949015DEA4C"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380093&GUID=1E5332EC-F9B7-4632-843B-F0C996800D74"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380209&GUID=CC3F62C0-0ECD-488E-9A6D-3D9A3C82D693"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380045&GUID=6B8AF3D0-4402-4896-A4CA-CCD3A79F6B86"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380046&GUID=1AE3378C-CA1F-4D9A-918B-F25DE5C65EA0"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2008-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380072&GUID=7859A77F-AEBE-4DBF-BB15-56DBD09B7765"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379722&GUID=E2CDDEC2-6CC3-4965-819A-D3C57CC1D0B0"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379950&GUID=10509221-B8E9-48D8-9CC5-7431CD9FCA04"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2008-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379951&GUID=8BA435A1-3D22-4275-ABCC-48A62C93A7EA"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379739&GUID=AC0DAB7A-EC42-4FCE-9F54-86F11520C874"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2008-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379740&GUID=8F2A5AC1-43B1-48DA-9995-2FF9C127183D"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "9-305 - Burglary, Theft and Robbery Alarm Systems"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2008-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380093&GUID=1E5332EC-F9B7-4632-843B-F0C996800D74"
+tally = "16:1"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

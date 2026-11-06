@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+file_created = "2008-04-17"
+file_number = "080405"
+file_year = "2008"
+index_terms = ["FIREARMS"]
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = 'Amending Chapter 10-800 of The Philadelphia Code, entitled "Safety," by adding a new Section prohibiting the sale, possession, use or transfer of toy or imitation firearms which substantially duplicate or can reasonably be perceived to be actual firearms, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232619&GUID=68A105F9-6316-4AF0-BA3E-4F6A137CA28B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-04-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377293&GUID=C34B5B29-3F93-4F22-8A3E-CCD874BE56BB"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-04-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6377294&GUID=44630A53-66CA-4886-B428-270E2DA27A41"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "10-800 - Safety"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

@@ -1,0 +1,134 @@
+committee = "CITY COUNCIL"
+file_created = "2008-02-04"
+file_number = "080128"
+file_year = "2008"
+final_action = "2008-02-04"
+index_terms = ["DIVERSITY PLANS", "PENNSYLVANIA CONVENTION CENTER AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Urging Governor Edward G. Rendell to authorize the Pennsylvania Convention Center Authority to release bids concerning the Convention Center expansion"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232341&GUID=3BA2DA9C-9416-4B5F-9271-35837A4469D7&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2008
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375565&GUID=86DA219B-55F1-425A-B69A-4C2DA6B1B77C"
+result = "Pass"
+seq = 0
+tally = "12:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375597&GUID=8DC4A1DD-F1E8-4BF0-9854-5DE9E854D7D4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375598&GUID=81CE88D0-1644-4DBD-B8DD-787C968C1347"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2008-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6375565&GUID=86DA219B-55F1-425A-B69A-4C2DA6B1B77C"
+tally = "12:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Absent"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Absent"
+kenney = "Absent"
+krajewski = "Absent"
+miller = "Ayes"
+o_neill = "Absent"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 11

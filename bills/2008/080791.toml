@@ -1,0 +1,63 @@
+committee = "Committee on Finance"
+file_created = "2008-10-23"
+file_number = "080791"
+file_year = "2008"
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = 'Amending Chapter 19-3100 of The Philadelphia Code, entitled "Attorney Fees In Collection Matters; Retention Of Private Attorneys," by providing for a schedule of contingency fees to be assessed, relating to collection expenses incurred in the collection of delinquent tax and other municipal claims; authorizing such expenses; and making certain related technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233007&GUID=C9FF541E-D270-4D96-B2B6-A84AFF16BFB5&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2008-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379892&GUID=E00A5E93-5BCF-44B5-9391-02675206B559"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2008-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380112&GUID=954AE659-079B-4D62-9A79-4542EC1F1965"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2008-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380113&GUID=60372D98-E045-4C58-9C63-ED7A4E49846F"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379488&GUID=586255EA-5DD4-4872-AF08-EABBEAAF3775"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379489&GUID=B0FC776A-F291-49ED-B7E1-C9ED9D6729A4"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "19-3100 - Attorney Fees in Collection Matters"
+src = "legistar"
+title_num = "19"
+
+[[code_sections]]
+section_ref = "Retention of Private Attorneys"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

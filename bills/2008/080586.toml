@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2008-06-19"
+file_number = "080586"
+file_year = "2008"
+index_terms = ["SCHOLARSHIPS"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = 'Amending Chapter 21-200 of The Philadelphia Code, entitled "Scholarships," by creating a program to solicit contributions to the CORE Philly scholarship program through the use of a "check-off" box on customer bills issued by the Water Revenue Bureau and the Philadelphia Gas Works, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1232801&GUID=7E12AD75-65D3-45BB-BE4E-E65565C056BA&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6378689&GUID=ED66CFB7-497B-48A5-90CC-1F5CA0620B5B"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6378690&GUID=E054A776-56AB-4B05-BBD2-998314B60B65"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "21-200 - Scholarships"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

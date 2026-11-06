@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2008-10-23"
+file_number = "080801"
+file_year = "2008"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements," by adding a provision requiring the City to receive all payments in electronic form whenever electronic payment is an option, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233017&GUID=B8E90056-262C-45EE-969D-0E19D505F8A1&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2008
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379516&GUID=D18402FC-C39C-44F3-8261-20D96A0BC1EA"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2008-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6379517&GUID=C446354B-BAB6-4C1E-A1B7-5A3CA3E7639D"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
