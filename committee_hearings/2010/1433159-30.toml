@@ -5,10 +5,12 @@ hearing_date = "2010-12-08"
 listed_date = "2010-12-08"
 transcript_key = "1433159-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1433159?docType=30&FileName=fi120810.pdf"
 
 [[motions]]
 file_numbers = ["100557"]
+legistar_action_matched = ["100557"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100557", "100794"]
+legistar_action_matched = ["100557", "100794"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100751", "100794"]
+legistar_action_matched = ["100751", "100794"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100751", "100781"]
+legistar_action_matched = ["100751", "100781"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100781"]
+legistar_action_matched = ["100781"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

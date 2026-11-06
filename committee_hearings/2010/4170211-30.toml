@@ -6,10 +6,12 @@ listed_date = "2010-04-29"
 members_present = ["dicicco", "goode", "krajewski", "miller", "o_neill", "quinones_sanchez", "rizzo"]
 transcript_key = "4170211-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4170211?docType=30&FileName=ap042910.pdf"
 
 [[motions]]
 file_numbers = ["100216"]
+legistar_action_matched = ["100216"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100216"]
+legistar_action_matched = ["100216"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100217"]
+legistar_action_matched = ["100217"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100218"]
+legistar_action_matched = ["100218"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

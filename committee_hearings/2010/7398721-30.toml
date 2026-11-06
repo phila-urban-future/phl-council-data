@@ -6,10 +6,12 @@ listed_date = "2010-11-17"
 members_present = ["dicicco", "goode", "greenlee", "kenney"]
 transcript_key = "7398721-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7398721?docType=30&FileName=lg111710.pdf"
 
 [[motions]]
 file_numbers = ["090588-A"]
+legistar_action_matched = ["090588-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090588-A"]
+legistar_action_matched = ["090588-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

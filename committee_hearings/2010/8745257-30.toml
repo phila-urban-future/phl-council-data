@@ -6,10 +6,12 @@ listed_date = "2010-06-10"
 members_present = ["dicicco", "greenlee", "jones", "miller"]
 transcript_key = "8745257-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8745257?docType=30&FileName=ss061010.pdf"
 
 [[motions]]
 file_numbers = ["100359"]
+legistar_action_matched = ["100359"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

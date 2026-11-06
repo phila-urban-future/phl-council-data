@@ -6,10 +6,12 @@ listed_date = "2010-02-09"
 members_present = ["clarke_darrell", "goode", "greenlee", "kelly", "kenney", "miller", "reynolds_brown", "rizzo"]
 transcript_key = "6713796-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6713796?docType=30&FileName=ru020910.pdf"
 
 [[motions]]
 file_numbers = ["090704"]
+legistar_action_matched = ["090704"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090704"]
+legistar_action_matched = ["090704"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090927"]
+legistar_action_matched = ["090927"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -201,6 +205,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090852-AA"]
+legistar_action_matched = ["090852-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -249,6 +254,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090852-AA"]
+legistar_action_matched = ["090852-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

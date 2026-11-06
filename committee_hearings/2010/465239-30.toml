@@ -6,10 +6,12 @@ listed_date = "2010-12-02"
 members_present = ["dicicco", "goode", "green_bill", "jones", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "465239-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/465239?docType=30&FileName=ce120210.pdf"
 
 [[motions]]
 file_numbers = ["100756"]
+legistar_action_matched = ["100756"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1

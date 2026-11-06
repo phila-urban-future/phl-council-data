@@ -6,10 +6,12 @@ listed_date = "2010-04-15"
 members_present = ["blackwell", "dicicco", "goode", "greenlee", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "2137828-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2137828?docType=30&FileName=fi041510.pdf"
 
 [[motions]]
 file_numbers = ["100184"]
+legistar_action_matched = ["100184"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100186"]
+legistar_action_matched = ["100186"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

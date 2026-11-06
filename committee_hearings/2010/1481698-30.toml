@@ -6,10 +6,12 @@ listed_date = "2010-10-05"
 members_present = ["goode", "jones", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "1481698-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1481698?docType=30&FileName=ph100510.pdf"
 
 [[motions]]
 file_numbers = ["100537"]
+legistar_action_matched = ["100537"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

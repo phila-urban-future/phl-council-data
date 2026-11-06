@@ -6,10 +6,12 @@ listed_date = "2010-12-01"
 members_present = ["blackwell", "clarke_darrell", "goode", "green_bill", "jones", "kelly"]
 transcript_key = "4234188-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4234188?docType=30&FileName=ap120110.pdf"
 
 [[motions]]
 file_numbers = ["100712"]
+legistar_action_matched = ["100712"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100713"]
+legistar_action_matched = ["100713"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -91,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100714"]
+legistar_action_matched = ["100714"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -129,6 +133,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100774"]
+legistar_action_matched = ["100774"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -167,6 +172,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100775"]
+legistar_action_matched = ["100775"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

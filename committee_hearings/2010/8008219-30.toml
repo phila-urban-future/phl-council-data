@@ -6,10 +6,12 @@ listed_date = "2010-02-24"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kelly"]
 transcript_key = "8008219-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8008219?docType=30&FileName=lg022410.pdf"
 
 [[motions]]
 file_numbers = ["100063"]
+legistar_action_matched = ["100063"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

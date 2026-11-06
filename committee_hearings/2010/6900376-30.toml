@@ -6,10 +6,12 @@ listed_date = "2010-05-13"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "jones", "kelly", "kenney", "krajewski", "miller", "o_neill", "quinones_sanchez", "reynolds_brown", "rizzo", "tasco", "verna_anna"]
 transcript_key = "6900376-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6900376?docType=30&FileName=wh051310.pdf"
 
 [[motions]]
 file_numbers = ["100115"]
+legistar_action_matched = ["100115"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -103,6 +105,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100116"]
+legistar_action_matched = ["100116"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -196,6 +199,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100117"]
+legistar_action_matched = ["100117"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -289,6 +293,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100117"]
+legistar_action_matched = ["100117"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -382,6 +387,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100131"]
+legistar_action_matched = ["100131"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -475,6 +481,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100254"]
+legistar_action_matched = ["100254"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -568,6 +575,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100254"]
+legistar_action_matched = ["100254"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -661,6 +669,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100254"]
+legistar_action_matched = ["100254"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8
@@ -754,6 +763,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100284"]
+legistar_action_matched = ["100284"]
 motion = "amend"
 outcome = "unknown"
 seq = 9
@@ -847,6 +857,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100284"]
+legistar_action_matched = ["100284"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 10
@@ -940,6 +951,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100119"]
+legistar_action_matched = ["100119"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -1033,6 +1045,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100120"]
+legistar_action_matched = ["100120"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12

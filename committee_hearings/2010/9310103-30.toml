@@ -5,10 +5,12 @@ hearing_date = "2010-06-07"
 listed_date = "2010-06-07"
 transcript_key = "9310103-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9310103?docType=30&FileName=ho060710.pdf"
 
 [[motions]]
 file_numbers = ["100159"]
+legistar_action_matched = ["100159"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100159", "100160", "100359"]
+legistar_action_matched = ["100159", "100160"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

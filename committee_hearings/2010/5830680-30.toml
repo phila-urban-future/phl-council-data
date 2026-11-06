@@ -5,10 +5,12 @@ hearing_date = "2010-04-08"
 listed_date = "2010-04-08"
 transcript_key = "5830680-30"
 transcript_room_committee = "The Environment"
+transcript_room_committee_id = "1832664"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5830680?docType=30&FileName=en040810.pdf"
 
 [[motions]]
 file_numbers = ["090923"]
+legistar_action_matched = ["090923"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["090923"]
+legistar_action_matched = ["090923"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

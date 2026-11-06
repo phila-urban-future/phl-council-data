@@ -6,10 +6,12 @@ listed_date = "2010-12-02"
 members_present = ["greenlee", "kelly", "quinones_sanchez", "reynolds_brown"]
 transcript_key = "2964504-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2964504?docType=30&FileName=li120210.pdf"
 
 [[motions]]
 file_numbers = ["100550"]
+legistar_action_matched = ["100550"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

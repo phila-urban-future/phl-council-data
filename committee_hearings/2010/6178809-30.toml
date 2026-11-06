@@ -5,10 +5,12 @@ hearing_date = "2010-12-08"
 listed_date = "2010-12-08"
 transcript_key = "6178809-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6178809?docType=30&FileName=li120810.pdf"
 
 [[motions]]
 file_numbers = ["100749"]
+legistar_action_matched = ["100749"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100749"]
+legistar_action_matched = ["100749"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

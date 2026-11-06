@@ -6,10 +6,12 @@ listed_date = "2010-02-25"
 members_present = ["clarke_darrell", "dicicco", "goode", "green_bill", "jones", "reynolds_brown"]
 transcript_key = "2525916-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2525916?docType=30&FileName=ce022510.pdf"
 
 [[motions]]
 file_numbers = ["100009"]
+legistar_action_matched = ["100009"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2010-05-05"
 members_present = ["dicicco", "goode", "greenlee", "kelly", "kenney"]
 transcript_key = "836697-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/836697?docType=30&FileName=lg050510.pdf"
 
 [[motions]]
 file_numbers = ["090580-AA"]
+legistar_action_matched = ["090580-AA"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090610"]
+legistar_action_matched = ["090610"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["090610"]
+legistar_action_matched = ["090610"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

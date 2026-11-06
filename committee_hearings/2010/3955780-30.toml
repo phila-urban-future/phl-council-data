@@ -5,10 +5,12 @@ hearing_date = "2010-06-09"
 listed_date = "2010-06-09"
 transcript_key = "3955780-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3955780?docType=30&FileName=fi060910.pdf"
 
 [[motions]]
 file_numbers = ["100129", "100307"]
+legistar_action_matched = ["100129", "100307"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -22,6 +24,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100307", "100362"]
+legistar_action_matched = ["100307", "100362"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -35,6 +38,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100305", "100362"]
+legistar_action_matched = ["100305", "100362"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -48,6 +52,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100305", "100357"]
+legistar_action_matched = ["100305", "100357"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -61,6 +66,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100224", "100357"]
+legistar_action_matched = ["100224", "100357"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -74,6 +80,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100223", "100224"]
+legistar_action_matched = ["100223", "100224"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -87,6 +94,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100223"]
+legistar_action_matched = ["100223"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -100,6 +108,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100223", "100357"]
+legistar_action_matched = ["100223", "100357"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

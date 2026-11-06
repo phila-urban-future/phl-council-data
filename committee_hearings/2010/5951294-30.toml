@@ -6,10 +6,12 @@ listed_date = "2010-11-03"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "reynolds_brown"]
 transcript_key = "5951294-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5951294?docType=30&FileName=pr110310.pdf"
 
 [[motions]]
 file_numbers = ["100674"]
+legistar_action_matched = ["100674"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

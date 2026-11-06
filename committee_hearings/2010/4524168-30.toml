@@ -6,10 +6,12 @@ listed_date = "2010-04-13"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "greenlee", "jones", "kenney"]
 transcript_key = "4524168-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4524168?docType=30&FileName=ru041310.pdf"
 
 [[motions]]
 file_numbers = ["090837"]
+legistar_action_matched = ["090837"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100096"]
+legistar_action_matched = ["100096"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100096"]
+legistar_action_matched = ["100096"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100133-A"]
+legistar_action_matched = ["100133-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -182,6 +187,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100161"]
+legistar_action_matched = ["100161"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -225,6 +231,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100195"]
+legistar_action_matched = ["100195"]
 motion = "amend"
 outcome = "carried"
 seq = 6
@@ -268,6 +275,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100195"]
+legistar_action_matched = ["100195"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -311,6 +319,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100196"]
+legistar_action_matched = ["100196"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -396,6 +405,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100197"]
+legistar_action_matched = ["100197"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -439,6 +449,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100197"]
+legistar_action_matched = ["100197"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11

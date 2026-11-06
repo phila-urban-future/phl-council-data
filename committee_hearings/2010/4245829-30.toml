@@ -6,10 +6,12 @@ listed_date = "2010-09-30"
 members_present = ["clarke_darrell", "dicicco", "goode", "greenlee", "jones", "miller", "o_neill", "quinones_sanchez", "rizzo"]
 transcript_key = "4245829-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4245829?docType=30&FileName=ap093010.pdf"
 
 [[motions]]
 file_numbers = ["100488"]
+legistar_action_matched = ["100488"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100541"]
+legistar_action_matched = ["100541"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

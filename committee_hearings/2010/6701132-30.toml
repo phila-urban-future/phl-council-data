@@ -6,10 +6,12 @@ listed_date = "2010-06-15"
 members_present = ["blackwell", "clarke_darrell", "dicicco", "goode", "green_bill", "greenlee", "kenney", "miller", "reynolds_brown", "tasco", "verna_anna"]
 transcript_key = "6701132-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6701132?docType=30&FileName=wh061510.pdf"
 
 [[motions]]
 file_numbers = ["100168", "100169", "100171", "100172"]
+legistar_action_matched = ["100168", "100169", "100171", "100172"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -135,6 +137,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100469"]
+legistar_action_matched = ["100469"]
 motion = "favorable"
 outcome = "carried"
 seq = 3
@@ -198,6 +201,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["100465"]
+legistar_action_matched = ["100465"]
 motion = "favorable"
 outcome = "carried"
 seq = 4

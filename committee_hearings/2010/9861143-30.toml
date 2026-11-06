@@ -5,6 +5,7 @@ hearing_date = "2010-05-06"
 listed_date = "2010-05-06"
 transcript_key = "9861143-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9861143?docType=30&FileName=ss050610.pdf"
 
 [[motions]]
@@ -21,6 +22,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["100226", "100266"]
+legistar_action_matched = ["100226"]
 motion = "favorable"
 outcome = "carried"
 seq = 2

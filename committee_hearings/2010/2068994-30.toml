@@ -6,10 +6,12 @@ listed_date = "2010-12-09"
 members_present = ["dicicco", "jones", "o_neill", "rizzo", "verna_anna"]
 transcript_key = "2068994-30"
 transcript_room_committee = "Technology"
+transcript_room_committee_id = "3935922"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2068994?docType=30&FileName=te120910.pdf"
 
 [[motions]]
 file_numbers = ["100843"]
+legistar_action_matched = ["100843"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

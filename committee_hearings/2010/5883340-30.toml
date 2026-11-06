@@ -6,10 +6,12 @@ listed_date = "2010-10-06"
 members_present = ["green_bill", "greenlee", "kelly", "kenney", "reynolds_brown"]
 transcript_key = "5883340-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5883340?docType=30&FileName=li100610.pdf"
 
 [[motions]]
 file_numbers = ["100539"]
+legistar_action_matched = ["100539"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
