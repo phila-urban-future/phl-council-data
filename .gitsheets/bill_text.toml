@@ -1,0 +1,89 @@
+# Full text of enacted bills, one markdown document per bill.
+# Philadelphia's drafting convention is preserved in the body:
+#   {+added text+}   italic in the original: new language
+#   [deleted text]   bracketed in the original: removed language
+#   [-deleted-]      strikethrough, used by a few bills
+# Bodies are stored verbatim (normalize = false) because a markdown formatter
+# would rewrite the brackets that carry the meaning.
+[gitsheet]
+root = 'bill_text'
+path = '${{ file_year }}/${{ file_number }}'
+
+[gitsheet.format]
+type = 'markdown'
+body = 'text'
+normalize = false
+
+[gitsheet.schema]
+type = 'object'
+required = ['file_number', 'file_year', 'source', 'url', 'text']
+additionalProperties = false
+
+[gitsheet.schema.properties.file_number]
+type = 'string'
+pattern = '^[0-9]{6}(-[A-Z0-9]+)*$'
+
+[gitsheet.schema.properties.file_year]
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.title]
+type = 'string'
+
+[gitsheet.schema.properties.final_action]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.source]
+description = 'web_full_text, or certified_copy_pdf when the web text was missing or a different version.'
+type = 'string'
+
+[gitsheet.schema.properties.version]
+type = 'string'
+
+[gitsheet.schema.properties.certified_version]
+type = 'string'
+
+[gitsheet.schema.properties.has_certified_copy]
+type = 'boolean'
+
+[gitsheet.schema.properties.certified_copy_url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.sections_amended]
+description = 'Code section headings the bill reprints.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.sections_cited]
+description = 'Code sections only named in prose.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.n_additions]
+type = 'integer'
+
+[gitsheet.schema.properties.n_deletions]
+type = 'integer'
+
+[gitsheet.schema.properties.retrieved]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.sha256]
+description = 'Hash of the source text as retrieved.'
+type = 'string'
+
+[gitsheet.schema.properties.url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.text]
+type = 'string'
+
+[gitsheet.fields.sections_amended]
+sort = true
+
+[gitsheet.fields.sections_cited]
+sort = true

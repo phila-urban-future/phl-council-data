@@ -1,0 +1,53 @@
+# One record per Council member, 2000-present. `member_id` is the stable key
+# every other sheet uses: Legistar names members by current title, so the same
+# person appears under several display strings ("Councilmember Johnson",
+# "Council President Johnson"), and two different people share one
+# ("Councilmember Green": Bill Green and Derek Green).
+[gitsheet]
+root = 'members'
+path = '${{ member_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['member_id', 'full_name', 'legistar_names']
+additionalProperties = false
+
+[gitsheet.schema.properties.member_id]
+type = 'string'
+pattern = '^[a-z][a-z0-9_]*$'
+
+[gitsheet.schema.properties.full_name]
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.first_name]
+type = 'string'
+
+[gitsheet.schema.properties.legistar_names]
+description = 'Every display string Legistar has used for this member.'
+type = 'array'
+minItems = 1
+items = { type = 'string' }
+
+[gitsheet.schema.properties.council_terms]
+description = 'Seats held, as text: "District 3: January 6, 2020 – present".'
+type = 'string'
+
+[gitsheet.schema.properties.president_terms]
+type = 'string'
+
+[gitsheet.schema.properties.first_seen]
+description = 'Earliest sponsorship or vote in this record (not the swearing-in date).'
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.last_seen]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.source]
+type = 'string'
+format = 'uri'
+
+[gitsheet.fields.legistar_names]
+sort = true

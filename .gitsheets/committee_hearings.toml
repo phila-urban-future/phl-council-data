@@ -1,0 +1,63 @@
+# One record per committee hearing transcript on transcriptroom.org.
+# Legistar publishes no committee roll calls, so this is the only committee-level
+# record. Committee votes are almost always VOICE votes: what a motion's
+# participants record is who moved, seconded, was present at the roll, or was
+# recorded opposed -- not a per-member Aye/Nay. See docs/DATA_NOTES.md.
+[gitsheet]
+root = 'committee_hearings'
+path = '${{ hearing_date: YYYY }}/${{ transcript_key }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['transcript_key', 'hearing_date', 'committee', 'url']
+additionalProperties = false
+
+[gitsheet.schema.properties.transcript_key]
+description = '{transcript id}-{doc type} on transcriptroom.org.'
+type = 'string'
+pattern = '^[0-9]+-[0-9]+$'
+
+[gitsheet.schema.properties.hearing_date]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.date_source]
+description = 'caption = read from the transcript itself; listing = from the site index.'
+type = 'string'
+
+[gitsheet.schema.properties.listed_date]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.committee]
+type = 'string'
+
+[gitsheet.schema.properties.transcript_room_committee]
+type = 'string'
+
+[gitsheet.schema.properties.file_name]
+type = 'string'
+
+[gitsheet.schema.properties.url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.members_present]
+description = 'member_ids named present in the caption.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.unresolved_labels]
+description = 'Names in the transcript that could not be matched to a member.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.motions]
+type = 'array'
+items = { type = 'object', required = ['seq', 'motion'], additionalProperties = false, properties = { seq = { type = 'integer' }, motion = { type = 'string' }, outcome = { type = 'string' }, vote_basis = { enum = ['voice_unanimous', 'voice_dissent_recorded', 'roll_call'] }, turn = { type = 'integer' }, file_numbers = { type = 'array', items = { type = 'string' } }, participants = { type = 'array', items = { type = 'object', required = ['member_id', 'role'], additionalProperties = false, properties = { member_id = { type = 'string' }, role = { enum = ['mover', 'seconder', 'present', 'absent_at_roll', 'opposed', 'abstain', 'aye', 'nay'] }, presence_basis = { type = 'string' } } } } } }
+
+[gitsheet.fields.members_present]
+sort = true
+
+[gitsheet.fields.motions]
+sort = ['seq']

@@ -1,0 +1,104 @@
+# One record per Legistar file number: every Bill, Resolution, Privileged
+# Resolution and Communication since 2000. Sponsors, the action history,
+# full-Council roll calls, Clerk index terms and amended Code sections all
+# live inside the bill's record, so a week in which a bill moves is a diff to
+# exactly one file.
+[gitsheet]
+root = 'bills'
+path = '${{ file_year }}/${{ file_number }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['file_number', 'file_year', 'year', 'type', 'work_kind', 'title', 'url']
+additionalProperties = false
+
+[gitsheet.schema.properties.file_number]
+description = 'Legistar file number, e.g. "250574" or an amended "160026-A".'
+type = 'string'
+pattern = '^[0-9]{6}(-[A-Z0-9]+)*$'
+
+[gitsheet.schema.properties.file_year]
+description = 'Year encoded in the file number (25xxxx -> 2025). Used only to partition the tree.'
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.year]
+description = 'Year Legistar lists the item under. Usually file_year; later for carried-over items.'
+type = 'integer'
+
+[gitsheet.schema.properties.type]
+type = 'string'
+enum = ['Bill', 'Resolution', 'Privileged Resolution', 'COMMUNICATION']
+
+[gitsheet.schema.properties.work_kind]
+description = 'What the item does. See docs/DATA_NOTES.md; set by analysis/classify.py.'
+type = 'string'
+enum = ['code_amendment', 'zoning_map', 'fiscal', 'land_disposition', 'contract',
+        'appointment', 'other_substantive', 'other_resolution', 'advocacy',
+        'hearing_authorization', 'procedural', 'ceremonial', 'communication']
+
+[gitsheet.schema.properties.title]
+type = 'string'
+
+[gitsheet.schema.properties.status]
+type = 'string'
+
+[gitsheet.schema.properties.outcome]
+type = 'string'
+
+[gitsheet.schema.properties.committee]
+type = 'string'
+
+[gitsheet.schema.properties.file_created]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.final_action]
+type = 'string'
+format = 'date'
+
+[gitsheet.schema.properties.url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.prime_sponsor]
+description = 'member_id of the first-listed sponsor.'
+type = 'string'
+
+[gitsheet.schema.properties.sponsors]
+description = 'In Legistar order; seq 0 is the prime sponsor.'
+type = 'array'
+items = { type = 'object', required = ['member_id', 'role', 'seq'], additionalProperties = false, properties = { member_id = { type = 'string' }, legistar_name = { type = 'string' }, role = { enum = ['prime', 'co'] }, seq = { type = 'integer' } } }
+
+[gitsheet.schema.properties.index_terms]
+description = 'Subject tags the Clerk applied. Present on roughly 39% of items.'
+type = 'array'
+items = { type = 'string' }
+
+[gitsheet.schema.properties.code_sections]
+type = 'array'
+items = { type = 'object', required = ['title_num', 'src'], additionalProperties = false, properties = { title_num = { type = 'string' }, section_ref = { type = 'string' }, src = { enum = ['legistar', 'inferred'] } } }
+
+[gitsheet.schema.properties.actions]
+type = 'array'
+items = { type = 'object', required = ['seq'], additionalProperties = false, properties = { seq = { type = 'integer' }, date = { type = 'string', format = 'date' }, body = { type = 'string' }, action = { type = 'string' }, result = { type = 'string' }, tally = { type = 'string' }, history_url = { type = 'string', format = 'uri' } } }
+
+[gitsheet.schema.properties.roll_calls]
+description = 'Full-Council roll calls, one per recorded vote; votes maps member_id to Ayes/Nays/Absent/Abstain/Present/Excused.'
+type = 'array'
+items = { type = 'object', required = ['date', 'history_url', 'votes'], additionalProperties = false, properties = { date = { type = 'string', format = 'date' }, tally = { type = 'string' }, history_url = { type = 'string', format = 'uri' }, votes = { type = 'object', additionalProperties = { enum = ['Ayes', 'Nays', 'Absent', 'Abstain', 'Present', 'Excused'] } } } }
+
+[gitsheet.fields.sponsors]
+sort = ['seq']
+
+[gitsheet.fields.index_terms]
+sort = true
+
+[gitsheet.fields.code_sections]
+sort = ['title_num', 'section_ref', 'src']
+
+[gitsheet.fields.actions]
+sort = ['seq']
+
+[gitsheet.fields.roll_calls]
+sort = ['date', 'history_url']
