@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2006-02-09"
+file_number = "060097"
+file_year = "2006"
+final_action = "2006-02-09"
+index_terms = ["ELLSWORTH URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of Ellsworth Urban Renewal Area, designated as Parcel No. 8 and also sometimes identified by house number and street address as 2002-04 Annin street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Anthony Criniti and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230170&GUID=E9DF204C-BB37-43A6-896F-D0166E4D3221&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362935&GUID=7F74C59C-E94B-4D2E-BBD7-164F92F7090B"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362936&GUID=BAA34CC0-C0AC-4CCB-9D96-7BC2B0060217"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362937&GUID=5C852E40-F68F-49F8-B5C6-6AA3DB0675D7"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

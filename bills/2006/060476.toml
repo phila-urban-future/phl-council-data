@@ -1,0 +1,38 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2006-05-25"
+file_number = "060476"
+file_year = "2006"
+outcome = "died"
+prime_sponsor = "kelly"
+status = "LAPSED"
+title = 'Amending Title 9 of The Philadelphia Code, entitled "Regulation of Businesses, Trades and Professions," by prohibiting the sale of foie gras in the City of Philadelphia and providing penalties for violations, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230549&GUID=0A8B0AE6-0B3B-45B7-B281-D9400983974C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365460&GUID=EFDCD6CF-84B8-437C-AA7F-AEE3BF9002DE"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-05-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365461&GUID=BA06502E-F0C4-4AB2-BB3E-EFB20BA57B64"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-600 - Service and Other Businesses, 9-629 - Sale of Foie Gras Prohibited, Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2006-02-02"
+file_number = "060074"
+file_year = "2006"
+final_action = "2006-02-02"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Calling upon the Philadelphia Historical Commission to maintain the Dilworth House's classification as a significant historic building worthy of preservation."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230147&GUID=95982F2A-2CCA-4F5D-A252-AA134DFC8E3F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362820&GUID=B0D2E4C5-D6B7-4302-A340-B08158D1925F"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362867&GUID=1A2F6597-4A48-4F03-BF2D-EF7CE1EF4D9A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362868&GUID=83A32FD1-E513-4ADB-BF45-FB6E7A1C5DA1"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

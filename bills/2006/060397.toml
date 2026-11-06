@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2006-05-11"
+file_number = "060397"
+file_year = "2006"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by providing for height limits in districts zoned "R-15," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230470&GUID=DFCDF458-6727-461D-9EAF-52FE5688A146&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364994&GUID=7A8FFBEB-A415-4C54-A5D9-2757D40C3B57"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364995&GUID=0B58D821-BB9A-4FA1-80BC-600C507F5AA0"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-200 - Residential Districts, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

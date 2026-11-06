@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2006-01-24"
+file_number = "060024"
+file_year = "2006"
+final_action = "2006-01-24"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Accepting the recommendation of the hearing examiner and approving with conditions the following application for a permit to sell malt and brewed beverages for consumption off-premises: Northstar Deli 655 N 15th Street Philadelphia, PA 19130"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230097&GUID=8E108064-D33B-4FC4-AE59-F2F3C9376011&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362685&GUID=029E8807-6272-41FF-B902-7F9F7CFA99D5"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362686&GUID=57D2AEC6-486F-4373-834A-10B67EA42624"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362687&GUID=2F930744-31FB-4C96-9753-D2708395AC8D"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

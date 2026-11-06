@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+file_created = "2006-06-15"
+file_number = "060584"
+file_year = "2006"
+index_terms = ["FIREARMS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 9 of The Philadelphia Code, entitled "Regulation of Businesses, Trades and Professions," by adding a new Chapter entitled "Firearms Dealers," requiring certain licensing of persons who sell firearms, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230657&GUID=6DC8DE9F-B919-4A21-81BA-93D4B6DC9280&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366381&GUID=F3A62944-C996-498A-9221-549ECDCD53F6"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-06-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366382&GUID=1A64A04A-28AF-484A-849C-0CF155E11FD2"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-3100 - FIREARMS DEALER, Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 1

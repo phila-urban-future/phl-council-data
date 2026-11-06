@@ -1,0 +1,128 @@
+committee = "Committee on Finance"
+file_created = "2006-04-06"
+file_number = "060261"
+file_year = "2006"
+final_action = "2006-10-26"
+index_terms = ["PAID"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Authorizing the Philadelphia Authority for Industrial Development ("PAID") to file an application with the Office of the Budget, Commonwealth of Pennsylvania, under the Redevelopment Assistance Capital Program, in an amount not to exceed Two Hundred Fifty Thousand Dollars ($250,000) to assist in the relocation of the Family Practice and Counseling Network; and authorizing the City to enter into an agreement with PAID in furtherance of grant requirements; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230334&GUID=F0E6C36F-9C58-4E79-9881-5D0069581C41&Options=Advanced&Search="
+work_kind = "contract"
+year = 2006
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2006-11-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367506&GUID=075823D5-17A0-4115-96FF-A259795EAFEF"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367139&GUID=8F0314E9-AC43-4508-92F9-2A90F4CCE4A3"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2006-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367261&GUID=8E170D8A-5CC6-4CC5-83D1-9FE2BBAF5247"
+result = "Pass"
+seq = 2
+tally = "14:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2006-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367052&GUID=54B6C703-EB23-4147-AF66-9FD3B190C725"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2006-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367053&GUID=430DFA5D-3CC8-4BC7-8A90-C44F6331D2BF"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2006-10-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367102&GUID=94F0B093-03FC-454D-A77C-3A1FAA6D37F4"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2006-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366905&GUID=06587228-86F1-4156-A106-431B0F265E34"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2006-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366987&GUID=429362F7-CF3E-464B-8D9F-C91BFE880A40"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2006-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366988&GUID=E8DC7D5B-26BF-4A19-983E-5CFD5AE33F7E"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364348&GUID=D5DD349F-C300-4075-AD8C-5627158298E1"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2006-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364349&GUID=6F24C62B-83CB-4179-B406-622ADC904121"
+result = "Pass"
+seq = 10
+
+[[roll_calls]]
+date = "2006-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367261&GUID=8E170D8A-5CC6-4CC5-83D1-9FE2BBAF5247"
+tally = "14:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

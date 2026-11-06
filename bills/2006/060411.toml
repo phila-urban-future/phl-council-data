@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2006-05-11"
+file_number = "060411"
+file_year = "2006"
+final_action = "2006-05-11"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 060260, entitled "An Ordinance amending Title 14 of The Philadelphia Code, entitled 'Zoning and Planning,' by amending Section 14-104, entitled 'Non-Conforming Structures and Uses,' by amending provisions relating to the reconstruction of non-conforming structures, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230484&GUID=2B3B9E8C-C0B8-4A40-B341-4919DA04428E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2006
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364934&GUID=E84921E2-3EF6-4161-A718-F44EF322EA47"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364935&GUID=94EF9A8F-6015-4111-B3E7-588B75D9259B"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-05-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364936&GUID=5F2380A8-E313-4823-BA97-D322D1C8236F"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

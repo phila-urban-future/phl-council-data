@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2006-09-14"
+file_number = "060662"
+file_year = "2006"
+final_action = "2006-09-14"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor return to Council Bill No. 060292-A, entitled "An Ordinance Amending Section 14-1611 of The Philadelphia Code, entitled 'Benjamin Franklin Parkway Controls,' by providing for additional height controls in the vicinity of the Benjamin Franklin Parkway, under certain terms and conditions" for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230735&GUID=B6E908C6-C808-4E32-A88D-6AA9EA3DE11A&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366598&GUID=A78EE102-5AD8-4AD6-8C1E-37B94E364C09"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366599&GUID=BF8766E8-D3EC-4740-B252-3159D350D61B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366600&GUID=AE78352B-BAE0-45A7-9519-DD26787C3E70"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

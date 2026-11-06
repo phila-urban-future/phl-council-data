@@ -1,0 +1,115 @@
+committee = "CITY COUNCIL"
+file_created = "2006-02-16"
+file_number = "060123"
+file_year = "2006"
+final_action = "2006-02-16"
+index_terms = ["PHILADELPHIA GAS WORKS"]
+outcome = "passed"
+prime_sponsor = "krajewski"
+status = "ADOPTED"
+title = "Memorializing Council's opposition to the proposed project to expand PGW's Port Richmond liquefied natural gas (LNG) facility into an import terminal facility, and expressing Council's intention not to enact any legislation needed to implement that project, and further expressing Council's unqualified opposition to any project that would create an LNG shipping terminal within the City of Philadelphia or that would cause loaded LNG tankers to regularly traverse the Delaware River alongside the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230196&GUID=F7CED1F3-3812-44B0-90E9-025DC54ABF01&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2006
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363054&GUID=65CAD145-D7B8-4FAB-8E29-BD18458774C4"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363055&GUID=8FEB366E-B492-4BD3-811F-DF48D6C8B9A6"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363065&GUID=9298C84B-9F56-4A12-B92B-B3852F53DE16"
+result = "Pass"
+seq = 2
+tally = "12:2"
+
+[[roll_calls]]
+date = "2006-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363065&GUID=9298C84B-9F56-4A12-B92B-B3852F53DE16"
+tally = "12:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Nays"
+miller = "Ayes"
+nutter = "Nays"
+o_neill = "Ayes"
+ramos = "Abstain"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Abstain"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 8

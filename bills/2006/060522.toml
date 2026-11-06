@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2006-06-01"
+file_number = "060522"
+file_year = "2006"
+final_action = "2006-06-01"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Designating The City of Philadelphia Planning Commission as a Local Redevelopment Authority for purpose of developing a redevelopment plan for the Philadelphia Memorial AFRC located at 2838-98 Woodhaven Road and the Germantown Veterans Memorial ASARC located at 5200 Wissahickon Avenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230595&GUID=F72B1A4F-0123-41CC-B3C8-95738CD6974E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365789&GUID=22AD5205-B4E6-43A8-81C9-737449E0CA79"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365790&GUID=A9CAFD30-44B2-4E7C-AC5C-1CDCAE08D92A"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-06-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365791&GUID=FD8B3AAC-71F9-4D5F-BC22-757ED271C4F3"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 2

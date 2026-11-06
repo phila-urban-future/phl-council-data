@@ -1,0 +1,44 @@
+committee = "Committee on Rules"
+file_created = "2006-09-21"
+file_number = "060698"
+file_year = "2006"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 14-2000 of The Philadelphia Code, entitled "Special Controls in Areas Abutting Parkways, Historical Shrines and Civic Projects," by adding a new Section regulating the installation of antennas, satellite dish antennas and other modern appurtenances, devices or fixtures on historic properties and in historic districts, and by making certain conforming amendments and technical changes to Section 14-2007, entitled "Historic Buildings, Structures, Sites, Objects and Districts," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230771&GUID=9048E56B-2669-4801-8DA5-BBDFC89E347C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366777&GUID=3BF4B109-FA93-4F84-953E-4FED9555C82E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-09-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366778&GUID=1C2F5D89-FDF9-46C4-9E23-8901888E4713"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-2000 - Special Controls in Areas Abutting Parkways, Historical Shrines and Civic Projects, 14-2007 - Historic Buildings, Structures, Sites, Objects and Districts"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

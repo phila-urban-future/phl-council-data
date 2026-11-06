@@ -1,0 +1,51 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2006-03-30"
+file_number = "060246"
+file_year = "2006"
+index_terms = ["BUILDING CODE"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Section A-301, entitled "Application for Permit" and Section A-302 entitled "Permits" of Chapter 3 entitled "Permits" of Subcode "A", entitled "The Philadelphia Administrative Code," of Title 4 of The Philadelphia Code by requiring that applications for permits and the permits themselves contain information relating to property and causality insurance policies and that said permits must be posted in a conspicuous place which can be readily observed by passersby at or near the entrance to the structure ; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230319&GUID=248ED8B0-19BA-4C8F-911A-895DC7646FB7&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2006
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Licenses and Inspections"
+date = "2006-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6365226&GUID=91EBE1F4-7667-482C-98E3-7F36F10B313E"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364130&GUID=4F6930C3-FA5C-4062-AB30-D5F5A075990D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-03-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364131&GUID=99B6D5F1-4E25-4AD9-ABA4-47B849B3CB28"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "A-301.0 - APPLICATION FOR PERMIT"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

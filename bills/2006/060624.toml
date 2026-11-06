@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2006-09-14"
+file_number = "060624"
+file_year = "2006"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Parkside Avenue, 48th Street, Jefferson Street, and 49th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230697&GUID=1321D0B0-5204-49A9-AD17-CD11EA854AD4&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366506&GUID=4B7510AD-FCD1-4A74-9878-EA598B223356"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-09-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6366507&GUID=4E916ADB-4874-4F9D-9D52-423ABEC1055A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

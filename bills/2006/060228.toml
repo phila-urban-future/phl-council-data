@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2006-03-23"
+file_number = "060228"
+file_year = "2006"
+final_action = "2006-03-23"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze East Urban Renewal Area, designated as Parcel No. 81 as 1262 South Twenty-third street and authorizing the Redevelopment Authority to execute the redevelopment contract with Habitat for Humanity - Philadelphia and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230301&GUID=F8ED37DF-B8D5-4970-A9D5-38E2F4F5C597&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363812&GUID=F3C52E90-F2C3-44E8-A1B9-E84FA632949B"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363967&GUID=751DFC48-5792-492D-919D-3D4438F58DB8"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363968&GUID=FD020E3D-AFA3-4906-833A-3FABF7B334BA"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

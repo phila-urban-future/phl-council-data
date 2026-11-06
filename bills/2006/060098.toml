@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2006-02-09"
+file_number = "060098"
+file_year = "2006"
+final_action = "2006-02-09"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 265 as 1637 Christian street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Maffei Enterprises, LLC, and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230171&GUID=55AD3722-98BA-4FAA-9CFE-C0DAA93D76D2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362938&GUID=DE6E15FA-DD7D-46E2-8F6F-7AAE9FF7DFD7"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362939&GUID=73345037-03BC-40C8-B1EC-8E1DF2EB6B90"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362940&GUID=CB7BCA95-30F4-4127-9BD4-FD4BE502EA13"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

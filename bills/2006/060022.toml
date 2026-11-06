@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2006-01-24"
+file_number = "060022"
+file_year = "2006"
+final_action = "2006-01-24"
+index_terms = ["NEIGHBORHOOD TRANSFORMATION INITIATIVE"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to use NTI bond proceeds for the acquisition of 5820 Germantown Avenue, under certain terms and conditions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230095&GUID=86DF7DB4-4B98-490F-8C7B-0C88C971456B&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362682&GUID=E16C195F-0498-4EC1-9C6F-4BEB87AFC5AF"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362683&GUID=5C950FB3-10F1-499D-BFD4-777EC9D6F19B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362684&GUID=414924CF-7C01-4E0B-84CE-7F74725674C8"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2006-02-09"
+file_number = "060096"
+file_year = "2006"
+index_terms = ["ACT 39 OF 2005", "BEER PERMIT APPLICATION"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "Adopting findings of fact and conclusions of law with respect to certain appeals filed in the Philadelphia Court of Common Pleas regarding Council's decision disapproving applications to sell malt and brewed beverages for consumption off- premises."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230169&GUID=837222C8-6DD0-41E2-A298-EB1656035C0C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362922&GUID=3B1B90AB-7E4A-4ADF-B764-72C5DA2B6603"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362923&GUID=92AD0FD3-0660-4ED7-AEC9-A928D8C3B343"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362933&GUID=B46C05C8-2261-4742-84FF-A0F47AB3E543"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

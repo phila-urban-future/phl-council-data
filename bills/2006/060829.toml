@@ -1,0 +1,40 @@
+committee = "Committee on Public Property and Public Works"
+file_created = "2006-11-02"
+file_number = "060829"
+file_year = "2006"
+index_terms = ["LIBRARIES"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = """Naming and designating the South Philadelphia Branch of the Free Library of Philadelphia, located at the southwest corner of Broad and Morris Streets, as the "Paul D'Ortona Branch of the Free Library of Philadelphia.""""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230902&GUID=D5A33862-4039-4234-A817-42254A76A866&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2006
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367434&GUID=8510F258-D803-4E22-951A-D24A4514B4CB"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2006-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6367435&GUID=2EE69268-4981-42F9-BD73-9D32020DC2F9"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

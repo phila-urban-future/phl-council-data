@@ -1,0 +1,134 @@
+committee = "Committee on Rules"
+file_created = "2006-02-02"
+file_number = "060044"
+file_year = "2006"
+final_action = "2006-03-23"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by I-95 Expressway, Island Avenue and the County Line also known as the Philadelphia International Airport."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230117&GUID=47B558AB-0728-4BCB-AE0B-AB6B4E34069E&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2006
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2006-04-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364254&GUID=41071FD0-D33A-49AC-B54E-F4484220A268"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363623&GUID=3C30BDB1-AB2F-4E28-A74A-16BCB069C2DF"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363797&GUID=AD69788C-1325-4E17-86C7-9B88AAB7522F"
+result = "Pass"
+seq = 2
+tally = "15:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2006-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363599&GUID=E7F17FDC-F5A1-4D20-9ACA-D935F70F814E"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2006-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363600&GUID=78727786-5569-46CB-85D6-BA6782FF2628"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2006-03-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363619&GUID=7823737A-D846-41D7-A2AA-2C37D300B99E"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2006-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362987&GUID=3D18CF48-3846-4736-87A3-1577720B1FF0"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2006-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363418&GUID=C1C69524-C841-4742-950B-40F476DFB17A"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2006-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363419&GUID=9EDAEF6F-38F6-4B4A-B3E6-4D3E735D2099"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2006-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362758&GUID=3AE8E559-ED00-40C0-887C-FA4091BFDDBB"
+seq = 9
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2006-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6362759&GUID=2C45F2E5-FFB8-4D6F-A617-34705241FDF7"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2006-03-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6363797&GUID=AD69788C-1325-4E17-86C7-9B88AAB7522F"
+tally = "15:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

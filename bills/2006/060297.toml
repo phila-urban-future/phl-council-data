@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2006-04-20"
+file_number = "060297"
+file_year = "2006"
+final_action = "2006-04-20"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 292 as 1420 Pemberton street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Angelo M. Mattei, and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1230370&GUID=73D0104C-CE6A-455A-8018-1475AA119CA5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2006
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2006-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364538&GUID=27C8B471-7CA8-46FC-82BA-9D22573A57E7"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2006-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364539&GUID=6356C2D3-021F-4D2B-A9E9-DB0872EAE440"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2006-04-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6364540&GUID=FC5DD27A-2428-4E4C-A67F-8260C4A66844"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
