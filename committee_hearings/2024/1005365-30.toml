@@ -6,10 +6,12 @@ listed_date = "2024-06-03"
 members_present = ["driscoll", "gauthier", "gilmore_richardson", "jones", "phillips", "squilla"]
 transcript_key = "1005365-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1005365?docType=30&FileName=Committee%20on%20Licenses%20and%20Inspections%20060324.pdf"
 
 [[motions]]
 file_numbers = ["240474"]
+legistar_action_matched = ["240474"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240414", "240474"]
+legistar_action_matched = ["240414", "240474"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "opposed"
 
 [[motions]]
 file_numbers = ["240414"]
+legistar_action_matched = ["240414"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240414"]
+legistar_action_matched = ["240414"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240468"]
+legistar_action_matched = ["240468"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240468"]
+legistar_action_matched = ["240468"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240468", "240476"]
+legistar_action_matched = ["240468", "240476"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -276,6 +284,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240498"]
+legistar_action_matched = ["240498"]
 motion = "amend"
 outcome = "carried"
 seq = 8
@@ -314,6 +323,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240498"]
+legistar_action_matched = ["240498"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 9
@@ -352,6 +362,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240371"]
+legistar_action_matched = ["240371"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -390,6 +401,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240371"]
+legistar_action_matched = ["240371"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11
@@ -428,6 +440,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240500"]
+legistar_action_matched = ["240500"]
 motion = "amend"
 outcome = "carried"
 seq = 12
@@ -466,6 +479,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240500"]
+legistar_action_matched = ["240500"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 13

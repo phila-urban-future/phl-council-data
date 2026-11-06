@@ -6,10 +6,12 @@ listed_date = "2024-12-12"
 members_present = ["ahmad", "bass", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "o_neill", "o_rourke", "phillips", "squilla", "thomas", "young"]
 transcript_key = "2177592-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2177592?docType=30&FileName=Committee%20of%20the_Whole_121224.pdf"
 
 [[motions]]
 file_numbers = ["240967"]
+legistar_action_matched = ["240967"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240967"]
+legistar_action_matched = ["240967"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240966", "240967", "240968", "240969", "240970", "240971", "240972", "240973"]
+legistar_action_matched = ["240966", "240967", "240968", "240969", "240970", "240971", "240972", "240973"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

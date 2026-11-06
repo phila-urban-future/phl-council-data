@@ -6,10 +6,12 @@ listed_date = "2024-11-25"
 members_present = ["ahmad", "bass", "driscoll", "lozada", "thomas"]
 transcript_key = "4611985-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4611985?docType=30&FileName=Committee%20on%20Public_Health%20and%20Human%20Services.pdf"
 
 [[motions]]
 file_numbers = ["240923", "240932"]
+legistar_action_matched = ["240932"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

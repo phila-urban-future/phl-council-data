@@ -6,10 +6,12 @@ listed_date = "2024-05-28"
 members_present = ["gauthier", "harrity", "jones", "lozada"]
 transcript_key = "5355713-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5355713?docType=30&FileName=Committee%20on%20Public%20Safety%20052824.pdf"
 
 [[motions]]
 file_numbers = ["240280"]
+legistar_action_matched = ["240280"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240330"]
+legistar_action_matched = ["240330"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240330"]
+legistar_action_matched = ["240330"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

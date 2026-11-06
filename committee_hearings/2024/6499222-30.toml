@@ -6,10 +6,12 @@ listed_date = "2024-06-05"
 members_present = ["ahmad", "bass", "driscoll", "gilmore_richardson", "jones", "thomas"]
 transcript_key = "6499222-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6499222?docType=30&FileName=Committee%20on%20Finance%20060524.pdf"
 
 [[motions]]
 file_numbers = ["240379"]
+legistar_action_matched = ["240379"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240379"]
+legistar_action_matched = ["240379"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240467", "240469"]
+legistar_action_matched = ["240467"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240467"]
+legistar_action_matched = ["240467"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -162,6 +167,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240470"]
+legistar_action_matched = ["240470"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -200,6 +206,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240470"]
+legistar_action_matched = ["240470"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -238,6 +245,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240372"]
+legistar_action_matched = ["240372"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -276,6 +284,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240373"]
+legistar_action_matched = ["240373"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -314,6 +323,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240374"]
+legistar_action_matched = ["240374"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -352,6 +362,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240375"]
+legistar_action_matched = ["240375"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 10
@@ -390,6 +401,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240377"]
+legistar_action_matched = ["240377"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 11
@@ -428,6 +440,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240378"]
+legistar_action_matched = ["240378"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 12
@@ -466,6 +479,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240416-A"]
+legistar_action_matched = ["240416-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 13
@@ -504,6 +518,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240417"]
+legistar_action_matched = ["240417"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 14
@@ -542,6 +557,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240494"]
+legistar_action_matched = ["240494"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 15

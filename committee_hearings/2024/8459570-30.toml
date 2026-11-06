@@ -6,10 +6,12 @@ listed_date = "2024-05-13"
 members_present = ["ahmad", "bass", "gauthier", "gilmore_richardson", "jones", "thomas"]
 transcript_key = "8459570-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8459570?docType=30&FileName=Committee%20on%20Finance051324.pdf"
 
 [[motions]]
 file_numbers = ["240376"]
+legistar_action_matched = ["240376"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240059"]
+legistar_action_matched = ["240059"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

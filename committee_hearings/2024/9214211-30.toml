@@ -6,10 +6,12 @@ listed_date = "2024-03-11"
 members_present = ["ahmad", "brooks", "driscoll", "gauthier", "gilmore_richardson", "harrity", "johnson_kenyatta", "jones", "landau", "lozada", "phillips", "squilla", "thomas", "young"]
 transcript_key = "9214211-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9214211?docType=30&FileName=Committee%20of%20the%20Whole031124.pdf"
 
 [[motions]]
 file_numbers = ["240029", "240038", "240075", "240078", "240079"]
+legistar_action_matched = ["240029", "240038", "240075", "240078", "240079"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

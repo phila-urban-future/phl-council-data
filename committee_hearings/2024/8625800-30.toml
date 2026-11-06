@@ -6,10 +6,12 @@ listed_date = "2024-12-02"
 members_present = ["driscoll", "gauthier", "harrity", "lozada", "squilla"]
 transcript_key = "8625800-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8625800?docType=30&FileName=Committee%20on_Public%20Property_120224.pdf"
 
 [[motions]]
 file_numbers = ["241022", "241023", "241025", "241029", "241031", "241050", "241051", "241052", "241053"]
+legistar_action_matched = ["241022", "241023", "241025", "241029", "241031", "241050", "241051", "241052", "241053"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

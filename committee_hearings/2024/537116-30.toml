@@ -6,10 +6,12 @@ listed_date = "2024-10-28"
 members_present = ["ahmad", "bass", "brooks", "harrity", "squilla"]
 transcript_key = "537116-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/537116?docType=30&FileName=Committee%20on%20Streets%20and%20Services%20102824.pdf"
 
 [[motions]]
 file_numbers = ["240931"]
+legistar_action_matched = ["240931"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

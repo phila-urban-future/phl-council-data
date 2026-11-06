@@ -6,10 +6,12 @@ listed_date = "2024-02-27"
 members_present = ["ahmad", "bass", "gauthier", "gilmore_richardson"]
 transcript_key = "831428-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/831428?docType=30&FileName=Committee%20on%20Rules%20022724.pdf"
 
 [[motions]]
 file_numbers = ["240020-A"]
+legistar_action_matched = ["240020-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["240020-A"]
+legistar_action_matched = ["240020-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["240064"]
+legistar_action_matched = ["240064"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["240065"]
+legistar_action_matched = ["240065"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

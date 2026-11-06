@@ -6,10 +6,12 @@ listed_date = "2024-02-23"
 members_present = ["driscoll", "gauthier", "phillips", "squilla"]
 transcript_key = "2223200-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2223200?docType=30&FileName=Committee%20on%20Licenses%20and%20Inspections%20022324.pdf"
 
 [[motions]]
 file_numbers = ["240013-A"]
+legistar_action_matched = ["240013-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240013-A"]
+legistar_action_matched = ["240013-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

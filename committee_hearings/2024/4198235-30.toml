@@ -6,10 +6,12 @@ listed_date = "2024-03-05"
 members_present = ["ahmad", "harrity", "squilla", "young"]
 transcript_key = "4198235-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4198235?docType=30&FileName=Committee%20on%20Streets%20and%20Services030524.pdf"
 
 [[motions]]
 file_numbers = ["240014"]
+legistar_action_matched = ["240014"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240008", "240009", "240011", "240014", "240016", "240089-A"]
+legistar_action_matched = ["240008", "240009", "240011", "240014", "240016", "240089-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

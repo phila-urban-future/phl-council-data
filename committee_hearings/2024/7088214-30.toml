@@ -6,10 +6,12 @@ listed_date = "2024-12-02"
 members_present = ["driscoll", "gauthier", "phillips", "squilla"]
 transcript_key = "7088214-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7088214?docType=30&FileName=Committee%20on_Licenses%20and%20Inspections_120224.pdf"
 
 [[motions]]
 file_numbers = ["240430"]
+legistar_action_matched = ["240430"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240430"]
+legistar_action_matched = ["240430"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -96,6 +99,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240665-AA"]
+legistar_action_matched = ["240665-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -139,6 +143,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["240665-AA"]
+legistar_action_matched = ["240665-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

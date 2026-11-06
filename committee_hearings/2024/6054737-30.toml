@@ -6,10 +6,12 @@ listed_date = "2024-05-22"
 members_present = ["bass", "brooks", "driscoll", "jones", "o_rourke", "squilla"]
 transcript_key = "6054737-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6054737?docType=30&FileName=Committee%20on%20Housing%2C%20Neighborhood%20Development%20and%20The%20Homeless%20052224.pdf"
 
 [[motions]]
 file_numbers = ["240245"]
+legistar_action_matched = ["240245"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["240245"]
+legistar_action_matched = ["240245"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
