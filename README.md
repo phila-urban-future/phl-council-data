@@ -23,9 +23,9 @@ harvested from [phila.legistar.com](https://phila.legistar.com) and
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets), with
-a JSON Schema that every write is validated against. Every weekly refresh is
-one commit per sheet. So `git log bills/2025/250574.toml` is that bill's
-history, and the diff of a refresh commit is "what moved this week."
+a JSON Schema that every write is validated against. So
+`git log bills/2025/250574.toml` is that bill's history, and the diff of a
+weekly refresh is "what moved this week."
 
 ### Member IDs
 
@@ -103,7 +103,9 @@ A harvester (not yet in this repository) collects the Legistar search grid,
 detail pages, roll calls and bill text, plus the transcriptroom.org hearing
 index. It exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
 reshapes those into one JSON record per bill, hearing, member and bill text.
-[`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`,
-one commit per sheet. A load stops if a sheet would lose more than 25
-records, because a short export is far likelier to be a broken harvest than
-a real mass deletion.
+[`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`, one
+year at a time. That makes a commit for each year in which something changed
+and nothing for the rest; a week with no changes takes about three and a half
+minutes and makes no commits. A load stops before writing anything if a sheet
+would lose more than 25 records, because a short export is far likelier to be
+a broken harvest than a real mass deletion.
