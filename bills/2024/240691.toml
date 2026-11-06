@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-05"
+file_number = "240691"
+file_year = "2024"
+final_action = "2024-09-12"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3914, 3917, 3927, 3935, 3936, 3937, 3938, 3940, 3946, and 3948 Folsom St located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6854522&GUID=5833B8F4-4AC4-4516-A620-E7DF73A8BBD0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31566035&GUID=5F814F48-3250-461C-A30F-67EC9D9A4F3C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565162&GUID=068092AA-5FA0-4793-B602-6BE998F69568"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

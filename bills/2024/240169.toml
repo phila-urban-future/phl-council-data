@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-03-07"
+file_number = "240169"
+file_year = "2024"
+final_action = "2024-03-14"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2147 N. 5th Street in the Seventh Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6567311&GUID=FFF8823E-F603-498A-8AC4-F8471562DA33&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29983094&GUID=E83DB3A4-73D7-4CA2-866B-227FCD26C3F6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-03-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29997382&GUID=9A12A32F-6FA1-452E-8147-EC9E04CD1388"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

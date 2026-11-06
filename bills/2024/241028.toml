@@ -1,0 +1,108 @@
+committee = "Committee on Streets and Services"
+file_created = "2024-10-31"
+file_number = "241028"
+file_year = "2024"
+final_action = "2024-12-05"
+index_terms = ["PERMIT PARKING DISTRICT"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "Amending Chapter 12-2700 of The Philadelphia Code, entitled “Permit Parking Districts,” by changing certain boundaries and establishing new permit parking districts, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7005046&GUID=39C7148F-9312-4534-860A-E5E65F89723A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-12-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32311538&GUID=6908B3DF-29B8-4C96-AE86-29C56D986766"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32188476&GUID=5A440262-8257-42D2-8AC4-1552AD275B94"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32114925&GUID=7CAB6B5E-ABEA-4B12-9A78-F5EC9DE92925"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32151186&GUID=19A8E7DB-FBEE-422B-9884-ACECBCFFC264"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32151937&GUID=E2B6D713-6E53-4512-B183-E423B43A2CF5"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32020717&GUID=87E91622-1A5D-4BB3-BDE0-D2AF85982095"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-11-14"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-11-14"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-2700 - Permit Parking Districts"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32188476&GUID=5A440262-8257-42D2-8AC4-1552AD275B94"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

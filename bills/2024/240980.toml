@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-24"
+file_number = "240980"
+file_year = "2024"
+final_action = "2024-10-31"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1118 N. 39th Street, 3864 Pennsgrove Street, and 4701 Sansom Street in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6905079&GUID=F8A5635D-B1BF-4910-A3BE-668328486815&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948359&GUID=1FA3336D-1072-4F09-9E6C-65C380A4C79D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31854296&GUID=FC35C7C3-4E93-457B-A692-4A85B5097D4E"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

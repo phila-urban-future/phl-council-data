@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2024-12-12"
+file_number = "241132"
+file_year = "2024"
+outcome = "pending"
+prime_sponsor = "ahmad"
+status = "IN COUNCIL"
+title = "Amending Title 21 of The Philadelphia Code, to add a new Chapter entitled “Empowering Communities for Cultural Preservation and Community Controlled Development” and thereby defining the boundaries of the Chinatown Growth Initiative area; providing for and establishing the procedure for a Right of First Refusal for a land trust managed and operated by the Philadelphia Chinatown Development Corporation with regard to certain publicly owned properties within the Chinatown Growth Initiative area; identifying certain properties subject to the Right of First Refusal; establishing use and stewardsh"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7051614&GUID=8B416668-9B4D-442B-99DE-E28A2B0F73F8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32278818&GUID=CDEDA846-4ADA-49A8-A508-E14260BC5AEC"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-02"
+file_number = "240387"
+file_year = "2024"
+final_action = "2024-05-09"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Appointing Maria Gonzalez to the board of directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655508&GUID=A505E4AF-5A89-4AFE-930F-124B60F2C358&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30411057&GUID=69BDDA3B-7FE3-47F8-8A9F-76A4B8DB395C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400884&GUID=C3B48338-3309-4BB3-A194-E653D4228A60"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

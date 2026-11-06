@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2024-02-01"
+file_number = "240074"
+file_year = "2024"
+final_action = "2024-02-08"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Establishing the Kensington Caucus to represent a united legislative front in addressing the crisis in the Kensington area."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6503591&GUID=57D51870-1F07-4619-9F65-028D36000841&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29727002&GUID=D020FC1D-1BC0-4FD6-B8D6-DF374F0C3ADA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29726216&GUID=D50CF6D9-5AFD-473B-B8D5-35E045116C16"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

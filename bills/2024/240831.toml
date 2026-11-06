@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-26"
+file_number = "240831"
+file_year = "2024"
+final_action = "2024-10-10"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 844 Hutton Street in the 3rd Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6876598&GUID=F50FC142-518B-4B31-93A7-77158C07BE2F&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31694726&GUID=A25A8200-85BB-4BCA-BA39-53A612A7B967"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31689750&GUID=3EFA1752-C772-4A76-B1A0-BC089EDFD79F"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2024-05-02"
+file_number = "240385"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Snyder Avenue, 6th Street, Cantrell Street, and 7th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655506&GUID=778367BE-FFEE-4854-8742-DC0E6E99D385&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-09-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31552141&GUID=45EE86F5-03EB-4C89-A34D-F4ACFEF99280"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782173&GUID=84D39C1A-A2C6-4D58-A747-5B2390B7E836"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31306963&GUID=CDB40BBD-84AF-4FD3-95E0-9A3C0161BDB7"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769238&GUID=77E20969-010C-429F-A8F6-FC7E5129F919"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769561&GUID=985EEF68-592B-430C-8B3E-066F193FF109"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400882&GUID=0D2E65C2-EB4A-4066-96C6-6E705FC7A0D4"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782173&GUID=84D39C1A-A2C6-4D58-A747-5B2390B7E836"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

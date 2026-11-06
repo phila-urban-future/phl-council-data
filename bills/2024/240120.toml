@@ -1,0 +1,43 @@
+committee = "Committee on Streets and Services"
+file_created = "2024-02-29"
+file_number = "240120"
+file_year = "2024"
+index_terms = ["PAVING"]
+outcome = "in-or-held-committee"
+prime_sponsor = "harrity"
+status = "IN COMMITTEE"
+title = "Amending Chapters 11-203 and 11-204 of The Philadelphia Code to impose penalties on applicants for failure to comply with the terms of their permit for the complete and satisfactory replacement of the permanent paving."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6562961&GUID=423B2417-E30B-4F90-9130-4E03628E2670&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-02-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29946643&GUID=591770F0-DB62-4024-BE7A-1E08DA457D12"
+seq = 0
+
+[[code_sections]]
+section_ref = "11-200 - Openings and Excavations in the Streets"
+src = "legistar"
+title_num = "11"
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-17"
+file_number = "240947"
+file_year = "2024"
+final_action = "2024-10-24"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2750 Amber Street, 2850 Amber Street, 2041 E. Auburn Street, 2730 Emerald Street, 2762 Emerald Street, 2787 Emerald Street, 2730 Frankford Avenue in the First Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6898077&GUID=0274E719-1BD4-4255-8BCE-8132604E17E8&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810646&GUID=C6F6C55C-DAEE-43CC-9990-118113516EAE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31807828&GUID=847E5A04-41C1-41F0-8EE4-021121BB84AF"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

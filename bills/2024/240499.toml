@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2024-05-23"
+file_number = "240499"
+file_year = "2024"
+final_action = "2024-10-31"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Locust Street, 8th Street, South Street, and Broad Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6703027&GUID=4065D38E-8FAE-4258-9716-A4965E545407&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32086459&GUID=CA2B4D9B-1E41-493F-88E3-FDABDAA56CFB"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948372&GUID=77BABCC2-B6C4-489A-8712-0385712E4BB1"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31821044&GUID=DF312661-FF1E-404A-A0B1-9FC0A56B8D06"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31945844&GUID=769CB188-CD94-4A78-9055-B900A6044D1B"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31945920&GUID=48CA5BC4-06B5-4552-A3EC-90DBE5B2C5F9"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30684912&GUID=09124FB5-0E8E-446A-BF46-526BFC0B179C"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-23"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948372&GUID=77BABCC2-B6C4-489A-8712-0385712E4BB1"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

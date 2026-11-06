@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-30"
+file_number = "240541"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Cheryl Gaston to serve on the Zoning Board of Adjustment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6709394&GUID=A86F2EDF-C405-4E4A-A6C2-3699A4E04ACD&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782140&GUID=F9F034F0-883A-4D82-B003-EEB7D3061C6F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30729074&GUID=9DD41D6E-E03C-4314-9B43-FEFC589BB4C9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

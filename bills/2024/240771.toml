@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-12"
+file_number = "240771"
+file_year = "2024"
+final_action = "2024-09-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2248 Ruffner Street in the 8th Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6863573&GUID=3D50D68E-AE06-4EDB-9F93-ADA669F6BD6A&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644832&GUID=500BF6F7-6289-4132-8F37-F37C958D8C1B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644497&GUID=02174D74-B006-43FE-B1D7-33003170F5C9"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

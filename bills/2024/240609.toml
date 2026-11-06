@@ -1,0 +1,43 @@
+committee = "Committee on Commerce & Economic Development"
+file_created = "2024-06-13"
+file_number = "240609"
+file_year = "2024"
+index_terms = ["DEMOLITION"]
+outcome = "in-or-held-committee"
+prime_sponsor = "jones"
+status = "IN COMMITTEE"
+title = 'Amending Title 9 of The Philadelphia Code, entitled "Regulation of Businesses, Trades and Professions," to add a Chapter requiring individuals with responsibility for determination or evaluation of means and methods used during construction or demolition to provide notification to the City upon becoming aware of a violation of law or a substandard practice that presents a substantial threat of serious bodily injury or damage to property; and making technical changes; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6725663&GUID=BB1E0197-7BB5-4E67-9BFD-85F2DD729E3C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30825941&GUID=E4AD8966-63B4-4300-B979-8BF00B914044"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2

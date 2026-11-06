@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-16"
+file_number = "240483"
+file_year = "2024"
+final_action = "2024-05-16"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Honoring the Life and Legacy of Doris “Jean” Hackney, “The Grandmother of North Philadelphia.”"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6696595&GUID=D282B818-FBD3-4F78-A0EF-51CBE6794DD9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2024
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30651412&GUID=AF91DA5D-F661-4BBF-BF26-BAEED1F4B21E"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30651995&GUID=42ECDCC7-4D48-4042-A7E8-F70385E6C9C3"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3

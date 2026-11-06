@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-11-14"
+file_number = "241066"
+file_year = "2024"
+final_action = "2024-11-21"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 320 N. 41st Street and 323 N. Holly Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7022788&GUID=95BCEA22-54EF-4B0B-B51A-765811BBA59D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32114929&GUID=1EB181DC-B3CC-4CCB-A2EA-5A403EBE6779"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32109653&GUID=F1952A06-8CBF-4025-8B2E-C755CA7F597B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

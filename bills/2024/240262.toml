@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+file_created = "2024-04-04"
+file_number = "240262"
+file_year = "2024"
+final_action = "2024-04-25"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Cheryl Harper to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6615416&GUID=91678F21-76FB-452B-987E-DCD027D9BA27&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30309177&GUID=826FFA8D-C54E-426D-A777-2CCA7DFA9276"
+seq = 0
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30376047&GUID=C5E824CC-A16C-4707-8F46-AB283B00D811"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30229086&GUID=DE6BE1D6-D014-4F1D-BEB5-D5B200EC77F0"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307437&GUID=A8E30942-5E94-457C-8BEC-7DB22FF9D7CC"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307438&GUID=5DEF71AA-9603-49A7-A492-179A18E27B47"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30197134&GUID=796334A8-6609-43FD-9EF9-7041C2E788A2"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

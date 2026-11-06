@@ -1,0 +1,70 @@
+committee = "Committee on Finance"
+file_created = "2024-02-01"
+file_number = "240062"
+file_year = "2024"
+index_terms = ["HOUSING TRUST FUND"]
+outcome = "in-or-held-committee"
+prime_sponsor = "gauthier"
+status = "HELD IN COMMITTEE"
+title = "Amending Section 21-1600 of The Philadelphia Code, entitled “Housing Trust Fund,” all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6503234&GUID=D3309502-FCEA-4688-8058-CA45B7C7BC58&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30407585&GUID=E7E73BFC-322F-4FA3-A242-5BEDF934F21D"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30617668&GUID=2523765F-523D-4EE3-944A-6711A1A4856F"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30617669&GUID=2535AEAE-1F65-412B-9E98-335CA8C813C1"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29726208&GUID=48BDD65D-2A18-4CC9-83BF-16BAE7919E9B"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3

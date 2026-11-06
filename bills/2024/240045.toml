@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-01-25"
+file_number = "240045"
+file_year = "2024"
+final_action = "2024-02-01"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the appointment of a Chief Ethics Officer for the Council of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6497136&GUID=CA19661A-E0D4-42A4-BBA1-9584652C80DC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29681896&GUID=9BF54AD2-7BFD-46F0-B082-BF9E2F9AE296"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-01-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29680741&GUID=8BB5BB22-95A6-4F09-A3B5-B806BA3F4559"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1

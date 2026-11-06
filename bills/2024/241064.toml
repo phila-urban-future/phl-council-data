@@ -1,0 +1,43 @@
+committee = "Committee on Rules"
+file_created = "2024-11-14"
+file_number = "241064"
+file_year = "2024"
+index_terms = ["ELECTRIC VEHICLE CHARGERS", "ELECTRIC VEHICLE PARKING"]
+outcome = "in-or-held-committee"
+prime_sponsor = "ahmad"
+status = "IN COMMITTEE"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” by revising provisions for electric vehicle parking and electrical supply requirements and making technical changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7022184&GUID=785A302F-122E-4B1A-9212-8103E4850616&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32109651&GUID=8AA52338-CFF0-49ED-B084-7F903CEF1D5A"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

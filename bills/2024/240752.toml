@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-12"
+file_number = "240752"
+file_year = "2024"
+final_action = "2024-09-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "phillips"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 5019 N. Camac Street in the Ninth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6862918&GUID=DBB9642D-A8CE-49A9-8859-6F29A3C0598C&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644823&GUID=4B31D03F-8EBB-4A66-B7CF-EE1EE336529A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644478&GUID=E21F0BB8-B64B-4239-947E-5890ECAE3941"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0

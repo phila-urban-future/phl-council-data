@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-26"
+file_number = "240839"
+file_year = "2024"
+final_action = "2024-10-10"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3148 N. 24th Street located in the 4th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6876697&GUID=8AD4AF46-C40A-4C0A-BE10-E78CEE27F5AA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31694731&GUID=E3C362BC-9266-4C5C-8C1C-8792596C4FC8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31689758&GUID=B3061DB0-051F-4F4B-A819-82A50F7F4E97"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

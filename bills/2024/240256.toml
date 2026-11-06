@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+file_created = "2024-04-04"
+file_number = "240256"
+file_year = "2024"
+final_action = "2024-04-25"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Joan Stern to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6615410&GUID=A9312933-FBD8-4293-9F97-56510F6D5EE2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30309172&GUID=80226179-CA57-456F-BE11-C527EAE6FF09"
+seq = 0
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30376042&GUID=760D3A43-5124-48DA-8BD2-BC64B0F4AB17"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30229080&GUID=447D5F40-36F1-435F-A795-E7EB0B32C3FC"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307425&GUID=3B32B367-F5BF-42BC-B8B2-AA9DB7FE5C84"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307426&GUID=E18E3D6F-1C10-4DE0-83BE-4061A219A31A"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30197128&GUID=00491744-00AA-4BE7-889B-54B90C173AB4"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

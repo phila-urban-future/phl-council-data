@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2024-01-25"
+file_number = "240049"
+file_year = "2024"
+final_action = "2024-02-01"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing requests to the Law Department to represent City Council in appeals from decisions of the Philadelphia Zoning Board of Adjustment and, if the Law Department declines to render such services to City Council, authorizing the retention of outside counsel to provide such services."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6497160&GUID=29149E46-983B-4B2B-8520-19EDBAFDC773&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29681898&GUID=BCC39E8F-4275-4A62-8518-FFE0308C10AC"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-01-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29680975&GUID=B834CCF1-A791-4A77-AE1D-13766F9F0332"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-02"
+file_number = "240388"
+file_year = "2024"
+final_action = "2024-05-09"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Appointing Michael Johns to the board of directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655509&GUID=E73FB203-05CF-45A5-8554-F171BCCCD125&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30411058&GUID=EF72915C-41DF-4522-8AFC-E5420630FB85"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400885&GUID=8B09C2C1-C14E-4669-8B82-A9DFA146F98C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

@@ -1,0 +1,113 @@
+committee = "Committee on Rules"
+file_created = "2024-09-05"
+file_number = "240656"
+file_year = "2024"
+final_action = "2024-10-31"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 14-303 of The Philadelphia Code, entitled “Common Procedures and Requirements,” to clarify provisions related to public hearings of the Zoning Board of Adjustment and make technical changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6851284&GUID=1C15CCD5-4534-4B28-A8FB-7E5E74270814&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32086525&GUID=F68FBBE2-8EA6-4083-A2E9-2C1ADBDB47BE"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948375&GUID=11EFB7A7-C88E-4208-9A18-0898212881A4"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31821046&GUID=0D04F581-FF3B-4A0B-8F36-EEDEE0FD9331"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31945846&GUID=60297F43-7AD9-49F9-AE00-9B99125B3B28"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31945922&GUID=6A058CDD-8C8F-4AB5-95CB-51EE9DD68961"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565127&GUID=F877139D-14E9-4405-B7F2-4D06BA90C501"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-10-18"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+seq = 8
+
+[[code_sections]]
+section_ref = '14-303 - "C-2" Commercial District'
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948375&GUID=11EFB7A7-C88E-4208-9A18-0898212881A4"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

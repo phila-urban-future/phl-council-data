@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-26"
+file_number = "240841"
+file_year = "2024"
+final_action = "2024-10-10"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 138 N. 58th Street, 6214 Vine Street, and 3212 N. 33rd Street in the Fourth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6876722&GUID=465C8C83-4CED-4DFF-9552-3239C27A12AC&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31694733&GUID=7CD5545B-3662-4FC2-ABB3-B1D5487A1832"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31689760&GUID=9B7B362C-9BE1-4812-9F35-E264F8EA2E64"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

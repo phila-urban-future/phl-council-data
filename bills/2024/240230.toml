@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-03-21"
+file_number = "240230"
+file_year = "2024"
+final_action = "2024-04-04"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2903 Cecil B Moore Avenue, 2907 Cecil B Moore Avenue and 2925 Cecil B Moore Avenue in the Fifth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6601505&GUID=0A3ECF4A-C83E-46E3-9EB3-D01E925DAAC1&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30113680&GUID=33C3FF41-4C61-4A2A-9734-8EA80F344F87"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30139511&GUID=9E98BA76-355E-459C-8FB4-0E64056C67D5"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

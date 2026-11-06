@@ -1,0 +1,109 @@
+committee = "Committee on Finance"
+file_created = "2024-05-02"
+file_number = "240377"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["CITY TREASURER"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655498&GUID=9D6D8761-BF1E-4E0D-AA20-FCAFD71AC5D5&Options=Advanced&Search="
+work_kind = "contract"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30823881&GUID=5CA0868F-AA09-49A0-A59A-4471446D9397"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782167&GUID=94E1D1FB-C764-4945-9D18-F9A4A53A0AAF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31330891&GUID=58001848-0935-4C9E-A6B9-E17D9BB62D91"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769514&GUID=481A1D37-5DD6-4200-B357-B93E84DACF3D"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769571&GUID=FAEA5C3F-50B8-42C1-9F18-600B473B82CA"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400874&GUID=0DFA43BB-84B5-4810-ADB7-07BD0AE5D385"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+seq = 8
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782167&GUID=94E1D1FB-C764-4945-9D18-F9A4A53A0AAF"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

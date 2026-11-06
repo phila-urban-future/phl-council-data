@@ -1,0 +1,109 @@
+committee = "Committee of the Whole"
+file_created = "2024-10-24"
+file_number = "240963"
+file_year = "2024"
+final_action = "2024-12-19"
+index_terms = ["ARENA"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending the existing Gallery at Market East Tax Increment Financing District, being the area generally bounded by Filbert Street on the north, 8th Street on the east, 11th Street on the west, and Market Street on the south, to remove certain portions of such property generally bounded by Filbert Street on the north, 10th Street on the east, 11th Street on the west, and Market Street on the south from such District, and approving the amended project plan of the Philadelphia Authority for Industrial Development for the redevelopment of the Gallery at Market East Tax Increment Financing District"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6992673&GUID=3DEE8853-9FB5-4052-BB1F-37A0B093673E&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32323211&GUID=785B618F-9C7A-4CF2-87FB-42236B0ACAD4"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32281197&GUID=C2DA9A2C-FFE2-48C6-9CD4-5E25937CF4C0"
+result = "Pass"
+seq = 1
+tally = "12:5"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32188449&GUID=84B6FF3A-30A4-4DB4-ABC1-F852FFC4F9CC"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235572&GUID=5240BD50-9660-4CC7-B57C-C38A4F194090"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235655&GUID=1B09AC1D-4313-4A86-AA11-0D10A5DC8921"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31854317&GUID=B09B298B-05F3-4070-B803-96E0B147F0D3"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+seq = 8
+
+[[roll_calls]]
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32281197&GUID=C2DA9A2C-FFE2-48C6-9CD4-5E25937CF4C0"
+tally = "12:5"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Nays"
+driscoll = "Ayes"
+gauthier = "Nays"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Nays"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Nays"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Nays"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

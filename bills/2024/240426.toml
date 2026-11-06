@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2024-05-09"
+file_number = "240426"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Roosevelt Boulevard, Adams Avenue, Ramona Street, Wyoming Avenue, and Whitaker Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6663184&GUID=862292EB-46C9-44AA-9651-6F8FA6709512&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30823882&GUID=B9B31BC6-82AF-44A5-8F6E-B0FAA217F53C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782183&GUID=386F8113-1372-4370-A60D-F165699E28FE"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31307024&GUID=F20D0286-E3CD-4E06-B7D6-597B0CD54BD0"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769241&GUID=B337E672-B9D5-40EE-9AF8-AD8DCAC40ED1"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769564&GUID=2D48C4ED-67F0-41DE-8677-E87EC4C5D31C"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30613148&GUID=62CADC04-E634-4AF0-A109-5ACFBC6E2E24"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782183&GUID=386F8113-1372-4370-A60D-F165699E28FE"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

@@ -1,0 +1,140 @@
+committee = "Committee on Law and Government"
+file_created = "2024-01-25"
+file_number = "240004"
+file_year = "2024"
+final_action = "2024-11-14"
+index_terms = ["PUBLICATION OF NOTICES BY CITY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 11 (“Streets”) and Title 21 (“Miscellaneous”) of The Philadelphia Code to amend requirements concerning publication of notices in newspapers, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6496630&GUID=B9050991-50ED-41B0-BA50-3493F6DEEA66&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32214376&GUID=D535876C-3D32-4D36-99EA-7CBC289D0ECF"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32038221&GUID=131892FA-EC4C-4CCA-82EE-B0AB53C0690B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31963080&GUID=BB695264-3EF3-4C72-94FF-9C99BF45E617"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32021936&GUID=6CF4ED8B-D9B4-41CF-B6CD-EBE05074C765"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32021939&GUID=8C32E607-767C-47B6-8696-1B62E5681355"
+seq = 4
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2024-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30453421&GUID=CA7BA0F9-B8F0-4D5A-BF75-A0981D29F72C"
+seq = 5
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2024-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30644461&GUID=218C094E-C9A8-4217-923D-B818D183102E"
+seq = 6
+
+[[actions]]
+body = "Committee on Law and Government"
+date = "2024-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30656525&GUID=A1C72441-11A3-4032-9AB5-626AA6177423"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2024-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29680308&GUID=62E48414-66AD-4A4B-AEA4-18F6D12CD922"
+seq = 8
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2024-05-20"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Law and Government"
+date = "2024-05-20"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-01-25"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 11 (inferred from title)"
+src = "inferred"
+title_num = "11"
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[roll_calls]]
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32038221&GUID=131892FA-EC4C-4CCA-82EE-B0AB53C0690B"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

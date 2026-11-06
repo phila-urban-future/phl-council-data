@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2024-06-13"
+file_number = "240626"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the appointment of Darrell Clarke as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6727284&GUID=72B408C6-FC27-4AE2-8F43-0300772A8190&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30820325&GUID=3E71AEC9-ABD4-42B2-94A3-439402133E10"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30825958&GUID=09BD3D55-044F-47E0-B195-BDC7702EC3F1"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30851244&GUID=B9FB773C-0B9A-4BBE-80BC-C8069122C11E"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

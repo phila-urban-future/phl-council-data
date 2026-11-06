@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-05"
+file_number = "240728"
+file_year = "2024"
+final_action = "2024-09-12"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3858 Mount Vernon St; 3903, 3905, 3907, and 3930 Wallace St; 642, 647, and 658 Union St; and 3841 and 3843 Melon St located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6854898&GUID=F16B0917-1896-428D-878F-059B3F088649&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31566052&GUID=D906F311-21E6-474D-934B-A6528090FE30"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565199&GUID=A50CF237-B38F-4044-94C4-07993FEE6B24"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

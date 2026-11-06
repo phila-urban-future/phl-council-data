@@ -1,0 +1,150 @@
+committee = "Committee on Finance"
+file_created = "2024-02-01"
+file_number = "240059"
+file_year = "2024"
+final_action = "2024-06-06"
+index_terms = ["FINANCE, TAXES AND COLLECTIONS"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "Amending Title 19 of The Philadelphia Code, entitled “Finances, Taxes and Collections,” by adding a new Chapter 19-4600, entitled “Low-Income Tax Provisions,” providing for the refund or forgiveness of real estate tax liability of certain low-income residents attributable to real estate tax increases and increases in the assessed value of the taxpayer’s homestead, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6503231&GUID=2AFDB7E8-14F2-4D61-9AD5-1F491AE2B9A0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30823874&GUID=7E29A7F6-64BC-4A15-B88A-665FF527051D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30732331&GUID=620196A5-EA04-4533-B365-2AF3C18F6FE5"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31321599&GUID=D1A5B072-C382-47CD-817E-F8A0E6272D33"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30651645&GUID=87786FB8-99F7-4DB6-9E24-5AA7B3F29387"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30651877&GUID=7930F507-5F43-4FF2-A75F-5677A9908363"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30407584&GUID=587F1FA2-9CF7-4860-8797-CA82740851D4"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30617666&GUID=DF9A8DD4-1774-49D8-970F-CF0B2529E366"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2024-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30617667&GUID=74FE1FE1-ADED-4338-AE67-7A63D90DB00F"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29726205&GUID=F23E02A7-B6F9-44A6-A2D9-F4B1BD803DE0"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30732331&GUID=620196A5-EA04-4533-B365-2AF3C18F6FE5"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 6

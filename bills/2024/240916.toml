@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-10"
+file_number = "240916"
+file_year = "2024"
+final_action = "2024-10-24"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of James Engler as a member of the Board of Ethics, to serve in the term ending November 16, 2026."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6892684&GUID=1D6556D9-4B19-4150-A7F6-C2FD01AAE00F&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810635&GUID=ACE11077-64F4-4889-8D65-23AFF67287A2"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31787386&GUID=F24D12C7-F962-4CF2-A312-CF8CEAF8E829"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

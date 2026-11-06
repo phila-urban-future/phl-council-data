@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-17"
+file_number = "240942"
+file_year = "2024"
+final_action = "2024-10-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 32 N. 58th Street in the Fourth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6898020&GUID=4E214BD1-7AC8-4F1A-8B8E-D1CD67315F0A&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810643&GUID=4E80473D-1420-41D8-90EE-2088B3B238BB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31807823&GUID=57B532D0-7E23-4925-B975-A1E626EEE2DE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

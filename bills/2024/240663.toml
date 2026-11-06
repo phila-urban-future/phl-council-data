@@ -1,0 +1,107 @@
+committee = "Committee on Finance"
+file_created = "2024-09-05"
+file_number = "240663"
+file_year = "2024"
+final_action = "2024-10-17"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Chapter 19-1300 of The Philadelphia Code, entitled “Real Estate Taxes,” to provide for a mechanism for informal review of individual property assessments, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6851291&GUID=2875A896-EC73-484E-95A1-32DCD020D175&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31994605&GUID=45257D9A-4DAF-4828-8248-7E569D25DE57"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31787788&GUID=BAD26D44-5771-430B-83C0-8772AFD68C6B"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31758248&GUID=682B2AA5-6716-42EF-91E8-5C907F4F4AD2"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31775360&GUID=49AC6F72-1A9D-4562-85AA-0BDDB1551DE9"
+seq = 3
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-10-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565134&GUID=60D313D3-B7A8-46D7-A2D5-7DCBC3B2F844"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-10-08"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-10-08"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+seq = 7
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31787788&GUID=BAD26D44-5771-430B-83C0-8772AFD68C6B"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Absent"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1

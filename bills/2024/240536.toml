@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-30"
+file_number = "240536"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Tya Winn to serve on the Zoning Board of Adjustment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6709389&GUID=41C3A4B1-35A8-489B-A0ED-A4BA935D6D65&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782135&GUID=AB474C11-B9AF-4418-95CD-55B32C6B96DA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30729069&GUID=ED1D632F-D6A5-40EC-B39F-969B35B9A612"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

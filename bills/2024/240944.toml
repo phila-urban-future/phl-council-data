@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-17"
+file_number = "240944"
+file_year = "2024"
+final_action = "2024-10-24"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 532 W. Dauphin Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6898035&GUID=91B036AC-BC75-4E4C-9A08-CE10CCA6EC82&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810644&GUID=DCB847CC-9266-4161-AA9C-58C198EC14C6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31807825&GUID=14061248-A2E8-45F7-A4A1-3135A1A6DB2A"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

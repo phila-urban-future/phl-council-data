@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-11-14"
+file_number = "241068"
+file_year = "2024"
+final_action = "2024-11-21"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3924 Cambridge Street, 3909 Pennsgrove Street, 1110, 1112, 1113, 1118, 1128 State Street, 3900, 3902, 3904, 3906, 3911, 3912, 3919, 3921 3926 Wyalusing Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7022809&GUID=B14DF0D2-2FF9-4DD9-8C4E-33111C47BBEE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32114931&GUID=26FBF073-9E3D-411F-81E4-39AE5768C939"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32109655&GUID=9925933B-8839-4C1D-912A-2AEAAA8AE312"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

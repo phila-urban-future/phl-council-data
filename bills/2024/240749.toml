@@ -1,0 +1,113 @@
+committee = "Committee on Streets and Services"
+file_created = "2024-09-12"
+file_number = "240749"
+file_year = "2024"
+final_action = "2024-10-24"
+index_terms = ["TRAFFIC CODE"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ENACTED"
+title = "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to add provisions related to parking prohibitions in specific places, and to change certain penalties related thereto, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6862885&GUID=05E67D2E-9C26-41AD-968B-93E96159F989&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32086593&GUID=90414049-B07B-443A-82C9-5EC8C59A3939"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810656&GUID=41DEBF7F-F235-45F6-AE39-535A237BD3DD"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31796081&GUID=F22C6876-1F71-4506-A329-90AB4A078ADD"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31809406&GUID=8122C6B3-A237-41FB-AC3A-A243DD3AC791"
+seq = 3
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644475&GUID=507A2ECE-3C4B-4F9D-8F86-C182AAEDA92D"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+seq = 7
+
+[[code_sections]]
+section_ref = "12-2809 - Civil Penalties and Costs, 12-913 - Prohibitions in Specified Places"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810656&GUID=41DEBF7F-F235-45F6-AE39-535A237BD3DD"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 2

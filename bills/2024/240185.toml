@@ -1,0 +1,30 @@
+committee = "CITY COUNCIL"
+file_created = "2024-03-14"
+file_number = "240185"
+file_year = "2024"
+outcome = "pending"
+prime_sponsor = "lozada"
+status = "IN COUNCIL"
+title = "Amending Chapter 9-600 of The Philadelphia Code, entitled “Service and Other Businesses”, by adding a new section regulating the hours of operation of certain establishments and providing for penalties within an area bounded by East Lehigh Avenue, Kensington Avenue, D Street, E. Tioga Street and Frankford Avenue, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6575487&GUID=DC5788EA-ABEF-4223-A601-49AF3F9E7288&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2024-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30057542&GUID=FC9AAD2A-22C2-4F97-BF9E-46FB60AC91BE"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-600 - Service and Other Businesses"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

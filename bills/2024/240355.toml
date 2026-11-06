@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-04-25"
+file_number = "240355"
+file_year = "2024"
+index_terms = ["PHILADELPHIA LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "died"
+prime_sponsor = "bass"
+status = "WITHDRAWN"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 5803 Knox Street in the Eighth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of the Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6647963&GUID=8E4A7403-62A8-4DAF-9C40-3A355B3B51E6&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30367626&GUID=27E85CE1-4928-40E7-B64E-029EFDA5513C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30374470&GUID=37FCF6CC-47AA-4910-810A-29763DF9C508"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

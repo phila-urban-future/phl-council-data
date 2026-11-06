@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-04-11"
+file_number = "240287"
+file_year = "2024"
+final_action = "2024-04-18"
+index_terms = ["CITY-OWNED PARCELS", "PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 708, 710, 714 & 723 N. Shedwick Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6633454&GUID=7B0A15A9-1D5D-4F2E-B197-45EDEC1AB25B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30255552&GUID=BB2B8182-3900-4296-A107-FC7DCA723802"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30257589&GUID=0B34E7A0-C5A8-4B11-9E23-4774AA57D180"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

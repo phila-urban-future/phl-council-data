@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-01-25"
+file_number = "240033"
+file_year = "2024"
+final_action = "2024-02-01"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 5906 Market Street and 5908 Market Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6497110&GUID=DF78B003-AAEC-436C-A576-06CA27D92B8A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-02-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29681893&GUID=9C27F076-CECC-4A31-984A-3E6AD92C7DAE"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-01-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29680599&GUID=36C8645D-5EB5-4E3D-8FC4-8C0D753015FE"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

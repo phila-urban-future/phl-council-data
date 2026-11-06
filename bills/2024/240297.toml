@@ -1,0 +1,105 @@
+committee = "CITY COUNCIL"
+file_created = "2024-04-11"
+file_number = "240297"
+file_year = "2024"
+final_action = "2024-04-18"
+outcome = "passed"
+prime_sponsor = "ahmad"
+status = "ADOPTED"
+title = "Urging the United States government to take immediate action to protect and enshrine reproductive rights and ensure abortion access for all birthing people."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6633464&GUID=FCFF0429-89D9-47F5-AD8D-0AA397ED3430&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30255562&GUID=EF16A205-16C7-4930-8F5F-293FC40F462F"
+result = "Pass"
+seq = 0
+tally = "14:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-04-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30257602&GUID=8DCBA844-4A82-45D0-B9AF-BF6146E6C2FF"
+seq = 1
+
+[[roll_calls]]
+date = "2024-04-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30255562&GUID=EF16A205-16C7-4930-8F5F-293FC40F462F"
+tally = "14:1"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Nays"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 8

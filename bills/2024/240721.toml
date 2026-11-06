@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-05"
+file_number = "240721"
+file_year = "2024"
+final_action = "2024-09-12"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Calling upon The Philadelphia Water Department (PWD) to use projected climate rainfall information to prioritize actions to fix raw sewage overflows and urging PWD to use real world climate related rainfall data to project the impacts of their Green City Clean Water (GCCW) plans."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6854780&GUID=132642A6-9507-4328-B5F2-6E46AD09FFEE&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31566047&GUID=3CB08BF3-F72D-4386-B0FA-03DE03076F77"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565192&GUID=0985CC38-340A-4E29-B9B8-9EE257DEC161"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 4

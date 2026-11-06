@@ -1,0 +1,151 @@
+committee = "Committee of the Whole"
+file_created = "2024-05-23"
+file_number = "240492"
+file_year = "2024"
+final_action = "2024-06-06"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 19-1301.1 of The Philadelphia Code, entitled “Homestead Exclusion,” to increase the amount of the homestead exclusion, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6700341&GUID=34CCA6D2-F21A-45BA-8876-237A7BC25B90&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30823884&GUID=57060C09-4BEE-433B-8F31-8968881F1E4A"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782198&GUID=B6CC81AB-77EE-4EFB-8261-01E94CC9CE6B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769231&GUID=97208574-71CB-40D9-AEC1-22B072C71A53"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769552&GUID=C668A484-E461-4C21-B52D-7AEB3C6C756C"
+seq = 3
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30664052&GUID=FF371FC5-69B1-40A3-B27F-AF0282B8754A"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30664571&GUID=F19E4AF8-4B75-4A39-8605-BC20F9CDCBA5"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30684905&GUID=8BE4F4AE-099F-4B03-9171-15DC6B299EDB"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-06-05"
+seq = 7
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-05-30"
+seq = 8
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-05-30"
+seq = 9
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-05-29"
+seq = 10
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-05-29"
+seq = 11
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-05-28"
+seq = 12
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2024-05-28"
+seq = 13
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-23"
+seq = 14
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782198&GUID=B6CC81AB-77EE-4EFB-8261-01E94CC9CE6B"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

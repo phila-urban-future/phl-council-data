@@ -1,0 +1,119 @@
+committee = "Committee on Rules"
+file_created = "2024-11-14"
+file_number = "241055"
+file_year = "2024"
+final_action = "2024-12-12"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Packer Avenue, Seventh Street, Pattison Avenue, and Darien Street. To amend Title 14 of The Philadelphia Code by adding Section 14-541 entitled “/PAK, Packer Avenue Overlay District and making other related changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7022136&GUID=FC21E44A-6EBD-4039-8970-B45DD27D4BA3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32323209&GUID=6E45939C-0839-4634-AC2E-9B34022817F9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237899&GUID=DF0B3749-00D6-49DC-A612-03763FC55242"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32209386&GUID=2C619151-4B78-4C11-9412-031B8665BE22"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235576&GUID=2AD4B4F3-A7EA-4ADF-B52E-745CC133969B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235659&GUID=6C2D7E24-4D88-4A16-9BC1-199ACB19A798"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32109642&GUID=83B678B1-49DB-4B8E-A4D2-074E42F31B0F"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+seq = 9
+
+[[code_sections]]
+section_ref = "14-541 - /PAK, PACKER AVENUE OVERLAY DISTRICT"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237899&GUID=DF0B3749-00D6-49DC-A612-03763FC55242"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Absent"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

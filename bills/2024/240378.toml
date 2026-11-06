@@ -1,0 +1,109 @@
+committee = "Committee on Finance"
+file_created = "2024-05-02"
+file_number = "240378"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["BONDS", "GAS WORKS REVENUE BOND"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Approving the amendment of the Fiscal Year 2024 Capital Budget providing for expenditures for the capital purposes of the Philadelphia Gas Works (including the supplying of funds in connection therewith) subject to certain constraints and conditions and acknowledging the receipt of the Revised Forecast of Capital Budgets for Fiscal Years 2025 through 2029, as amended."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655499&GUID=C32CA02E-3B61-42AE-B82C-86079EC845C9&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30882312&GUID=4B443E26-7CDF-4A09-9C6B-4887633762C9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782168&GUID=A0815B34-E871-4F26-9659-ADAA2E11FF03"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31330892&GUID=A7397EEB-9825-4FF8-89C3-0D7621BB925A"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769515&GUID=F3A3F514-48EA-4C50-9D7A-7AE13E9CC87B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769572&GUID=5D748C4E-8549-4A80-8FF0-63A7AD090950"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400875&GUID=9C6568BD-EF45-496F-A134-5F339A418C86"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2024-06-05"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+seq = 8
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782168&GUID=A0815B34-E871-4F26-9659-ADAA2E11FF03"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

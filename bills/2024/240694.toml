@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-05"
+file_number = "240694"
+file_year = "2024"
+final_action = "2024-09-12"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 3731 and 3940 Aspen St; 3936 and 3959 Brown St; 3958 Parrish St; 3900 and 3972 Reno St; and 773 Sloan St located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6854525&GUID=DE8C33D8-C94D-4979-9238-D7AE53C0A4D6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31566038&GUID=F84711B2-A96B-4BC2-BD5D-038ACE3FD264"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565165&GUID=D90FAC9C-1B70-4198-8795-ACE4A7EEBB8B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

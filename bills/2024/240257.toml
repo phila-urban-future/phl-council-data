@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+file_created = "2024-04-04"
+file_number = "240257"
+file_year = "2024"
+final_action = "2024-04-25"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the reappointment of Reginald Streater to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6615411&GUID=4F230143-A72D-4F78-9DC1-9A0E89A0B2F5&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30309173&GUID=3B0F5759-5538-4EA4-BAE2-D59ADEA5959E"
+seq = 0
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30376043&GUID=86CB83D9-D388-4E61-AE32-D11A3EEEAC97"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30229081&GUID=5A8B6008-2466-4911-9486-D32ED883F9E9"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307427&GUID=A095D856-8CBF-47EE-A397-206394169BC6"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307428&GUID=E974AE71-23FF-44D8-8ABB-23B647E9B55D"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30197129&GUID=D40B2D0B-4890-4682-9D8E-6D2453046078"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

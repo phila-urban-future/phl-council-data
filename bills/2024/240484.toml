@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-16"
+file_number = "240484"
+file_year = "2024"
+final_action = "2024-05-23"
+outcome = "passed"
+prime_sponsor = "brooks"
+status = "ADOPTED"
+title = "Celebrating the removal of cannabis from Schedule I of the Federal Controlled Substances Act and recognizing the urgent need for equitably distributed cannabis sales revenue that restores and repairs communities historically targeted by the war on drugs, and calling on the Legislature of the Commonwealth of Pennsylvania to legalize and equitably tax cannabis."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6696596&GUID=91BBF333-CD5F-428A-A217-1AB3BE6A3C7A&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30646705&GUID=FA7A754D-7DDF-4DA3-87F3-ED100ECBCEC3"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30651413&GUID=86F84156-E217-4D2D-BDB2-D54D37E6F025"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 3

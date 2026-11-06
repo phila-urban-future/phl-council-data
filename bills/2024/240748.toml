@@ -1,0 +1,102 @@
+committee = "Committee on Streets and Services"
+file_created = "2024-09-12"
+file_number = "240748"
+file_year = "2024"
+final_action = "2024-10-24"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Legalizing an existing flood wall encroachment at of 2400 Market Street, Philadelphia, PA 19103 under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6862856&GUID=99D32A88-5755-4AFD-ACFF-0569CD9E6480&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32086592&GUID=CC8A5DAC-7476-4BE8-93BA-C477F75D6C54"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810655&GUID=9FA66ABD-68A3-48BE-9B8D-F57E330EF1EF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31796080&GUID=3FD78E9A-19D0-4FB5-81A7-F9850895A3AF"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31809405&GUID=91384F9C-820A-4717-8ED7-E44EE52D7200"
+seq = 3
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644474&GUID=A159078B-888F-48EA-891F-8C4865DCDF9D"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2024-10-15"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+seq = 7
+
+[[roll_calls]]
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810655&GUID=9FA66ABD-68A3-48BE-9B8D-F57E330EF1EF"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

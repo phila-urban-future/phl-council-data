@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2024-11-14"
+file_number = "241058"
+file_year = "2024"
+final_action = "2024-12-12"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Oxford Street, Cadwallader Street, Jefferson Street, Germantown Avenue, and 4th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7022178&GUID=9AF1EC6D-2098-42E0-B895-D536B701E65F&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-01-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32462899&GUID=5AA6FDA4-0270-4101-A303-5B7224CCD492"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237900&GUID=F15F408C-60E2-4169-80E8-85CEE3919D14"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32209387&GUID=B6DEE8F2-D9F6-4FE2-9E55-A52AD28246AC"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235577&GUID=53FE49A8-DE3D-4DB2-803C-1B887B4C3655"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235660&GUID=FC70F725-DFAA-496B-9FA5-8C6629E16043"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32109645&GUID=380E846F-3841-41DD-B949-5C3FDBBE07E0"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-12-04"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-11-14"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237900&GUID=F15F408C-60E2-4169-80E8-85CEE3919D14"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Absent"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

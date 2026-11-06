@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-10"
+file_number = "240915"
+file_year = "2024"
+final_action = "2024-10-24"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Nelson Diaz as a member of the Board of Ethics, to serve in the term ending November 16, 2028."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6892683&GUID=0A4D528C-3B46-46EC-BB3A-12299272D5D3&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31810634&GUID=11AFE573-CAE3-4C22-8188-1CA7D603D215"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31787385&GUID=C8133053-D1C7-42C7-8182-66D4A1A1C2B7"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

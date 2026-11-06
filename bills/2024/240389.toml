@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-02"
+file_number = "240389"
+file_year = "2024"
+final_action = "2024-05-09"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Appointing Andrew Goodman to the board of directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655510&GUID=DFFF3106-09A3-4A93-8771-1457E607A4D5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30411059&GUID=B7E096A6-6E8F-476A-A3E2-046EA83EDF84"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400886&GUID=E1B3DD2E-4B0D-4B1F-B6A9-35C9B5E3A8AA"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

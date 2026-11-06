@@ -1,0 +1,67 @@
+committee = "Committee of the Whole"
+file_created = "2024-04-04"
+file_number = "240254"
+file_year = "2024"
+final_action = "2024-04-25"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the appointment of Crystal Cubbage to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6615408&GUID=E9A36275-E902-4E48-8107-EC186000960B&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30309170&GUID=9280198E-7448-4DD1-B1BB-2B271BEF0111"
+seq = 0
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30376040&GUID=5211A838-F8FA-46B7-9734-5CBD0BFF8A92"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30229078&GUID=333049D3-4BC3-4655-9D6C-0F488BA5A6FD"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307395&GUID=8282706D-1E05-4296-9DC2-9C7E35003E14"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307396&GUID=4B6EFAC3-9CE8-457C-BEFE-CC95FEA322FB"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30197126&GUID=FF854681-A67E-47CD-BF3B-2E4C8FE6BC45"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

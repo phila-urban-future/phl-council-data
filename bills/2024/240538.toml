@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-30"
+file_number = "240538"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the re-appointment of James Snell to serve on the Zoning Board of Adjustment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6709391&GUID=213852EE-9E25-4634-9802-41A3B350119A&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782137&GUID=1D49DEB8-07BB-47D0-9DD4-B3D262C8A03E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30729071&GUID=85C459DC-17A8-419A-B634-99E37F9AD152"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

@@ -1,0 +1,66 @@
+committee = "Committee of the Whole"
+file_created = "2024-04-04"
+file_number = "240261"
+file_year = "2024"
+outcome = "died"
+prime_sponsor = "johnson_kenyatta"
+status = "WITHDRAWN WHILE IN COMMITTEE"
+title = "Confirming the reappointment of Joyce Wilkerson to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6615415&GUID=B6BA3222-087A-444B-A7ED-FC4A2BB05E35&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "WITHDRAWN WHILE IN COMMITTEE"
+body = "Committee of the Whole"
+date = "2024-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30369263&GUID=95E716A7-8E36-4923-8AA3-644C445AFA82"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30369266&GUID=07E0B7E2-875B-4582-AEA9-BBE1F32DD2A8"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30229085&GUID=165DCA68-1983-4C2F-BC8C-089EC591C905"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307435&GUID=53255123-8CFF-4259-906C-A167EF547607"
+seq = 3
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2024-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30307436&GUID=A446132B-2090-4191-8163-4AE3A6A1318A"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30197133&GUID=7812043C-1B22-4C3E-A4A0-1A4D37BCFE4B"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1

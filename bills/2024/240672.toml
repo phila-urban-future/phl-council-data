@@ -1,0 +1,55 @@
+committee = "Committee on Law and Government"
+file_created = "2024-09-05"
+file_number = "240672"
+file_year = "2024"
+index_terms = ["LIBRARIES"]
+outcome = "in-or-held-committee"
+prime_sponsor = "bass"
+status = "IN COMMITTEE"
+title = "Amending the Philadelphia Code to add to Chapter 15-500, entitled ”Libraries,” a new section entitled “Book Sanctuaries” to ensure unrestricted access to books and information and to protect against censorship, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6851300&GUID=841B5967-5470-422D-A197-9D58556E1FC3&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2024
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565143&GUID=553712E8-E5DF-476C-BA22-1DAA1596E93C"
+seq = 0
+
+[[code_sections]]
+section_ref = "15-500 - Libraries (Reserved)"
+src = "legistar"
+title_num = "15"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 4

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-24"
+file_number = "240993"
+file_year = "2024"
+final_action = "2024-10-31"
+outcome = "passed"
+prime_sponsor = "driscoll"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2201 E. Tioga Street located in the 6th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6905348&GUID=7A30FC28-4FC1-47A9-9C22-6871086BF2C6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948364&GUID=788ABC2E-8C21-4948-A8A2-CD9D0D76C393"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31854309&GUID=87A7C9A0-BD78-44F2-989C-4B24B544058D"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "prime"
+seq = 0

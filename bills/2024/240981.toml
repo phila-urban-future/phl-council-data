@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-10-24"
+file_number = "240981"
+file_year = "2024"
+final_action = "2024-10-31"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to 1532 S. Stillman Street, 1534 S. Stillman Street, 1536 S. Stillman Street, and 1730 Manton Street, located in the 2nd Councilmanic District, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6905080&GUID=57A31C25-1459-4B98-93DC-FF622BD445A8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-10-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31948360&GUID=38F2895F-230C-4257-BE02-4AD4F733F5C0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31854297&GUID=804D44C4-2680-413A-B545-32D0D753E455"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

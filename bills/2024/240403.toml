@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-02"
+file_number = "240403"
+file_year = "2024"
+final_action = "2024-05-09"
+index_terms = ["LAND BANK", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1532 W. Loudon Street in the Eighth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655525&GUID=7B58E263-17EA-4D6F-BDD6-B05A05F4E78E&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30411064&GUID=341FEF5C-C38F-4CCD-921D-CD777E1A7C90"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400900&GUID=1993CC87-FEA7-4739-9B6E-D4031B566532"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

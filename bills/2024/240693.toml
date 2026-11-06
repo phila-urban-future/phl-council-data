@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-05"
+file_number = "240693"
+file_year = "2024"
+final_action = "2024-09-12"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 839 N 39th St; 3517 Mount Vernon St; 524 N 35th St; 3605 Melon St; 3833 and 3915 Brown St; 735 N DeKalb St; and 740 and 765 N 38th St located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6854524&GUID=1E6B2D4D-F2BB-4732-86F1-C7F39E34E342&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31566037&GUID=8A126BA1-A376-4FA8-A53E-5AEF4B1E6B6E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565164&GUID=9076D82B-CE3C-4708-A42B-7CD0C0F71CB1"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

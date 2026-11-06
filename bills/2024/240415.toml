@@ -1,0 +1,119 @@
+committee = "Committee on Rules"
+file_created = "2024-05-09"
+file_number = "240415"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Island Avenue, the Delaware Expressway, and Bartram Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6663173&GUID=98FFB399-D396-4C17-A624-FE1320AC6747&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-07-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31219315&GUID=0694BFF7-0865-44F8-BB3D-B66371076C50"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782175&GUID=B2B5D8F2-1E67-4754-A006-62A004888B24"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769239&GUID=3CA2EF1B-C517-4910-8E29-FAC2F01922BE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769562&GUID=8FA6FB4C-E132-404F-8811-935BA94A153B"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31306964&GUID=1FD91A67-3340-4CFA-9AA1-5DFF59B46718"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30613137&GUID=A31CA6D6-9C30-4618-8921-81A421F2883D"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2024-06-04"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782175&GUID=B2B5D8F2-1E67-4754-A006-62A004888B24"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

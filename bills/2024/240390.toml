@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-02"
+file_number = "240390"
+file_year = "2024"
+final_action = "2024-05-09"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Appointing Nicholas Dema to the board of directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6655511&GUID=EA7666D6-218C-434F-9838-8C8E63C81777&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-05-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30411060&GUID=D6F5B2DC-1720-41CD-915A-E627A8659367"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30400887&GUID=EC56EE96-987E-4040-B6F0-E042FEDBEC3A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

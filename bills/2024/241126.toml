@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-12-05"
+file_number = "241126"
+file_year = "2024"
+final_action = "2024-12-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the re-appointment of Debra McCarty to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7043956&GUID=BEA7529B-5AF6-4BC3-928E-87F721CAE9A0&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237878&GUID=D7792264-0501-4974-AF3F-643E541F2951"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32236088&GUID=88166BF9-A983-43A7-A911-7ED93D505932"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

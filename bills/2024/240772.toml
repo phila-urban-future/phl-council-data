@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-09-12"
+file_number = "240772"
+file_year = "2024"
+final_action = "2024-09-26"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1532 W. Loudon Street located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6863574&GUID=B078F26C-3790-41C8-8067-BA94B6C7A8E3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-09-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644833&GUID=2DA9B3A5-0FB8-4D3F-8F5F-FC8113008750"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-09-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31644498&GUID=82711543-B4B2-40C2-9110-8565CD48D745"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

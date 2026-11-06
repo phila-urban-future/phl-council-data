@@ -1,0 +1,113 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2024-09-05"
+file_number = "240666"
+file_year = "2024"
+final_action = "2025-06-05"
+index_terms = ["CONTRACTORS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Chapter 9-1000 of The Philadelphia Code, entitled “Trades”, by adding requirements and establishing certain limits related to electrical contractors, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6851294&GUID=E7911AB3-A5A6-43F3-980D-13E98F7FF52D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33766246&GUID=5050784F-D780-4F30-A835-636072AFFB6F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642053&GUID=F9158B96-46C6-4E87-A606-CC547FF95490"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594124&GUID=84B6B0E8-76D4-47EC-9DD3-4F0FA23E9D83"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639895&GUID=F3C5EC98-E011-499D-9E55-C83D463CBA64"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33640016&GUID=96A41583-B754-4255-9202-921DB030B274"
+seq = 4
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-05-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31565137&GUID=D358DC9B-05BF-4A08-8915-D3A6F8C72F8C"
+seq = 5
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-05-19"
+seq = 6
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-05-19"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-09-05"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-1000 - Trades"
+src = "legistar"
+title_num = "9"
+
+[[roll_calls]]
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642053&GUID=F9158B96-46C6-4E87-A606-CC547FF95490"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

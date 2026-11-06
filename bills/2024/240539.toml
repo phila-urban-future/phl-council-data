@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2024-05-30"
+file_number = "240539"
+file_year = "2024"
+final_action = "2024-06-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Confirming the re-appointment of William Bergman to serve on the Zoning Board of Adjustment."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6709392&GUID=106C9BC8-80C3-4ED2-B646-6D851A9FE44C&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782138&GUID=5C9E44A7-643A-4406-89BE-345B8DA21BD1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30729072&GUID=E843BE93-3A5C-4C6E-8CFC-AD357ED0BB9E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2024-04-25"
+file_number = "240333"
+file_year = "2024"
+final_action = "2025-04-10"
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ENACTED"
+title = "Amending Section 14-533 of The Philadelphia Code, entitled “/MIN, Mixed Income Neighborhoods Overlay District,” to update the illustrative maps to reflect recent redistricting changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6647941&GUID=BB719BA3-7BC1-4783-8F61-897701F11652&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33336704&GUID=D344F074-E4F5-4ED5-907D-BB272172C337"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134983&GUID=012430B5-6E8D-4EA6-B421-B63EB1FB3C01"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32974716&GUID=C2A8A6FD-58B7-4C3E-B67E-BB8F160EAB05"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32988507&GUID=7276024E-608F-4904-9833-D34D1B77CB79"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32988508&GUID=EA0DD7D7-769E-4FE1-A711-06C7C5F4D3E8"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-03-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30374448&GUID=D7BBD170-3399-45B9-9808-430EA8383BE2"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-03-19"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-03-19"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-04-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-533 - /MIN, Mixed Income Neighborhoods Overlay DIstrict"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134983&GUID=012430B5-6E8D-4EA6-B421-B63EB1FB3C01"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

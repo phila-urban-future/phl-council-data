@@ -1,0 +1,120 @@
+committee = "Committee of the Whole"
+file_created = "2024-10-24"
+file_number = "240964-A"
+file_year = "2024"
+final_action = "2024-12-19"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing the City of Philadelphia to organize an authority to be known as The Arena Services District Authority, pursuant to the terms of the Pennsylvania Municipality Authorities Act, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6992674&GUID=499D4152-1B76-41EC-B7B0-A447A774620F&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2024
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2024-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32323212&GUID=13180FB1-8678-43D5-9346-F33DE5812D10"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32281198&GUID=59728139-83B7-4C1E-92E7-F7F95812AB29"
+result = "Pass"
+seq = 1
+tally = "12:5"
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2024-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32237888&GUID=972A9FC1-9A1D-4E36-A26A-5623A19CE1BD"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32188450&GUID=C9B07D28-B8B8-44AF-BC1E-4BD2BC1BF04B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235573&GUID=D2186633-D73B-481F-8FFF-3D973613F256"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32235656&GUID=321326C2-36B1-477A-8317-C2143680DEF5"
+seq = 5
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31854318&GUID=8AE9A95C-C92A-4A2A-B89F-CB6E2557B44D"
+seq = 6
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+seq = 7
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+seq = 8
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2024-11-26"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2024-10-24"
+seq = 10
+
+[[roll_calls]]
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32281198&GUID=59728139-83B7-4C1E-92E7-F7F95812AB29"
+tally = "12:5"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Nays"
+driscoll = "Ayes"
+gauthier = "Nays"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Nays"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Nays"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Nays"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

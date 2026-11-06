@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2024-12-19"
+file_number = "241150"
+file_year = "2024"
+final_action = "2024-12-19"
+outcome = "passed"
+prime_sponsor = "brooks"
+status = "ADOPTED"
+title = "Celebrating and honoring the life and legacy of legendary poet, professor, activist and revolutionary Nikki Giovanni on the occasion of her passing."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7076289&GUID=209017B8-B45C-4A32-9460-56D7A85B3653&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2024
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32322897&GUID=97BFB025-FF8F-447B-A467-08D03D4BB627"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32326963&GUID=16560324-61C5-4D80-B30E-9217308F01E5"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2

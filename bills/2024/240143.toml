@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2024-02-29"
+file_number = "240143"
+file_year = "2024"
+final_action = "2024-03-07"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing and ratifying the designation of Councilmember Jeffery Young, Jr., as Council’s representative in connection with an appeal of the decision of the Zoning Board of Adjustment with respect to 1451 North Broad Street and all litigation related thereto."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=6563023&GUID=A3DC0B11-FEE3-4E97-AD3A-BCE018FAEAAF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2024
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2024-03-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29940103&GUID=2C1D5005-EC4F-433B-9505-199031A10006"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2024-02-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29946822&GUID=6120F6D0-2758-40A8-9227-69CC1926B88F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
