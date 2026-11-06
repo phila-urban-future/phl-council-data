@@ -11,6 +11,7 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,17 +21,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Records are valid and canonical
-        run: |
-          axi="npx -y gitsheets-axi@2.11.0"
-          for sheet in members bills committee_hearings bill_text; do
-            # Round-trip every record through a dry-run upsert: it validates each
-            # against the schema and reports any whose bytes aren't canonical.
-            $axi query "$sheet" --ndjson-out="$RUNNER_TEMP/$sheet.ndjson" > /dev/null
-            out=$($axi upsert "$sheet" --dry-run < "$RUNNER_TEMP/$sheet.ndjson")
-            echo "$out" | head -20
-            grep -q '^invalid: 0$' <<<"$out" || { echo "::error::$sheet has invalid records"; exit 1; }
-            grep -q '^willChange: 0$' <<<"$out" || { echo "::error::$sheet has non-canonical records"; exit 1; }
-          done
+        run: scripts/check.sh "$RUNNER_TEMP/check"
       - name: Build CSVs
         run: python scripts/build_csv.py
       - name: Analysis scripts run
