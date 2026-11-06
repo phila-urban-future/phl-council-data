@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2011-03-31"
+file_number = "110252"
+file_year = "2011"
+final_action = "2011-04-07"
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = "Authorizing City Council to retain a consultant to conduct a comprehensive labor market analysis."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235288&GUID=089ACDCD-C40D-42CC-86BF-51DB0AD9B06F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391519&GUID=2B270A74-70FB-432B-8AD9-C02D9FE4B614"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391569&GUID=744E2424-E989-4965-9FD7-A56484C58124"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

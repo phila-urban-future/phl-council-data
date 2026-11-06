@@ -1,0 +1,44 @@
+committee = "Committee of the Whole"
+file_created = "2011-01-27"
+file_number = "110003"
+file_year = "2011"
+index_terms = ["DEFERRED RETIREMENT OPTION PLAN (DROP)"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Section 22-310 of The Philadelphia Code, entitled "Deferred Retirement Option Plan (DROP)," by permitting employees who enroll in DROP to withdraw from DROP if they have not yet separated from active service with the City, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235039&GUID=F0E8ED44-8660-4020-B7A0-438D8131963A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390534&GUID=9FF5B0BC-986E-4525-9990-3A498B1E367E"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "22-310 - Deferred Retirement Option Plan (DROP)"
+src = "legistar"
+title_num = "22"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 2

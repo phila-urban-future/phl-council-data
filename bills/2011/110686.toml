@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2011-10-06"
+file_number = "110686"
+file_year = "2011"
+final_action = "2011-10-13"
+index_terms = ["MARCELLUS SHALE DRILLING"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Calling on the City and the City Council of Philadelphia to support, as Friend of the Court, consolidated lawsuits brought by the Attorney General of the State of New York and others against the Delaware River Basin Commission (DRBC) and involved federal agencies to require that no drilling of Marcellus Shale take place until a full environmental analysis is completed."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235723&GUID=5A7AA071-F2F2-40F7-AA1A-D0B263DB7531&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393677&GUID=74969137-AE8C-408C-9567-47151B11A08C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393730&GUID=B3B5F4A4-E99C-4D39-A42B-66F162F365FF"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2

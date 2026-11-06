@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2011-11-03"
+file_number = "110807"
+file_year = "2011"
+final_action = "2011-11-17"
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = 'Appointing a five (5) person committee entitled the "Living Wage and Benefits Review Committee" pursuant to §17-1311 of the Philadelphia Code, the purpose of which shall be to review the implementation and effectiveness of Chapter 17-1300 of the Philadelphia Code entitled, "Philadelphia 21st Century Minimum Wage and Benefits Standard", and to make recommendations to Council regarding the adoption of resolutions calling for debarment of certain contractors and recipients of City financial assistance under §17-1312.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235844&GUID=59112B66-B895-4A72-9B81-E67EB2AC999F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394282&GUID=2BE77980-07EF-4799-BFC5-50FF195A7DFE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394321&GUID=9BED4C13-AE0D-4228-B967-4D48043FAF2F"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 17 (inferred from title)"
+src = "inferred"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

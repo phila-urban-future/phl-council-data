@@ -1,0 +1,152 @@
+committee = "Committee of the Whole"
+file_created = "2011-09-08"
+file_number = "110547"
+file_year = "2011"
+final_action = "2011-09-22"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ENACTED"
+title = 'Amending Chapter 20-500 of The Philadelphia Code, entitled "Councilmanic Districts," by revising the boundaries of the Councilmanic Districts, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235584&GUID=DE99F593-8383-4172-818E-598CBB29ACCC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393557&GUID=BF408624-3049-475C-8F52-F3A269F0816C"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2011-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393556&GUID=EC908670-A5B0-4DC0-B452-3273FF26F67B"
+result = "Pass"
+seq = 1
+tally = "15:2"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2011-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393436&GUID=A41A328C-46A4-48AC-889D-5D0958A99D48"
+seq = 2
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393327&GUID=3D0A9A80-5C8A-473A-BA7D-D1C70981D15A"
+seq = 3
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393433&GUID=1DABDC57-5A77-4E58-8194-4BB5F6456703"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393434&GUID=644E85CB-5CEF-43D7-A03C-5FE87E8F39CC"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393496&GUID=640D3372-7303-43AC-84B3-9BB0CEC5BF0A"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393499&GUID=89AAEA13-1040-4E50-A567-133B3D02E8B5"
+seq = 7
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393500&GUID=840520DE-0AAF-45F8-9CAC-071CD2809DBF"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393403&GUID=FA9DAC88-823B-433A-A2E2-6DCE9401320D"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[roll_calls]]
+date = "2011-09-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393556&GUID=EC908670-A5B0-4DC0-B452-3273FF26F67B"
+tally = "15:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 5

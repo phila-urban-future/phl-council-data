@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-11-03"
+file_number = "110805"
+file_year = "2011"
+final_action = "2011-11-17"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly to reject House Bill 934, which imposes unnecessary and restrictive voter ID requirements that would disproportionately impact African-American and Latino voters, senior citizens, people with disabilities, the homeless, low-income citizens, and young voters, and thereby disenfranchise law-abiding citizens from exercising their right to vote."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235842&GUID=AEA5C6C7-5725-4A37-BD38-8C513BD162A3&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394284&GUID=CCF942AF-6A1A-49BE-9492-48198B6C5595"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394323&GUID=FA56503D-1390-41F0-A769-6E29B9EF468C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

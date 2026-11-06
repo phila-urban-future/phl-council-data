@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-06-09"
+file_number = "110508"
+file_year = "2011"
+final_action = "2011-06-16"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Eleventh Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The Phila"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235545&GUID=67D39C62-380F-40E4-AC54-0D18AD9C4D4C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392771&GUID=5DFC6EC0-81CA-461F-A372-72874CDB85FB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392926&GUID=5EA3F5E0-8D6A-470D-BC6F-20208D8DCBFF"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0

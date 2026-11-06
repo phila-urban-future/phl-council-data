@@ -1,0 +1,77 @@
+committee = "CITY COUNCIL"
+file_created = "2011-03-24"
+file_number = "110235"
+file_year = "2011"
+final_action = "2011-03-31"
+index_terms = ["LIBRARIES"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Urging the Free Library of Philadelphia to reconsider its proposed policy on "floating collections," in order to ensure the preservation and continuing enhancement of the unique and historical collections of local neighborhood libraries.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235271&GUID=B167C46C-B6EE-4270-BD17-416A7BD109B3&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391310&GUID=AFC98705-BA0B-48F3-88D3-6FD9EAFB5E8B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391400&GUID=AD5E0583-D3E7-47B1-A7BE-9C7FF2AB5A04"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 7

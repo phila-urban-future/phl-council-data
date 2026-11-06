@@ -1,0 +1,123 @@
+committee = "Committee of the Whole"
+file_created = "2011-02-10"
+file_number = "110072"
+file_year = "2011"
+final_action = "2011-04-14"
+index_terms = ["BOARD OF ETHICS"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Section 20-606 of The Philadelphia Code, entitled "Board of Ethics," by further providing for administrative adjudication, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235108&GUID=53A6B7D0-8AEB-455D-868D-F5E129660C81&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-04-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391860&GUID=C3AAC358-A2BA-433D-BCD8-A929C121635C"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391612&GUID=08BCA64E-F9F9-43D7-BE5A-8A98D889EDD1"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391776&GUID=F202D4DE-6E29-45E7-BAA1-3E2C153A2D1E"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391404&GUID=E99354DD-9290-45A0-8950-4AC620A6272C"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391406&GUID=EAF2760F-D112-4DBD-9AA5-CFD6583000F5"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391489&GUID=4E8CC8DD-85C4-45EE-91E2-357659333045"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391087&GUID=AD44E56E-300B-45B9-BD35-2577B4BF6C0C"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391197&GUID=C421A7A6-F480-474C-96FD-CA4749C8E66A"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391198&GUID=CEAB11E1-9D9F-42FA-AABF-7152DCF3D523"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390672&GUID=40BEA61F-EDFA-4E32-BCF2-A153C5A65B83"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "20-606 - Board of Ethics"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391776&GUID=F202D4DE-6E29-45E7-BAA1-3E2C153A2D1E"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

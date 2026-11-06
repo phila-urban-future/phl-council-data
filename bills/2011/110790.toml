@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2011-11-03"
+file_number = "110790"
+file_year = "2011"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 84th Street, Lindbergh Boulevard and Mario Lanza Boulevard."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235827&GUID=0BA0DA5D-056C-48DF-A829-9BDF41F898CA&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2011
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394313&GUID=27C3938D-8074-406D-BF7B-49C3F6395B73"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

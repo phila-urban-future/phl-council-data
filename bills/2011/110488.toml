@@ -1,0 +1,46 @@
+committee = "Committee on Education"
+file_created = "2011-06-02"
+file_number = "110488"
+file_year = "2011"
+index_terms = ["LIBRARIES"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = """Authorizing Council's Committee on Education to hold hearings concerning the Free Library of Philadelphia's policy on "floating collections," in order to ensure the preservation and continuing enhancement of the unique and historical collections of local neighborhood libraries."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235525&GUID=4B93AD6E-3A8A-4379-9FF6-DABAEB1C63FF&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2011
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2011-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392559&GUID=98F873DC-A54F-40FC-A913-24EA9E4D2E4C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392691&GUID=4BC04D69-59AE-493E-8816-507DEC6E1A1C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2

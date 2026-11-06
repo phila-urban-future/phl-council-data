@@ -1,0 +1,127 @@
+committee = "Committee of the Whole"
+file_created = "2011-11-17"
+file_number = "110844"
+file_year = "2011"
+final_action = "2011-12-15"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ENACTED"
+title = 'Amending Title 4 of The Philadelphia Code, Subcode "A," The Philadelphia Administrative Code, to make certain technical amendments, to further provide for penalties, and to transfer the current schedule of fees relating to zoning matters from the Zoning Code to the Administrative Code and to revise such schedule; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235881&GUID=DE868A54-CCCD-41CE-8223-17F94FFBE05F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-12-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395196&GUID=A3FBF564-1CDA-494E-B12A-D2522FD90132"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2011-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394965&GUID=D5EFFB89-C5CC-415E-BBF1-5E6AB3FD4DF2"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394879&GUID=EA09083F-8A7A-4142-BDBC-735A17FB2C43"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394880&GUID=F8D05664-9D5D-4704-8717-C1915E218A4D"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394927&GUID=19A3A7CC-C98A-488D-9112-9D8046A35C24"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394393&GUID=221A63DD-D3BB-4CA2-B60E-D85CDD7FC5CC"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394795&GUID=FF130F21-F7A2-41AD-8017-89326D7B796D"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2011-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394796&GUID=8B5F7F31-0FBE-4554-BDAD-01F16D43C90C"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394797&GUID=F0119E1D-EA10-448F-A577-7815856E874C"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394529&GUID=F5F2C6AC-9739-4A12-83B3-B6D06FB18CF8"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = 'SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2011-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394965&GUID=D5EFFB89-C5CC-415E-BBF1-5E6AB3FD4DF2"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

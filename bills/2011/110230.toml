@@ -1,0 +1,44 @@
+committee = "Committee on Finance"
+file_created = "2011-03-24"
+file_number = "110230"
+file_year = "2011"
+index_terms = ["BURGLAR ALARMS"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Title 9 of The Philadelphia Code, entitled "Regulation of Businesses, Trades and Professions," by amending Section 9-305, entitled "Burglary, Theft and Robbery Alarm Systems," by exempting those residents age 65 and up from alarm fees, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235266&GUID=FA583115-7F10-49C5-ACB1-13F77EEDE79A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391391&GUID=EFDAE9C1-6565-41A1-8F8B-879024D8C957"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-305 - Burglary, Theft and Robbery Alarm Systems, Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2

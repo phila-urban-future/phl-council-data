@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-05-26"
+file_number = "110458"
+file_year = "2011"
+final_action = "2011-06-02"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Authorizing the Committee of the Whole to hold public hearings to review the Zoning Code Proposals of the Zoning Code Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235495&GUID=F992D500-0880-48F4-82BE-FD6984934784&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2011
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392426&GUID=8CE093AE-FAAA-4B1C-A189-3D7EB84B0FEF"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392486&GUID=0DC23CF9-0703-4EBF-8D83-B6D9CE25616A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

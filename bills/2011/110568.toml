@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2011-09-08"
+file_number = "110568"
+file_year = "2011"
+final_action = "2011-09-15"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Recognizing, honoring and thanking Reverend Ed Hallinan for his dedication and contributions to St. Martin de Porres Catholic Church, its parishioners, and the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235605&GUID=8930E857-A961-49D1-966D-2808D2F5E075&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393340&GUID=FCF8EAAA-D93F-4E82-ADB6-348DD0410F24"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393376&GUID=4F1C72BE-2D2F-4500-8A18-AB55B748DAA3"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 4

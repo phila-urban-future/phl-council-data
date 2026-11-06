@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2011-01-27"
+file_number = "110012"
+file_year = "2011"
+final_action = "2011-02-03"
+index_terms = ["POINT BREEZE URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze Urban Renewal Area, designated as Parcel No. 61 and also sometimes identified by house address and street address as 1533 Federal street; authorizing the Redevelopment Authority to execute the redevelopment contract with Henry M. Clinton and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235048&GUID=DA90D95D-2C57-432C-8E15-D748F9435757&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390497&GUID=2ACB7601-052E-42E9-BB43-A60C78E76B72"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390517&GUID=8B66E12E-4828-49D6-80D6-5E6288B57125"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1

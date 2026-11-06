@@ -1,0 +1,65 @@
+committee = "Committee on Streets and Services"
+file_created = "2011-05-26"
+file_number = "110440"
+file_year = "2011"
+index_terms = ["BICYCLES", "TRAFFIC CODE"]
+outcome = "died"
+prime_sponsor = "greenlee"
+status = "LAPSED"
+title = 'Amending Title 12 of The Philadelphia Code, entitled "Traffic Code," by adding a new Chapter, entitled "Bicycle Lanes," requiring the designation of bicycle lanes by ordinance, adding definitions to Section 12-102, and making certain technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235477&GUID=7F6BF5A7-BF70-411A-AF46-82D61C1A9EF2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392333&GUID=D9AB53F7-1540-41B4-8CB6-381C11BBAA78"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392623&GUID=13D81A7B-E58C-421D-809E-CEF3396B7CE1"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Streets and Services"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392624&GUID=845520B0-BE97-4E2F-8777-F3078693980C"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392465&GUID=D362CA0A-3265-456B-85F5-FBC9B3587CB4"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "12-102 - Definitions, Title 12 - TRAFFIC CODE"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2

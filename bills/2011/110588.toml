@@ -1,0 +1,144 @@
+committee = "CITY COUNCIL"
+file_created = "2011-09-08"
+file_number = "110588"
+file_year = "2011"
+final_action = "2011-09-15"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Supporting United States Senate Resolution 185 and United State House Resolution 268 - Reaffirming the Commitment of the United States to a Negotiated Settlement of the Israeli-Palestinian Conflict."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235625&GUID=6325CFBE-0BFF-4FD0-AA26-DE56F4C30FFA&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393353&GUID=C9D8ACB1-4289-44D5-A952-C6E99AEEBD7E"
+result = "Pass"
+seq = 0
+tally = "14:2"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393382&GUID=BAE89E7E-23A8-478D-9A30-CD644DC49647"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393353&GUID=C9D8ACB1-4289-44D5-A952-C6E99AEEBD7E"
+tally = "14:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Nays"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Abstain"
+quinones_sanchez = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 14

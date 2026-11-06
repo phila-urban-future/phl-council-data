@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-09-08"
+file_number = "110586"
+file_year = "2011"
+final_action = "2011-09-15"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = """Designating the week of Monday, October 3 through Monday, October 10, 2011 as "Christopher Columbus/Italian American Heritage Week" in the City of Philadelphia. This is done in celebration of the festivities commemorating Columbus' historic voyage to the New World and honoring Joe Piscopo as Grand Marshall of the 2011 Philadelphia Columbus Day Parade."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235623&GUID=0E548CBC-354A-4779-AD36-55F9C8D804A2&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393355&GUID=DC66010A-6392-4DE8-8E2B-91DBB68CE896"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-09-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393400&GUID=B5B69384-38F0-4982-8465-3F24236B0D48"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

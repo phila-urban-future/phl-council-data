@@ -1,0 +1,170 @@
+committee = "Committee on Law and Government"
+file_created = "2011-10-13"
+file_number = "110716"
+file_year = "2011"
+final_action = "2011-12-15"
+index_terms = ["ETHICS"]
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = 'Amending Chapter 20-600 of The Philadelphia Code, entitled "Standards of Conduct and Ethics," to include Life Partners among the family members listed therein for purposes of application of various ethical rules, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235753&GUID=7259A71A-C024-4C94-8762-F10682252817&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-12-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395183&GUID=8260375E-0681-483E-907A-61F084C88B7B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2011-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394952&GUID=47589C9A-A184-47B7-8AD6-3306D3811071"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394897&GUID=7940D135-2400-4B6F-ACDE-3D3860685D0F"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394898&GUID=F9140F74-F613-455E-B597-C7B616EB2453"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-12-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394918&GUID=791D3A65-3DB7-4E58-B951-937E145DE6B4"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2011-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394535&GUID=95E5CB6E-E6F8-4A83-BD19-C5495813E259"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2011-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394768&GUID=84E5B78B-E64C-40A3-8990-8FD697BEC657"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Law and Government"
+date = "2011-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394769&GUID=9DF507AF-F325-4A38-970F-44B8C8EA9B5D"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-10-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393887&GUID=F4F6F6E1-6CFB-4245-9500-2A4F63F5E76B"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "20-600 - Standards of Conduct and Ethics"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2011-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394952&GUID=47589C9A-A184-47B7-8AD6-3306D3811071"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 9

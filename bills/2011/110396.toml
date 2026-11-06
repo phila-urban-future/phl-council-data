@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2011-05-12"
+file_number = "110396"
+file_year = "2011"
+final_action = "2011-05-26"
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = 'Approving the Drexel University Proposed Revision to its Institutional Development District Master Plan Pursuant to Chapter 14-1107(c) of The Philadelphia Code Relating to, "Zoning and Planning."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235432&GUID=1D3A2AF5-1055-4D73-B8F6-F965C0585C49&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-05-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392159&GUID=C2264A42-AA9C-4688-B713-0716EB95D981"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-05-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392242&GUID=D72D8EEE-342C-47A2-8DE9-CAB956759E76"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

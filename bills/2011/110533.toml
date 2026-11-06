@@ -1,0 +1,126 @@
+committee = "Committee on the Environment"
+file_created = "2011-06-23"
+file_number = "110533"
+file_year = "2011"
+final_action = "2011-11-03"
+index_terms = ["BUILDING CODE"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ENACTED"
+title = 'Amending Subcode "A" (The Philadelphia Administrative Code) of Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," by providing for the manner of payment of electrical permit fees for the installation of solar electric (also known as photovoltaic) systems.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235570&GUID=38779568-AB06-4989-90BC-72BEF24DB6D0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-11-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394372&GUID=64500C91-F645-420F-87D9-E7DB793C98FC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394069&GUID=83BE1615-4A55-4180-B71E-34A76A2107B5"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394228&GUID=CB81D815-44FF-441D-85AF-5FC28C736068"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394229&GUID=34E05176-1991-459D-A827-261387124D1A"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394236&GUID=32CBEBB6-4FE3-4CCD-A137-549CD7F8D61D"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on the Environment"
+date = "2011-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393777&GUID=9EFE06B7-9F9A-4675-AAF9-A7BBF89BBA06"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on the Environment"
+date = "2011-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394026&GUID=50BC907F-01D3-46A2-9F54-473C4FC10DFD"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on the Environment"
+date = "2011-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394027&GUID=66FB2B6F-B473-4566-A1A8-136D6C4F6462"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on the Environment"
+date = "2011-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394028&GUID=46832D15-6203-4650-B7CB-CAC069642DD0"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393095&GUID=941E76CA-D999-4747-895E-7CBAE15085FE"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = 'SUBCODE "A" - (THE PHILADELPHIA ADMINISTRATIVE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[roll_calls]]
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394069&GUID=83BE1615-4A55-4180-B71E-34A76A2107B5"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

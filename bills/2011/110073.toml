@@ -1,0 +1,123 @@
+committee = "Committee of the Whole"
+file_created = "2011-02-10"
+file_number = "110073"
+file_year = "2011"
+final_action = "2011-04-14"
+index_terms = ["POLITICAL CONTRIBUTIONS"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Chapter 20-1000 of The Philadelphia Code, entitled "Political Contributions and Expenditures," by clarifying that no person shall make excess contributions to candidates through another political committee and by revising the form of notice that the Board of Ethics shall provide of the contribution limits, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235109&GUID=9DA211E4-6B7C-40EF-9016-46D6FFCDDA21&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391835&GUID=97D16BDA-B1D6-458F-B7FE-04CEFCE80CF3"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391613&GUID=946F945F-990A-4CE6-A7D9-73D00996C73D"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391777&GUID=C971D37B-AD5A-48C1-A187-D913556369AC"
+result = "Pass"
+seq = 2
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391403&GUID=375FF049-1A71-4C66-8186-88B299690CD7"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391405&GUID=4D9674E3-E010-4128-BBD8-C0CF3325E680"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391488&GUID=50A5FE45-FDDC-4AF2-9A42-1FCE24739BE6"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391086&GUID=50DCBB5B-65DA-4BDE-8B4D-FB5DB39A78D2"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391199&GUID=1A7CCC92-8EB3-4940-884C-280CC69EA550"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391200&GUID=9B412582-A029-47B9-9C60-4C734A8E2671"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390671&GUID=8A7D9A4F-B20E-419C-9F97-2388BFF9FCFA"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "20-1000 - CAMPAIGN CONTRIBUTIONS AND EXPENDITURES"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391777&GUID=C971D37B-AD5A-48C1-A187-D913556369AC"
+tally = "17:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

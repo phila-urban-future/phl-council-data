@@ -1,0 +1,133 @@
+committee = "Committee of the Whole"
+file_created = "2011-10-06"
+file_number = "110661"
+file_year = "2011"
+final_action = "2011-11-17"
+index_terms = ["REDISTRICTING"]
+outcome = "passed"
+prime_sponsor = "miller"
+status = "ENACTED"
+title = 'Amending Chapter 20-500 of The Philadelphia Code, entitled "Councilmanic Districts," by revising the boundaries of the Councilmanic Districts as they were established by Bill No. 110547 (approved September 23, 2011), and by clarifying how and when the revision of Councilmanic Districts set forth in this Ordinance and in Bill No. 110547 affects the interpretation of other provisions of The Philadelphia Code and other ordinances that reference specific Councilmanic Districts, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235698&GUID=3A7F1744-E202-4D06-B633-7EEB0315F4E2&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394677&GUID=E80337B9-50CB-4FB4-B502-999C4DEDC416"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394497&GUID=7F0D5B0C-2D18-4850-848A-B2E96813EBC1"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394296&GUID=E7128430-E1A9-4D1F-AAEC-A054DC2B143F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394327&GUID=D58B86D5-A382-4E70-8774-50E8BE40F727"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-11-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394328&GUID=0B1E9A05-DC1F-4099-856C-739C2FD31C6B"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393961&GUID=81A950C5-2A03-4671-9844-7B755E188C9A"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394186&GUID=68633E78-AEA5-48B0-93ED-11CAD24AFAE3"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-11-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394187&GUID=9E69A323-FB4E-44B9-B75E-FD57968FDC29"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393644&GUID=AFA955F9-AFB4-43F6-81B8-755910E9B111"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "20-500 - Councilmanic Districts"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2011-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6394497&GUID=7F0D5B0C-2D18-4850-848A-B2E96813EBC1"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 3

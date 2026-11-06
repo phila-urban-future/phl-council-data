@@ -1,0 +1,45 @@
+committee = "Committee on Education"
+file_created = "2011-01-27"
+file_number = "110018"
+file_year = "2011"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = """Authorizing the Council Committee on Education to conduct hearings to examine the Philadelphia School District's discipline policy and the recent report "Zero Tolerance in Philadelphia" by the Advancement Project and Youth United for Change, which documents the negative and disproportionate effect of zero tolerance discipline policies on poor and minority students."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235054&GUID=72081063-1FE8-48D7-A68F-66FD5DBAC3F0&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2011
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2011-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390503&GUID=AB7FD1CA-0419-4D0E-B589-BD357A447B4E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390530&GUID=9A32F610-D43E-4581-AF2E-F557B13F5849"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2

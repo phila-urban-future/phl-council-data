@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-01-27"
+file_number = "110024"
+file_year = "2011"
+final_action = "2011-02-03"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Celebrating Philadelphia's Asian Community at the start of the Lunar New Year."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235060&GUID=0D283027-51BA-438F-95C5-2B5FAA3D95E9&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390509&GUID=E6799559-89C7-426F-8344-9B9F0FCDB63D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-01-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6390545&GUID=476F3AAE-6FB3-4D8E-A412-70E2745C98D6"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

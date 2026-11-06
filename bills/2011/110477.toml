@@ -1,0 +1,137 @@
+committee = "Committee of the Whole"
+file_created = "2011-06-02"
+file_number = "110477"
+file_year = "2011"
+final_action = "2011-06-23"
+index_terms = ["SCHOOL DISTRICT OF PHILADELPHIA", "SCHOOL TAX AUTHORIZATION"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Section 19-1801 of The Philadelphia Code, entitled "Authorization of Tax," to further authorize the Board of Education of the School District of Philadelphia to impose a tax on real estate within the City of Philadelphia, and providing for a tax rate; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235514&GUID=E121DAE7-FFA7-4C7E-9A38-B406EF84763A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2011-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393217&GUID=8251D4DC-0128-41C2-88D9-677AA6A6D529"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2011-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393021&GUID=79245242-700C-4CB5-B19D-96BE0A6775AB"
+result = "Pass"
+seq = 1
+tally = "11:6"
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392991&GUID=6C8FAB6A-76BB-4F88-B2BD-BD3375C29DF7"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392992&GUID=575C1CF2-3942-40AC-A25B-30334B451B40"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392993&GUID=FA172B99-9B6F-480D-9B53-224D307B33D2"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393231&GUID=F4CFDB61-B1A5-41D3-9F6F-F78702887CD9"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393241&GUID=10EA6590-3B39-40E1-A668-EBCE483E6E3F"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393243&GUID=58EEA7D4-E23E-4729-8BC9-7F876D5467CC"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2011-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392531&GUID=4849F358-56F1-4398-9417-75B15DB5009E"
+seq = 8
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2011-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392849&GUID=1A628A45-6D4B-4076-B4A2-D1D018F97031"
+seq = 9
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2011-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392850&GUID=49619B07-B44F-4774-9477-B631D2D74838"
+seq = 10
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2011-06-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6392697&GUID=52248400-7775-4DF8-9277-BC115F4B03F4"
+result = "Pass"
+seq = 11
+
+[[code_sections]]
+section_ref = "19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2011-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393021&GUID=79245242-700C-4CB5-B19D-96BE0A6775AB"
+tally = "11:6"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+dicicco = "Nays"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Nays"
+miller = "Ayes"
+o_neill = "Nays"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

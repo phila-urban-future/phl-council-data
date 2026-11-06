@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2011-03-24"
+file_number = "110238"
+file_year = "2011"
+final_action = "2011-03-31"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Further amending Resolution No. 080001, as amended, which provides Rules for the Government of the Council of the City of Philadelphia, by creating a suspension calendar for bills and resolutions for which no immediate action is sought, and making conforming amendments, including a clarification that public comment will not be received on bills and resolutions on the suspension calendar."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235274&GUID=551F8B1E-0001-4649-9F8C-E74BCBCABB8C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2011
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2011-03-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391312&GUID=445F5982-19A9-4DA5-8BE3-84755A9E8526"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2011-03-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391401&GUID=8C0EF302-BDA7-46F2-AE91-E45116363CC0"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

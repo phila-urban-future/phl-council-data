@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2011-06-16"
+file_number = "110519"
+file_year = "2011"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = 'Amending Title 16 of The Philadelphia Code, entitled "Public Property," by adding a new Chapter, entitled "Philadelphia Land Bank," authorizing the creation of a land bank and providing for its appointment, powers, and duties, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235556&GUID=9E6E12A1-49CC-4F74-B045-B98061670372&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6393227&GUID=ED4ED223-B453-48CF-9BCC-1ED3DB6936A8"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

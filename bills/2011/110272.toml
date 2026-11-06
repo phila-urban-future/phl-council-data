@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2011-04-14"
+file_number = "110272"
+file_year = "2011"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Section 11-505 of The Philadelphia Code, entitled "Sidewalk Paving and Other Improvements by Property Owners," by providing further specifications for curb and sidewalk paving, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235308&GUID=59753A98-92DE-42A3-8976-227360B9341E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2011
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2011-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391882&GUID=C4FAF007-A66A-420E-BE51-583912DF26BB"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Streets and Services"
+date = "2011-04-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391883&GUID=C233C0ED-7EEE-4DE2-B2C7-84C246053484"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2011-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6391780&GUID=63009304-F405-43A0-9430-605347809F62"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "11-505 - Sidewalk Paving and Other Improvements"
+src = "legistar"
+title_num = "11"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
