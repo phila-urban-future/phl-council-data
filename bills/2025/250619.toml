@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2025-06-05"
+file_number = "250619"
+file_year = "2025"
+final_action = "2025-06-12"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Calling on the Pennsylvania General Assembly to pass SB 71 renaming the Pennsylvania Judicial Center the “Chief Justice Robert N.C. Nix, Jr. Judicial Center.”"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7429508&GUID=518D608F-5FE0-46A9-9310-B5258AB4A453&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693282&GUID=411FB302-2B24-4B41-80A3-A783E0DCFCD0"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33684092&GUID=C12147E6-994D-44B6-B307-F90DAC5EA9AB"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

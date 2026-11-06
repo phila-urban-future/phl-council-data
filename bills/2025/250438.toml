@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2025-05-01"
+file_number = "250438"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Emily Street, 4th Street, Mercy Street, and 5th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7370677&GUID=5072C917-8BD6-476D-823A-DF9D56633FCA&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33766739&GUID=B6C6E842-9BB2-4E29-A601-C1858368DBEA"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642071&GUID=1E7D7460-939F-4823-8223-213E75756D32"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594123&GUID=68D339A3-D30F-4B12-9CB1-9E19C6BD6EA7"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639884&GUID=C1E4AA23-1E30-4682-A793-543D1B84842A"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33640005&GUID=6C2BB506-D6F0-430E-BC10-2663011E2648"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33415751&GUID=6D075DEC-46B0-4CB2-A504-66B15C24A850"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642071&GUID=1E7D7460-939F-4823-8223-213E75756D32"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

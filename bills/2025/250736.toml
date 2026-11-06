@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250736"
+file_year = "2025"
+final_action = "2025-09-18"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1610 S. 56th Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659389&GUID=C1031DE8-826F-46B9-9435-D7865BCC6FA2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34957593&GUID=D620FE26-E32A-4C99-8165-71B4769850B1"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953039&GUID=04E10B08-3FE3-4773-9897-A3AFD79346E0"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

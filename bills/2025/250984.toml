@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2025-11-13"
+file_number = "250984"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Eva Street, Dearnley Street, Flamingo Street, Hillside Avenue, Shaw Street, Wigard Avenue Extension, Umbria Street, Minerva Street, and Shawmont Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7743188&GUID=86523EBC-536F-45FA-80A0-7D86158151A5&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-01-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35739697&GUID=8DCF337D-51AD-4C7F-A295-C8E1E1D85113"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575611&GUID=697B372E-F49B-4FBD-BC99-562E6015F61E"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35549496&GUID=8375A590-E468-4BF2-8F26-1223D9009C69"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572829&GUID=ADDE21F3-6F8C-48BE-BD60-D51A4C0B906F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572830&GUID=97E941B1-2796-4732-AB83-2D7C7EC1991B"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35400155&GUID=EBFCD848-28AA-43A8-AC13-6CC11BFABFAF"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-11-13"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575611&GUID=697B372E-F49B-4FBD-BC99-562E6015F61E"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

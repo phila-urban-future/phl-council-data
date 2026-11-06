@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-29"
+file_number = "250579"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1343 S. Colorado Street, 1508, 1509 S. Cleveland Street, 1700 S. Ringgold Street, 1808 Fernon Street, 1932 Watkins Street, 2024, 2026 Gerritt Street, 2603 Wilder Street, and 2635 Latona Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7419665&GUID=E8DBC6B7-F151-4E41-9F3D-4F15B8BD04BC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642044&GUID=0DA8F3BD-C287-444B-9892-65CE9C7C8CF5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639054&GUID=739F9B20-F191-4340-9C73-670F82A2755C"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

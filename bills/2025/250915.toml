@@ -1,0 +1,82 @@
+committee = "Committee on Finance"
+file_created = "2025-10-23"
+file_number = "250915"
+file_year = "2025"
+index_terms = ["BUSINESS INCOME AND RECEIPTS TAXES"]
+outcome = "in-or-held-committee"
+prime_sponsor = "thomas"
+status = "HELD IN COMMITTEE"
+title = "Amending Chapter 19-2600 of The Philadelphia Code, entitled “Business Income and Receipts Taxes,” to establish a partial exemption for certain child care service businesses, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7712819&GUID=6AC81C70-6F00-4FCC-98AC-D40A975B26D0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36843101&GUID=2E0AC512-B8D7-443F-8330-593B624A9DE2"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36920250&GUID=2FDAADED-7F35-4D51-AE37-AEA6CE4CAADD"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2026-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36920251&GUID=672F24A8-4C6D-451C-88AA-5940891E9DC0"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35252201&GUID=6693242E-E502-4BB2-8A15-8E432838D738"
+seq = 3
+
+[[code_sections]]
+section_ref = "19-2600 - Business Income and Reciepts Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 5

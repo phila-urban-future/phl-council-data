@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-03"
+file_number = "250310"
+file_year = "2025"
+final_action = "2025-04-10"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2323-31 N. 5th Street, 2322 N. Orkney Street, 2324 N. Orkney Street, 2326 N. Orkney Street, 2328 N. Orkney Street, 2330 N. Orkney Street in the Seventh Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7290942&GUID=6E8FB783-8D4A-4DF0-BEC3-F0521E4751C1&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134979&GUID=EAD4D2E1-4D6C-48CA-8849-3ED83DB37DDE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33107561&GUID=4EC5FC13-58CA-4988-9EEB-341D96893911"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-405 - Transfer of Title from the City of Philadelphia, 16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

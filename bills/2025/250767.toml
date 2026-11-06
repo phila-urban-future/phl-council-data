@@ -1,0 +1,117 @@
+committee = "Committee on Rules"
+file_created = "2025-09-18"
+file_number = "250767"
+file_year = "2025"
+final_action = "2025-10-30"
+index_terms = ["REPEALING", "Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Repealing in its entirety Bill No. 240415 (approved July 19, 2024), entitled “An Ordinance to amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Island Avenue, the Delaware Expressway, and Bartram Avenue.”"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7664635&GUID=B776A5D0-7036-4F30-B2B1-1E9FC3E9BEFB&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414855&GUID=886243EC-5FFE-4E7A-AF83-A47428CCDC5C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258144&GUID=FEEA3885-40CB-40A3-948B-689BEC8EAEEF"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238200&GUID=26C6821F-94F5-4116-B44F-50215553FA53"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251532&GUID=5B82FB22-110A-4943-8FC9-E5B91AE31CB4"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251533&GUID=5D522FCF-C017-4D74-A988-774F33C5E56D"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983588&GUID=8EFCECED-D584-4B7B-ADD7-1AE6022B9098"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258144&GUID=FEEA3885-40CB-40A3-948B-689BEC8EAEEF"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

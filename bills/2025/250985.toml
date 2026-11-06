@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2025-11-13"
+file_number = "250985"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within the area bounded by Bryn Mawr Avenue, Wynnefield Avenue, Nevada Street and the SEPTA Railroad Right of Way."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7743189&GUID=C89CF3FB-EDCA-44D3-A0A4-19B3849C162A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-01-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35739698&GUID=BB37BB0D-82B6-4DE8-94C3-57B842856DA2"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575612&GUID=8D025A38-12ED-4B51-9435-A0B5C63EC983"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35549497&GUID=1DBE942A-1657-473C-B047-DF9A26A39290"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572831&GUID=4D265789-2193-4D84-B154-E3577444828D"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572832&GUID=FB6AD1A8-6473-4092-A731-3EE397AEEBEE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35400156&GUID=B70FC578-7DE0-47B7-94F8-BA88860F151A"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-11-13"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575612&GUID=8D025A38-12ED-4B51-9435-A0B5C63EC983"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

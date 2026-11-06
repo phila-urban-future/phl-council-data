@@ -1,0 +1,107 @@
+committee = "Committee on Streets and Services"
+file_created = "2025-03-27"
+file_number = "250267"
+file_year = "2025"
+final_action = "2025-05-29"
+index_terms = ["BICYCLES"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of a travel lane on 47th Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7283479&GUID=44D300D6-84F2-4FC8-850F-AA3F84DE399C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726338&GUID=12EEF665-57F8-4C67-B8AF-910CA82C92C7"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594143&GUID=C6C582DA-D2A9-43CA-BE22-7A0D701733B3"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134963&GUID=C83DA1A5-10FD-4789-9F3D-9C051922D04C"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33158581&GUID=C5674553-4B97-4057-928B-154D5D368D9A"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33158595&GUID=BE7FB408-081C-44FF-8955-AFD310727447"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-04-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33061797&GUID=38C99310-9E11-44C1-920D-D0E38D76FBA0"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-04-07"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-04-07"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-03-27"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-701 - Bicycle Lanes"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594143&GUID=C6C582DA-D2A9-43CA-BE22-7A0D701733B3"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

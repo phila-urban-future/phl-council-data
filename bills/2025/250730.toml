@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250730"
+file_year = "2025"
+final_action = "2025-09-18"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1316 and 1318 South Cleveland Street, 2714 and 2716 Oakford Street, 1225 S. 17th Street located in the 2nd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659322&GUID=E4927D3A-4EB6-4E3C-BD3E-BCB60556BBE5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34957587&GUID=BDBB82D0-9E78-4C53-9226-ED304C7DBD9C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953033&GUID=3EC704A8-435F-48FF-8196-693FBAAEF685"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

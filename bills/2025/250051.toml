@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2025-01-30"
+file_number = "250051"
+file_year = "2025"
+final_action = "2025-01-30"
+index_terms = ["DRUG PARAPHERNALIA"]
+outcome = "passed"
+prime_sponsor = "phillips"
+status = "ADOPTED"
+title = "Honoring the Office of Clean and Green for Their Exceptional Contributions Toward a Cleaner, Greener Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7114152&GUID=8F62DE18-33B6-4BB7-92E7-666F1CA53C07&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2025
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32543845&GUID=763F8E25-E7EF-458E-8447-2F91FD6BAC04"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32544042&GUID=4FE6E8F7-5D15-4E10-8C07-5CCA1A3E54B4"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 4

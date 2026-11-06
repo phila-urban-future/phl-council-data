@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2025-09-11"
+file_number = "250719"
+file_year = "2025"
+final_action = "2025-10-16"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wilt Street, Gratz Street, Montgomery Avenue, and 19th Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7658557&GUID=37F53C27-ABF1-4672-8AF5-1B6D4BCE23E8&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35287519&GUID=B6D6929F-6834-4FD8-A70C-3E73D039BE94"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183086&GUID=1240686A-017B-4834-AC97-29F945972CC0"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35144074&GUID=BCBB70BF-6DB7-4586-BE44-B0F7D8E34E05"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35182702&GUID=C8CC0A8C-539D-47F0-9C34-20571ACFDAC2"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35182871&GUID=86301FB5-DF06-42A2-AB34-12E437959AC1"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34949011&GUID=6CEC9BC8-8D58-4C23-8997-40DDB3885F38"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183086&GUID=1240686A-017B-4834-AC97-29F945972CC0"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

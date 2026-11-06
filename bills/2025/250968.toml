@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2025-10-30"
+file_number = "250968"
+file_year = "2025"
+final_action = "2025-10-30"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Requesting the Mayor to return to Council Bill No. 250493-A, entitled “An Ordinance To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Roosevelt Boulevard, 9th Street, Erie Avenue, and Broad Street,” for the purpose of reconsideration by the Council of the vote by which said bill passed Council."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7720394&GUID=43852887-5B93-4F1D-9DC3-FDDBA806F967&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35293429&GUID=EA897F14-9A39-43C4-8F2B-D64F9A0FE2B5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294438&GUID=D1BFAAE4-EA98-4C56-BBFE-B1FF4300DC26"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294439&GUID=B2FD46E0-D81A-4DDE-BBE5-2379822B272E"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

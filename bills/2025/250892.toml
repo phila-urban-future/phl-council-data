@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2025-10-16"
+file_number = "250892"
+file_year = "2025"
+final_action = "2025-10-23"
+index_terms = ["REBUILD PROJECT STATEMENT"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the Rebuild Project Statement for Fiscal Year 2026 pursuant to Bill No. 170206."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7705806&GUID=0231AAC0-B9B5-4A8B-9F01-3E8CDB8EC873&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35221843&GUID=4DE3CC05-A79B-47A0-BF44-951C2112775E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35220925&GUID=802509DB-99C0-4664-AAB2-7E9F5C1C23D4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1

@@ -1,0 +1,109 @@
+committee = "Committee on Rules"
+file_created = "2025-03-20"
+file_number = "250244"
+file_year = "2025"
+final_action = "2025-05-01"
+index_terms = ["REPEALING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Repealing in their entirety the following Ordinances, all approved December 23, 2024: Bill No. 240966 (granting the necessary authorizations for the City to help facilitate development of a new arena for the Philadelphia 76ers); Bill No. 240967 (authorizing the execution of a Service Agreement between the City and PAID); Bill No. 240968 (authorizing striking Filbert Street from 10th Street to 11th Street from the City Plan; Bill No. 240969 (authorizing striking certain aerial portions of Tenth Street between Market Street and Filbert Street from the City Plan); Bill No. 240970 (authorizing t"
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7268016&GUID=94C4C78E-8718-40D4-AD29-F2B2AF542B55&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33548044&GUID=AEBDACB0-3732-428F-8E49-78DA4326865F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33370891&GUID=1ABABF15-1423-410E-9A31-301F4970D52C"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33374264&GUID=E7F1C563-66AA-4DA2-AAB9-0C8769EA6685"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33374295&GUID=F46CEAFA-67D4-48DD-B07B-F33AA4B1A4A3"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33335239&GUID=B6A87C9D-2B6A-472E-90C8-4B13485C9E9C"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-04-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32987961&GUID=A8171804-D011-4B17-87C5-7511DAA7DD83"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-04-14"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-04-14"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-03-20"
+seq = 8
+
+[[roll_calls]]
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33370891&GUID=1ABABF15-1423-410E-9A31-301F4970D52C"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

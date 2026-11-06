@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2025-04-24"
+file_number = "250378"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Fox Chase Road, Castor Avenue, Hoffnagle Street, and Alma Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354297&GUID=FEECB8FE-7A35-4FF0-9CA8-A0657F22C781&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33766395&GUID=FCEBFFD0-5CCC-4773-BB12-942D6EA05380"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642065&GUID=7B9291E0-D80E-45D3-BFDF-B41A6E6F9ABC"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594111&GUID=CDD4C0F1-B57C-41E6-BC2B-8988C29E5311"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639882&GUID=63F83266-D034-4FD7-8392-4F26DEFE1FCD"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33640003&GUID=09B857ED-5EF9-4E7B-B60B-08CA83F2AC8F"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369424&GUID=6DD3D880-47F3-4B4F-B864-C3FCE724C83E"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642065&GUID=7B9291E0-D80E-45D3-BFDF-B41A6E6F9ABC"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0

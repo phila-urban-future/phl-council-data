@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250749"
+file_year = "2025"
+final_action = "2025-09-18"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Repealing Resolution No. 250587 (adopted May 29, 2025) which also named Jefferson Street between Broad Street and 13th Street as “Donald ‘Ducky’ Birts Way.”"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659782&GUID=F41A10FC-0993-487F-A38C-D58B967792F6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34957596&GUID=06A64442-1CC3-47B3-849E-8C5259FD4214"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953052&GUID=C0467794-E928-43F2-8717-32230485285A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

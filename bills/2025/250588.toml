@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-29"
+file_number = "250588"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2878 Amber Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7419686&GUID=13FE57DD-8C48-41B7-AA46-7A7975F0ADD6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642050&GUID=1BCFCED6-082F-4241-A4A3-385F173F3FF6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639063&GUID=7C9CC91F-FFE0-4940-B465-256385547489"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

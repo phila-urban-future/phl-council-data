@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-12-04"
+file_number = "251080"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, identified by house number and street address as 1220-30 Kenilworth Street; and authorizing the Philadelphia Redevelopment Authority to execute the redevelopment contract with Neighborhood Gardens Trust and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7772842&GUID=BBDF9E6F-E8AF-431F-A8D4-83950996A719&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575560&GUID=04F3AA3A-9166-4032-9754-36FE96290B97"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35571505&GUID=F93ED3BC-E589-40F0-A90A-F2A979DC7724"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

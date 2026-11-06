@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2025-09-25"
+file_number = "250810"
+file_year = "2025"
+final_action = "2025-10-30"
+index_terms = ["MIXED INCOME HOUSING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” by clarifying certain provisions related to mixed income housing, revising the quality standards for affordable units within mixed income developments and making related technical changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7682221&GUID=B6E414F7-2A5E-4597-93F5-421478AD0B46&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414852&GUID=F3007AFD-8507-4AA9-A2C8-784748D651C9"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258152&GUID=B1BB43BC-E9AB-4D80-AF1A-61CF60841EDE"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238206&GUID=C459DCC2-3F3C-4AE3-B8F5-999512A08F3E"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251544&GUID=BA6B62DD-A498-4168-AA57-92536CF44FD0"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251545&GUID=E4025E39-7A77-47F2-BBE8-A3238D9BAC75"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35079996&GUID=62F98B7E-B2B7-47DD-9DE4-DCA631853C76"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-25"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258152&GUID=B1BB43BC-E9AB-4D80-AF1A-61CF60841EDE"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

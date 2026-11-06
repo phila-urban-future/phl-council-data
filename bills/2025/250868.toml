@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-10-09"
+file_number = "250868"
+file_year = "2025"
+final_action = "2025-10-16"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2208 E Norris St located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7697973&GUID=7AE5BD2C-EA8C-480F-B23D-8F3ED00CBA86&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183066&GUID=9F47898B-3D2F-474F-A9B5-FA59FBF2CA98"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35168529&GUID=F11907BD-F2D2-4891-94EC-9D8087CFD3DC"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

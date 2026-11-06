@@ -1,0 +1,112 @@
+committee = "Committee on Rules"
+file_created = "2025-05-29"
+file_number = "250572"
+file_year = "2025"
+final_action = "2025-10-30"
+index_terms = ["CITY COMMISSIONERS"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 2-112 of The Philadelphia Code, entitled “City Commissioners,” by removing the powers and duties of the Department of Licenses and Inspections over matters relating to weights and measures; amending Title 9, entitled “Regulation of Businesses, Trades and Professions,” by removing provisions relating to amusement devices, and weights and measures and making related technical changes; and amending Title 19, entitled “Finance, Taxes and Collections,” by eliminating provisions related to amusement licenses and weights and measures registration; all under certain conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7418567&GUID=AA52314A-FEC2-460D-BB73-A615DA292277&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414475&GUID=69ED27F8-E084-436C-A163-6BD9CAEBB834"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258137&GUID=3FA33E2D-8693-4886-81F7-B390B7D04B95"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238197&GUID=91A0CA05-69F3-44C2-B992-9E9137937004"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251526&GUID=2564BD6B-0527-4BC0-A509-4E7395679860"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251527&GUID=443CAC14-8BB5-40DC-92F3-6C11174E251B"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639047&GUID=605BA6C9-EF16-471A-A98B-1B1F1F45FDB7"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+seq = 8
+
+[[code_sections]]
+section_ref = "2-112 - City Commissioners"
+src = "legistar"
+title_num = "2"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258137&GUID=3FA33E2D-8693-4886-81F7-B390B7D04B95"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

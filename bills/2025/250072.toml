@@ -1,0 +1,114 @@
+committee = "Committee on Appropriations"
+file_created = "2025-02-06"
+file_number = "250072"
+file_year = "2025"
+final_action = "2025-03-06"
+index_terms = ["CAPITAL BUDGET"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2025 from the Grants Revenue Fund, certain or all City offices, departments, boards and commissions, to the General Fund, certain or all City offices, departments, boards and commissions, and the Transportation Fund, certain or all City offices, departments, boards and commissions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7131048&GUID=47FE727D-4B5C-4F97-8C79-8A760712103F&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-03-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35287058&GUID=C74F7D3A-949C-4E0E-A672-62651B15BC9C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32922983&GUID=9BE3152B-71A9-4E9E-AC27-E708D8329384"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32695116&GUID=C361E399-9215-4F86-9E6B-A60082EBB0E5"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32757348&GUID=4568BF76-A951-4EF6-B66A-CACAB647216F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32757712&GUID=6D649AAA-8EF9-4405-B77A-007964DBCD57"
+seq = 4
+
+[[actions]]
+body = "Committee on Appropriations"
+date = "2025-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32599328&GUID=49773619-141C-4FFC-A303-94CA355DC497"
+seq = 5
+
+[[actions]]
+body = "Committee on Appropriations"
+date = "2025-02-20"
+seq = 6
+
+[[actions]]
+body = "Committee on Appropriations"
+date = "2025-02-20"
+seq = 7
+
+[[actions]]
+body = "Committee on Appropriations"
+date = "2025-02-20"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-02-06"
+seq = 9
+
+[[roll_calls]]
+date = "2025-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32922983&GUID=9BE3152B-71A9-4E9E-AC27-E708D8329384"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

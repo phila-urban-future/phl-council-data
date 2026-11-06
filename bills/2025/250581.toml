@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-29"
+file_number = "250581"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank a deed conveying title to 1225 S. 17th Street, located in the 2nd Councilmanic District, pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7419679&GUID=5F39AF07-DB74-4E3D-88DD-13449C704217&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642046&GUID=C346DA14-5B7B-4748-8C6E-8F44548B76F3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639056&GUID=7D65F77E-AA82-474E-B708-7A82EAD1B65C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

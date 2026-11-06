@@ -1,0 +1,106 @@
+committee = "Committee on Rules"
+file_created = "2025-04-10"
+file_number = "250333"
+file_year = "2025"
+final_action = "2025-09-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "Amending Title 14 Zoning Code of The Philadelphia Code, Sections 14-409 entitled “SP-CIV, Civic, Educational, and Medical (Special Purpose) District,” and amending Title 14-602 entitled “Use Tables,” by allowing Religious Assembly uses in certain Special Purpose districts, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7300052&GUID=0E0C6D9C-CF33-4980-A7FE-FEF4E0A8BB9E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35068832&GUID=31772C7B-6BBB-490D-9E13-ECF771E5BC59"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34837117&GUID=1CA4CA01-C25C-4634-B09E-20A44822280B"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726935&GUID=101BC1B0-D9A5-456A-91B3-9EF4507F0E2C"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726936&GUID=29486500-D3EC-496A-AE42-873DCF148135"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726937&GUID=76D62C7B-2B74-4C15-B57F-3E2ACF5B0CE8"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33156804&GUID=FF6DBC6B-5AF9-49B4-BD46-5699FA243382"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-12"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-12"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-409 - Off-Street Loading"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34837117&GUID=1CA4CA01-C25C-4634-B09E-20A44822280B"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

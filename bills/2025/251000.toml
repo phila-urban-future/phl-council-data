@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2025-11-13"
+file_number = "251000"
+file_year = "2025"
+final_action = "2025-11-20"
+outcome = "passed"
+prime_sponsor = "o_rourke"
+status = "ADOPTED"
+title = "Urging the City of Philadelphia to make moral investments and weigh the threat that nuclear weapons pose to all of humanity and our environment in light of the Trump administration’s decision to restart testing of nuclear weapons and proposal to build a nuclear submarine right here in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7743346&GUID=673C865E-20D5-4AAE-B5F4-BC54DA5C0634&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35417254&GUID=4229EBD3-BDF3-4E93-80FB-7E1966C79CC1"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35400171&GUID=E94CE878-0F80-4923-94AC-26FE67D27CB2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2

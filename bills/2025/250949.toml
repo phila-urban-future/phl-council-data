@@ -1,0 +1,58 @@
+committee = "Committee on Rules"
+file_created = "2025-10-30"
+file_number = "250949"
+file_year = "2025"
+index_terms = ["OVERLAY ZONING DISTRICT", "ZONING AND PLANNING"]
+outcome = "in-or-held-committee"
+prime_sponsor = "lozada"
+status = "HELD IN COMMITTEE"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” to establish Seventh District Overlay District and restrict certain residential uses, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7720186&GUID=3C7D948B-5FDF-4E35-BEAC-EC1A1E2A5188&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294416&GUID=F612CCC2-84AC-4E25-AB4B-E0B27DC507ED"
+seq = 0
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 1
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 2

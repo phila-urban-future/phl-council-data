@@ -1,0 +1,108 @@
+committee = "Committee on Streets and Services"
+file_created = "2025-04-24"
+file_number = "250369"
+file_year = "2025"
+final_action = "2025-05-29"
+index_terms = ["ENCROACHMENT"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing various encroachments in the vicinity of 2700 S 10th St., Philadelphia, PA 19148, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354274&GUID=8CB26C91-8AC1-4CD2-9F01-1FECA97548F9&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726343&GUID=04C6A951-9E1E-4216-A7C6-62EC1C20096F"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594148&GUID=D871B6AE-EABB-4B77-8D3A-797CA72FE8A8"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33490648&GUID=DAE02CB9-9997-41B7-A495-11D7F571E624"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33521266&GUID=4F74C099-4015-4F5C-8B9A-F066313222A4"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33531608&GUID=29BA4A0B-376A-4684-97A0-DB62ED9CC985"
+seq = 4
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369415&GUID=74F04E05-89FA-4E2B-B438-0E38F77210A2"
+seq = 5
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-05-08"
+seq = 6
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2025-05-08"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+seq = 8
+
+[[roll_calls]]
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594148&GUID=D871B6AE-EABB-4B77-8D3A-797CA72FE8A8"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

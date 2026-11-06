@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-10"
+file_number = "250358"
+file_year = "2025"
+final_action = "2025-04-24"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the appointment of Angela Dunston to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7300440&GUID=092D6916-2119-4E48-9E6E-11BD0821B9CF&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33335252&GUID=6FF7927F-B4DB-4B28-B543-AEE04F23C706"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33156829&GUID=DB79E9DA-632E-43B8-8D27-A6499748489E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

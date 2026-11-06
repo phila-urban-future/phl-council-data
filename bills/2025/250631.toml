@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2025-06-05"
+file_number = "250631"
+file_year = "2025"
+final_action = "2025-06-12"
+index_terms = ["VETERAN'S ADVISORY COMMISSION"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the appointment of Frank W. McKelvey to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7429698&GUID=4D5FAD6C-FCEB-49A2-9983-79DEBBF6AD3B&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693287&GUID=49D28B48-E91C-42C9-9FD8-21FD52F76353"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33684104&GUID=7D73180C-A94A-4488-9A24-C9746F07D8CE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

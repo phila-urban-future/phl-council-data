@@ -1,0 +1,113 @@
+committee = "Committee on Rules"
+file_created = "2025-10-30"
+file_number = "250947"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by N Frazier St., Master St., N Ithan St., and Media St."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7720184&GUID=048601FB-CC6F-4DAB-9DBA-1C2B77A21939&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-01-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35739614&GUID=4A44CFE2-1F9D-45E2-991B-5A7578EAEC45"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575601&GUID=F8B787F0-FF30-4CF9-8643-0D4570892562"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35549493&GUID=77317142-2EF8-4417-8444-085658F0CDBF"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572823&GUID=DDB91BB3-8471-46DE-A84A-78ED8E1F44EB"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572824&GUID=591AAD93-4F27-48D9-8231-F5B1C6424BDE"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294414&GUID=5643461C-3979-436C-A5E5-B69AF5449F9C"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575601&GUID=F8B787F0-FF30-4CF9-8643-0D4570892562"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

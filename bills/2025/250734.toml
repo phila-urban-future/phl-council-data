@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250734"
+file_year = "2025"
+final_action = "2025-09-18"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4200, 4202, 4204 Viola Street and 4205 Leidy Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659387&GUID=B4374D89-C452-4424-8C8F-764408E7A6C1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34957591&GUID=3BA5808C-EF38-463A-AED4-D767DAF72AB6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953037&GUID=43959546-554E-41C8-8C64-6B1392BB82C7"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

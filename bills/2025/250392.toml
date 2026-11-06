@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-24"
+file_number = "250392"
+file_year = "2025"
+final_action = "2025-05-01"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 3101 N. 8th Street in the Fifth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354663&GUID=4C310D06-7CE2-4EA0-9A4E-D1E9791EBF18&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33370876&GUID=B7ED7D5F-8971-436F-91F2-633EBE28BCCB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369438&GUID=7AB435A8-4AED-48DA-991B-9BC25A6C8417"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

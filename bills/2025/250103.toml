@@ -1,0 +1,123 @@
+committee = "Committee on Finance"
+file_created = "2025-02-13"
+file_number = "250103"
+file_year = "2025"
+final_action = "2025-06-12"
+index_terms = ["ENERGY CONSERVATION"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing the Procurement Commissioner, on behalf of the City of Philadelphia, to enter into an agreement with the Philadelphia Energy Authority for coordination of a guaranteed energy savings contract for implementation and evaluation of energy conservation measures designed to reduce energy, water, wastewater, or other consumption or operating costs at specified City properties, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7137960&GUID=42419000-507E-4DB6-9D28-23E62175001F&Options=Advanced&Search="
+work_kind = "contract"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33732035&GUID=76E6630E-C91F-4DD6-BDA8-2C2D26A38E2C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693295&GUID=3FA777E4-2FE7-4BF0-85F8-C16FF28AF8D4"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33666098&GUID=5063B40F-FF16-4E03-8935-3FBD30610DD4"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681312&GUID=3E115740-BF36-4588-83BF-98587626AD99"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681435&GUID=61A778F8-384A-49C0-B211-BD6666E89654"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32639305&GUID=05159CFB-4E5F-447C-85E8-73D51C7A3A0C"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+seq = 7
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 8
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 9
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-02-13"
+seq = 11
+
+[[roll_calls]]
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693295&GUID=3FA777E4-2FE7-4BF0-85F8-C16FF28AF8D4"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

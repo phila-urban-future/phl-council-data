@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-29"
+file_number = "250582"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["NEIGHBORHOOD PRESERVATION INITIATIVE"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the final Neighborhood Preservation Initiative Program Statement and Budget, which allocates the expenditure of the remaining $50 million of funding by various agencies for the Neighborhood Preservation Initiative Program."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7419680&GUID=D3C02F68-CC7A-484C-A8AB-1DA312364FE2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642047&GUID=CC44E2B9-E26C-4DB8-96D2-23B560576A2F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639057&GUID=59B29659-AED3-4615-9660-5A2841AEBF90"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-18"
+file_number = "250791"
+file_year = "2025"
+final_action = "2025-09-25"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the reappointment of McCullough Williams III to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7664920&GUID=709202CE-756C-4721-A482-CCB6E169428D&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34989153&GUID=43049FCC-5E83-4054-B224-209D68FD7AEA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983612&GUID=01C5FEA0-B548-4D39-B69F-138742FEE928"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250751"
+file_year = "2025"
+final_action = "2025-09-25"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2002 N. 20th Street, 2007 Norris Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659829&GUID=756096B0-8084-4B49-9F27-B9774C5EFD57&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34989145&GUID=3DC165BB-515F-4323-A992-B83BDF203916"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953054&GUID=A9C6FEED-475C-4E0A-8500-23CE6634F472"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

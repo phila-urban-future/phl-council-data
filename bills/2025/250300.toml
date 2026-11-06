@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-03"
+file_number = "250300"
+file_year = "2025"
+final_action = "2025-04-10"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 813 Union Street, 6130 Ellsworth Street, 4910 Kingsessing Avenue, 5417 Florence Avenue, 5425 Florence Avenue in the Third Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7290854&GUID=4D9DA50E-4EE8-4D94-8E3A-EC6653CC6FB0&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134975&GUID=8F3CD4CD-D5CB-4C60-8269-1DA9BCF4CF01"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33107551&GUID=392DB8CF-C60A-4BD3-BD25-2185C61EE58E"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-405 - TRANSFER OF TITLE FROM THE CITY OF PHILADELPHIA, 16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

@@ -1,0 +1,70 @@
+committee = "Committee of the Whole"
+file_created = "2025-04-24"
+file_number = "250404"
+file_year = "2025"
+final_action = "2025-05-29"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Appointing Allan Domb to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354829&GUID=94032E91-2E00-4CBF-B917-D812229B9EF0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594132&GUID=F0F3259F-3240-4D01-B12F-6D151F73B424"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33515275&GUID=3CF5AD8D-7D8E-43CF-B5C2-162270E5DD67"
+seq = 1
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33515280&GUID=1BDFEA37-0999-4E36-A70E-35F1FA9EDF49"
+seq = 2
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2025-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369450&GUID=0F84402C-5E1B-4FCD-B3B6-4727759F5FEE"
+seq = 3
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2025-05-14"
+seq = 4
+
+[[actions]]
+body = "Committee of the Whole"
+date = "2025-05-14"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

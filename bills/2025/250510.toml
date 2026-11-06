@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-08"
+file_number = "250510"
+file_year = "2025"
+final_action = "2025-05-15"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1520-40 Venango Street and 1600-20 Venango Street located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7378739&GUID=E369248E-3233-42FE-8F3F-3334E8A90AA2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33490661&GUID=C00B8339-AD66-4A21-8030-455950721E21"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33455440&GUID=47F6B6FE-1213-4D66-AEC5-DC88133B6202"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

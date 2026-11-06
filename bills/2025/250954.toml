@@ -1,0 +1,109 @@
+committee = "Committee on Finance"
+file_created = "2025-10-30"
+file_number = "250954"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["PAYROLL BANKING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into a provider agreement with Citizens Bank National Association for provision of payroll banking services to the City, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7720191&GUID=416F29D8-95D3-4413-B43B-6609F27E394A&Options=Advanced&Search="
+work_kind = "contract"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35625770&GUID=938D6FB7-E681-4F55-9BC1-1A120D803735"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575606&GUID=8BCA7527-03AA-4371-A25A-35E0E1F020EB"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35549489&GUID=789FB16C-187B-458A-A321-A172D85C7D68"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35573082&GUID=758D2D83-3701-4CC4-AD26-6C0E0B3CF1C6"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35573083&GUID=2A9421A0-5244-454D-8E2F-27A4D0771D96"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294421&GUID=3F389E31-BC2B-422C-BFA0-DD37D6D6E829"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-12-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+seq = 8
+
+[[roll_calls]]
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575606&GUID=8BCA7527-03AA-4371-A25A-35E0E1F020EB"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

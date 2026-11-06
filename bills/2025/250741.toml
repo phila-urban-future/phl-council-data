@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-09-11"
+file_number = "250741"
+file_year = "2025"
+final_action = "2025-09-18"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing Councilmember Jones’s appeal, on behalf of and as representative of City Council (“Council”), of the decision of the Zoning Board of Adjustment (ZBA) with respect to 5052-56 City Avenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7659404&GUID=1D943670-E6B9-46E2-A035-53E51CEF9F94&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34957594&GUID=67C431A7-D774-4C7B-A771-06FFFA462AF6"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34953044&GUID=71A59DAD-A6FB-4977-A253-B2C472E5544F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

@@ -1,0 +1,55 @@
+committee = "Committee on Law and Government"
+file_created = "2025-02-13"
+file_number = "250101"
+file_year = "2025"
+index_terms = ["RENT CONTROL"]
+outcome = "in-or-held-committee"
+prime_sponsor = "young"
+status = "IN COMMITTEE"
+title = "Amending Chapter 9-800 of The Philadelphia Code, entitled “Landlord and Tenant,” to place limits on late fees that may be charged to residential tenants, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7137948&GUID=2A32DB49-F59D-4C32-8EDF-BF2F28A8F711&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-02-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32639303&GUID=BD12AA15-2C08-4372-9D87-2E0D22D27A15"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 4

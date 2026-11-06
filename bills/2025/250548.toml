@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-15"
+file_number = "250548"
+file_year = "2025"
+final_action = "2025-05-29"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Also naming Firth Street between 15th Street and Sydenham Street as “Earl Young Way.”"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7403267&GUID=C72F1D9A-4DF3-4197-9A03-12A1DCDC7C9B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594139&GUID=A5A1757F-5B4F-44B6-9FF3-1025A3279115"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33535944&GUID=E1F1089C-8A67-4A6F-BA7E-0D332F0E7D74"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1

@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2025-03-20"
+file_number = "250253"
+file_year = "2025"
+final_action = "2025-04-10"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Appointing LaTanya Whitehead to the Citizen’s Police Oversight Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7268383&GUID=3F7B044D-C0E3-4E27-A32C-133B87105F31&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33134970&GUID=926964DE-4BA2-4830-B05E-5437E9D4A27C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32987970&GUID=9DF3C219-2961-4507-B118-17E345A9A7BD"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

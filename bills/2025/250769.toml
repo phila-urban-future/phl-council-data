@@ -1,0 +1,113 @@
+committee = "Committee on Finance"
+file_created = "2025-09-18"
+file_number = "250769"
+file_year = "2025"
+final_action = "2026-03-12"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 20 of The Philadelphia Code, entitled “Officers and Employees,” by changing the compensation of members of the Zoning Board of Adjustment, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7664637&GUID=AEE72034-C1BD-4BF9-9D3D-FBC57049D2D8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36421133&GUID=232351FB-581F-4339-A0C2-04500B5B7885"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36271781&GUID=C19A5A27-BFB7-42DE-98AB-F8BF38A10056"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36245256&GUID=5829DC3B-78AE-4BF5-B437-EC9B4F914769"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257418&GUID=54D83409-DFDD-4172-A429-B1FB4DC20EFA"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2026-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36257419&GUID=5D8F9334-C048-460F-9091-CB5E8FE76103"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983590&GUID=50373B00-7A1B-475F-A2D2-BF521E74DF58"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2026-03-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2026-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36271781&GUID=C19A5A27-BFB7-42DE-98AB-F8BF38A10056"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

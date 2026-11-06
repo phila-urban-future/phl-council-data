@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2025-06-12"
+file_number = "250668"
+file_year = "2025"
+final_action = "2025-09-11"
+outcome = "passed"
+prime_sponsor = "ahmad"
+status = "ADOPTED"
+title = "Amending and restating Resolution 120184 to appoint two additional business community members to the Economic Opportunity Review Committee."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7437268&GUID=7D420ADF-EB58-4591-9256-882146353969&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34837116&GUID=B2FA718B-6C6F-4F88-95B6-58004EA01015"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726688&GUID=A1CC9FEE-A599-40CA-9160-CCD3BF763064"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2

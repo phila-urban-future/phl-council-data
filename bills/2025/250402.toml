@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-24"
+file_number = "250402"
+file_year = "2025"
+final_action = "2025-05-01"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 100 Emily Street, 2315 S. Marshall Street, 518 Pierce Street, 2549 S. 3rd Street, 2117 S. 6th Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354770&GUID=71C748FC-BDEC-483E-9EC0-EF863A5C1A74&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33370881&GUID=641E59C8-2A52-401C-8217-AEC0576D7FD6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369448&GUID=A068031F-8BC5-441A-988A-A29CF69A4F94"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-01"
+file_number = "250429"
+file_year = "2025"
+final_action = "2025-05-08"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 166 W. Cumberland Street and 2537 Mutter Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7370641&GUID=DC0B0E45-45A2-4FDD-965C-189E2CF98328&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33416989&GUID=74140109-C884-4394-A202-05DEC79C332C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33415742&GUID=81E97A71-49DF-4108-885A-E9E0C8C57EF2"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

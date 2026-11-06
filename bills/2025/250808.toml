@@ -1,0 +1,111 @@
+committee = "Committee on Rules"
+file_created = "2025-09-25"
+file_number = "250808"
+file_year = "2025"
+final_action = "2025-10-30"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning” by revising and clarifying certain provisions and making technical changes to text that has expired, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7682219&GUID=A4A5B61A-984A-4848-A01C-2A112ECA5E2C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414851&GUID=44C5F83E-666A-4136-8B4B-CE38AB48B239"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258151&GUID=5D03DD48-B512-452E-B7B9-A234CF172352"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238205&GUID=95C42AA5-6682-4E5E-9EAA-7B265DACB8FB"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251542&GUID=37CC6C47-B195-4AD6-BE3D-1200D8A58DB5"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251543&GUID=9438D0F3-31C5-4819-A48E-EEA281E8684B"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35079994&GUID=0ACBBF52-2898-4F59-B8E9-7816A269B2A1"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-25"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258151&GUID=5D03DD48-B512-452E-B7B9-A234CF172352"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

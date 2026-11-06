@@ -1,0 +1,125 @@
+committee = "Committee on Finance"
+file_created = "2025-05-29"
+file_number = "250571"
+file_year = "2025"
+final_action = "2025-06-12"
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ENACTED"
+title = "Amending Chapter 17-1400 of The Philadelphia Code, entitled “Non-Competitively Bid Contracts; Financial Assistance,” to modify exceptions and provide for reporting and recordkeeping in connection with invocation of such exceptions, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7419295&GUID=3E7C778B-DCA8-4E2D-928E-DC929846FE27&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33732979&GUID=5E23C3BC-0879-4965-8ED3-16C24C3B3388"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693350&GUID=21C78A40-FB12-45CB-B487-544708A5FEBE"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33666110&GUID=1969C23A-91FE-4E72-8B19-1B973454D2B6"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681324&GUID=464B441B-491A-46DC-B5AB-C6D548A0680F"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681447&GUID=E1F05205-B02C-4601-8D50-4165EEF558F6"
+seq = 4
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639046&GUID=8E1F14CC-5D6A-4609-949B-BC127CCFE4B0"
+seq = 5
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-05"
+seq = 7
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 8
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 9
+
+[[actions]]
+body = "Committee on Finance"
+date = "2025-06-04"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+seq = 11
+
+[[code_sections]]
+section_ref = "17-1400 - NON-COMPETITIVELY BID CONTRACTS"
+src = "legistar"
+title_num = "17"
+
+[[code_sections]]
+section_ref = "FINANCIAL ASSISTANCE"
+src = "legistar"
+
+[[roll_calls]]
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693350&GUID=21C78A40-FB12-45CB-B487-544708A5FEBE"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0

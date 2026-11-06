@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-15"
+file_number = "250547"
+file_year = "2025"
+final_action = "2025-05-29"
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Also naming the 1900 block of N. Judson Street as “Sister Mary Scullion Way”."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7403234&GUID=8068D3C3-357A-4215-B31E-DDE2C636AFC2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594138&GUID=039C3A10-5CF6-4F2E-8253-DCFFBEA68BEF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33535943&GUID=51D2C107-1513-4E04-B570-61B4C8782E1E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

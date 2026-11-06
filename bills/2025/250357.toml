@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-10"
+file_number = "250357"
+file_year = "2025"
+final_action = "2025-04-24"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Approving the appointment of Darby Ford to the Veterans Advisory Commission."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7300439&GUID=DFCED538-6FFF-464B-8583-9C6417E2F4E7&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33335251&GUID=A794928A-8C5C-461D-84CF-ABE64A9910D7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33156828&GUID=49CE6673-EFD1-403F-B6DC-C998720DDCFC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 1

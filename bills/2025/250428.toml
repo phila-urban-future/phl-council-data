@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2025-05-01"
+file_number = "250428"
+file_year = "2025"
+final_action = "2025-05-08"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2407, 2409, 2411, 2413, 2415, 2439, 2441, 2443, 2445, and 2447 N 6th St Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7370640&GUID=D77B6128-2185-4F46-94D7-BF94D539B785&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33416988&GUID=60601238-193E-47AD-A695-CF55DB66EDFA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33415741&GUID=2FAC5AE7-CE55-46A7-9626-7FA7A8DE0539"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-700 - PHILADELPHIA LAND BANK"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

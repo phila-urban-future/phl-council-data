@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2025-02-20"
+file_number = "250143"
+file_year = "2025"
+final_action = "2025-02-27"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4701 Sansom Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7145404&GUID=9BA77F9B-E12F-4E06-BBCC-3F90E52290BD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32695122&GUID=D22D7511-56E2-45E0-B145-6717FC1F7AB5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32683051&GUID=93F35189-6F0A-42F2-9F31-644491FF9857"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

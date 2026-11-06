@@ -1,0 +1,200 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2025-09-11"
+file_number = "250722"
+file_year = "2025"
+final_action = "2025-10-30"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = "Adding a new Chapter 21-3500 of The Philadelphia Code, entitled “Public Utility Meters,” to prohibit provision of a second utility meter by a public utility at a residential property without evidence of a valid housing rental license for the property, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7658560&GUID=00BFEA1A-90BF-4215-B848-C98C657B3B9E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414477&GUID=9B38198F-525A-4708-97C8-5F4C9C153B3E"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258143&GUID=F10D7F17-A53C-4145-AB90-954F20DB4DA0"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238210&GUID=340E3B15-9955-4058-B33E-AC84329EA0DC"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35252195&GUID=F839CF70-24DF-49A4-A829-B1E69EE97118"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35252196&GUID=06ADE533-A6D9-4024-9EF2-1AB5C0B543F4"
+seq = 4
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34949014&GUID=CCDD988B-E87A-4B4A-95CA-DE8AF9BA9C69"
+seq = 5
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-10-20"
+seq = 6
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-10-20"
+seq = 7
+
+[[actions]]
+body = "Committee on Licenses and Inspections"
+date = "2025-10-20"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+seq = 9
+
+[[code_sections]]
+section_ref = "21-3500 - TRANSIT ACCESS FUND"
+src = "legistar"
+title_num = "21"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258143&GUID=F10D7F17-A53C-4145-AB90-954F20DB4DA0"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Ahmad"
+member_id = "ahmad"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 12
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 13
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 14
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "co"
+seq = 15

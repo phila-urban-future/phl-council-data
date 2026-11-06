@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-06-05"
+file_number = "250637"
+file_year = "2025"
+final_action = "2025-06-12"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 666 and 674 Union St; 3842, 3844, 3851, and 3855 Aspen St; 747 N 39th St; 3902 and 3906 Brown St located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7429730&GUID=BD2DEE87-E8BB-4A2D-B1C1-D406422B2105&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693289&GUID=BFC03DD2-7D71-43C0-99FE-1907CD78B046"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33684110&GUID=04F452D5-5CEA-4082-83C7-4488548B78D4"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

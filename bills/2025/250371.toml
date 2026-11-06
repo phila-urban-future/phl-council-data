@@ -1,0 +1,107 @@
+committee = "Committee on Rules"
+file_created = "2025-04-24"
+file_number = "250371"
+file_year = "2025"
+final_action = "2025-06-05"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Powelton Avenue, Preston Street, Filbert Street, and 41st Street, and to amend Title 14 of The Philadelphia Code by adding Section 14-544 entitled /CSI, CSI Forensic Laboratory Overlay District, and making other related changes, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354276&GUID=F1597879-2324-43D0-B7C8-6678A7A2446A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33731495&GUID=1F228BEB-8943-4CC0-8ED9-89DAAFE031DD"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642063&GUID=B4A25DF8-445D-4395-AC20-AA7BEA9AA71A"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33594109&GUID=418EB5F0-41C0-4D66-8655-2E3F8A7CBEDB"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33639880&GUID=ADF55C36-178A-4423-B201-E1487B8EF590"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-05-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33640001&GUID=B629104B-33E1-4794-8130-38706BBA3E67"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369417&GUID=FACE5A5D-91A4-449C-B2BB-F30EFAAA249E"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-05-21"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-100 - General Provisions"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33642063&GUID=B4A25DF8-445D-4395-AC20-AA7BEA9AA71A"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

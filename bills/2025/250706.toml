@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2025-09-11"
+file_number = "250706"
+file_year = "2025"
+final_action = "2025-10-16"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "phillips"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Grange Avenue, Park Avenue, Chew Avenue, and Broad Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7658495&GUID=2B83286F-52B8-4BFB-B9D2-9F7BA4FB5E20&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35287212&GUID=0D389D66-5737-4B38-B0B3-CC6258E6EC9D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183077&GUID=9FB5DBCE-0F31-48E8-B05F-03CE1C549E58"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35144073&GUID=431B72F0-44C0-406B-9D87-EDFDAA2D1BCA"
+seq = 2
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35182701&GUID=40B7338A-FA0F-4B3D-B825-DCCE84735F9A"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35182870&GUID=1CC4EE7F-3B2E-46D3-94E1-63887FC9BDAF"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34948998&GUID=8822A472-4301-43B6-BC92-BAFA4278E647"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-07"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-11"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183077&GUID=9FB5DBCE-0F31-48E8-B05F-03CE1C549E58"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0

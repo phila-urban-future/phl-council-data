@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2025-05-15"
+file_number = "250525"
+file_year = "2025"
+final_action = "2025-06-12"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Title 14 of The Philadelphia Code, entitled “Zoning and Planning, for the creation of a new zoning district entitled “RTA-2, Residential Two-Family Attached”, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7401884&GUID=2E5CE137-0C87-4967-A228-6E5158B14946&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33732840&GUID=B397CFFB-4E6E-4069-9338-8040A3C66BFA"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693335&GUID=F728C750-7955-4214-83E6-BE8B73880D3C"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33666096&GUID=E6A13BD7-9205-4C8D-9D03-B9172EFF577A"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681310&GUID=EC824C65-B424-42C0-9F3E-5EFA37952E06"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33681433&GUID=9031566B-FFA9-4C8A-AF85-BD404C0D6A15"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33535921&GUID=E118B175-EA9C-4695-8F31-0CB09FDDCF97"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-05"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-05"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-04"
+seq = 8
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-04"
+seq = 9
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-06-04"
+seq = 10
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-05-15"
+seq = 11
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693335&GUID=F728C750-7955-4214-83E6-BE8B73880D3C"
+tally = "16:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

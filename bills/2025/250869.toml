@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-10-09"
+file_number = "250869"
+file_year = "2025"
+final_action = "2025-10-16"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "lozada"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2323-31 N. 5th Street, 2322, 2324, 2326, 2328, 2330, 2332 N. Orkney Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7697974&GUID=9B8A0FC7-DC88-4BC0-B4CB-7B5DDB72DFE6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35183067&GUID=11CB3BB7-8BB7-4438-867C-6CA8BE9A28DF"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35168530&GUID=E6688595-C59E-4359-932C-9DDAD0A29EFF"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "prime"
+seq = 0

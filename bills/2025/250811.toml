@@ -1,0 +1,111 @@
+committee = "Committee on Rules"
+file_created = "2025-09-25"
+file_number = "250811"
+file_year = "2025"
+final_action = "2025-10-30"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ardleigh Street, East Sedgwick Street, the SEPTA Chestnut Hill East Line and East Gorgas Lane."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7682222&GUID=DD87133E-6D42-4C85-BFE0-809B1CBE2D44&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35414854&GUID=D72D514F-231E-490E-B064-093150043D78"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258153&GUID=3E5FE602-E52A-49C7-A569-D73EA054DFCF"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35238207&GUID=3AE44B2F-33BD-41BF-AAD3-D218087EB56F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251546&GUID=D3BBA6D5-10F4-4946-9FD1-0CF38D867158"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35251547&GUID=7A4D122C-5103-4662-B7C2-5ECA7DB588BC"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35079997&GUID=CCE46EBA-3B64-4420-AD9C-E90CA5FD97AB"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 7
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-10-21"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-25"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35258153&GUID=3E5FE602-E52A-49C7-A569-D73EA054DFCF"
+tally = "15:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

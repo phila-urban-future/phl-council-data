@@ -1,0 +1,49 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-24"
+file_number = "250375"
+file_year = "2025"
+index_terms = ["TRANSIT ACCESS FUND"]
+outcome = "pending"
+prime_sponsor = "o_rourke"
+status = "IN COUNCIL"
+title = "Providing for the submission to the qualified electors of the City of Philadelphia of an amendment to The Philadelphia Home Rule Charter to provide for a mandatory annual appropriation for the Transit Access Fund, as approved by Resolution of the City Council; fixing the date of a special election for such purpose; prescribing the form of ballot question to be voted on; and, authorizing the appropriate officers to publish notice and to make arrangements for the special election."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7354294&GUID=16D34CA9-B11E-40B6-B02E-9579FA2E0FB5&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2025
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33369421&GUID=35B82E73-829A-46D0-AE8D-9BF27BE903C8"
+seq = 0
+
+[[code_sections]]
+section_ref = "21-3500 - TRANSIT ACCESS FUND"
+src = "legistar"
+title_num = "21"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3

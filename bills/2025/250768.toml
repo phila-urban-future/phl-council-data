@@ -1,0 +1,91 @@
+committee = "Committee on the Environment"
+file_created = "2025-09-18"
+file_number = "250768"
+file_year = "2025"
+index_terms = ["WASTE DISPOSAL", "WASTE MANAGEMENT"]
+outcome = "pending"
+prime_sponsor = "gauthier"
+status = "IN COUNCIL - SECOND READING"
+title = "Amending Title 17 of The Philadelphia Code, entitled “Contracts and Procurement,” to prohibit contractors providing solid waste, recycling or composting services to the City from incinerating discarded matter, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7664636&GUID=9A3DD83A-92D8-44CD-A996-0D4267096262&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35478894&GUID=E4863D7F-8B3D-4FEE-BDFE-CB70CAA2F32C"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521336&GUID=7E2CB05E-892E-4EBA-93B2-D3D309887528"
+seq = 1
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521472&GUID=C93C8070-16BC-4C0C-A59D-A979F185F755"
+seq = 2
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983589&GUID=00BAAC47-2FC2-49F0-A385-8E338E3BF3BB"
+seq = 3
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 4
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-09-18"
+seq = 6
+
+[[code_sections]]
+section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 4

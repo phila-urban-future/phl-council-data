@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2025-06-05"
+file_number = "250621"
+file_year = "2025"
+final_action = "2025-06-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "young"
+status = "ADOPTED"
+title = "Authorizing Councilmember Young’s appeal, on behalf of and as representative of City Council, of the decision of the Zoning Board of Adjustment with respect to 2500 N. 31st Street."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7429510&GUID=482B8FF1-9A74-44D2-900A-67144B90584D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33693284&GUID=09775B67-FBDC-4FC2-9CC1-1A8A52012B87"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33684094&GUID=0347A8BE-E929-475E-87AE-22E5A7AEC451"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Young"
+member_id = "young"
+role = "prime"
+seq = 0

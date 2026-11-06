@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2025-10-30"
+file_number = "250952"
+file_year = "2025"
+final_action = "2025-12-11"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = "Amending Section 14-602 of The Philadelphia Code, entitled “Use Tables” by defining building types and clarifying uses permitted in the RTA-2, Residential Two-Family Attached base zoning district, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7720189&GUID=CFD76523-A12D-4FDE-B6B2-EA02947914C0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2025
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2025-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35625590&GUID=51A525C5-B1F6-47C6-9F3C-FD04B463BA5D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575604&GUID=7981A26A-CC78-4996-9C2B-27C15B493B11"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35549494&GUID=09664E5A-4003-4C3C-8752-7539D6845988"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572825&GUID=D70E65B5-B2B4-46E9-9E98-E7935EABC7AA"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2025-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35572826&GUID=657B6857-BD30-4D0C-A008-3491B40E2CB3"
+seq = 4
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35294419&GUID=79CF9FB8-444D-4684-A242-C8E6167D774E"
+seq = 5
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 6
+
+[[actions]]
+body = "Committee on Rules"
+date = "2025-12-03"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2025-10-30"
+seq = 8
+
+[[code_sections]]
+section_ref = "14-602 - Use Tables"
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2025-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35575604&GUID=7981A26A-CC78-4996-9C2B-27C15B493B11"
+tally = "17:0"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1

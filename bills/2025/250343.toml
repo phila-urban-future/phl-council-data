@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2025-04-10"
+file_number = "250343"
+file_year = "2025"
+final_action = "2025-04-24"
+outcome = "passed"
+prime_sponsor = "landau"
+status = "ADOPTED"
+title = "Calling on the General Assembly of the Commonwealth of Pennsylvania to pass the Ready to Rent Act and increase housing opportunities for Pennsylvanians by automatically sealing most eviction records."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7300260&GUID=139C6DAF-19D7-449D-BEE2-55495CD69D80&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33335244&GUID=9F7B8A82-B7FE-42AB-8559-58AE4040453F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33156814&GUID=B061E2AA-BC13-404D-9D0A-EE494798E152"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 5

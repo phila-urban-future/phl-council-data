@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2025-02-06"
+file_number = "250090"
+file_year = "2025"
+final_action = "2025-02-13"
+index_terms = ["LAND BANK"]
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2248 Ruffner Street located in the 8th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7131718&GUID=51049240-A660-4F4A-A0C2-AF42ECEB4C7D&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-02-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32599931&GUID=CBB4823E-3E31-4E95-8707-ABA52748EE80"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32599346&GUID=FB4E2E13-72A0-4B09-A3FC-D11B113F3924"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0

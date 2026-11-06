@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2025-01-23"
+file_number = "250021"
+file_year = "2025"
+final_action = "2025-01-30"
+outcome = "passed"
+prime_sponsor = "landau"
+status = "ADOPTED"
+title = "Condemning President Donald J. Trump for his selection of underqualified cabinet, subcabinet, and leadership nominees to further advance his Project 2025 agenda and undermine the integrity of American democracy, equity, human rights, and freedom."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7104745&GUID=2041DA42-BF26-4039-9DF3-1A6DCD21B0DE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2025
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2025-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32503243&GUID=6B168992-0F96-4E54-AD87-57658B182D8E"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2025-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=32501756&GUID=432E645E-BFDB-44C4-A070-522771467775"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Landau"
+member_id = "landau"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 4
