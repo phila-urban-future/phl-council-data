@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2004-03-25"
+file_number = "040320"
+file_year = "2004"
+final_action = "2004-03-25"
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = "Honoring the National Community Reinvestment Coalition for its assistance in addressing lending disparities within the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228046&GUID=A411FBCC-E710-49D9-B8A5-9D16BA6F90E8&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2004
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351427&GUID=BEC7B317-301F-41B0-8BFC-C7156072F767"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351428&GUID=ED4E4E0D-1C72-4726-B5E6-8652406B0A6D"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351430&GUID=01AE16B2-C7AA-4ED4-98B9-A344D41B69AE"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 1

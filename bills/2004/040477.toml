@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2004-05-06"
+file_number = "040477"
+file_year = "2004"
+final_action = "2004-05-06"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Eastwick Urban Renewal Area, designated as Parcel No. 48 also sometimes identified by house number and street address as 7936-7940 Buist avenue and authorizing the Redevelopment Authority to execute the redevelopment contract with Mr. and Mrs. Gus Williams, Jr. and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228203&GUID=AD2D59E2-FF59-48F6-BFE1-352847C305DD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352216&GUID=36020290-6FB5-48E5-8186-34A04E2C3C8E"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352217&GUID=E689F18B-0FEA-48B9-B6AB-A992FFAE4762"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352218&GUID=A4F27204-DF0E-48CD-A4D3-13DDFC44B57F"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

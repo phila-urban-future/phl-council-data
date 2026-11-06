@@ -1,0 +1,46 @@
+committee = "Committee on Appropriations"
+file_created = "2004-05-13"
+file_number = "040529"
+file_year = "2004"
+outcome = "passed"
+prime_sponsor = "nutter"
+status = "ADOPTED"
+title = "Authorizing the Committee on Appropriations to hold hearings on the contract between the City and Philadelphia Safe and Sound."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228255&GUID=920F4380-DD15-43AA-902F-057E882F7C57&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2004
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2004-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352535&GUID=5D707EA8-E74E-48D6-A16F-73B255724A9D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352536&GUID=0E89B8F8-5382-479D-8102-89D83BEC6485"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352537&GUID=B51B796F-3A0C-4CE4-9DAD-6CE1A6BCD69A"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 1

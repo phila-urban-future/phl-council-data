@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2004-10-28"
+file_number = "040941"
+file_year = "2004"
+final_action = "2004-10-28"
+index_terms = ["BUSINESS PRIVILEGE TAX", "JOB CREATION TAX CREDIT"]
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 040640-A, entitled: "An Ordinance amending Chapter 19-2600 of The Philadelphia Code, entitled 'Business Privilege Taxes,' by establishing a program under which a Job Creation Tax Credit will be given to certain businesses creating new jobs in the City of Philadelphia; all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228667&GUID=3CC8EF8F-B4DB-4AE5-A369-3045740E7FB1&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2004
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355128&GUID=3CBB4A10-98CE-4E3F-A210-32E3D283B87F"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355129&GUID=C1950A00-F3D5-4CF3-8F4D-FC1C0945C112"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355130&GUID=9FCD94EE-43B4-4588-81A5-A1FF4F21A42F"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2004-04-22"
+file_number = "040403"
+file_year = "2004"
+final_action = "2004-04-22"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = 'Declaring May 8, 2004 as "YOUTHRULES!" DAY."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228128&GUID=ABBDD9FF-4AC3-4793-BBB7-665F49EE3466&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351884&GUID=864526F4-E8CA-4459-AB12-D471F368B570"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351885&GUID=8F195E91-BE8A-4171-A944-2BC7CEC9679D"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351886&GUID=B5E5F629-DD1D-48FC-B83C-F088CEBF70C2"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

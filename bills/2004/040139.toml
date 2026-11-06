@@ -1,0 +1,59 @@
+committee = "CITY COUNCIL"
+file_created = "2004-02-19"
+file_number = "040139"
+file_year = "2004"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = "Authorizing City Council's Legislative Oversight Committee to hold public hearings on the legislative acts of City Council that developed the City's historical preservation code, its enforcement and its budgetary expenditures."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227865&GUID=257B967A-D915-4A21-A3F8-1AEC57D47A9A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2004
+
+[[actions]]
+action = "TABLED"
+body = "CITY COUNCIL"
+date = "2004-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350765&GUID=F3118638-C93D-46FC-BA6A-C087F8828E73"
+result = "Pass"
+seq = 0
+tally = "11:6"
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350994&GUID=70B7EA10-E72E-4506-B761-AE2921B48AB5"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2004-02-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350765&GUID=F3118638-C93D-46FC-BA6A-C087F8828E73"
+tally = "11:6"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Nays"
+dicicco = "Nays"
+goode = "Ayes"
+kelly = "Ayes"
+kenney = "Nays"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Nays"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Nays"
+verna_anna = "Nays"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

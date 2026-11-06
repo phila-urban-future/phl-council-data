@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2004-09-23"
+file_number = "040768"
+file_year = "2004"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by providing for a film production tax credit, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228494&GUID=B31CFB5B-75A0-461D-9281-95E7DCD7E4CE&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354533&GUID=59C55C31-44C2-4172-81EE-1C0CFA3A2017"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354534&GUID=ACBB5825-21CD-4976-96C8-37D7EEC57705"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax, 19-2611 - Film Production Tax Credit"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 2

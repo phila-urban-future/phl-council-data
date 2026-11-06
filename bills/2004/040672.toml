@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2004-06-10"
+file_number = "040672"
+file_year = "2004"
+final_action = "2004-06-10"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Eastwick Urban Renewal Area, designated as Parcel No. F (Revised) also sometimes identified by house number and street address as 6100-6240 Eastwick avenue and authorizing the Redevelopment Authority to execute the redevelopment contract with Inglis Housing Corporation and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228398&GUID=CC766CB8-D86B-4F72-93BE-A133983DD6B8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354276&GUID=E1E9E69F-99B7-48E7-8ADF-DAF496195FD0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354277&GUID=A8BED08E-4787-47E1-8A7A-B2F7D8A0AA31"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354278&GUID=0A05F95D-753E-42F2-A5DA-53702B173A45"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

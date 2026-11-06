@@ -1,0 +1,45 @@
+committee = "Committee on Finance"
+file_created = "2004-01-29"
+file_number = "040060"
+file_year = "2004"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Privilege Taxes," by amending the definition of "Net Income" with respect to determining what portion of net income is properly attributable to the doing of business in Philadelphia and therefore subject to tax, and by making technical amendments; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227786&GUID=6E696A3B-25F0-4DA9-A72E-B3E011731346&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350458&GUID=40D922C6-9603-4555-8C4E-597D1F7E4B1A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350459&GUID=04ABE4ED-BB4E-47DB-A544-B72D4BD886E3"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2600 - Business Privilege Tax, 19-2601 - Definitions"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1

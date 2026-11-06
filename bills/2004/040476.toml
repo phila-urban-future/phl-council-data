@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2004-05-06"
+file_number = "040476"
+file_year = "2004"
+final_action = "2004-05-06"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze East Urban Renewal Area, designated as Parcel No. 36 and also sometimes identified by house addresses and street addresses as 1208-1212 South Fifteenth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with 1715 Properties, Inc. and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228202&GUID=7757B2DC-BF98-49B2-A0DA-4EDE51BE03DB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352212&GUID=AD2D2FA0-5002-4B33-9D42-5F53D185E036"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352213&GUID=6B0B4B9A-1092-48F4-BE46-66ED0BD3FC8B"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352214&GUID=2A3058E9-0D08-45D0-A04E-8F67C0667CBD"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

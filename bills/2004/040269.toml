@@ -1,0 +1,44 @@
+committee = "Committee on Labor and Civil Service"
+file_created = "2004-03-18"
+file_number = "040269"
+file_year = "2004"
+index_terms = ["DEFERRED RETIREMENT OPTION PLAN (DROP)"]
+outcome = "died"
+prime_sponsor = "nutter"
+status = "LAPSED"
+title = 'Amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," by amending Section 22-310, entitled "Deferred Retirement Option Plan," by prohibiting certain elected officials from participating in the Deferred Retirement Option Plan.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227995&GUID=5D0A7F43-2980-4620-82D2-2E9F1B773508&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351259&GUID=05D8CB10-D7FF-45C4-8025-1303A44910A2"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351260&GUID=71B7FAF2-40F5-4113-B445-3EFDC7206799"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "22-310 - Deferred Retirement Option Plan (DROP)"
+src = "legistar"
+title_num = "22"
+
+[[code_sections]]
+section_ref = "Title 22 - PUBLIC EMPLOYEES RETIREMENT CODE"
+src = "legistar"
+title_num = "22"
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "prime"
+seq = 0

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2004-06-10"
+file_number = "040673"
+file_year = "2004"
+final_action = "2004-06-10"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel No. 267 also sometimes identified by house numbers and street addresses as 2310-2312 Grays Ferry avenue and authorizing the Redevelopment Authority to execute the redevelopment contract with ODUNDE, Inc., and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228399&GUID=623D4B01-8602-4D1B-92F5-9F13CD980F1A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354275&GUID=B9EC2C68-B6AA-4EA2-98AD-6FAE7B967B14"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354297&GUID=82B5E45A-73F6-4560-9135-F9A26E7E72AD"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354298&GUID=07688BBF-9FEF-489D-97EB-A7E6582E90B5"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

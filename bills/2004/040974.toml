@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2004-11-04"
+file_number = "040974"
+file_year = "2004"
+final_action = "2004-11-04"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirtieth & Fortieth Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228700&GUID=CB582D3A-AC22-4CF6-A1F8-1673F91C9709&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355264&GUID=5EC14A0A-7B45-4226-A3BC-E115F110F090"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355265&GUID=395897DB-7CA2-45B7-A4D3-58958C72E6ED"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6355266&GUID=E7E839FF-B8A8-47B1-BB85-8A6204C555EB"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

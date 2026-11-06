@@ -1,0 +1,67 @@
+committee = "CITY COUNCIL"
+file_created = "2004-03-04"
+file_number = "040198"
+file_year = "2004"
+final_action = "2004-03-04"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = """Agreeing to participate in the "436 Walnut Tax Increment Financing District," if it should be created by the Council of the City of Philadelphia in accordance with the Tax Increment Financing Act of July 11, 1990, (P.L. 465, No. 113), as amended, in the Center City Redevelopment Area, in an area generally bounded by Walnut Street on the north, Fourth Street on the east, Fifth Street on the west, and Spruce Street on the south; and designating the Mayor or his designee as the City's representative for purposes of meeting with the Philadelphia Authority for Industrial Development, pursuant to Se"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227924&GUID=79CCFFCA-4D18-4E5A-9D8F-3E9AA4830699&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351019&GUID=820E0E6F-7BE6-4AAE-B70B-3F46759E2E91"
+result = "Pass"
+seq = 0
+tally = "15:2"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351020&GUID=F5657BF6-BBC6-44DF-8FDF-349EA29611D3"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351021&GUID=323CF3F5-1C3F-4098-9490-ECF6DC013C9F"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351019&GUID=820E0E6F-7BE6-4AAE-B70B-3F46759E2E91"
+tally = "15:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Nays"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Ayes"
+nutter = "Ayes"
+o_neill = "Ayes"
+ramos = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Nays"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

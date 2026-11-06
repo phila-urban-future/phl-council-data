@@ -1,0 +1,68 @@
+committee = "CITY COUNCIL"
+file_created = "2004-06-21"
+file_number = "040706"
+file_year = "2004"
+final_action = "2004-06-21"
+index_terms = ["FIVE YEAR PLAN"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving a Revised Five Year Financial Plan for the City of Philadelphia covering Fiscal Years 2005 through 2009, subject to certain terms and conditions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228432&GUID=C9A314BC-A278-4739-BDCF-E9A53C4DB25F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354414&GUID=53DE05A4-BF61-4C15-9414-B669A306DD7B"
+result = "Pass"
+seq = 0
+tally = "12:5"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354415&GUID=87F4BC17-FBC4-4351-867A-FD6660C4C7D2"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354416&GUID=F1FD60B4-EBBE-44DD-BED3-9E49B1C3C5DF"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354414&GUID=53DE05A4-BF61-4C15-9414-B669A306DD7B"
+tally = "12:5"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Nays"
+miller = "Nays"
+nutter = "Ayes"
+o_neill = "Ayes"
+ramos = "Nays"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

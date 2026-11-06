@@ -1,0 +1,45 @@
+committee = "Committee on Streets and Services"
+file_created = "2004-02-05"
+file_number = "040088"
+file_year = "2004"
+index_terms = ["VENDORS"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "LAPSED"
+title = 'Amending Section 9-204 of The Philadelphia Code, entitled "Sidewalk Vendors in Center City," by exempting sidewalk sales by owners and tenants of properties in the 1500 block of Spruce Street, and permitting such activity under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227814&GUID=6005973D-2CDD-402F-891E-9DC8A3233E32&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350561&GUID=9608A237-0D3D-41D1-854B-18C0EC480A2E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350562&GUID=C5848BD9-BAAC-4FAB-A59E-254BF766830F"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-204 - Sidewalk Vendors in Center City"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

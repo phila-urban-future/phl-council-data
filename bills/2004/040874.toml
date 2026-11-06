@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2004-10-07"
+file_number = "040874"
+file_year = "2004"
+index_terms = ["GAMBLING"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = """Amending Section 14-1627 of The Philadelphia Code, entitled "Gambling Establishments," which provides that licensed gambling establishments are not a permitted use unless specifically approved by ordinance, by lifting the three year "sunset" clause so as to make the provisions of Section 14-1627 apply permanently within the Penn's Landing area, defined as the area bounded by Columbus Boulevard, the Delaware River, Washington Street and Spring Garden Street, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228600&GUID=5D57A2DC-0B14-49D2-BF3B-67105D4E37F9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354838&GUID=E09393D2-FEC0-479E-92EE-7B7B1D33C44D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-10-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354839&GUID=0720B081-3CC1-46E5-8F81-C9B29C70BE5E"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1627 - Gambling Establishments"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

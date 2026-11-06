@@ -1,0 +1,157 @@
+committee = "Committee on Finance"
+file_created = "2004-01-22"
+file_number = "040023-A"
+file_year = "2004"
+final_action = "2004-07-01"
+index_terms = ["BUSINESS PRIVILEGE TAX"]
+outcome = "died"
+prime_sponsor = "goode"
+status = "LAPSED"
+title = "Amending Section 19-2604 of The Philadelphia Code, relating to tax rates, credits and alternative tax computation for the business privilege tax, by reducing certain tax rates; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227749&GUID=5358CA60-B2A6-4CFF-9DE8-562B2B2A10AF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-07-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354347&GUID=D3015B5E-F0CE-4EC3-B437-19D85E71E098"
+seq = 0
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2004-07-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354447&GUID=A42CABDE-93DA-4216-923E-29F1955431CE"
+result = "Fail"
+seq = 1
+tally = "8:9"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354064&GUID=AE82BBCF-A7F2-4176-A6FE-2276F56F8911"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354155&GUID=38ED71E4-CECD-4AC8-9D42-20B8BC7B8581"
+seq = 3
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354156&GUID=34268CFD-927A-4530-BE67-C5190FE59B8C"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353905&GUID=A60C26EA-19D8-451A-BCB0-17B0A8B8D1F9"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353906&GUID=81285860-CE14-40F3-BD95-7380A79EF76F"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2004-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353980&GUID=76401F0A-3DFB-4CF0-9303-1F4CA51F0B0B"
+seq = 7
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2004-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352934&GUID=A616F835-9A78-44B0-8A87-99BC15C74AC5"
+seq = 8
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2004-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353639&GUID=C5FE353D-546F-4E6F-A6A3-3810D42A49A1"
+seq = 9
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2004-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353640&GUID=CCAD2B57-AFC4-4040-A20D-567ECA2610A3"
+seq = 10
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2004-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6353641&GUID=1DBDAC20-A3FB-4B0C-8675-93BF0E7606AB"
+seq = 11
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350385&GUID=B23B0B64-509E-431F-97F0-1C9C0D014BF4"
+seq = 12
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350386&GUID=0F1612C8-2DF9-469E-8AED-CCBC354F2606"
+result = "Pass"
+seq = 13
+
+[[code_sections]]
+section_ref = "19-2604 - Tax Rates, Credits, and Alternative Tax Computation"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2004-07-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354447&GUID=A42CABDE-93DA-4216-923E-29F1955431CE"
+tally = "8:9"
+
+[roll_calls.votes]
+blackwell = "Nays"
+clarke_darrell = "Nays"
+cohen = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+kelly = "Nays"
+kenney = "Ayes"
+krajewski = "Ayes"
+mariano = "Ayes"
+miller = "Nays"
+nutter = "Ayes"
+o_neill = "Nays"
+ramos = "Nays"
+reynolds_brown = "Nays"
+rizzo = "Nays"
+tasco = "Nays"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1

@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2004-04-01"
+file_number = "040332"
+file_year = "2004"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Chapter 19-200 of The Philadelphia Code, entitled "City Funds - Deposits, Investments, Disbursements," by adding Hudson United Bank to the list of City depositories.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228058&GUID=77FA147A-AB4A-4E1E-A308-3E3B7C4B9782&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-04-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351490&GUID=1876A64A-A376-4CCC-8EFB-35292B2CBF14"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-04-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351491&GUID=AD8609F1-B4B0-43A6-B500-5E2F94F01D43"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-200 - City Funds-Deposits, Investments, Disbursements, 19-201 - City Depositories"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

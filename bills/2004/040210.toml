@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2004-03-11"
+file_number = "040210"
+file_year = "2004"
+final_action = "2004-03-11"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Congratulating the Varsity Basketball Team of Saint Joseph's Preparatory School for winning the 2004 Philadelphia Catholic League Championship."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227936&GUID=3C2E0204-1E55-4345-8ACE-0A1B21B64081&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351116&GUID=90AB08B8-8DDB-4C0B-B96F-5E3F42ABEFAB"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351117&GUID=99F0BF52-E188-4048-8356-7E2CB68B4DD0"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351118&GUID=22C57C13-EB6F-45FC-BF03-B40CA37D6127"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Nutter"
+member_id = "nutter"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 2

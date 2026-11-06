@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2004-09-23"
+file_number = "040787"
+file_year = "2004"
+index_terms = ["TAX DEFERRALS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Enacting a new Chapter 19-3400 of The Philadelphia Code authorizing the Board of Revision of Taxes to grant tax deferrals to longtime owner-occupants of certain properties in the City of Philadelphia."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228513&GUID=99843527-D1A1-4068-8FA0-53E7E3B15372&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354569&GUID=AA1D3707-B0BC-4621-A716-E743A456C1DC"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354570&GUID=E4B887D8-DFCB-458D-9FBE-0DA9EBE3F0BB"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 2

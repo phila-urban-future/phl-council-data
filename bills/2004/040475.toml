@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2004-05-06"
+file_number = "040475"
+file_year = "2004"
+final_action = "2004-05-06"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-sixth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The P"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228201&GUID=38B6A004-8C92-4009-8663-21C8E6886011&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352203&GUID=3273C25D-E5D5-4A86-8C3A-931ACE3342F2"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352204&GUID=DA1BF756-BF18-4DE5-BA41-B87ACD5A21FB"
+seq = 1
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352205&GUID=490CEB1C-0D47-4D05-8486-9E1AA13FB1C4"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

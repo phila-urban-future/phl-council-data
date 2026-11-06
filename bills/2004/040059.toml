@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2004-01-29"
+file_number = "040059"
+file_year = "2004"
+index_terms = ["TAXES"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Chapter 19-500 of The Philadelphia Code, entitled "Taxes and Rents--General," by providing for time limitations on examinations and assessments, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227785&GUID=CFDCEC56-9417-4714-97C4-3A1E052DED74&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350460&GUID=A9B3A9DE-9DF8-40FB-9194-B31A7E5D1ADA"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6350461&GUID=CAD0ED09-7738-4ABA-8914-69EDD1196A5A"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-500 - Taxes and Rents-General"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0

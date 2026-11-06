@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2004-03-04"
+file_number = "040196"
+file_year = "2004"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = "Authorizing City Council's Committee of the Whole to hold public hearings to examine and investigate alternative forms of revenue generation for the City of Philadelphia and to recommend policies, programs and practices to aid in the creation of additional revenue."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227922&GUID=2B368394-7051-4478-BFBF-91D5D5373DCF&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2004
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351015&GUID=99FDE873-5F51-4778-8875-16DC433E1408"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2004-03-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351037&GUID=7390878B-54E0-4DAD-8A2E-E33E05050AB5"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,51 @@
+committee = "Committee on Finance"
+file_created = "2004-03-18"
+file_number = "040270"
+file_year = "2004"
+index_terms = ["JOB CREATION TAX CREDIT"]
+outcome = "died"
+prime_sponsor = "goode"
+status = "LAPSED"
+title = 'Amending Chapter 19-2604 of The Philadelphia Code, entitled "Tax Rates, Credits and Alternative Tax Computation," by making a Job Creation Tax Credit available to certain businesses that create new jobs for ex-offenders in the City of Philadelphia; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1227996&GUID=2AEBFFBE-464E-4486-9422-CBDA4D872B7C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2004
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351258&GUID=EFE25860-4A49-4694-8C62-7EAD47C423D7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2004-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6351266&GUID=DDEB0280-E45C-499C-B4DE-084C5F1EFF2B"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2604 - Tax Rates, Credits, and Alternative Computation"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Ramos"
+member_id = "ramos"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 2

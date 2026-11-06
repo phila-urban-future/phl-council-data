@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2004-05-06"
+file_number = "040474"
+file_year = "2004"
+final_action = "2004-05-06"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = 'Approving the action of the Boards of the Philadelphia Industrial Development Corporation and the Philadelphia Authority for Industrial Development to sell Parcel F-15, an approximately seven-acre parcel of vacant land at 7000 Holstein Avenue in the Eastwick Urban Renewal Area - Stage "A" Industrial, to The Cacciutti Organization.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228200&GUID=C37CA71A-B866-4248-9BB0-237661BC5183&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352206&GUID=ABF42288-2F47-4A0F-B88D-01E78BE69183"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352207&GUID=C5C10AB8-6F10-4B1A-BE07-9467254EFA3F"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6352208&GUID=594BA3DB-6671-4AE1-AF75-CA9469C76979"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2004-06-21"
+file_number = "040707"
+file_year = "2004"
+final_action = "2004-06-21"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTH CENTRAL URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the South Central Urban Renewal Area, designated as Parcel Nos. 275 and 278 and also sometimes identified by house numbers and street addresses for Parcel No. 275 as 1531-1533 Bainbridge street, and for Parcel 278 as 1430-1432 Catharine street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Universal Community Homes, and to take such action as may be necessary to effectuate the"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1228433&GUID=78BC398E-CF0E-42AA-AF10-109A2AFE1AE7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2004
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354211&GUID=F24DFD68-36D4-45D2-9C96-288F46E12BED"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354212&GUID=03183DCA-B6F9-4904-BAAA-BB6E10AC3214"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2004-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6354213&GUID=F04C46E3-30C9-40ED-851E-02D17FD23051"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1
