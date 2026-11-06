@@ -1,0 +1,51 @@
+committee = "Committee on Streets and Services"
+file_created = "2009-11-19"
+file_number = "090828"
+file_year = "2009"
+index_terms = ["BICYCLES"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 12-800, entitled "Bicycle Regulations and Penalties," by increasing the fines for certain violations of that Chapter and by providing for forfeiture of bicycles not equipped with brakes in violation of that Chapter, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234016&GUID=CE760602-F639-4165-8C10-3FC64F6AE77B&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384951&GUID=F9B0539E-54EA-42C5-BC83-8C76F8D86446"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384952&GUID=33FFF8AD-0FF4-4BBF-9A78-C766A2A346C2"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-800 - Bicycle Regulations and Penalties"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 2

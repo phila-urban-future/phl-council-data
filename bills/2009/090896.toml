@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2009-12-03"
+file_number = "090896"
+file_year = "2009"
+final_action = "2009-12-03"
+index_terms = ["ECONOMIC OPPORTUNITY PLANS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 090672, entitled "Amending Chapter 17-1600 of The Philadelphia Code, entitled "Economic Opportunity Plans," by providing that Economic Opportunity Plans be included on all development projects or contracts bid pursuant to federal stimulus funds allocated to the City of Philadelphia pursuant to the American Recovery and Reinvestment Act," for the purpose of reconsideration by the Council of the vote by which said bill passed Council.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234083&GUID=26B46A65-2C7B-4DFB-B632-267D4D71D4DF&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2009
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385251&GUID=BE0EE546-521C-42A4-B061-25A76DD02269"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385253&GUID=63F8C667-7887-481E-81DE-BD75AC2D9FE0"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385498&GUID=C5C21ABC-6B59-4A1A-A578-F26A57634F92"
+seq = 2
+
+[[code_sections]]
+section_ref = "17-1600 - Economic Opportunity Plans"
+src = "legistar"
+title_num = "17"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

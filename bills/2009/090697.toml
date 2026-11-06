@@ -1,0 +1,71 @@
+committee = "CITY COUNCIL"
+file_created = "2009-10-01"
+file_number = "090697"
+file_year = "2009"
+final_action = "2009-10-01"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Urging the Philadelphia Museum of Art to remain neutral in regards to the efforts of their security guards to form a collective bargaining unit."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233884&GUID=8A00391C-998F-4067-BBCD-DF3E95C94680&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384232&GUID=EA84F4B9-DC12-4F73-B4CC-37BC305C89E0"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384233&GUID=629CDCED-5AA8-4AC9-A942-0D71E6C93CB5"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-10-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384234&GUID=E9D8C4F2-BDF4-4A31-A511-D5E67B366625"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 5

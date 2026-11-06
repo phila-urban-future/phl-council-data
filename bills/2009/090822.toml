@@ -1,0 +1,138 @@
+committee = "CITY COUNCIL"
+file_created = "2009-11-05"
+file_number = "090822"
+file_year = "2009"
+final_action = "2009-11-05"
+outcome = "passed"
+prime_sponsor = "rizzo"
+status = "ADOPTED"
+title = "Urging the Nutter Administration to reinstitute mechanical leaf collection service in the City of Philadelphia"
+type = "Privileged Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234010&GUID=FA62E789-CC48-4669-A20A-6E39A18E86B5&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384875&GUID=45E4DF1C-6E81-48CF-9D86-92075DA2CEAA"
+result = "Pass"
+seq = 0
+tally = "14:2"
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384878&GUID=99C84C1E-5487-4076-8278-ADB55EA3A92E"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384879&GUID=A7222D87-FF3A-4413-80C7-6F2B7D548A86"
+seq = 2
+
+[[roll_calls]]
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384875&GUID=45E4DF1C-6E81-48CF-9D86-92075DA2CEAA"
+tally = "14:2"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Nays"
+goode = "Ayes"
+green_bill = "Nays"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 10
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 11
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 12

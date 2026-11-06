@@ -1,0 +1,59 @@
+committee = "Committee on Labor and Civil Service"
+file_created = "2009-06-18"
+file_number = "090522"
+file_year = "2009"
+index_terms = ["DEFERRED RETIREMENT OPTION PLAN (DROP)", "RETIREMENT CODE"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = """Amending Title 22 of The Philadelphia Code, entitled "Public Employees Retirement Code," to create two new Plans, entitled "Plan '09" and "DC Plan," for (i) certain employees hired or rehired on and after July 1, 2009; and (ii) certain electing employees; and making technical changes; all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233708&GUID=C42F8F58-AD40-423B-ABD2-B0D26554BFD6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385852&GUID=1E669547-FFEF-4266-B9D1-24B491FFCB9E"
+seq = 0
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2009-07-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383920&GUID=8D1B5557-D154-48E4-972B-A4740B3F236B"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383875&GUID=5928BCF1-3657-4195-B7B4-D252A97ECC6D"
+seq = 2
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383876&GUID=475CD8A7-58F0-4527-99EF-9FCEC610B2E7"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 22 - PUBLIC EMPLOYEES RETIREMENT CODE"
+src = "legistar"
+title_num = "22"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

@@ -1,0 +1,53 @@
+committee = "Committee of the Whole"
+file_created = "2009-04-02"
+file_number = "090267"
+file_year = "2009"
+index_terms = ["AMUSEMENT TAX"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-600 of The Philadelphia Code, entitled "Amusement Tax," by removing certain amusements from the exclusions from the tax.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233453&GUID=67A42C52-547B-4C6C-B690-BDEDFAAE3642&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2009-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382132&GUID=C0E83976-0550-4405-AEA1-8FBDF2E61E1A"
+seq = 0
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2009-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382247&GUID=586FE3AE-EC03-4160-A8E0-DF0126DC2EBD"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381858&GUID=C416846A-0DF0-4966-9FB4-153B22B63A43"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381874&GUID=70AA9BB1-1907-4187-9B6D-5EDE241801EF"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "19-600 - Amusement Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

@@ -1,0 +1,68 @@
+committee = "Committee on Finance"
+file_created = "2009-03-12"
+file_number = "090189"
+file_year = "2009"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Providing for the submission to the qualified electors of the City of Philadelphia a proposal to adopt a tax on real property dedicated for the sole purpose of funding public libraries; fixing the date of a special election for such purpose; prescribing the form of ballot questions to be voted on; authorizing the appropriate officers to publish notice and to make arrangements for the special election; and amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," to provide for the tax and to provide for a corresponding adjustment in the existing real property tax rates'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233375&GUID=6A3FC72F-D6A1-4034-B6A0-A45A36DED3D0&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381337&GUID=21AC7E14-B790-4ED5-8C2B-62048AF3570D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381338&GUID=D119E44A-67E1-4B0F-834E-82A376959853"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Krajewski"
+member_id = "krajewski"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Kelly"
+member_id = "kelly"
+role = "co"
+seq = 5

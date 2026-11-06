@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2009-12-17"
+file_number = "090930"
+file_year = "2009"
+final_action = "2009-12-17"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SARAH ALLEN URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Sarah Allen Urban Renewal Area, identified by house number and street address for Parcel No. 4 as 4033-4043 Ogden street including 864-870 Preston Street, authorizing the Redevelopment Authority to execute the redevelopment contract with ALAW Ogden Gardens, Inc. and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234118&GUID=00F9A851-5F20-4B3F-AEE2-D16A75276A41&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385741&GUID=F95B2A9A-4542-4561-BABC-E86C5A139070"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385742&GUID=6AB4EA4C-EA0F-4AF7-8CB2-6D7CA9E231AD"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385759&GUID=ACAE487B-A95B-4DB9-A8E4-8081D6AB0190"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,42 @@
+committee = "CITY COUNCIL"
+file_created = "2009-06-11"
+file_number = "090500"
+file_year = "2009"
+final_action = "2009-06-11"
+index_terms = ["PAID"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = "Approving the acquisition by the Philadelphia Authority for Industrial Development (PAID), for nominal consideration, of real property located at 4610-14 Market Street, 4616-20 Market Street, and 4622 Market Street from the Southeastern Pennsylvania Transportation Authority (SEPTA)."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233686&GUID=8FCEBA09-3D7E-4FE4-B05C-B860E37A2F8C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383567&GUID=546CA431-CEFC-43BB-A9F5-9D91FC600AAA"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383568&GUID=FEC15391-FFEF-4AEF-A77D-B853D4BE5453"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383569&GUID=01C66DFA-BE58-45AF-B202-C7B228D4FF25"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2009-04-16"
+file_number = "090299"
+file_year = "2009"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by reducing the amount of real estate taxes to be exempted for certain improvements to, or construction of, certain residential, commercial, industrial or other business properties, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233485&GUID=772D3DC7-378D-42D5-BF81-A54CD1A3623C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382103&GUID=69245BC6-D845-4861-A821-9447D89AE901"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-04-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382104&GUID=C66C518B-E9F4-4D5D-B4CC-222E7C0E840F"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

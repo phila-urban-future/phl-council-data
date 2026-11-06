@@ -1,0 +1,44 @@
+committee = "Committee on Finance"
+file_created = "2009-02-05"
+file_number = "090073"
+file_year = "2009"
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Section 19-2100 of The Philadelphia Code, entitled "Petroleum Processing Tax," by making the tax on the privilege of processing petroleum effective again, beginning July 1, 2009, and increasing the rate of the tax, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233259&GUID=E57721EF-3F2C-43DA-A99F-069D0376985D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380870&GUID=0EBB2796-C48D-41D1-9FDB-786364952DD5"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-02-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380871&GUID=2579EBF0-5895-42E3-B8A1-AC40F7A56D7C"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-2100 - Petroleum Processing Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

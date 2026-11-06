@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2009-09-17"
+file_number = "090614"
+file_year = "2009"
+final_action = "2009-09-17"
+index_terms = ["STREET RENAMING"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = 'Also naming Spring Street between 9th and 10th Streets in honor of Maribelle "Mitzie" Mackenzie.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233801&GUID=08A48FE7-2AF1-43A1-A12B-7903F4DB983B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384050&GUID=CE36EAC8-2479-4691-B220-8153F5968B5A"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384051&GUID=8E1EFA0B-2B21-473F-927F-8D4C28085EF1"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384052&GUID=C9982DF8-6523-45E2-855A-5A80DE460CC9"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

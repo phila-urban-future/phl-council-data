@@ -1,0 +1,128 @@
+committee = "Committee of the Whole"
+file_created = "2009-06-04"
+file_number = "090465"
+file_year = "2009"
+final_action = "2009-06-18"
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = 'Amending Title 21 of The Philadelphia Code, entitled "Miscellaneous," by adding a new chapter with provisions relating to how and when required notices shall be published and advertised; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233651&GUID=B20A216B-69F7-42B6-BC41-26DA98456E7A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2009-06-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383794&GUID=80246502-F957-443B-B70D-7E76FD0E2687"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383777&GUID=C7000AA2-2F7D-4FB4-9903-85CAF758974D"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383371&GUID=C844215D-C4C5-4BC8-89DD-6A2EBF3E8AB0"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383602&GUID=CF64C4F1-7EDB-4E1D-B999-0319EC9E74DF"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383603&GUID=5F7A5283-7358-477D-BC04-00F24EF2DC2D"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383678&GUID=ABFE7214-F52E-4673-B799-27E8066D4E65"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383051&GUID=9B127852-AB43-40F7-BF03-C5099DB88A02"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383353&GUID=9B3F8CFA-101B-4D78-BA17-2066214DA4B6"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383354&GUID=20CA0ED7-03BB-4C38-8CAC-A63D0E60D64C"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383238&GUID=3F26483C-60C2-403B-A82B-108FF6621A97"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383239&GUID=C1401D87-EBE0-458F-BFB5-963D88E46FD2"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[roll_calls]]
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383777&GUID=C7000AA2-2F7D-4FB4-9903-85CAF758974D"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

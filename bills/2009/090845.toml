@@ -1,0 +1,45 @@
+committee = "Committee on Streets and Services"
+file_created = "2009-11-19"
+file_number = "090845"
+file_year = "2009"
+index_terms = ["BICYCLES"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 12-800 of The Philadelphia Code, entitled "Bicycle Regulations and Penalties," by requiring the registration of a bicycle that is operated on any public right-of-way, and providing penalties for violations, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234033&GUID=EAB9C27C-C593-44A8-A035-DD30D23500B6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385013&GUID=F2FF8661-F6CC-4957-858C-3D7E6623DB1D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385014&GUID=F7698EE7-7D35-4DA6-9C83-8CE1C2135CFB"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-800 - Bicycle Regulations and Penalties"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

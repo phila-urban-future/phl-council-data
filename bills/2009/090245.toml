@@ -1,0 +1,48 @@
+committee = "Committee on Commerce & Economic Development"
+file_created = "2009-03-26"
+file_number = "090245"
+file_year = "2009"
+outcome = "died"
+prime_sponsor = "miller"
+status = "LAPSED"
+title = 'Amending Chapter 17-1400 of The Philadelphia Code, entitled "Non-Competitively Bid Contracts; Financial Assistance," by requiring applicants for non-competitively bid contracts to include economic opportunity plans as part of their applications, and requiring non-competitively bid contracts to include a provision requiring compliance with an economic opportunity plan, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233431&GUID=C8AF8BB6-4EE4-4C6E-9865-D5C01209BE38&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381671&GUID=6F2C8ACF-A8FE-47A2-8EBC-202ADC3ADC9E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-03-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381672&GUID=DEB0B9AA-5DDB-455A-8657-8061874F40A7"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "17-1400 - NON-COMPETITIVELY BID CONTRACTS"
+src = "legistar"
+title_num = "17"
+
+[[code_sections]]
+section_ref = "FINANCIAL ASSISTANCE"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Miller"
+member_id = "miller"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2009-12-17"
+file_number = "090939"
+file_year = "2009"
+final_action = "2009-12-17"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-first Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234127&GUID=EFAC41D5-CC7D-493C-BF14-7A78B461D3C6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385785&GUID=F08C7DE1-183E-4CB8-8EEE-E4636893F37D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385786&GUID=F6CA7C36-5AB6-48D7-8A78-E5FE6F4A7029"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385787&GUID=AB56E754-3AF5-4845-BF7F-CEC636AB6CBA"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2009-06-18"
+file_number = "090548"
+file_year = "2009"
+final_action = "2009-06-18"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-sixth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The P"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233734&GUID=DAAF7934-77D6-433D-B637-C36CD87E781B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383899&GUID=C2608028-FF4B-4A93-BE69-AFBE09EF8DBC"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383900&GUID=8D8A5FB7-D0A7-464D-9985-098DCC0E7511"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-06-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383901&GUID=33ACDC44-D644-416B-BA66-8B3A45C3A431"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

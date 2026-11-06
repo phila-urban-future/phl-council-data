@@ -1,0 +1,72 @@
+committee = "Committee on Finance"
+file_created = "2009-03-05"
+file_number = "090167"
+file_year = "2009"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by amending the eligibility requirements for real estate tax exemptions for certain improvements to, or construction of, residential, commercial or other business properties to require that said improvements or construction meet or exceed the high-performance building criteria as delineated in the Leadership in Environmental and Energy Design (LEED) Rating System, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233353&GUID=56F51B23-F850-4B1A-BC19-3701AF82C0DC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2009-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381271&GUID=AD75A663-5E9D-4997-BB36-2B9C4961247E"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2009-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381689&GUID=F651B1C5-0D3E-46F1-9311-CAF7711427F2"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2009-04-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381690&GUID=076EF89D-9EFF-42A0-8DCF-CC19E46E5ADA"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381196&GUID=7011671D-CF2C-45E0-8DAE-55A91BB3DAC1"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381197&GUID=AE54E7FA-FAEF-4294-8ECC-25319B338FCF"
+result = "Pass"
+seq = 4
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 2

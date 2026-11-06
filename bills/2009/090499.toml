@@ -1,0 +1,45 @@
+committee = "Committee on Streets and Services"
+file_created = "2009-06-11"
+file_number = "090499"
+file_year = "2009"
+index_terms = ["PARKING REGULATIONS"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 12-900 of The Traffic Code, entitled "Parking Regulations and Penalties," and amending Chapter 9-600 of The Philadelphia Code, entitled "Service and Other Businesses," to increase the available off-street options for the parking of motor-driven cycles; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233685&GUID=347BC332-E4D0-435F-922F-1859FAC8AE16&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383570&GUID=FE397968-81D1-4775-A6E8-012A1391B002"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383571&GUID=709FFE58-7E5D-4C4E-9DC8-9A3EB3A17DA1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "12-900 - Parking Regulations and Penalties"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 1

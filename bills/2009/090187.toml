@@ -1,0 +1,39 @@
+committee = "Committee on Finance"
+file_created = "2009-03-12"
+file_number = "090187"
+file_year = "2009"
+index_terms = ["RETIREMENT CODE"]
+outcome = "died"
+prime_sponsor = "tasco"
+status = "LAPSED"
+title = 'Amending Section 22-311 of The Philadelphia Code, entitled "Cost-of-Living Measures for Retirees, Beneficiaries and Survivors," by amending the provisions governing when deposits are made into the Pension Adjustment Fund; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233373&GUID=719F55D6-282F-4C9E-8DE3-8C076FD56995&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381323&GUID=7404FCC8-EAC0-4E9F-BA11-68DABD7286AE"
+seq = 0
+
+[[actions]]
+action = "Introduced (By Request) and Referred"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381324&GUID=05AB3A98-F825-4FD4-8C0F-2E6C663EFD24"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "22-311 - Cost-of-Living Measures for Retirees, Beneficiaries and Survivors, Title 22 - PUBLIC EMPLOYEES RETIREMENT CODE"
+src = "legistar"
+title_num = "22"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0

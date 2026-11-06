@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2009-11-19"
+file_number = "090856"
+file_year = "2009"
+final_action = "2009-11-19"
+index_terms = ["EASTWICK URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Eastwick Urban Renewal Area, designated as Parcel No. 55 also sometimes identified by house number and street address as 8301 Chelwynde avenue and authorizing the Redevelopment Authority to execute the redevelopment contract with Fred & Mary Buffaloe and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234044&GUID=64363FAD-1CDF-4B48-9E85-42ED67664B91&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384962&GUID=B62D2138-72AA-4162-8482-AE7D0FECF61C"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384963&GUID=4B75B433-881C-446B-B079-F66D4766E9C4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384966&GUID=F3B3F648-FF77-4088-BE56-2319F3CD7A81"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

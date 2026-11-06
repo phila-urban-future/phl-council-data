@@ -1,0 +1,69 @@
+committee = "Committee on Finance"
+file_created = "2009-04-30"
+file_number = "090360"
+file_year = "2009"
+index_terms = ["BOARD OF REVISION OF TAXES", "REAL ESTATE TAX", "SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by specifying a rate for future tax years that is dependent on total taxable assessed values certified by the Board of Revision of Taxes, and by making technical amendments, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233546&GUID=6AD9EA35-C6FE-4664-9744-D5C6EB7FFF8B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382364&GUID=581FAAA1-AEA6-4EA0-8FEF-BE5F2FA54B38"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382414&GUID=6CDB5B0A-E6DF-48DA-84FD-B44B4E8EE1D8"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5

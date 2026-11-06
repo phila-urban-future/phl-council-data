@@ -1,0 +1,59 @@
+committee = "Committee on Rules"
+file_created = "2009-03-05"
+file_number = "090166"
+file_year = "2009"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "verna_anna"
+status = "WITHDRAWN"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Front Street, Oregon Avenue, the Delaware River and a Railroad ROW, also known as the Northern boundary of the Philadelphia Naval Base."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233352&GUID=BF7DB66A-D26A-424D-9E93-6016C7F163E5&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2009
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381548&GUID=9A1F6FB4-DFAB-4DC1-8E77-DE7401CE0D26"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381549&GUID=AB198281-1BF5-41CF-849E-D5FBEF44369F"
+seq = 1
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381178&GUID=09AF59E3-6EBA-4604-A8AB-FBE1CAF83708"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381179&GUID=695C5AE2-5E5D-4FFD-8C3E-E870B5428FBF"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

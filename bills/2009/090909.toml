@@ -1,0 +1,45 @@
+committee = "Committee on the Environment"
+file_created = "2009-12-10"
+file_number = "090909"
+file_year = "2009"
+index_terms = ["RECYCLING"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 9-600 of The Philadelphia Code, entitled "Service and Other Businesses," by adding a new Section 9-614, entitled "Mandatory Recycling of Disposable Shopping Bags," all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234097&GUID=BD38E899-EA54-481C-ACEF-587DCC78F467&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385609&GUID=78E12077-CABB-4614-AAA0-63220B431AC8"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385610&GUID=F52DC9C6-4772-4244-A6AA-A0400D77CF6F"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "9-600 - Service and Other Businesses"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2009-12-03"
+file_number = "090889"
+file_year = "2009"
+final_action = "2009-12-03"
+outcome = "passed"
+prime_sponsor = "dicicco"
+status = "ADOPTED"
+title = "Recognizing and appreciating the United States Coast Guard Sector Delaware Bay for protecting the region's ports, providing maritime safety, policing our waterways and the numerous other functions the officers and crewmen of the Sector perform."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234077&GUID=FD017685-3BB2-4C71-B556-8A25D392EFCE&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385378&GUID=D80A4249-45FD-409B-8B08-2D9D66D52D67"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385379&GUID=0D4AF426-6D2B-4D6C-9BFB-BD2EE5F6F843"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385380&GUID=3FB97314-E12E-4061-AC9F-0F108EB1F1A4"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

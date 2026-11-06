@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2009-03-05"
+file_number = "090173"
+file_year = "2009"
+final_action = "2009-03-12"
+index_terms = ["POINT BREEZE EAST URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Redevelopment Authority of the City of Philadelphia for the redevelopment and urban renewal of a portion of the Point Breeze East Urban Renewal Area, designated as Parcel No. 99 and also sometimes identified by house addresses and street addresses as 1133 South Dorrance street; authorizing the Redevelopment Authority to execute the redevelopment contract with 1133 South Dorrance, LLC and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233359&GUID=11690D40-2332-42F6-821A-62B7ACFF3EE2&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381295&GUID=FDC43F4E-EC78-41D0-8B7A-13F8B6CD2956"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-03-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381296&GUID=1C3AC8EA-E706-4AC4-A8D5-C22F2DED4755"
+seq = 1
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381192&GUID=004DEB38-48AD-4A73-A345-56878F5472C1"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381193&GUID=DB8C9C52-2518-4328-AB2C-036378EFD694"
+result = "Pass"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

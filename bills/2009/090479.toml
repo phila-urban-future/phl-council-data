@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2009-06-04"
+file_number = "090479"
+file_year = "2009"
+final_action = "2009-06-04"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Redevelopment Authority of the City of Philadelphia, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Thirty-sixth Ward of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Redevelopment Authority of the City of Philadelphia to dispose of such properties for rehabilitation and/or improvement in accordance with the terms of Chapter 16-400 of The P"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233665&GUID=51D52B87-1D65-408C-B54E-A700E38014DC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383251&GUID=5551108B-9B8D-4163-B156-16631D8CC0DE"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383252&GUID=383B377E-2803-422D-8B86-A29E5CCD74E4"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383253&GUID=954F51D0-F089-4A7D-9FE0-8EBCA56A6E9B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

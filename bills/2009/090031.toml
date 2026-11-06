@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2009-01-22"
+file_number = "090031"
+file_year = "2009"
+final_action = "2009-01-22"
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ADOPTED"
+title = "Amending Resolution No. 080001, which provides Rules for the Government of the Council of the City of Philadelphia, by revising the procedure for the first reading of bills on the same day they are reported from committee."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233217&GUID=B21860C7-0EBE-42D5-A56E-0E39D80DDB08&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380626&GUID=27F798CF-442A-4669-98E5-F76993813A03"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380627&GUID=DA118DCD-1B00-4B37-AE52-BFB56517E31C"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380628&GUID=1DE16DA8-51F6-4C15-9FAB-8A031CA137C4"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

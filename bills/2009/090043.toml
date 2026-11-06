@@ -1,0 +1,47 @@
+committee = "CITY COUNCIL"
+file_created = "2009-01-22"
+file_number = "090043"
+file_year = "2009"
+final_action = "2009-01-22"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 080724-A, entitled "An Ordinance Amending Section 14-305 of The Philadelphia Code, entitled "'C-4' Commercial and 'C-5' Commercial Districts," by negating any setback over 65 feet in height for lots designated "C-5" in the area bounded by 15th Street and Arch Street (Benjamin Franklin Parkway), Cherry Street and 16th Street and by increasing the permitted floor area for such lots building floor plate reduction," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233229&GUID=9C1B9F7F-4926-4ABF-B93F-B099840AE047&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2009
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380589&GUID=3F6EC2C8-8FC2-4516-8BB0-F02BCB87DBD9"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380590&GUID=F77D485B-B069-4871-8030-D2330C7F1A50"
+result = "Pass"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-01-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6380591&GUID=6E71EBDA-BE6D-4B34-A8AB-6EAB85CE237D"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0

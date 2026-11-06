@@ -1,0 +1,89 @@
+committee = "CITY COUNCIL"
+file_created = "2009-12-10"
+file_number = "090914"
+file_year = "2009"
+final_action = "2009-12-10"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing and congratulating City Council intern Kelly McGlynn on her on election as President of the St. Joseph University Student Body."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234102&GUID=03E7BF11-10DD-430A-96B1-9291828399C3&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2009
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385582&GUID=D6EE03CC-EDAD-4BE1-A5BF-F4C0EF6BA373"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385593&GUID=DB5F7C26-561C-4EDD-BBEE-6723ED89E9EB"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385594&GUID=4476BAC1-1D79-4550-9E59-A39ED8B6F1F0"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Rizzo"
+member_id = "rizzo"
+role = "co"
+seq = 8

@@ -1,0 +1,45 @@
+committee = "Committee on Rules"
+file_created = "2009-02-26"
+file_number = "090125"
+file_year = "2009"
+index_terms = ["BICYCLES", "PARKING REGULATIONS"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by amending Chapter 14-1400, entitled "Parking and Loading Facilities," by adding a new Section providing for bicycle parking, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233311&GUID=93B6C0A9-B56F-47CF-9F02-CE10B1D1613C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381091&GUID=7DD0B8BF-5D4E-40BF-BCCB-3BB19946F26A"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-02-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6381092&GUID=C4B42748-CEC2-42EB-B9CE-BAE64487ADC1"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "14-1400 - Parking and Loading Facilities, Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

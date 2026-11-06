@@ -1,0 +1,69 @@
+committee = "Committee on Finance"
+file_created = "2009-04-30"
+file_number = "090357"
+file_year = "2009"
+index_terms = ["REAL ESTATE TAX"]
+outcome = "died"
+prime_sponsor = "dicicco"
+status = "LAPSED"
+title = 'Amending Chapter 19-1300 of The Philadelphia Code, entitled "Real Estate Taxes," by providing that real estate taxes levied under that Chapter shall be based on the average of several years of assessed values, so as to smooth out the effect of rapid increases in property values, and by making technical amendments, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233543&GUID=A46C60C4-6BE4-4A99-8B6D-DF63D3F44194&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382401&GUID=3990FF22-9CEE-4C72-B05B-D9D1E269AE4E"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382404&GUID=12338D47-8227-45FB-BBA3-B3D41C0E1FCD"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "19-1300 - Real Estate Taxes"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember DiCicco"
+member_id = "dicicco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5

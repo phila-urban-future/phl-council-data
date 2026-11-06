@@ -1,0 +1,135 @@
+committee = "Committee on Finance"
+file_created = "2009-09-24"
+file_number = "090661"
+file_year = "2009"
+final_action = "2009-12-10"
+index_terms = ["CITY DEPOSITORIES"]
+outcome = "passed"
+prime_sponsor = "verna_anna"
+status = "ENACTED"
+title = 'Amending Section 19-201 of The Philadelphia Code, entitled "City Depositories," by authorizing the City Treasurer to deposit funds in M&T Bank, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233848&GUID=92F7E2C0-B7B5-4B35-9137-8FFED187C360&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2009
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2009-12-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385731&GUID=0ACEEB64-813C-4966-B4F3-26F4CE27DD8D"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385236&GUID=22EE0B2A-7BED-4CFA-BA4E-FBC2152D452A"
+seq = 1
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385503&GUID=570AD3D0-4237-4BC3-BC05-15804D5CB9A4"
+result = "Pass"
+seq = 2
+tally = "16:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384474&GUID=A99F1464-D790-479E-A352-31CE037C14D1"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2009-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384643&GUID=C4EDB5FC-D0D0-4BBF-B316-0A733339C2C1"
+seq = 4
+
+[[actions]]
+action = "ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2009-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384436&GUID=2086D82C-0658-423D-BC48-C62F155FD178"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2009-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384270&GUID=85D380BF-27F8-4142-8A7F-18CE552F36B4"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2009-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384392&GUID=2B4F15FF-11DA-4D2A-B6A3-8A9AD56B9136"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Finance"
+date = "2009-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384393&GUID=9152FF24-5278-4036-A068-C7010B2BEBD8"
+seq = 8
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384143&GUID=3F1D0FE0-A6D3-4A79-B174-0526199C40B0"
+seq = 9
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-09-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384144&GUID=A9B04E0E-7A9B-4F80-BFCA-389BD2E6D923"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "19-201 - City Depositories"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2009-12-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6385503&GUID=570AD3D0-4237-4BC3-BC05-15804D5CB9A4"
+tally = "16:0"
+
+[roll_calls.votes]
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+dicicco = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+jones = "Ayes"
+kelly = "Ayes"
+kenney = "Ayes"
+krajewski = "Ayes"
+miller = "Ayes"
+o_neill = "Ayes"
+quinones_sanchez = "Absent"
+reynolds_brown = "Ayes"
+rizzo = "Ayes"
+tasco = "Ayes"
+verna_anna = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Verna"
+member_id = "verna_anna"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

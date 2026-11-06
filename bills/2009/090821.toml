@@ -1,0 +1,51 @@
+committee = "CITY COUNCIL"
+file_created = "2009-11-05"
+file_number = "090821"
+file_year = "2009"
+index_terms = ["DOMESTIC VIOLENCE"]
+outcome = "passed"
+prime_sponsor = "greenlee"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 090660, entitled "An Ordinance amending Section 9-1103 of The Philadelphia Code, entitled 'Unlawful Employment Practices,' and enacting a new Chapter 9-3200, entitled 'Entitlement To Leave Due To Domestic Or Sexual Violence,' to provide that certain employees may take unpaid leave from work to address domestic or sexual violence," for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1234009&GUID=F7755513-68BE-4883-9C6A-F5B91595458F&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2009
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384914&GUID=3BE4C0BA-CD65-4DC1-AAFE-6D18C47A683D"
+seq = 0
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384915&GUID=1A5E06B3-5BB3-455C-A098-8C4E83929150"
+seq = 1
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2009-11-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6384916&GUID=87E7383A-7447-42C8-BCB5-A27592B16B7C"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

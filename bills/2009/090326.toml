@@ -1,0 +1,72 @@
+committee = "Committee on Finance"
+file_created = "2009-04-23"
+file_number = "090326"
+file_year = "2009"
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = """Authorizing and approving (i) the execution and delivery of a Service Agreement between the City of Philadelphia and the Philadelphia Authority for Industrial Development relating to a comprehensive loan program to advance the City's goal of becoming the "Greenest City in America" by providing up-front capital needed to make comprehensive energy-efficient improvements to residential and commercial real estate in Philadelphia; (ii) the issuance by the Philadelphia Authority for Industrial Development of bonds, notes or other evidences of indebtedness in one or more series, to finance or refinan"""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1233512&GUID=2E14E232-42C1-4D7F-BC95-BAFD6D98EA27&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2009
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383047&GUID=C002049F-3870-4058-BC77-073BADF8F213"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383551&GUID=77E40B53-CD72-4460-B6BC-BBBE97D877C4"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2009-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6383552&GUID=F8137196-ED22-4610-BC2A-B4DAC63721CC"
+seq = 2
+
+[[actions]]
+action = "Referred"
+body = "CITY COUNCIL"
+date = "2009-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382195&GUID=771CEFF3-5983-490D-893B-39159EEA32BB"
+seq = 3
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2009-04-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6382196&GUID=5C138E1F-EA89-4254-9F03-DA36685EAFD4"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Sanchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 3
