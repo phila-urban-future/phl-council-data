@@ -6,10 +6,12 @@ listed_date = "2022-03-02"
 members_present = ["bass", "domb", "green_derek", "gym", "jones", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "9614645-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9614645?docType=30&FileName=fi030222.pdf"
 
 [[motions]]
 file_numbers = ["220116"]
+legistar_action_matched = ["220116"]
 motion = "amend"
 outcome = "unknown"
 seq = 1
@@ -33,6 +35,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220116"]
+legistar_action_matched = ["220116"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -56,6 +59,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["210827"]
+legistar_action_matched = ["210827"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

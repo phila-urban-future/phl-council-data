@@ -6,10 +6,12 @@ listed_date = "2022-12-06"
 members_present = ["bass", "gilmore_richardson", "jones", "oh", "o_neill", "squilla"]
 transcript_key = "546179-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/546179?docType=30&FileName=ru120622.pdf"
 
 [[motions]]
 file_numbers = ["220846"]
+legistar_action_matched = ["220846"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220913"]
+legistar_action_matched = ["220913"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220921"]
+legistar_action_matched = ["220921"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220915"]
+legistar_action_matched = ["220915"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -82,6 +87,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220916"]
+legistar_action_matched = ["220916"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -100,6 +106,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220916", "220917"]
+legistar_action_matched = ["220916", "220917"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -118,6 +125,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220916", "220917"]
+legistar_action_matched = ["220916", "220917"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 7
@@ -136,6 +144,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220919"]
+legistar_action_matched = ["220919"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8
@@ -154,6 +163,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220923-A"]
+legistar_action_matched = ["220923-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 9
@@ -172,6 +182,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220918-AA"]
+legistar_action_matched = ["220918-AA"]
 motion = "amend"
 outcome = "carried"
 seq = 10
@@ -190,6 +201,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220918-AA"]
+legistar_action_matched = ["220918-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 11

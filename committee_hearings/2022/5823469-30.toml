@@ -6,6 +6,7 @@ listed_date = "2022-06-10"
 members_present = ["domb", "gauthier", "gym", "jones", "oh", "squilla"]
 transcript_key = "5823469-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5823469?docType=30&FileName=pp061022.pdf"
 
 [[motions]]
@@ -71,6 +72,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220496", "220521", "220524", "220525"]
+legistar_action_matched = ["220496", "220521", "220524", "220525"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -109,6 +111,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220522"]
+legistar_action_matched = ["220522"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4

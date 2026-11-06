@@ -6,10 +6,12 @@ listed_date = "2022-05-23"
 members_present = ["bass", "green_derek", "gym", "jones", "o_neill", "parker"]
 transcript_key = "437841-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/437841?docType=30&FileName=lg052322.pdf"
 
 [[motions]]
 file_numbers = ["220187"]
+legistar_action_matched = ["220187"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220197-A"]
+legistar_action_matched = ["220197-A"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220049"]
+legistar_action_matched = ["220049"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220049"]
+legistar_action_matched = ["220049"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -82,6 +87,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220360"]
+legistar_action_matched = ["220360"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -100,6 +106,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220360"]
+legistar_action_matched = ["220360"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -118,6 +125,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220361"]
+legistar_action_matched = ["220361"]
 motion = "amend"
 outcome = "carried"
 seq = 7
@@ -136,6 +144,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220361"]
+legistar_action_matched = ["220361"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 8

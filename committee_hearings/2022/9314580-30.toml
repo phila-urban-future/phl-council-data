@@ -6,10 +6,12 @@ listed_date = "2022-11-16"
 members_present = ["gilmore_richardson", "johnson_kenyatta", "jones", "oh", "o_neill", "thomas"]
 transcript_key = "9314580-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9314580?docType=30&FileName=ap111622.pdf"
 
 [[motions]]
 file_numbers = ["220869"]
+legistar_action_matched = ["220869"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220866", "220867", "220868", "220869"]
+legistar_action_matched = ["220866", "220867", "220868", "220869"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

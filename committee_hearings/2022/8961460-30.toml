@@ -6,10 +6,12 @@ listed_date = "2022-02-15"
 members_present = ["green_derek", "gym", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "8961460-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8961460?docType=30&FileName=lg021522.pdf"
 
 [[motions]]
 file_numbers = ["220001"]
+legistar_action_matched = ["220001"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220009"]
+legistar_action_matched = ["220009"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220002"]
+legistar_action_matched = ["220002"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220010"]
+legistar_action_matched = ["220010"]
 motion = "favorable"
 outcome = "carried"
 seq = 4
@@ -82,6 +87,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220077"]
+legistar_action_matched = ["220077"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5
@@ -100,6 +106,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220082"]
+legistar_action_matched = ["220082"]
 motion = "favorable"
 outcome = "carried"
 seq = 6

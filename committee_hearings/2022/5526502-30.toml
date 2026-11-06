@@ -6,10 +6,12 @@ listed_date = "2022-12-01"
 members_present = ["bass", "brooks", "gauthier", "jones", "thomas"]
 transcript_key = "5526502-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5526502?docType=30&FileName=pr120122.pdf"
 
 [[motions]]
 file_numbers = ["220907"]
+legistar_action_matched = ["220907"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2022-10-04"
 members_present = ["bass", "brooks", "driscoll", "gauthier", "gilmore_richardson", "jones", "squilla"]
 transcript_key = "3761841-30"
 transcript_room_committee = "Housing"
+transcript_room_committee_id = "1486981"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3761841?docType=30&FileName=ho100422.pdf"
 
 [[motions]]
 file_numbers = ["220655"]
+legistar_action_matched = ["220655"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220655"]
+legistar_action_matched = ["220655"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

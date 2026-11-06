@@ -6,10 +6,12 @@ listed_date = "2022-06-14"
 members_present = ["bass", "brooks", "clarke_darrell", "domb", "driscoll", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "8810563-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8810563?docType=30&FileName=wh061422.pdf"
 
 [[motions]]
 file_numbers = ["220284"]
+legistar_action_matched = ["220284"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220284"]
+legistar_action_matched = ["220284"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -106,6 +109,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220285"]
+legistar_action_matched = ["220285"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -154,6 +158,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220285"]
+legistar_action_matched = ["220285"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

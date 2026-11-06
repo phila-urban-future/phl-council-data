@@ -6,10 +6,12 @@ listed_date = "2022-06-21"
 members_present = ["brooks", "gauthier", "gym", "johnson_kenyatta", "thomas"]
 transcript_key = "6886085-30"
 transcript_room_committee = "Children and Youth"
+transcript_room_committee_id = "2426369"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6886085?docType=30&FileName=cy062122.pdf"
 
 [[motions]]
 file_numbers = ["220239", "220322"]
+legistar_action_matched = ["220239"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220239", "220322"]
+legistar_action_matched = ["220239"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220239"]
+legistar_action_matched = ["220239"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

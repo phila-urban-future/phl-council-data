@@ -6,10 +6,12 @@ listed_date = "2022-06-08"
 members_present = ["bass", "brooks", "domb", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "oh", "o_neill", "parker", "quinones_sanchez", "squilla"]
 transcript_key = "6388572-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6388572?docType=30&FileName=wh060822.pdf"
 
 [[motions]]
 file_numbers = ["220444"]
+legistar_action_matched = ["220444"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220544"]
+legistar_action_matched = ["220544"]
 motion = "favorable"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220545"]
+legistar_action_matched = ["220545"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

@@ -6,10 +6,12 @@ listed_date = "2022-10-24"
 members_present = ["bass", "brooks", "gauthier", "gilmore_richardson", "jones", "oh", "squilla"]
 transcript_key = "2064042-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2064042?docType=30&FileName=ce102422.pdf"
 
 [[motions]]
 file_numbers = ["220813"]
+legistar_action_matched = ["220813"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

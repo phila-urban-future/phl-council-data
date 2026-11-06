@@ -6,10 +6,12 @@ listed_date = "2022-09-20"
 members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "oh", "o_neill", "squilla"]
 transcript_key = "202778-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/202778?docType=30&FileName=ru092022.pdf"
 
 [[motions]]
 file_numbers = ["200634", "220634"]
+legistar_action_matched = ["220634"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

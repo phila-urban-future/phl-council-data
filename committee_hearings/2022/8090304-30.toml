@@ -6,10 +6,12 @@ listed_date = "2022-06-13"
 members_present = ["bass", "gilmore_richardson", "johnson_kenyatta", "jones", "oh", "o_neill", "quinones_sanchez"]
 transcript_key = "8090304-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8090304?docType=30&FileName=ru061322.pdf"
 
 [[motions]]
 file_numbers = ["220120"]
+legistar_action_matched = ["220120"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220365"]
+legistar_action_matched = ["220365"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -51,6 +54,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["220457"]
+legistar_action_matched = ["220457"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -74,6 +78,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["220457"]
+legistar_action_matched = ["220457"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

@@ -6,10 +6,12 @@ listed_date = "2022-06-10"
 members_present = ["domb", "gilmore_richardson", "green_derek", "o_neill", "parker"]
 transcript_key = "9850911-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9850911?docType=30&FileName=lc061022.pdf"
 
 [[motions]]
 file_numbers = ["220487", "220493", "220526"]
+legistar_action_matched = ["220487", "220493", "220526"]
 motion = "recess"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220526"]
+legistar_action_matched = ["220526"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220493"]
+legistar_action_matched = ["220493"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

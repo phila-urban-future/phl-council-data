@@ -6,10 +6,12 @@ listed_date = "2022-05-19"
 members_present = ["domb", "gilmore_richardson", "gym", "johnson_kenyatta", "jones", "oh", "squilla"]
 transcript_key = "5183797-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5183797?docType=30&FileName=li051922.pdf"
 
 [[motions]]
 file_numbers = ["210677"]
+legistar_action_matched = ["210677"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210740-A"]
+legistar_action_matched = ["210740-A"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["210740-A"]
+legistar_action_matched = ["210740-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "absent_at_roll"
 
 [[motions]]
 file_numbers = ["220110"]
+legistar_action_matched = ["220110"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 4
@@ -87,6 +92,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220221-A"]
+legistar_action_matched = ["220221-A"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 5

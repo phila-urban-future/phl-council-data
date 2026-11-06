@@ -6,10 +6,12 @@ listed_date = "2022-11-29"
 members_present = ["driscoll", "gilmore_richardson", "johnson_kenyatta", "jones", "oh", "squilla"]
 transcript_key = "3306506-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3306506?docType=30&FileName=li112922.pdf"
 
 [[motions]]
 file_numbers = ["220638"]
+legistar_action_matched = ["220638"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220638"]
+legistar_action_matched = ["220638"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220666-A"]
+legistar_action_matched = ["220666-A"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220666-A"]
+legistar_action_matched = ["220666-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

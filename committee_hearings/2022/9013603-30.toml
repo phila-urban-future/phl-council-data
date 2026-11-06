@@ -6,10 +6,12 @@ listed_date = "2022-06-07"
 members_present = ["bass", "brooks", "gilmore_richardson", "johnson_kenyatta", "oh", "squilla", "thomas"]
 transcript_key = "9013603-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9013603?docType=30&FileName=ss060722.pdf"
 
 [[motions]]
 file_numbers = ["220247", "220445", "220504-A"]
+legistar_action_matched = ["220247", "220504-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220523"]
+legistar_action_matched = ["220523"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220188", "220189", "220243", "220245", "220246", "220247", "220379", "220380", "220381", "220382", "220420", "220453", "220488", "220489", "220490", "220492", "220494", "220495", "220500", "220501", "220502", "220503", "220504-A", "220505", "220512", "220513", "220514", "220515", "220516", "220517-AA", "220518", "220519", "220520", "220527", "220528"]
+legistar_action_matched = ["220188", "220189", "220243", "220245", "220246", "220247", "220379", "220380", "220381", "220382", "220420", "220453", "220488", "220489", "220490", "220492", "220494", "220495", "220500", "220501", "220502", "220503", "220504-A", "220505", "220512", "220513", "220514", "220515", "220516", "220517-AA", "220518", "220519", "220520", "220527", "220528"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3

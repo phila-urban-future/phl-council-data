@@ -6,10 +6,12 @@ listed_date = "2022-11-10"
 members_present = ["bass", "brooks", "driscoll", "gym", "oh", "thomas"]
 transcript_key = "3771228-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3771228?docType=30&FileName=ph111022.pdf"
 
 [[motions]]
 file_numbers = ["220656-A"]
+legistar_action_matched = ["220656-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -28,6 +30,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220656-A"]
+legistar_action_matched = ["220656-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -46,6 +49,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220664"]
+legistar_action_matched = ["220664"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -64,6 +68,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220664"]
+legistar_action_matched = ["220664"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -82,6 +87,7 @@ role = "seconder"
 
 [[motions]]
 file_numbers = ["220665-A"]
+legistar_action_matched = ["220665-A"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -100,6 +106,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["220665-A"]
+legistar_action_matched = ["220665-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

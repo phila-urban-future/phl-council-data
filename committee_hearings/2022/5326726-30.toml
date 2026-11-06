@@ -6,10 +6,12 @@ listed_date = "2022-05-05"
 members_present = ["clarke_darrell", "gauthier", "gilmore_richardson", "green_derek", "gym", "johnson_kenyatta", "jones", "quinones_sanchez", "thomas"]
 transcript_key = "5326726-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5326726?docType=30&FileName=ps050522.pdf"
 
 [[motions]]
 file_numbers = ["210802"]
+legistar_action_matched = ["210802"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

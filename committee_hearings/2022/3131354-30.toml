@@ -6,10 +6,12 @@ listed_date = "2022-04-21"
 members_present = ["domb", "gilmore_richardson", "johnson_kenyatta", "jones", "o_neill", "quinones_sanchez", "thomas"]
 transcript_key = "3131354-30"
 transcript_room_committee = "Appropriations"
+transcript_room_committee_id = "4503348"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3131354?docType=30&FileName=ap042122.pdf"
 
 [[motions]]
 file_numbers = ["220291"]
+legistar_action_matched = ["220291"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 1
@@ -53,6 +55,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["220291"]
+legistar_action_matched = ["220291"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2
