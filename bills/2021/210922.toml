@@ -1,0 +1,96 @@
+committee = "Committee on Rules"
+file_created = "2021-11-18"
+file_number = "210922"
+file_year = "2021"
+final_action = "2022-01-20"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Fountain Street, Umbria Street, Paoli Avenue, Ridge Avenue, Livezey Street, Valley Avenue, and Henry Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5219260&GUID=CE10E7D2-ED81-4B1B-A864-AFB5732D9DF6&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24351877&GUID=C3E41C9F-D5D7-4145-A772-B43DF2500B8C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23705667&GUID=999DB60A-0332-4288-810F-1FC4C85D4846"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23705698&GUID=C5BAF299-2C90-446D-B5DC-96A64B6E2372"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23705731&GUID=6D32756B-1BDC-4627-A000-4BEFBA2CB851"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23534850&GUID=D5448610-FB6A-48DE-B726-431670610CBF"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2021-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23652405&GUID=B0FFCB30-445B-4E9C-9407-BE072739C0F6"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2021-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23652406&GUID=2E0381C6-76F1-48BC-92D6-EEC7A4AB8C4F"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2021-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23652413&GUID=E30F4A94-9A0B-4220-BB4F-C3ECABEEE4D2"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2021-12-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23573849&GUID=546FCD9D-57DA-4058-9E53-AACEBEBA08F4"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

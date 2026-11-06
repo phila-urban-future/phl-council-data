@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210612"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 610 S. 54th Street and 5410 Spruce Street located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991739&GUID=BDA20D8C-1D2F-4D39-AA68-D7F95146B1F7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471676&GUID=5F044C09-C024-4443-8FEA-DEE6A745992E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482327&GUID=2DD9B3F2-0D0C-4A09-989A-0BA2F8290DA3"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

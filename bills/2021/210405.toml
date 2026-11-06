@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2021-04-29"
+file_number = "210405"
+file_year = "2021"
+final_action = "2021-05-06"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Proclaiming May 2021 as Asian American and Pacific Islander Heritage Month in Philadelphia to pay tribute to the rich history and significant contributions made by generations of Asian Americans and Pacific Islanders to our country, state, and city."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4928084&GUID=B8470D7A-524C-47D3-99B5-C9CF337FB6C6&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22147438&GUID=B777C591-8CAE-417D-8DB3-45E0524B16EB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22175228&GUID=97B7EAB0-B90C-42C0-BDA1-667AA8594A08"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 5

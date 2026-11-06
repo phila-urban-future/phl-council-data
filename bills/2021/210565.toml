@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-10"
+file_number = "210565"
+file_year = "2021"
+final_action = "2021-06-17"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2553 Kern Street in the First Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4983243&GUID=37EAB0C1-4223-429D-9AAC-3BD07105DBA7&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22432679&GUID=79F6887B-03E6-47C7-B730-B6C035447CB4"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22439574&GUID=D5B17F0C-B7F8-4332-A04E-C6B2AF2C576B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

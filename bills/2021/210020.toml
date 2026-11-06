@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210020"
+file_year = "2021"
+final_action = "2021-02-04"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1736 and 1738 Bodine Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770004&GUID=AB34EB68-F428-460A-ABA6-144FF0DFF265&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21531293&GUID=6F3C1227-30CD-4124-9B93-9C5288A603B2"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

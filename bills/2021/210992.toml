@@ -1,0 +1,44 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-09"
+file_number = "210992"
+file_year = "2021"
+final_action = "2021-12-16"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2929 N. 13th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5355724&GUID=E5AE7178-18A3-4861-8351-3A7253225D0E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-12-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23685622&GUID=F7F1858D-6B85-44C4-B3D7-0D4239D85183"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23705540&GUID=CC5B7827-0596-4296-B9FB-73786A022E12"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

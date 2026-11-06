@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-10"
+file_number = "210557"
+file_year = "2021"
+final_action = "2021-06-17"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1908 N. Leithgow Street and 2547 N. Mutter Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4983227&GUID=715A021B-4263-4571-8829-5908CB8C5991&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22432672&GUID=4D28045B-7170-46F7-8568-DD6ED475B607"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22439566&GUID=01F3A431-43CF-4277-8D7E-5EDE7D45BF80"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

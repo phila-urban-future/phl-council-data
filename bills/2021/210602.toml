@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210602"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the reappointment of Abby Pozefsky to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991693&GUID=85741417-4B96-47DB-B7A6-962010513122&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471667&GUID=CCD1C5D4-C644-4069-AC97-CE3096E98B0B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482317&GUID=BEB71D36-606E-40A9-9696-53C1B9148D65"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

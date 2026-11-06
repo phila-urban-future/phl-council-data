@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210586"
+file_year = "2021"
+final_action = "2021-09-30"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Jacqueline Dunn to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991595&GUID=398EF016-C132-4216-9E1B-494BAA81BD13&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23152718&GUID=B13A3FDD-CFD1-4C56-824F-89DA6896F21B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482301&GUID=8E6481D6-32CB-4F2A-88A7-7268E4387A7C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

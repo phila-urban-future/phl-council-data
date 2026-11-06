@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-23"
+file_number = "210749"
+file_year = "2021"
+final_action = "2021-09-30"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring Venkat Balumuri for his incredible leadership and contributions to the health and wellbeing of Philadelphians throughout the COVID-19 pandemic."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5146678&GUID=497CEDA3-0223-4B48-90CD-D6D78E558408&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23152747&GUID=CCB2D27A-9157-468B-A687-B6580E630139"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23176951&GUID=A05D21D6-F864-4210-99BE-BB2C26CCC284"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2

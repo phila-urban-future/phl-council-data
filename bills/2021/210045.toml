@@ -1,0 +1,65 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210045"
+file_year = "2021"
+final_action = "2021-01-28"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Authorizing hearings in Council’s Committee on Public Health and Human Services to assess citywide compliance of Bill No. 200306, which mandates healthcare workers receive paid leave should they become infected with the novel coronavirus."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770096&GUID=791A39B9-A848-4191-BA81-57A6923104BA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 6

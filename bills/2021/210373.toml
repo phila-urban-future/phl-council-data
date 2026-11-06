@@ -1,0 +1,101 @@
+committee = "CITY COUNCIL"
+file_created = "2021-04-22"
+file_number = "210373"
+file_year = "2021"
+final_action = "2021-04-29"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon the United States Congress to admit Washington, District of Columbia as the 51st state in our Union."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4920952&GUID=941C95D1-2D5F-4574-A589-F0FC693DC8FE&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22105232&GUID=F0BE6DC6-1840-452B-9D26-65B3033BB7EC"
+result = "Pass"
+seq = 0
+tally = "15:2"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-04-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22131600&GUID=DEBFAD13-F043-4FB1-8718-3EC2A71848DD"
+seq = 1
+
+[[roll_calls]]
+date = "2021-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22105232&GUID=F0BE6DC6-1840-452B-9D26-65B3033BB7EC"
+tally = "15:2"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Nays"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 7

@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-23"
+file_number = "210754"
+file_year = "2021"
+final_action = "2021-09-23"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Law & Government to hold hearings regarding the implications of a ranked-choice voting system for Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5146725&GUID=68F1EF13-5884-4470-B7C9-7E8C5DC2BB37&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23148734&GUID=F4EB4584-5773-431B-AF31-BB033491A4DC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23176957&GUID=7209B627-6F7E-49FB-AF88-65AED13925DE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4

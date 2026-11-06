@@ -1,0 +1,58 @@
+committee = "Committee on Rules"
+file_created = "2021-09-23"
+file_number = "210741"
+file_year = "2021"
+index_terms = ["Zoning Maps"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of a certain area of land located within an area bounded by 20th Street, Arch Street, Cuthbert Street and 21st Street; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5146625&GUID=EFC561B0-33B9-4529-8944-95FE53D836F9&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2021
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2021-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23212915&GUID=0846BB9B-5913-442A-B994-2F85EB9D6B0D"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2021-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23382484&GUID=37F11193-9180-48ED-891E-51A5812F8709"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2021-10-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23382485&GUID=D302E3DC-FE2E-402D-80BF-5FEE7BEB1E97"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23176945&GUID=D01BB91A-F081-4966-BCA5-A0C30783E8AD"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-17"
+file_number = "210707"
+file_year = "2021"
+final_action = "2021-09-23"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Calling upon the Congress of the United States to enact the ABLE Age Adjustment Act, offered by Senator Bob Casey, which would increase from 26 to 46 the age threshold at which individuals with disabilities could save into tax-favored accounts to pay for disability-related expenses."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5142543&GUID=E1EEB570-7D0A-4BB3-BE2F-465DB45F72DC&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23114994&GUID=E3F2BB9A-98D4-4C90-B69B-90750FF314EC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136786&GUID=D15E9DC7-B00C-4091-AF61-192E146524AE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5

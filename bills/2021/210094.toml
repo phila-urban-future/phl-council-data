@@ -1,0 +1,31 @@
+committee = "CITY COUNCIL"
+file_created = "2021-02-04"
+file_number = "210094"
+file_year = "2021"
+final_action = "2021-02-11"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Appointing Andrew Goodman to the board of directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4789080&GUID=8B5C60B8-6332-4153-A574-4E10DE44EB37&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21597683&GUID=EAA8013F-BDC6-448B-9155-9B97E5656DFC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-02-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

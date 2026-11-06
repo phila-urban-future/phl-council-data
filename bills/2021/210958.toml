@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-02"
+file_number = "210958"
+file_year = "2021"
+final_action = "2022-02-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Amending Resolution No. 200001-A, which provides Rules for the Government of the Council of the City of Philadelphia, by providing for rules regarding recusal from any legislation due to conflicts of interest."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5346359&GUID=EBC133CA-5EFD-49E4-BB47-90E01C42054B&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-02-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24115869&GUID=D24F82D1-6AC2-4351-B3AD-DAF6613C2307"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

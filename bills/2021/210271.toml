@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-03-25"
+file_number = "210271"
+file_year = "2021"
+final_action = "2021-04-08"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon situate in the First Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4891264&GUID=7BE74786-9922-4064-85D5-5F4D455D680C&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21935927&GUID=FBA35A75-DB7A-447F-BFEF-1109AAB92DE9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21943268&GUID=A1D8834D-2A39-4054-94F3-AF741350FB76"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

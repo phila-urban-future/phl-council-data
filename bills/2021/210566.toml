@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-10"
+file_number = "210566"
+file_year = "2021"
+final_action = "2021-06-17"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1921 S. 6th Street and 2544 S. 5th Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4983244&GUID=E7836DD4-04FA-4CB7-B11D-E3E992C6A263&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22432680&GUID=76EDC196-00E2-4F2F-8BAE-B87B5C6376AB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22439575&GUID=551B0236-F158-4815-9FB3-5BD7727F9515"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

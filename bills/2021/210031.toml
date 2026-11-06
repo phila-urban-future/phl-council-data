@@ -1,0 +1,56 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210031"
+file_year = "2021"
+final_action = "2021-02-18"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Cecilia Thompson to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770025&GUID=7DB67097-1E7C-423C-BC07-67478DBDE677&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21552432&GUID=174DF194-D6D6-4DAA-8EFA-6F71A0E3050F"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612485&GUID=1812AB53-CA18-4ADF-883C-A500853DE62A"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2021-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612486&GUID=06B83B58-53BD-45D3-926F-E56996B333F2"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

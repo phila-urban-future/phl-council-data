@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2021-04-29"
+file_number = "210402"
+file_year = "2021"
+final_action = "2021-05-06"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the First Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4928081&GUID=ECDDF2E0-13E5-4301-861D-5C6D89435E33&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22147435&GUID=F03D2F81-770C-49A5-9D08-3B280CA28CD9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22175225&GUID=A20E8E26-1328-4A74-B199-2D65B45C1291"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

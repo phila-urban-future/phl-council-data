@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-09"
+file_number = "210991"
+file_year = "2021"
+final_action = "2021-12-16"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Recognizing and congratulating WHYY and the News and Information Community Exchange (N.I.C.E). collaborative on their steadfast commitment to diversify local news sources, and empower local, BIPOC, and underserved communities through grassroots news."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5355721&GUID=1F1B9B2E-2032-42A8-B87E-6561F997319B&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-12-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23685621&GUID=5977C580-084E-4EA0-9FB6-4C73232825D5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23705539&GUID=238BDE05-F601-420E-B545-130488855698"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

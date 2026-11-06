@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-11-04"
+file_number = "210912"
+file_year = "2021"
+final_action = "2021-11-04"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Authorizing the Committee on Finance to hold hearings to determine the feasibility of providing financial and/or legal assistance to disadvantaged Registered Community Organizations (RCOs) that seek to appeal a Zoning Board of Adjustments decision."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5205137&GUID=B0C49EBD-74E5-4297-8D03-06535C8103ED&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23437297&GUID=B9F26629-DEB0-403F-B0A9-13BCA6390861"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23471251&GUID=98FCB4B8-8000-4E88-A0FB-3CF7C2751D8F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

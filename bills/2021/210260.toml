@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-03-25"
+file_number = "210260"
+file_year = "2021"
+final_action = "2021-04-08"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing Fred Jenkins, Sr. for his work as a boxing coach and youth mentor and his retirement from Philadelphia Parks and Recreation after 45 years of service."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4891253&GUID=439A8BD8-F368-46C8-BC1D-844AE8903DE7&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-04-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21935915&GUID=9472CA79-E5BD-43B3-A829-6DCD57076EDD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-03-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21943254&GUID=17485067-0D4E-4E6E-82B0-63B30499B8A8"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

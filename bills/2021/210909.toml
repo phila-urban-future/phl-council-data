@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-11-04"
+file_number = "210909"
+file_year = "2021"
+final_action = "2021-11-18"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 167 E. Lippincott Street, 508 E. Cambria Street and 3217 Shelbourne Street in the Seventh Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5205134&GUID=CF8B8BB2-9CF4-4E46-B155-0FD510C94A52&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23442455&GUID=37061E9C-D858-4F8C-A362-257F92D16D97"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23471246&GUID=7BECFA98-5559-4CAD-82DF-327ED49EAA53"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

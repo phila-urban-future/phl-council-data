@@ -1,0 +1,112 @@
+committee = "Committee on Finance"
+file_created = "2021-10-14"
+file_number = "210827"
+file_year = "2021"
+final_action = "2022-03-10"
+index_terms = ["BONDS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing an increase in the non-electoral indebtedness of the City within the Pennsylvania constitutional limit; authorizing the Bond Committee to sell bonds at public or private negotiated sale, to provide funds toward various capital municipal purposes; providing for appropriations to the Sinking Fund Commission for the payment of such bonds; and authorizing agreements to provide credit or payment or liquidity sources for the bonds in connection with issuance of the bonds, and certain other actions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5183897&GUID=EB401265-1993-4F7E-B7B4-24B75215AE8A&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2022
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24639880&GUID=2118F32C-7F09-40B6-AC43-BC2B9FFC9208"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555651&GUID=946E96C9-AEA4-4EE3-84F1-41E62B2FCD9E"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617153&GUID=B106E37B-E2DD-4DBF-81A5-8B5CAEB879FE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617413&GUID=0F96A1FA-69BF-4601-A8FA-839EECE5B18C"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2022-03-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24617579&GUID=142E2F85-5F6D-4BBC-BCA6-5672547D7FBF"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2022-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24473344&GUID=5AE3CD2F-6983-409C-B1E9-3452BDF36340"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2022-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24532285&GUID=37C1160E-CDF5-47BA-82A4-89906FC7042F"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2022-03-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24532286&GUID=8B5F5AC7-25DB-4B6A-AD20-1286255A7891"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-10-14"
+seq = 8
+
+[[roll_calls]]
+date = "2022-03-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24555651&GUID=946E96C9-AEA4-4EE3-84F1-41E62B2FCD9E"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-10-28"
+file_number = "210876"
+file_year = "2021"
+final_action = "2021-11-04"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 3119 N. 35th Street in the Fourth Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5198751&GUID=7603EC65-55D8-4F90-918F-AC38FFD574E6&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23406237&GUID=32D328BE-1945-44ED-96F0-B7211C11F7CC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23436423&GUID=AD4B02C5-416D-4360-AA77-BC3CBB9B006B"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

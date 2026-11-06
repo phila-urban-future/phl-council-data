@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-20"
+file_number = "210487"
+file_year = "2021"
+final_action = "2021-05-27"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the reappointment of Barbara Adams as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2025."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4959840&GUID=E2AE4244-5B86-4855-9F96-0BF2F31E898D&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22314505&GUID=31F69A33-3983-4007-8947-314991F41E77"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-20"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210610"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 4974 Kershaw Street, 4978 Kershaw Street, 4980 Kershaw Street, 4222 Powelton Avenue and 3803 Fairmount Avenue located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991737&GUID=F9A9D3E7-B412-417D-8F2D-CFB707FB9DA3&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471674&GUID=95D32B27-76CF-4221-B71C-F117EB680D3B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482325&GUID=4527FE37-4C24-4798-817F-4A485F8236FD"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

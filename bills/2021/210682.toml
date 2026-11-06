@@ -1,0 +1,73 @@
+committee = "Committee on Finance"
+file_created = "2021-09-17"
+file_number = "210682"
+file_year = "2021"
+final_action = "2021-10-14"
+index_terms = ["PAYROLL BANKING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the City Treasurer, on behalf of the City, to enter into an amendment to an agreement with Citizens Bank of Pennsylvania for provision of payroll banking services to the City, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5143672&GUID=1F9388EF-E288-4B04-8579-2EF50F87CD9F&Options=Advanced&Search="
+work_kind = "contract"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-10-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23372725&GUID=B0FE61C6-ACFA-465E-AB6F-D125CAEE3179"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23164053&GUID=B224C01F-193B-4A1E-BC8C-E84EA32F8B34"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2021-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23233327&GUID=9AFAAC01-B664-4A0A-9F59-D94101BE45BF"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2021-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23233328&GUID=97B072B3-09B0-4654-A7D8-7E5E126825F9"
+seq = 3
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2021-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23233331&GUID=915FA09B-3AD7-4A86-A110-CD4B6788B46C"
+seq = 4
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2021-10-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136781&GUID=6E802DBE-83E4-43DB-AF8D-9F69FEC643C8"
+seq = 5
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1

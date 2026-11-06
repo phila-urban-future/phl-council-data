@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-13"
+file_number = "210452"
+file_year = "2021"
+final_action = "2021-05-20"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = 'Also naming the 1600 block of South Street "Ronald K. Washington Way" to honor Ron Washington, founding owner of the legendary Ron’s Ribs, for his legacy of dedicated service to the South Philadelphia community.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4953491&GUID=B4DEC06D-CA8A-4C72-A3F5-D47C638A1B91&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22254311&GUID=68CBCA3B-CDE9-4A84-92DF-583D898A1AA0"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22290330&GUID=9BEDC954-BFF9-4B45-A289-CAD900E8C87B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 5

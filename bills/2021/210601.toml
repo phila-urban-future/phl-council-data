@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210601"
+file_year = "2021"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "WITHDRAWN"
+title = "Approving the appointment of William McCullough to the Philadelphia Water, Sewer and Storm Water Rate Board."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991662&GUID=C4EEFF66-3AD4-457A-AE45-8476CE59CD1E&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482316&GUID=33E008E8-2041-40E2-BD5E-441C47B18A4E"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

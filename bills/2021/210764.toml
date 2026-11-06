@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-23"
+file_number = "210764"
+file_year = "2021"
+final_action = "2021-09-30"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Recognizing October 2021 as the 40th Annual Polish American Heritage Month in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5146735&GUID=2697D838-0B90-4983-94F8-90D05C25EBC4&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23152757&GUID=A4E579AC-D19F-457F-B06B-0A5D40F26B2D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23176969&GUID=2EC3EBE9-C22C-4651-9F74-CE968D50CA9A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 4

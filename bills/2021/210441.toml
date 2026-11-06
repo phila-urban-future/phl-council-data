@@ -1,0 +1,25 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-13"
+file_number = "210441"
+file_year = "2021"
+index_terms = ["AGREEMENTS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = """Authorizing the Water Commissioner, on behalf of the City, to enter into an agreement between the City and the Philadelphia Redevelopment Authority (“PRA”) for the PRA to act as the City’s agent to include and incorporate Philadelphia Water Department-identified green stormwater infrastructure projects (the "Stormwater Infrastructure") in certain construction and improvement projects in and around the City on properties owned by the City (the "City Projects"), including those projects arising out of the City's "Rebuilding Community Infrastructure" or "Rebuild" Program, and on properties owned"""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4953480&GUID=23FFA2EF-BA98-45D1-9B41-848238B8F6F8&Options=Advanced&Search="
+work_kind = "contract"
+year = 2021
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

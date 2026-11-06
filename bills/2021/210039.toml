@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210039"
+file_year = "2021"
+final_action = "2021-02-04"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ADOPTED"
+title = "Recognizing and honoring Paul Deegan on his retirement, after more than 30 years of service to PIDC and more than 45 total years of service to the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770088&GUID=70BBFAC3-E7C7-44D4-8FFB-DB96D50A95BA&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21531306&GUID=8BB40C96-4D93-4C8D-83FD-598FC81BDBE7"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 4

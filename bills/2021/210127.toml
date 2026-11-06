@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2021-02-11"
+file_number = "210127"
+file_year = "2021"
+final_action = "2021-02-18"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Honoring and recognizing Russell Kolins for his dedication to Philadelphia through his extensive work in security and risk management, and for his efforts to improve the safety and security of Philadelphia’s bars, restaurants, and nightclubs through advocacy and training."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4796209&GUID=A919F7D0-8270-41CA-8A45-41DE1DEA1E21&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 1

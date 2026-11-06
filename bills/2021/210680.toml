@@ -1,0 +1,127 @@
+committee = "Committee of the Whole"
+file_created = "2021-09-17"
+file_number = "210680"
+file_year = "2021"
+final_action = "2021-12-09"
+index_terms = ["CITIZENS POLICE OVERSIGHT COMMISSION"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Amending Section 21-1203 of The Philadelphia Code, entitled “Appointments to Citizens Police Oversight Commission,” by revising the qualifications for appointment, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5143670&GUID=BABE1F49-2F7D-4024-B0C5-73FDD73A003A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-01-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24106172&GUID=767F7FEC-C473-4370-8BD6-0F34509E68D8"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628211&GUID=B5248A07-A3CF-4708-B98A-693D5BFD177C"
+result = "Pass"
+seq = 1
+tally = "14:3"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23544140&GUID=BDF91898-51B7-4394-80D2-939D7EB2E2DE"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23599668&GUID=37B3A085-2E04-4FF6-974F-D9874E2E517D"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23599669&GUID=65DC2DA4-D0EE-49F8-A45D-B01DEDD43B0D"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2021-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23599670&GUID=1F641444-3B72-4CD1-9A84-78423A9E8DEF"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2021-11-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136778&GUID=1810DDEA-8562-436F-8494-B2B87D4C4910"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee of the Whole"
+date = "2021-11-30"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2021-11-30"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 21 (inferred from title)"
+src = "inferred"
+title_num = "21"
+
+[[roll_calls]]
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628211&GUID=B5248A07-A3CF-4708-B98A-693D5BFD177C"
+tally = "14:3"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Nays"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Nays"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Nays"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210030"
+file_year = "2021"
+final_action = "2021-01-28"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Committee on Appropriations to conduct hearings regarding the Philadelphia Water Department’s equitable approach to workforce development, including employment and procurement strategies that support safe, diverse, and inclusive family-sustaining careers."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770024&GUID=2D32D192-31D0-4F99-BE58-35BE3FC0709E&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-02"
+file_number = "210975"
+file_year = "2021"
+final_action = "2021-12-09"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2148, 2150, 2154, 2156 E. Birch Street; 2032 E. Lehigh Avenue; 2055, 2057 E. Rush Street; 2154, 2155, 2156, 2157, 2158, 2159, 2160, 2161 E. Stella Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5346459&GUID=0DE668DC-DF77-4203-98AA-1F06CF21655A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628095&GUID=8908A767-3236-4F41-A541-4FE5B4B760F5"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

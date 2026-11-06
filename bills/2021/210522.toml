@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-27"
+file_number = "210522"
+file_year = "2021"
+final_action = "2021-06-10"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1905 N. Philip Street and 1909 N. Lawrence Street. located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967780&GUID=6535AE32-F005-4BD5-AA87-AC19FF0B1007&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22338870&GUID=66B4BD9F-DE7A-4486-BC66-58AA6C46F109"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

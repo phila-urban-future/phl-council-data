@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210025"
+file_year = "2021"
+final_action = "2021-02-04"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2249 Waterloo Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770019&GUID=80894692-47F8-405F-8111-63CC5DCCAF89&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21531298&GUID=755B9690-B0C1-4008-AF6C-3CE98F257470"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

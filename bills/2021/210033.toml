@@ -1,0 +1,56 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210033"
+file_year = "2021"
+final_action = "2021-02-18"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the appointment of Reginald L. Streater, Esq., to the Board of Education of the School District of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770037&GUID=F21ABCC7-7056-41DC-A14D-EE8D92DB50F1&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21552434&GUID=E39A715D-6332-48FD-8AED-145F93E09985"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612489&GUID=AAD2C36A-83A8-401A-A87F-5B7840915971"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2021-02-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21612490&GUID=8449AA46-8B9D-4733-A46C-2B424283ED73"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2021-02-10"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

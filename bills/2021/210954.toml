@@ -1,0 +1,30 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-02"
+file_number = "210954"
+file_year = "2021"
+index_terms = ["ETHICS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Chapter 20-600 of The Philadelphia Code, entitled “Standards of Conduct and Ethics,” by amending Section 20-608, entitled “Public Disclosure and Disqualification,” to add or modify provisions related to disclosure of financial interest, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5346355&GUID=C5394228-8317-4B52-A4F4-144C0DF44300&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[code_sections]]
+section_ref = "20-608 - Public Disclosure and Disqualification"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

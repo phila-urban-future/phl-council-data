@@ -1,0 +1,118 @@
+committee = "Committee on Streets and Services"
+file_created = "2021-05-27"
+file_number = "210502"
+file_year = "2021"
+final_action = "2021-06-24"
+index_terms = ["BICYCLES"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane on North 13th Street, from Spring Garden Street to Green Street; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967760&GUID=C51DC215-D69E-4FBD-AC72-FABFE9C36DD4&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-07-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22754144&GUID=2BF4AEE4-7383-4F38-BACB-8FCFEC27D67C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471844&GUID=2D6B3F31-B0B5-4921-B860-165A281719D9"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22476960&GUID=6C142971-7FAA-4B40-919B-0E34776D6E52"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22479134&GUID=F24A0069-0DE0-4A91-B5D3-10724AEABB53"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22479164&GUID=CF235D4B-1B22-427B-A251-19684370EEDA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2021-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22397455&GUID=4E5F7240-9070-4CD1-935C-4F5887E00B11"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2021-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22456875&GUID=1C6786A9-ECF1-4CE4-99C2-EC840F5C1855"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2021-06-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22456876&GUID=001CB537-B858-4423-8DC4-FE6306E76B90"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-701 - Bicycle Lanes"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471844&GUID=2D6B3F31-B0B5-4921-B860-165A281719D9"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

@@ -1,0 +1,43 @@
+committee = "CITY COUNCIL"
+file_created = "2021-11-18"
+file_number = "210947"
+file_year = "2021"
+final_action = "2021-12-02"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Proclaiming November 24, 2021, as Pierre Robert Day in Philadelphia in commemoration of his 40th Anniversary at 93.3 WMMR."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5219285&GUID=26E0A14F-99AC-46FE-B91A-53E689688EF5&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23573870&GUID=D7257EEA-7834-498A-8C92-8A3EA7502547"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2

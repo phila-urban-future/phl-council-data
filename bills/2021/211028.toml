@@ -1,0 +1,50 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-16"
+file_number = "211028"
+file_year = "2021"
+final_action = "2022-01-20"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Calling for the creation of the School District of Philadelphia Building Authority Workgroup."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5363260&GUID=3100232C-2D8F-4B22-AD0A-39C8D73B7116&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2022
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2022-01-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23741002&GUID=BD206A42-28EB-4F70-867E-E77122490807"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-12-16"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3

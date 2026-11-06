@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210589"
+file_year = "2021"
+final_action = "2021-09-30"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Reappointing Robert Zuritsky to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991598&GUID=06F02829-BD09-4849-8EA9-DFD3A32A9766&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23152720&GUID=BD8FE920-E865-4F80-8F10-E10EE8F5A482"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482304&GUID=8C3B023F-51E3-4551-B53B-CF360901DA4A"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

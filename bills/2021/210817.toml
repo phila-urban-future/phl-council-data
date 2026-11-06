@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-10-07"
+file_number = "210817"
+file_year = "2021"
+final_action = "2021-10-14"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2553 Kern Street located in the 1st Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5161948&GUID=21EE274C-618E-4216-8BE8-C343A53459C5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-10-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23289324&GUID=40FD9E6F-2C5C-4542-8FF1-9C23E301A705"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-10-07"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

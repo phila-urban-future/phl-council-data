@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-06"
+file_number = "210432"
+file_year = "2021"
+final_action = "2021-05-13"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 19, 21, 23, 25, 27 E. Somerset Street, 3022, 3024, 3026, 3028 N. American Street, 2907 Gransback Street, 413 W. Norris Street, 419 W. Norris Street, and 2152 N. Randolph Street, located in the Seventh Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4938351&GUID=473CC6A7-3CFC-45E3-ADA5-0608C9A9ACF0&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22203450&GUID=7F91F084-897A-4D5E-A407-8CC00698CC3F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22223125&GUID=C961F20D-CEAF-47F9-BEE2-8B84E06D5CCC"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

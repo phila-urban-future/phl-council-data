@@ -1,0 +1,92 @@
+committee = "Committee of the Whole"
+file_created = "2021-09-17"
+file_number = "210679"
+file_year = "2021"
+final_action = "2021-12-02"
+index_terms = ["SIDEWALK SALES"]
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = "Amending Section 9-203 of The Philadelphia Code, entitled “Street Vendors,” by permitting vending on certain sections of 49th street; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5143669&GUID=4C6491FF-E5E6-4C19-A426-C733E60943F9&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23735996&GUID=F687BF00-0360-4E5A-9C55-A9F900D143BD"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23609195&GUID=7C9F5915-1FF3-4DB9-9D7B-3D4007F1AFC8"
+seq = 1
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23609215&GUID=8FB878AE-1920-4EBA-BC32-E5191033BAEE"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23609691&GUID=3ACDDFEA-AB2A-4F46-A6B3-5CA5DD0B5A9C"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-11-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23365518&GUID=C8809A99-7AFE-4F67-92A4-6A94778A26A1"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2021-11-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23464023&GUID=7C998397-539C-4335-BFB1-6266ADE7CC12"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Streets and Services"
+date = "2021-11-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23464024&GUID=0D291FE8-7E33-4A36-B4A7-E61EBC1F3781"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Streets and Services"
+date = "2021-11-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136777&GUID=6B441001-F1F9-4E79-B8AF-3687C8EA3449"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+seq = 8
+
+[[code_sections]]
+section_ref = "9-203 - Street Vendors"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-27"
+file_number = "210512"
+file_year = "2021"
+final_action = "2021-06-10"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1221-1225 North Fourth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Engine House 29 LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967770&GUID=7E0B8C6C-69FF-4C4C-B8AF-D13076604343&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22338860&GUID=83E08AA8-AADF-402C-A4AF-F96091D81E0D"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

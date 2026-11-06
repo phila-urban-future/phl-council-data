@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210588"
+file_year = "2021"
+final_action = "2021-09-30"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Michael Hill to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991597&GUID=3DE8F471-D766-4A5C-827C-12E4610C2212&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23152719&GUID=58AD8C94-7446-4AB8-B5C8-D06D825D85FB"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482303&GUID=AF4EDBE5-0CE8-449F-9795-293CAEB24698"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

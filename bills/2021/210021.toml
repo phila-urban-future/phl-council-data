@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-01-28"
+file_number = "210021"
+file_year = "2021"
+final_action = "2021-02-04"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 1907 N. Phillip Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4770005&GUID=3EC3F2C6-43DD-49A3-9A95-7222D5D0EBCD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-02-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21531294&GUID=CCB8F68C-05F4-40F2-AE15-84CF94557B9C"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-01-28"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

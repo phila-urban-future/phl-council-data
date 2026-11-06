@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2021-02-18"
+file_number = "210147"
+file_year = "2021"
+final_action = "2021-02-25"
+outcome = "passed"
+prime_sponsor = "domb"
+status = "ADOPTED"
+title = "Honoring and congratulating Dr. Carl June on his receipt of the shared Dan David prize for his work at the University of Pennsylvania where he was a lead researcher in the development of the first personalized cellular therapy for cancer."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4801719&GUID=4E0A2C44-0B2B-43CF-AEAA-2303C6C6FBB4&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21659643&GUID=B5D22175-9785-41FC-817B-62D50710330E"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

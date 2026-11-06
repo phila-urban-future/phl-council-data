@@ -1,0 +1,57 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-17"
+file_number = "210701"
+file_year = "2021"
+final_action = "2021-09-23"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Recognizing September 2021 as Prostate Cancer Awareness Month to raise awareness about the importance of screening for and treatment of prostate cancer, to encourage prostate cancer research, and to encourage Philadelphians to take an active role in the fight to end prostate cancer."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5142537&GUID=ADD60E59-244A-4D63-940F-4E6C56CB0202&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23114991&GUID=0A1D7041-3B1B-44D6-8B40-688E82E352C3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136774&GUID=F012123A-B495-45D0-9F84-E9AACE1B8968"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 4

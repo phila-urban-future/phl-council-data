@@ -1,0 +1,66 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-06"
+file_number = "210434"
+file_year = "2021"
+final_action = "2023-02-09"
+outcome = "died"
+prime_sponsor = "oh"
+status = "FAILED"
+title = "Calling on the City of Philadelphia to implement minimum force training for all law enforcement officers."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4938354&GUID=A862734B-082F-46D6-BC37-7A59E13C36DF&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2023
+
+[[actions]]
+action = "FAILED"
+body = "CITY COUNCIL"
+date = "2023-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27256120&GUID=5E71C782-30A8-4E36-BB4F-CB6C2D8CCA50"
+seq = 0
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27209445&GUID=5EE22014-6544-46CB-89A2-66F24AEF3526"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2023-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=27283734&GUID=003BACFA-FA68-4793-AA48-E4B9D755B51E"
+seq = 2
+
+[[actions]]
+action = "TABLED"
+body = "CITY COUNCIL"
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22203452&GUID=57810EBD-C900-45F9-B64A-D30C65067C2D"
+seq = 3
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22223130&GUID=CC822118-19F7-45C7-BDE6-DDB7C05B144E"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2

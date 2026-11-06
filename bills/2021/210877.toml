@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2021-10-28"
+file_number = "210877"
+file_year = "2021"
+final_action = "2021-11-04"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Appointing Maria González to the Board of Directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5198752&GUID=3A310B92-0226-41B1-A281-2EBC1556B8F4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-11-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23400491&GUID=31B580A3-53FF-49FE-8D99-18CEFFB900DA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-10-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23436425&GUID=2C10C978-024B-4C3B-A4EB-550CF334E987"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

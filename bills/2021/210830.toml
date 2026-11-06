@@ -1,0 +1,29 @@
+committee = "Committee of the Whole"
+file_created = "2021-10-14"
+file_number = "210830"
+file_year = "2021"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Confirming the reappointment of Brian J. McCormick as a member of the Board of Ethics, to serve in the term ending November 16, 2026."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5183900&GUID=E0966F25-FB00-4ED5-9196-05470DC42ED6&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-10-14"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

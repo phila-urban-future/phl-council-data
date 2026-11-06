@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-24"
+file_number = "210639"
+file_year = "2021"
+outcome = "died"
+prime_sponsor = "bass"
+status = "LAPSED"
+title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades, and Professions,” by creating a new Chapter 9-5600, entitled “Automotive Repair & Care Shop Parking,” to regulate the parking operations of Automobile Repair & Care Shops within the City of Philadelphia, in certain circumstances, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5007833&GUID=EB1980F4-25D7-4371-9725-3A42B3906C4C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[code_sections]]
+section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3

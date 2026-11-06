@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-03-11"
+file_number = "210210"
+file_year = "2021"
+final_action = "2021-03-18"
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ADOPTED"
+title = "Supporting a City of Philadelphia “Lights Out” Campaign and recognizing and honoring the Bird Safe Philly Coalition, the Building Industry Association of Philadelphia, and the Building Owners and Managers Association Philadelphia in their collaborative effort to protect the migratory bird population."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4836955&GUID=77185F48-7EBC-4038-8609-A53D791059A6&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21835242&GUID=E6F96DD9-E0CE-4178-89D4-3ABEC8C54AAE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21844589&GUID=A2BB3A52-8CFA-4FF8-BC8F-C9A2EF282135"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

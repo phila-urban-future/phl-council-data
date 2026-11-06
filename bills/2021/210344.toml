@@ -1,0 +1,29 @@
+committee = "CITY COUNCIL"
+file_created = "2021-04-15"
+file_number = "210344"
+file_year = "2021"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Housing, Neighborhood Development and the Homeless to hold hearings to determine how the City of Philadelphia should best use the one-time opportunity to create permanent solutions to homelessness arising as a result of Philadelphia’s allocation of $42,000,000 through the American Rescue Plan in support of affordable housing and homelessness assistance."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4915412&GUID=29DC8679-C901-4FB3-9823-918F2CA77AB2&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-04-15"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 1

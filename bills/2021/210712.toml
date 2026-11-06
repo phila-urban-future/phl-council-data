@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-09-17"
+file_number = "210712"
+file_year = "2021"
+final_action = "2021-09-23"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Recognizing and honoring the 9-11 DelVal (Delaware Valley Youth Athletic Association) girls on the occasion of them winning the Pennsylvania Little League State Championships in Williamsport, PA."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5142548&GUID=89E48C13-1305-4B9B-A0FB-6A4DBB78A791&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23114999&GUID=DA4136AC-806C-45F2-BB9F-F81B199E0583"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136794&GUID=DE60912A-4050-42EF-A1D6-DE183B6673EE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

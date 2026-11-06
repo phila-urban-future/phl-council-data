@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2021-02-11"
+file_number = "210131"
+file_year = "2021"
+final_action = "2021-02-18"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Calling on President Joseph R. Biden Jr. and the 117th United States Congress to immediately implement President Biden’s plan to end the gun violence epidemic in cities and begin to appropriate the $900 million in funds President Biden pledged to cities with the highest rates of homicides."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4796274&GUID=23D9E259-A0CF-47BD-AF4D-21769290E648&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-18"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-02-11"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 2

@@ -1,0 +1,101 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-06"
+file_number = "210427"
+file_year = "2021"
+final_action = "2021-05-13"
+outcome = "passed"
+prime_sponsor = "gilmore_richardson"
+status = "ADOPTED"
+title = "Urging the Pennsylvania state legislature and Governor Tom Wolf to reject House Bill 972, intended to prohibit transgender athletes from participating in high school and/or collegiate sports according to their gender identity."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4938346&GUID=7228674F-EA29-4589-ABA8-ABBE87E42EF3&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22203446&GUID=088B3F92-83ED-4371-B2C5-F0C6F16E6FE9"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22223115&GUID=87E0B112-53E0-40A4-945C-332C287CCDD0"
+seq = 1
+
+[[roll_calls]]
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22203446&GUID=088B3F92-83ED-4371-B2C5-F0C6F16E6FE9"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7

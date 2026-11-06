@@ -1,0 +1,135 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2021-05-27"
+file_number = "210510"
+file_year = "2021"
+final_action = "2021-06-17"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Amending Chapter 6-200 of The Philadelphia Code, entitled “Preventative Medicine,” by adding a new section offering gift certificates to citizens and property owners of Philadelphia who received vaccinations for COVID-19 in order to incentivize immunizations against the disease; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967768&GUID=24BBF92E-E9B3-4EF1-AF24-72E147AF6535&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-09-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23144990&GUID=A540F096-B710-4789-9459-E5D816EBB927"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22432723&GUID=07EECE76-BBE9-46CE-A88C-84D89B18F53A"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22439557&GUID=A1EB996E-06B5-4B02-BBAE-1F3CB89FB00F"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22458111&GUID=A27D822A-4941-4B62-92C0-095F3FA9A4E2"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22458142&GUID=064DE96D-6852-4CA9-BB34-07C595C03F30"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Public Health and Human Services"
+date = "2021-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22349164&GUID=5DE06FCA-698C-49A2-BD58-40BF31B569AA"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Public Health and Human Services"
+date = "2021-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22398730&GUID=EB1828D0-2488-4F2A-9321-9E6DF5A51E18"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Health and Human Services"
+date = "2021-06-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22398731&GUID=1A144FF0-995C-4A57-B557-258A2018E851"
+seq = 7
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 8
+
+[[code_sections]]
+section_ref = "6-200 - Preventive Medicine"
+src = "legistar"
+title_num = "6"
+
+[[roll_calls]]
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22432723&GUID=07EECE76-BBE9-46CE-A88C-84D89B18F53A"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4

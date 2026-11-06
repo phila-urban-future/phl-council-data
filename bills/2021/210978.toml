@@ -1,0 +1,68 @@
+committee = "CITY COUNCIL"
+file_created = "2021-12-02"
+file_number = "210978"
+file_year = "2021"
+final_action = "2021-12-02"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Calling for public hearings in Council’s Committee on Education to examine the School District’s newly proposed admission process for criteria-based middle and high schools."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5346462&GUID=57B50BD0-070B-43C5-A8E1-4E7ADBF18D31&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Education"
+date = "2021-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23646871&GUID=306FFD92-0CA0-43CB-BAB3-F921E80E632F"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Education"
+date = "2021-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23714290&GUID=509EB860-8D27-4187-9C32-5E047BA5FDCE"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Education"
+date = "2021-12-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23714291&GUID=B30C4F9A-AB84-48AB-8128-E2CA0E94106B"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

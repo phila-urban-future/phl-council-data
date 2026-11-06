@@ -1,0 +1,108 @@
+committee = "Committee on Rules"
+file_created = "2021-09-23"
+file_number = "210744"
+file_year = "2021"
+final_action = "2021-12-09"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Germania Street, Arendell Avenue, Delaware Avenue, and Linden Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5146663&GUID=FBC42DBC-9797-43AA-A157-82E0E254BEAC&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2021
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2022-01-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24089022&GUID=BD10D797-F678-4CE8-84B1-726C03DC22D3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628215&GUID=5FE2CE36-2EFF-4A0A-8815-DED55CB62550"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23413964&GUID=A0DF66F8-B078-452E-8CB4-1D1653D1DA82"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548950&GUID=5DF32270-4FBC-4D94-89B7-6A700E74F822"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23554335&GUID=61896267-DF06-4B0F-AB16-5D3B57FEBC15"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2021-11-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23176950&GUID=8EA8E155-EA1B-46DA-8B47-29FBB48E16AD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2021-11-22"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2021-11-22"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-09-23"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628215&GUID=5FE2CE36-2EFF-4A0A-8815-DED55CB62550"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

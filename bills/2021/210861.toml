@@ -1,0 +1,114 @@
+committee = "Committee on Rules"
+file_created = "2021-10-28"
+file_number = "210861"
+file_year = "2021"
+final_action = "2021-12-09"
+index_terms = ["Zoning Maps"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain portions of land located within an area bounded by Berks Street, Memphis Street, Wilt Street, and Tulip Street, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5198736&GUID=E3F99FEC-F391-4933-B934-A24406FB5080&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2022-01-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=24106184&GUID=2BA68CDB-5331-417A-862F-F4AC2B86E72C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628217&GUID=70974E8C-DA99-49A6-8E9F-128594AEDDFB"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23413966&GUID=D2362301-89B6-4597-8078-2725C5341A5E"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548954&GUID=949ED335-A6A6-4518-9D0C-20E552C4A54A"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548955&GUID=4924958A-73F7-4BCD-93EC-7E07DC3A3AE7"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2021-11-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23436416&GUID=6738434D-453C-4F8F-87E6-A81F7BBA6A4A"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2021-11-22"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2021-11-22"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-10-28"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2021-12-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23628217&GUID=70974E8C-DA99-49A6-8E9F-128594AEDDFB"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 1

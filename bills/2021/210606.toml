@@ -1,0 +1,33 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210606"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "gauthier"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the Third Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991697&GUID=50E79E9B-6EFB-4A17-B00B-307189563412&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471670&GUID=D027A7B5-D388-4FDB-ACDA-55969892DC12"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482321&GUID=09760423-BDD8-4EEC-9A8D-6A16EB03AF24"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0

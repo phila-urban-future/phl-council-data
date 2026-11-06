@@ -1,0 +1,36 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-27"
+file_number = "210521"
+file_year = "2021"
+final_action = "2021-06-10"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Land Bank to dispose of 2216 N. 3rd Street located in the 7th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967779&GUID=0ED006A8-EBEC-4653-A7EE-32CAB50B4104&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22338869&GUID=AA64575F-F27A-4471-B433-22BB87207684"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

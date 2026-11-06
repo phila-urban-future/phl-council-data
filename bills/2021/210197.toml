@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2021-03-04"
+file_number = "210197"
+file_year = "2021"
+final_action = "2021-03-04"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "In honor of Women’s History Month we take this opportunity to renew and Recognize March 10th as Harriet Tubman Day in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4815919&GUID=A3E27836-899A-4892-B512-8A2CCD5D6D19&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-03-04"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-03-04"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 4

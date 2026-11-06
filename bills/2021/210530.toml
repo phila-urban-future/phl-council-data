@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-27"
+file_number = "210530"
+file_year = "2021"
+final_action = "2021-06-10"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and recognizing Theresa Alicea on the occasion of her retirement following 25 years of loyal and dedicated service to the residents of the 175th legislative district."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4967788&GUID=DB92DB43-DB84-481D-A777-FD57DA4A73F4&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22338878&GUID=C3B7F890-8C09-40DD-ADBA-5AAD3E356549"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-05-27"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

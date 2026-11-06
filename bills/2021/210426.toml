@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-05-06"
+file_number = "210426"
+file_year = "2021"
+final_action = "2021-05-13"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Philadelphia Redevelopment Authority to execute and deliver to the Philadelphia Land Bank deeds conveying title to certain properties located in the Fifth Councilmanic District pursuant to the requirements of the Commonwealth Land Bank Act."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4938345&GUID=96654E80-CF1C-4605-BD68-0B13D6FAD7D5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-05-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22203445&GUID=04561B1E-BF4C-4020-AD98-7D88822D83F6"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-05-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22223114&GUID=6031B2F5-89A4-4EE6-99BF-11FEB6FCEB41"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

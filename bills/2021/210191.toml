@@ -1,0 +1,85 @@
+committee = "CITY COUNCIL"
+file_created = "2021-03-04"
+file_number = "210191"
+file_year = "2021"
+outcome = "passed"
+prime_sponsor = "green_derek"
+status = "ADOPTED"
+title = "Authorizing the Committee on Finance to hold hearings regarding the potential of land-value taxation in and for Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4815913&GUID=227BE0FF-FE10-4B68-AB00-3E78429FFB1C&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2021
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2021-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22084657&GUID=DC627855-2E35-4E9B-BFC4-A75C3C563740"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2021-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22155632&GUID=8F3143E9-05B2-475B-BD6E-861E3A0BCFE2"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2021-04-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22155633&GUID=882721FF-E6FF-4ED1-8841-D6E6D1F0431F"
+seq = 2
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-03-04"
+seq = 3
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2021-03-04"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_derek"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Parker"
+member_id = "parker"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Domb"
+member_id = "domb"
+role = "co"
+seq = 6

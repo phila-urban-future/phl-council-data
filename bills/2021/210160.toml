@@ -1,0 +1,121 @@
+committee = "Committee on Appropriations"
+file_created = "2021-02-25"
+file_number = "210160"
+file_year = "2021"
+final_action = "2021-03-18"
+index_terms = ["APPROPRIATIONS"]
+outcome = "passed"
+prime_sponsor = "thomas"
+status = "ENACTED"
+title = "Authorizing transfers in appropriations for Fiscal Year 2021 from the General Fund, the Council to the General Fund, the Managing Director."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4809178&GUID=216CA9E5-2DE8-420F-8ACA-5BD310581A86&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2021
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2021-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21955119&GUID=EAA46FD6-6220-4D41-8758-682D28502E75"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2021-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21835367&GUID=71E98ADF-1F06-46FC-8D87-AED7EC216819"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2021-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21844547&GUID=6D49A1CF-F84E-40D4-8C7C-D68CFC0C8B3A"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21844573&GUID=A30890C7-2BFF-41EC-ADE9-2B34FD520E78"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2021-03-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21844581&GUID=352E3EEF-C8B9-43EF-9BA3-4A85E703D62D"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Appropriations"
+date = "2021-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21728275&GUID=FBB30A7F-A045-44B3-8F31-03D48093EFEF"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Appropriations"
+date = "2021-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21777412&GUID=27318B05-ECA4-4B02-BEFC-64E864F59155"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Appropriations"
+date = "2021-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21777413&GUID=CBDF5C58-B88A-4689-AAE4-5811A7407ECE"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2021-02-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21733311&GUID=F421205D-C4D8-49F8-BEE8-372D07AD6F6C"
+seq = 8
+
+[[roll_calls]]
+date = "2021-03-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=21835367&GUID=71E98ADF-1F06-46FC-8D87-AED7EC216819"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210615"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 2048 Fletcher Street, 2646 Ritter Street, 2658 Ritter Street, 2637 Janney Street, 2639 Janney Street, 2643 Janney Street, 2645 Janney Street and 2649 Janney Street in the First Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991742&GUID=0AEA9B2C-BC5D-480A-A22F-5AD581B79125&Options=Advanced&Search="
+work_kind = "land_disposition"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471679&GUID=47790B39-B9FF-44C4-AAE0-440E0E6E75D7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482331&GUID=AF1B0C6E-949E-43F1-A47C-476CD2BC4157"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 16 (inferred from title)"
+src = "inferred"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

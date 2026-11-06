@@ -1,0 +1,39 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-17"
+file_number = "210594"
+file_year = "2021"
+final_action = "2021-06-24"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house numbers and street addresses as 1807-1833 North Eighth street, 1837-1861 North Eighth street, 720-730 West Berks street (including 1838-1842 North Franklin street), 1826 North Franklin street and 1832 North Franklin street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Berks Senior Living, LP and to take such action as may be necessary to effectuate the redevelop"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=4991619&GUID=16B25D76-5B36-4104-A68D-192496F4519F&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22471659&GUID=B1057947-088B-4B98-863A-AFCF83CEF444"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22482309&GUID=F89B3477-214F-4C6A-82A8-B54D54830E1E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

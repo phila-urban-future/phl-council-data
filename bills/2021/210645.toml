@@ -1,0 +1,63 @@
+committee = "CITY COUNCIL"
+file_created = "2021-06-24"
+file_number = "210645"
+file_year = "2021"
+final_action = "2021-09-17"
+outcome = "passed"
+prime_sponsor = "gym"
+status = "ADOPTED"
+title = "Calling on Mayor James F. Kenney and his administration to work collaboratively with City Council, as well as business, labor, and diverse community stakeholders, to establish a Commission on Tax Equity and Growth, which would examine and assess the City’s tax structure and advance a tax plan that centers racial equity and inclusive growth."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=5007839&GUID=D1AFAED5-22C0-48EC-A0DF-9FEE58DC6892&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2021
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2021-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23039978&GUID=72440440-6972-4B0F-9E8C-66DE3F70EA63"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2021-06-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=22605185&GUID=7CC0ADD9-7503-48B3-91FF-4831D08E86B2"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gym"
+member_id = "gym"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5
