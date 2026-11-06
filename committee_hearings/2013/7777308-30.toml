@@ -6,10 +6,12 @@ listed_date = "2013-06-11"
 members_present = ["goode", "green_bill", "greenlee", "henon", "kenney", "o_brien"]
 transcript_key = "7777308-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7777308?docType=30&FileName=lg061113.pdf"
 
 [[motions]]
 file_numbers = ["130251-A"]
+legistar_action_matched = ["130251-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -48,6 +50,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130251-A"]
+legistar_action_matched = ["130251-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -86,6 +89,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130324"]
+legistar_action_matched = ["130324"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -124,6 +128,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130324"]
+legistar_action_matched = ["130324"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4

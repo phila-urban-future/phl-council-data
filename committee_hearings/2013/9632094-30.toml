@@ -6,11 +6,13 @@ listed_date = "2013-06-04"
 members_present = ["blackwell", "greenlee", "henon", "jones", "kenney", "oh", "squilla"]
 transcript_key = "9632094-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 unresolved_labels = ["THE CLERK x1"]
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9632094?docType=30&FileName=pp060413.pdf"
 
 [[motions]]
 file_numbers = ["130410"]
+legistar_action_matched = ["130410"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -54,6 +56,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130416"]
+legistar_action_matched = ["130416"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2
@@ -97,6 +100,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130419"]
+legistar_action_matched = ["130419"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3
@@ -140,6 +144,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130450"]
+legistar_action_matched = ["130450"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -183,6 +188,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130450"]
+legistar_action_matched = ["130450"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5
@@ -226,6 +232,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130453"]
+legistar_action_matched = ["130453"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 6
@@ -269,6 +276,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130454"]
+legistar_action_matched = ["130454"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7
@@ -312,6 +320,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130460"]
+legistar_action_matched = ["130460"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 8

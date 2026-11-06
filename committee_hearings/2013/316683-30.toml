@@ -6,10 +6,12 @@ listed_date = "2013-09-27"
 members_present = ["greenlee", "henon", "johnson_kenyatta", "oh", "squilla"]
 transcript_key = "316683-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/316683?docType=30&FileName=ss092713.pdf"
 
 [[motions]]
 file_numbers = ["130562"]
+legistar_action_matched = ["130562"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130562"]
+legistar_action_matched = ["130562"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -142,6 +145,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120099"]
+legistar_action_matched = ["120099"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -175,6 +179,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120099"]
+legistar_action_matched = ["120099"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6
@@ -208,6 +213,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130490", "130580", "130581", "130582", "130588"]
+legistar_action_matched = ["130490", "130580", "130581", "130582", "130588"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 7

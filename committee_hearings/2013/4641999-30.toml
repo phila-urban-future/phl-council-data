@@ -6,10 +6,12 @@ listed_date = "2013-11-18"
 members_present = ["bass", "blackwell", "clarke_darrell", "greenlee", "henon", "jones", "o_brien", "oh", "o_neill", "quinones_sanchez", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "4641999-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4641999?docType=30&FileName=wh111813.pdf"
 
 [[motions]]
 file_numbers = ["130691-A"]
+legistar_action_matched = ["130691-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -83,6 +85,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130691-A"]
+legistar_action_matched = ["130691-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -156,6 +159,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130709", "130710", "130711", "130712", "130713"]
+legistar_action_matched = ["130709", "130710", "130711", "130712", "130713"]
 motion = "favorable"
 outcome = "carried"
 seq = 3

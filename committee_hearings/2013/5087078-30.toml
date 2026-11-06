@@ -6,10 +6,12 @@ listed_date = "2013-06-12"
 members_present = ["bass", "goode", "greenlee", "oh", "squilla"]
 transcript_key = "5087078-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5087078?docType=30&FileName=ss061213.pdf"
 
 [[motions]]
 file_numbers = ["130299", "130454"]
+legistar_action_matched = ["130299"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

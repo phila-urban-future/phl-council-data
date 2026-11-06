@@ -6,10 +6,12 @@ listed_date = "2013-04-18"
 members_present = ["blackwell", "green_bill", "greenlee", "henon", "kenney", "oh", "o_neill"]
 transcript_key = "1230197-30"
 transcript_room_committee = "Public Property"
+transcript_room_committee_id = "7779859"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1230197?docType=30&FileName=pp041813.pdf"
 
 [[motions]]
 file_numbers = ["130230"]
+legistar_action_matched = ["130230"]
 motion = "favorable_rule_suspension"
 outcome = "unknown"
 seq = 1

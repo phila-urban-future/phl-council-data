@@ -6,10 +6,12 @@ listed_date = "2013-11-21"
 members_present = ["bass", "henon", "jones", "oh", "quinones_sanchez"]
 transcript_key = "1299581-30"
 transcript_room_committee = "Parks and Recreation"
+transcript_room_committee_id = "7080842"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1299581?docType=30&FileName=pr112113.pdf"
 
 [[motions]]
 file_numbers = ["130660"]
+legistar_action_matched = ["130660"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

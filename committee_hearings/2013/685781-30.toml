@@ -6,6 +6,7 @@ listed_date = "2013-02-19"
 members_present = ["blackwell", "goode", "johnson_kenyatta", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "685781-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/685781?docType=30&FileName=ce021913.pdf"
 
 [[motions]]
@@ -47,6 +48,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["121040", "130012"]
+legistar_action_matched = ["121040", "130012"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 2

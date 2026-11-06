@@ -6,10 +6,12 @@ listed_date = "2013-02-14"
 members_present = ["bass", "blackwell", "clarke_darrell", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "kenney", "oh", "o_neill", "quinones_sanchez", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "1942239-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1942239?docType=30&FileName=wh021413.pdf"
 
 [[motions]]
 file_numbers = ["120033", "120035", "120036", "120037", "120883", "130032", "130033", "130034", "130035", "130036", "130037", "130095"]
+legistar_action_matched = ["120883", "130032", "130033", "130034", "130035", "130036", "130037", "130095"]
 motion = "favorable"
 outcome = "carried"
 seq = 1

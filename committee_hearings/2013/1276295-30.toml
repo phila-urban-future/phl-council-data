@@ -6,10 +6,12 @@ listed_date = "2013-11-07"
 members_present = ["blackwell", "johnson_kenyatta", "jones", "kenney", "o_brien"]
 transcript_key = "1276295-30"
 transcript_room_committee = "Public Safety"
+transcript_room_committee_id = "3251367"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1276295?docType=30&FileName=ps110713.pdf"
 
 [[motions]]
 file_numbers = ["130584"]
+legistar_action_matched = ["130584"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

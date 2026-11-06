@@ -6,10 +6,12 @@ listed_date = "2013-12-11"
 members_present = ["blackwell", "goode", "green_bill", "greenlee", "henon", "johnson_kenyatta", "o_brien", "quinones_sanchez", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "2885742-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2885742?docType=30&FileName=fi121113.pdf"
 
 [[motions]]
 file_numbers = ["130530"]
+legistar_action_matched = ["130530"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -73,6 +75,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["130530"]
+legistar_action_matched = ["130530"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

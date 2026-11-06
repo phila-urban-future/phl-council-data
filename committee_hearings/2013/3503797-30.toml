@@ -6,10 +6,12 @@ listed_date = "2013-05-15"
 members_present = ["greenlee", "jones", "kenney", "tasco"]
 transcript_key = "3503797-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3503797?docType=30&FileName=ph051513.pdf"
 
 [[motions]]
 file_numbers = ["130057"]
+legistar_action_matched = ["130057"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

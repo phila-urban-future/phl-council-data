@@ -6,10 +6,12 @@ listed_date = "2013-11-26"
 members_present = ["greenlee", "henon", "johnson_kenyatta", "oh", "quinones_sanchez"]
 transcript_key = "9374036-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9374036?docType=30&FileName=li112613.pdf"
 
 [[motions]]
 file_numbers = ["130721"]
+legistar_action_matched = ["130721"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130721"]
+legistar_action_matched = ["130721"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -76,6 +79,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130808"]
+legistar_action_matched = ["130808"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -109,6 +113,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130808"]
+legistar_action_matched = ["130808"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -142,6 +147,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120647"]
+legistar_action_matched = ["120647"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -175,6 +181,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120647"]
+legistar_action_matched = ["120647"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 6

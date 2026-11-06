@@ -6,10 +6,12 @@ listed_date = "2013-02-20"
 members_present = ["bass", "goode", "greenlee", "henon", "kenney", "o_brien", "reynolds_brown"]
 transcript_key = "9572881-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9572881?docType=30&FileName=ru022013.pdf"
 
 [[motions]]
 file_numbers = ["130007"]
+legistar_action_matched = ["130007"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

@@ -6,10 +6,12 @@ listed_date = "2013-04-11"
 members_present = ["bass", "clarke_darrell", "henon", "kenney", "o_neill", "quinones_sanchez", "reynolds_brown", "squilla"]
 transcript_key = "4164769-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/4164769?docType=30&FileName=lc041113.pdf"
 
 [[motions]]
 file_numbers = ["130224"]
+legistar_action_matched = ["130224"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -58,6 +60,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["130224"]
+legistar_action_matched = ["130224"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

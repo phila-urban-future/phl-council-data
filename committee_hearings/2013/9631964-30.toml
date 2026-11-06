@@ -6,10 +6,12 @@ listed_date = "2013-02-28"
 members_present = ["bass", "green_bill", "greenlee", "henon", "johnson_kenyatta", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "9631964-30"
 transcript_room_committee = "Streets and Services"
+transcript_room_committee_id = "9785440"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9631964?docType=30&FileName=ss022813.pdf"
 
 [[motions]]
 file_numbers = ["120961", "130003", "130017", "130018", "130019", "130020", "130021", "130022", "130064"]
+legistar_action_matched = ["120961", "130003", "130017", "130018", "130019", "130020", "130021", "130022", "130064"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

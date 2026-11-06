@@ -6,10 +6,12 @@ listed_date = "2013-06-04"
 members_present = ["bass", "goode", "henon", "kenney", "o_neill", "quinones_sanchez", "squilla"]
 transcript_key = "1402446-30"
 transcript_room_committee = "Labor and Civil Service"
+transcript_room_committee_id = "6660975"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/1402446?docType=30&FileName=lc060413.pdf"
 
 [[motions]]
 file_numbers = ["130307"]
+legistar_action_matched = ["130307"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1

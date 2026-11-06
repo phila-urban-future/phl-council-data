@@ -6,10 +6,12 @@ listed_date = "2013-02-13"
 members_present = ["goode", "greenlee", "henon", "kenney"]
 transcript_key = "6738058-30"
 transcript_room_committee = "Law and Government"
+transcript_room_committee_id = "2747678"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/6738058?docType=30&FileName=lg021313.pdf"
 
 [[motions]]
 file_numbers = ["120960"]
+legistar_action_matched = ["120960"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120960"]
+legistar_action_matched = ["120960"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -66,6 +69,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["121002"]
+legistar_action_matched = ["121002"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

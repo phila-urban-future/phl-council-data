@@ -6,10 +6,12 @@ listed_date = "2013-03-18"
 members_present = ["bass", "greenlee", "johnson_kenyatta", "kenney", "tasco"]
 transcript_key = "9615845-30"
 transcript_room_committee = "Public Health"
+transcript_room_committee_id = "6976158"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/9615845?docType=30&FileName=ph031813.pdf"
 
 [[motions]]
 file_numbers = ["120796"]
+legistar_action_matched = ["120796"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -43,6 +45,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120796"]
+legistar_action_matched = ["120796"]
 motion = "favorable_as_amended"
 outcome = "unknown"
 seq = 2

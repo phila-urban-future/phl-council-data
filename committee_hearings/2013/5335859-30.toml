@@ -6,10 +6,12 @@ listed_date = "2013-03-13"
 members_present = ["bass", "goode", "greenlee", "henon", "johnson_kenyatta", "jones", "kenney", "reynolds_brown", "tasco"]
 transcript_key = "5335859-30"
 transcript_room_committee = "Rules"
+transcript_room_committee_id = "5533079"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/5335859?docType=30&FileName=ru031313.pdf"
 
 [[motions]]
 file_numbers = ["130080"]
+legistar_action_matched = ["130080"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130060"]
+legistar_action_matched = ["130060"]
 motion = "amend"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130060"]
+legistar_action_matched = ["130060"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 3
@@ -169,6 +173,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120821"]
+legistar_action_matched = ["120821"]
 motion = "amend"
 outcome = "carried"
 seq = 4
@@ -222,6 +227,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["120821"]
+legistar_action_matched = ["120821"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 5

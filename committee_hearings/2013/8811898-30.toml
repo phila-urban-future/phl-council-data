@@ -6,10 +6,12 @@ listed_date = "2013-06-04"
 members_present = ["blackwell", "goode", "reynolds_brown", "squilla"]
 transcript_key = "8811898-30"
 transcript_room_committee = "Commerce"
+transcript_room_committee_id = "9769260"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/8811898?docType=30&FileName=ce060413.pdf"
 
 [[motions]]
 file_numbers = ["130457"]
+legistar_action_matched = ["130457"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -38,6 +40,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130457"]
+legistar_action_matched = ["130457"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2

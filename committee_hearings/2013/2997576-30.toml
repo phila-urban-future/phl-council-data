@@ -6,10 +6,12 @@ listed_date = "2013-11-14"
 members_present = ["blackwell", "clarke_darrell", "goode", "greenlee", "henon", "jones", "kenney", "o_brien", "oh", "quinones_sanchez", "squilla"]
 transcript_key = "2997576-30"
 transcript_room_committee = "Whole Council"
+transcript_room_committee_id = "7296461"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/2997576?docType=30&FileName=wh1114b3.pdf"
 
 [[motions]]
 file_numbers = ["130688-AA"]
+legistar_action_matched = ["130688-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 1
@@ -73,6 +75,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130688-AA"]
+legistar_action_matched = ["130688-AA"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -136,6 +139,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130685"]
+legistar_action_matched = ["130685"]
 motion = "amend"
 outcome = "carried"
 seq = 3
@@ -199,6 +203,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130685"]
+legistar_action_matched = ["130685"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 4
@@ -262,6 +267,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130698-A"]
+legistar_action_matched = ["130698-A"]
 motion = "amend"
 outcome = "carried"
 seq = 5
@@ -325,6 +331,7 @@ role = "present"
 
 [[motions]]
 file_numbers = ["130698-A"]
+legistar_action_matched = ["130698-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 6

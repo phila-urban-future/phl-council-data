@@ -6,10 +6,12 @@ listed_date = "2013-03-01"
 members_present = ["blackwell", "goode", "green_bill", "greenlee", "johnson_kenyatta", "o_brien", "reynolds_brown", "squilla", "tasco"]
 transcript_key = "3317238-30"
 transcript_room_committee = "Finance"
+transcript_room_committee_id = "1435284"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/3317238?docType=30&FileName=fi030113.pdf"
 
 [[motions]]
 file_numbers = ["120054-A"]
+legistar_action_matched = ["120054-A"]
 motion = "amend"
 outcome = "carried"
 seq = 1
@@ -63,6 +65,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["120054-A"]
+legistar_action_matched = ["120054-A"]
 motion = "favorable_as_amended"
 outcome = "carried"
 seq = 2
@@ -116,6 +119,7 @@ role = "mover"
 
 [[motions]]
 file_numbers = ["121038"]
+legistar_action_matched = ["121038"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 3

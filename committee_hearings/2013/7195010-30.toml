@@ -6,10 +6,12 @@ listed_date = "2013-06-11"
 members_present = ["greenlee", "henon", "o_brien", "quinones_sanchez"]
 transcript_key = "7195010-30"
 transcript_room_committee = "Licenses and Inspections"
+transcript_room_committee_id = "1064186"
 url = "https://www.transcriptroom.org/tr/CAF/DownloadFile/7195010?docType=30&FileName=li061113.pdf"
 
 [[motions]]
 file_numbers = ["130418"]
+legistar_action_matched = ["130418"]
 motion = "favorable_rule_suspension"
 outcome = "carried"
 seq = 1
