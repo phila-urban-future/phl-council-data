@@ -1,0 +1,94 @@
+committee = "CITY COUNCIL"
+file_created = "2012-12-06"
+file_number = "121005"
+file_year = "2012"
+final_action = "2012-12-13"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Urging the Fire Department of Philadelphia to suspend its planned rotation of 293 senior firefighters en masse from all parts of the City, beginning next month. Further deliberation is critical to ensure the success of such a large and abrupt disruption to unit cohesion in fire stations, jeopardizing public safety."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1253140&GUID=18335B0E-CFEA-41E2-8CA9-72DE160D6412&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6528982&GUID=AC2EF8C6-50E4-4A2D-9218-8DA14DBC21C8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534195&GUID=D0D06665-2375-406F-B8A4-D73CDA89F295"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 9
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 10

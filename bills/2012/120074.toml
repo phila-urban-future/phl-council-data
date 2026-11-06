@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-02-02"
+file_number = "120074"
+file_year = "2012"
+final_action = "2012-03-22"
+index_terms = ["PHILADELPHIA MUNICIPAL AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Nancy Winkler to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236046&GUID=26978718-651D-4757-8E7B-DBA6DF781186&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395671&GUID=34FEB861-0A43-47A7-B164-2DFF975593E6"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395499&GUID=1F791A9B-405B-474D-ACDB-C0A352BBCEBE"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395590&GUID=CE4A62F5-E144-4AFC-966B-30419A858C67"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395591&GUID=90289F7B-BC0C-4C7B-9073-D8896FD84541"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395700&GUID=60CF7BD1-CA4A-4315-A09D-2DE8E5B3B6EC"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395337&GUID=CA43A008-F2AE-442D-A279-29C19155D880"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

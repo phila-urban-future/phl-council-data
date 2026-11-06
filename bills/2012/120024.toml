@@ -1,0 +1,122 @@
+committee = "Committee on Rules"
+file_created = "2012-01-26"
+file_number = "120024"
+file_year = "2012"
+final_action = "2012-03-08"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Snyder Avenue, the Delaware River, Pattison Avenue and the Delaware Expressway."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235996&GUID=D088F953-F9E5-4BCC-877C-8EFB93D18606&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2012
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2012-03-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395734&GUID=E6E23B6F-DEB2-40B9-BEE2-16516DB0BEB6"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395464&GUID=8C67E873-7F00-49CC-B1E8-9FF1B0A25AEC"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395483&GUID=E956EC07-A5BF-41D5-8AA1-B80BFF19577B"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395484&GUID=948265E8-3DFA-47E3-9CAA-CFF11346136B"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395490&GUID=4EDA2716-328F-4B7C-8725-A28171EC95A6"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2012-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395296&GUID=C58ED2AA-3086-4897-8985-0DD97305CE53"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2012-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395440&GUID=271C1590-8571-4A48-AADA-B6002DD8CFC0"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2012-02-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395441&GUID=2705F67C-0AAC-4952-B0F3-F567C7447812"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395282&GUID=EF5A6F04-26BA-4F89-B798-1CD9ABDD5E1B"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2012-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395464&GUID=8C67E873-7F00-49CC-B1E8-9FF1B0A25AEC"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1

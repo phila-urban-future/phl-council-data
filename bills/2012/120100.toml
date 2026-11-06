@@ -1,0 +1,70 @@
+committee = "Committee on Finance"
+file_created = "2012-02-16"
+file_number = "120100"
+file_year = "2012"
+index_terms = ["CONDUCT IN PUBLIC PLACES"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = 'Amending Chapter 10-1600 of The Philadelphia Code, entitled "Conduct in Public Places of Assembly; Administrative Adjudication of Violations," by providing for the administrative adjudication of violations, other than by personal appearance, and making certain technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236075&GUID=1FCF0611-6304-49B9-8599-F3EDB80034D7&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396052&GUID=146BD80E-F63B-4C65-B1ED-946A11F58B6A"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396152&GUID=82AD2429-0B5B-4E08-875C-1B9740A16E63"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2012-04-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396153&GUID=B6B6D963-A9A4-44E0-B56B-4A21EF8F8C87"
+seq = 2
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2012-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395413&GUID=AC0D0AF4-8C66-4623-8BC6-4CDB98D68925"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2012-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395445&GUID=D21C8A64-A1EC-4B0B-80CD-D689E4C4E082"
+seq = 4
+
+[[code_sections]]
+section_ref = "10-1600 - Conduct in Public Places of Assembly"
+src = "legistar"
+title_num = "10"
+
+[[code_sections]]
+section_ref = "Administrative Adjudication of Violations"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

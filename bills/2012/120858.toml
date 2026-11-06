@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-10-25"
+file_number = "120858"
+file_year = "2012"
+final_action = "2012-10-25"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Calling for the City Council Committee on Transportation and Public Utilities to hold hearings on the economic opportunities available to the Philadelphia Gas Works resulting from the Marcellus Shale find and other developments in the natural gas industry."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236842&GUID=6FFC0099-5021-49F8-8CF1-C16C829949CD&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424625&GUID=05A6A285-A28A-49C1-BB4A-65B983A6EF58"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424711&GUID=EBEEA2AA-F852-44E4-B91B-0C517EA19B77"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

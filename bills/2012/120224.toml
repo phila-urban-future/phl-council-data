@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-03-15"
+file_number = "120224"
+file_year = "2012"
+final_action = "2012-03-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Also naming the loop located at 33rd and Oxford Streets, currently listed as part of Reservoir Drive, "Tony Langford Way."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236199&GUID=5B11864E-A430-4F1B-B338-402E0CE2CC30&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395726&GUID=C777DBAC-05E6-4133-A35F-3AC761E75F00"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395729&GUID=D0C3D2A5-E30A-49EE-BA12-3D4E340A91D0"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

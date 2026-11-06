@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-02-02"
+file_number = "120059"
+file_year = "2012"
+final_action = "2012-02-09"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ADOPTED"
+title = """Approving the University of Pennsylvania's proposed amendment to its Institutional Development District Master Plan pursuant to Chapter 14-1107(c) of The Philadelphia Code relating to "Zoning and Planning.""""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236031&GUID=D2549EF8-1D2B-48AA-8F85-BCE4512C7FE4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395306&GUID=3B840FA7-54E3-4CDF-A483-CD760EDFBC3F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395324&GUID=942544D5-5CE0-4ACC-AAF3-98336B589B51"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

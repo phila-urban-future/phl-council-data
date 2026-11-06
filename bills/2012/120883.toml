@@ -1,0 +1,63 @@
+committee = "Committee of the Whole"
+file_created = "2012-11-01"
+file_number = "120883"
+file_year = "2012"
+final_action = "2013-02-14"
+index_terms = ["PHILADELPHIA ENERGY AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Confirming the reappointment of Christopher Lewis as a member of the Board of the Philadelphia Energy Authority, to serve in the term ending January 1, 2018."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236871&GUID=D996E689-0D32-41AF-83C7-73F27EADE4F4&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691575&GUID=CE4EA3A3-4C81-4E99-9084-826079DE6518"
+seq = 0
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6691576&GUID=644AD687-AD88-4526-817D-6C81D136F2DE"
+seq = 1
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED - RULES SUSPENDED; CONSIDERATION AT END OF CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696832&GUID=4C271FC9-1178-4142-80F6-B8314CDB8931"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6786353&GUID=6700962D-C02A-4574-8EC3-9EC94A93F88C"
+seq = 3
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6425312&GUID=05563EAC-62F5-4F75-9146-B0D451469581"
+result = "Pass"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

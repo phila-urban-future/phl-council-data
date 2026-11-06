@@ -1,0 +1,171 @@
+committee = "Committee on Finance"
+file_created = "2012-03-01"
+file_number = "120143"
+file_year = "2012"
+final_action = "2013-06-20"
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = """Amending Title 21 of The Philadelphia Code, entitled "Miscellaneous," by requiring the Finance Director to submit to Council, with the Mayor's proposed annual operating budget, an information technology strategic plan, following procedures to be adopted by the Managing Director, all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236118&GUID=87B5F4A2-DD7E-49D4-8F79-E566C324E03C&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2013-09-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7308743&GUID=8EFE2CD7-48CF-4B22-9EA3-F9040D65DB75"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7093427&GUID=07AC19A4-890A-4ED0-AA5B-9649B0BCCCB5"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696910&GUID=B4102C5F-E376-4CAD-A47E-8751D30E0FDF"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696911&GUID=793BDFE6-B850-4D6A-886A-10A3C3D91364"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6786569&GUID=CC32637C-21E4-46E7-A4DB-0A817B2F85B7"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6786570&GUID=7D3274D9-515B-4E83-978F-241DE1B97E7A"
+seq = 5
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2013-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6671701&GUID=E98F19DD-F247-4FB4-866F-C1F644205F5C"
+seq = 6
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2013-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6680178&GUID=4324C269-6C85-4E6F-8220-6DB4F49DCEDB"
+seq = 7
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2013-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6680179&GUID=DE3A46A1-4E07-4260-AA3B-D070056CAD89"
+seq = 8
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee on Finance"
+date = "2013-02-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6680180&GUID=C66E88CE-00DB-4B4F-8CC4-2D4D46AC4E3C"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395526&GUID=AF52130D-AC5F-4300-8409-F905EE3A36A4"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 21 - MISCELLANEOUS"
+src = "legistar"
+title_num = "21"
+
+[[roll_calls]]
+date = "2013-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7093427&GUID=07AC19A4-890A-4ED0-AA5B-9649B0BCCCB5"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 7

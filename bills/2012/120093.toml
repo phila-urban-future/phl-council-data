@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2012-02-09"
+file_number = "120093"
+file_year = "2012"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly, Senate, and Governor Tom Corbett to reject House Bill No. 1523 which could impose heavy financial penalties on municipalities that adopt or enforce reasonable regulations of firearms, and to allow the City of Philadelphia to continue its efforts to regulate firearms for the health, safety and welfare of the City."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236064&GUID=ABDD5521-068C-4197-9E11-86629D65CB2E&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395401&GUID=3E128B69-66F6-4173-BB57-693C5BF53696"
+seq = 0
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2012-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395461&GUID=B8EA546D-824E-4699-961C-ACEAD12E292E"
+seq = 1
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-02-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395373&GUID=C1FE34E4-D580-484D-8330-D2A1417D7CAC"
+result = "Pass"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 4

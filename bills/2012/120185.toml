@@ -1,0 +1,66 @@
+committee = "CITY COUNCIL"
+file_created = "2012-03-08"
+file_number = "120185"
+file_year = "2012"
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = "Calling on the Nutter Administration to negotiate a Fair Contract with AFSCME Municipal Workers Unions."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236160&GUID=AF910697-C6A6-4F1A-8A56-4C01A1255EFC&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395658&GUID=B63419DD-FF87-47AC-8235-F5CD823F1CB5"
+result = "Pass"
+seq = 0
+tally = "17:0"
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395942&GUID=F1FBDAC6-4505-4E6F-8CC9-C27E958DDEE0"
+seq = 1
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395596&GUID=E639A3FD-1E0B-438E-BCF8-E3005E3B75E4"
+result = "Pass"
+seq = 2
+
+[[roll_calls]]
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395658&GUID=B63419DD-FF87-47AC-8235-F5CD823F1CB5"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

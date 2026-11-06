@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-17"
+file_number = "120447"
+file_year = "2012"
+final_action = "2012-05-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Adopting the 2012 Natural Hazard Mitigation Plan as the official hazard mitigation plan of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236423&GUID=BE314725-A853-4351-8D5F-AF50692E0E49&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396749&GUID=3F00DF93-58E9-4BF9-A399-F376D154AB3B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396827&GUID=5374E26C-D490-4E26-8B36-43D8C82D3DE6"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

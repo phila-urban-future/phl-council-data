@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-11-29"
+file_number = "120974"
+file_year = "2012"
+final_action = "2013-01-24"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Leslie Callahan as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1243249&GUID=78EB4E89-3AB6-4806-B42C-EA2FACDDE1F5&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6606898&GUID=000BBB40-54D0-47C3-BB49-4D99B26D0F66"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603461&GUID=62F0C7E7-80DE-46B3-8EE2-A40194B87549"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6460042&GUID=FD4398D1-B3DA-48F8-BD47-3336D757E03C"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534738&GUID=F0CD0A0A-3D4B-490D-B4A8-6012C1AC0827"
+seq = 3
+
+[[actions]]
+action = "WITHOUT RECOMMENDATION"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534739&GUID=93CDF900-FED9-4608-A880-4B0F3CE8D514"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6459548&GUID=914FFAC3-2236-412F-ACC6-4C7675F0D108"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

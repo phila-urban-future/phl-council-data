@@ -1,0 +1,58 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2012-10-25"
+file_number = "120854"
+file_year = "2012"
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 10-700 of The Philadelphia Code, entitled "Refuse and Littering," by revising certain provisions on liability, enforcement and penalties, relating to handbills that litter public places, and making technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236838&GUID=B0AA03ED-DE16-472F-90C9-A6761C4F0C4F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2012-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6443424&GUID=CEA94F6E-2B15-4253-99DF-24B6ABD46A39"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Streets and Services"
+date = "2012-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6461018&GUID=86A62071-8C02-4063-B080-143E9E384B08"
+seq = 1
+
+[[actions]]
+action = "Introduced"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424619&GUID=E200ABBD-B601-4593-ACC0-E98462FA11D7"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "Re-Referred"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6434986&GUID=E06B2DA8-BEF1-4092-AC4F-980A2966D40C"
+seq = 3
+
+[[code_sections]]
+section_ref = "10-700 - Refuse and Littering"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

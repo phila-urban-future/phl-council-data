@@ -1,0 +1,44 @@
+committee = "Committee on Law and Government"
+file_created = "2012-03-15"
+file_number = "120225"
+file_year = "2012"
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = "Proposing an amendment to The Philadelphia Home Rule Charter to establish an independent Police Advisory Commission, and to provide for the Commission's funding, appointment, powers and duties, including, but not limited to, the duty to investigate complaints alleging misconduct by members of the Philadelphia Police Department against members of the public; and providing for the submission of the amendment to the electors of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236200&GUID=3D85CED0-5B56-47F5-80E3-ACFDBC92F945&Options=Advanced&Search="
+work_kind = "procedural"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395698&GUID=B099C03C-5C97-419B-B162-507AD829ADD2"
+result = "Pass"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 3

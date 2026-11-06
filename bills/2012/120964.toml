@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-11-29"
+file_number = "120964"
+file_year = "2012"
+final_action = "2012-12-06"
+index_terms = ["CECIL B. MOORE URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Cecil B. Moore Avenue Urban Renewal Area, identified by house number and street address as 1504 North Carlisle street; authorizing the Redevelopment Authority to execute the redevelopment contract with Temple Nests IV LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1243239&GUID=FED4FDDE-70FE-425E-B5E0-2C90360FDF72&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6454361&GUID=185B6FC2-D184-4CAE-B488-8EDD18CBA057"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6459277&GUID=6D9AD5C4-4A47-4F87-BB50-EE67B3A91C21"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

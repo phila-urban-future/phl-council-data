@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-14"
+file_number = "120596"
+file_year = "2012"
+final_action = "2012-06-21"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1620 North Patton street; authorizing the Redevelopment Authority to execute the redevelopment contract with Jacob Hellman and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236573&GUID=7D2503FA-4577-4D94-927B-19E13CD63ED1&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397720&GUID=B1AD6A0C-7787-49C1-AC9F-75803F2093DE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397839&GUID=84092D5A-62B7-42B8-96E4-BED693CF18A1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

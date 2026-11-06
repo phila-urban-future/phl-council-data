@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-11-29"
+file_number = "120978"
+file_year = "2012"
+final_action = "2013-01-24"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Herbert Wetzel as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1243253&GUID=AE953B43-E5BE-4EE6-815A-1FF36AEC7A5F&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6606902&GUID=C724096C-6516-4A26-B66A-13EE6FF034CC"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603480&GUID=6D58B250-C677-4670-B4DD-C13B1FAAD531"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6460046&GUID=CC87E0DA-2697-4DA0-9762-6C6FF72AC806"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534746&GUID=1EDAFC64-4F96-4ACE-B809-3D66F2645391"
+seq = 3
+
+[[actions]]
+action = "WITHOUT RECOMMENDATION"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534747&GUID=19DB830E-EB53-40BE-BFCC-E1CCC9188F17"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6459544&GUID=7E13BB71-0AC2-447B-9CBF-048D1D206869"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

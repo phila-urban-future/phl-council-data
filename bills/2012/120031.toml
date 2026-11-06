@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2012-01-26"
+file_number = "120031"
+file_year = "2012"
+final_action = "2012-02-02"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Urging the Pennsylvania General Assembly to reject House Bill 2029 as unnecessary and inconsistent with our core constitutional principles, and affirming that the Council of the City of Philadelphia welcomes all religious beliefs, traditions and heritages, and has full confidence in the U.S. Constitution and the laws of the state of Pennsylvania and does not entertain any concern that any foreign or religious law offers a threat to the law of the land."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236003&GUID=2F3AFC2B-17C1-4BDC-B082-D6B009876F45&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395259&GUID=5A7C02B4-5F4E-470E-80E6-1A1090A45B10"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395225&GUID=4154A610-0335-4E25-969F-16EE8959E3B1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2

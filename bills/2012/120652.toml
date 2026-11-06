@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2012-09-13"
+file_number = "120652"
+file_year = "2012"
+index_terms = ["TAXES"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," to increase the penalties due on certain delinquent taxes; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236636&GUID=AA0CBE83-F39A-4293-94DC-611B8FD996B0&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-09-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398257&GUID=04288212-82F3-44C3-9EE4-75A5BD46DB06"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

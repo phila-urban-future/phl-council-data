@@ -1,0 +1,147 @@
+committee = "Committee on Finance"
+file_created = "2012-01-26"
+file_number = "120007"
+file_year = "2012"
+final_action = "2012-03-22"
+index_terms = ["TAXES"]
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = 'Amending Chapters 19-2600, 19-1500, and 19-2800 of The Philadelphia Code, entitled, respectively, "Business Privilege Taxes," "Wage and Net Profits Tax," and "Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits," by providing certain exclusions and revising certain definitions, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235979&GUID=7A35E973-0A66-4478-9A00-26A002C04A86&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2012-04-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396013&GUID=133F3E95-8605-42AA-90F2-93C62310C3AC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395681&GUID=AB572332-D147-4EBD-9873-A956AE297AE8"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395702&GUID=0F711790-5613-423D-B33D-AF1859B27F02"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395703&GUID=D5A6A98A-76F0-4CB3-AFEA-A0929675FD4C"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395713&GUID=09F846BD-1634-4752-9C11-7BEE01301647"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395478&GUID=5BB70573-EF34-4F66-8987-F19F9F57425C"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395579&GUID=5D26726A-6784-4951-913C-950F97219B10"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2012-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395580&GUID=3AFBE5B7-A63F-4062-B086-540E4739D664"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2012-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395581&GUID=42DBAD17-CC8F-4C29-881E-53CFA5A3F2D6"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395222&GUID=202BB50E-D58D-48FA-B8D5-93A8FCFD507C"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "19-1500 - Wage and Net Profits Tax, 19-2600 - Business Privilege Tax, 19-2800 - Pennsylvania Intergovernmental Cooperation Authority Tax on Wages and Net Profits"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395681&GUID=AB572332-D147-4EBD-9873-A956AE297AE8"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Nays"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 4

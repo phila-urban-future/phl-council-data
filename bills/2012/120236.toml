@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-03-22"
+file_number = "120236"
+file_year = "2012"
+final_action = "2012-03-29"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Calling upon the Pennsylvania Senate to pass House Bill 1682, without amendment, and further calling upon the Governor to immediately sign it into law."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236211&GUID=258E2249-0241-4E36-BC75-D6F951FFC377&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395742&GUID=7C3AC2D7-31E5-4A4E-A7E8-4E19691BC7DC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395829&GUID=AFABF3FD-1AD3-4FEA-BBD4-4D324CF28B50"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

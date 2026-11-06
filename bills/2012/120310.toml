@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-04-19"
+file_number = "120310"
+file_year = "2012"
+final_action = "2012-05-03"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = 'Amending Resolution No. 120001, which provides Rules for the Government of the Council of the City of Philadelphia, by revising the definition of "privileged resolutions" to include resolutions authorizing one or more committees of Council to hold hearings, so that such resolutions will be considered on the day of introduction following public comment; by requiring the circulation of certain resolutions to members of Council prior to the Council session at which they are introduced; and by making other conforming amendments.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236286&GUID=35B21C5A-B688-4FB7-A5BC-CB50111EE1EB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396138&GUID=A2690214-7163-40F6-A457-A999757E5EA9"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396203&GUID=B6EDA663-B51C-41DB-BB3B-038D32978E9B"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

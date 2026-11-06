@@ -1,0 +1,114 @@
+committee = "CITY COUNCIL"
+file_created = "2012-04-12"
+file_number = "120286"
+file_year = "2012"
+final_action = "2012-04-19"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = """Urging the Pennsylvania General Assembly to repeal its expansion of the "Castle Doctrine" law, Pennsylvania's version of "Stand Your Ground" legislation, before someone in Pennsylvania experiences the loss and anguish of a preventable death."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236261&GUID=AF2A2676-CA66-473B-8C0F-F46D3DBCB886&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396025&GUID=BACE3BE7-5F41-4B66-BDDC-7DC616EFF58C"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396098&GUID=6FB056E4-B1B8-4B8D-B3DD-1227D19D58A2"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2012-04-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396025&GUID=BACE3BE7-5F41-4B66-BDDC-7DC616EFF58C"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Nays"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 9

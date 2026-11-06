@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-17"
+file_number = "120445"
+file_year = "2012"
+final_action = "2012-05-17"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring legendary bassist Stanley Clarke, innovator of jazz music, for his unbridled passion and dedication to his art, his contribution to the advances in music, and his commitment to the Philadelphia Community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236421&GUID=B61A5731-1312-4235-A518-A7B8BD75B9A2&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396830&GUID=5AC34CEC-AEB3-4C86-8BE0-BC5A391D43FD"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396839&GUID=A5E927B5-2EC3-4B7C-A045-CB071587E03E"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5

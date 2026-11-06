@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2012-01-26"
+file_number = "120016"
+file_year = "2012"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," and Title 16 of The Philadelphia Code, entitled "Public Property," to provide for a comprehensive plan for the placement of advertising on municipal property, and to further authorize contracts and concessions for the placement and management of advertisements on municipal property, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235988&GUID=644CDC18-03FB-406C-BFF1-9D701A9FF3DD&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395279&GUID=F6B71259-C470-4793-887C-87702BAB2EA6"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING, Title 16 - PUBLIC PROPERTY"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

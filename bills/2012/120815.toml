@@ -1,0 +1,41 @@
+committee = "Committee on Law and Government"
+file_created = "2012-10-18"
+file_number = "120815"
+file_year = "2012"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Chapter 19-3100 by requiring the filing and enforcement of judgments for delinquent taxes in any jurisdiction in the United States where the judgment debtor has assets and requiring the submission of an annual report, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236799&GUID=E087F102-2F94-4C2D-8572-2D60240CB1AB&Options=Advanced&Search="
+work_kind = "other_substantive"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398879&GUID=FFEE6C80-A9BB-4224-97B7-04534FB2E253"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-3100 - Attorney Fees in Collection Matters"
+src = "legistar"
+title_num = "19"
+
+[[code_sections]]
+section_ref = "Retention of Private Attorneys"
+src = "legistar"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

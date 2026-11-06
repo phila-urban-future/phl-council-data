@@ -1,0 +1,57 @@
+committee = "Committee on Streets and Services"
+file_created = "2012-05-24"
+file_number = "120488"
+file_year = "2012"
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Title 11 of The Philadelphia Code, entitled "Streets," by enacting a new Section, requiring the street address to be displayed upon the curb of certain properties, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236464&GUID=FA34B01E-27EC-4940-A01F-AC85C57C9837&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Streets and Services"
+date = "2012-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6443401&GUID=B1437857-BB26-4766-BC8F-A158A870A6D5"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Streets and Services"
+date = "2012-12-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6461017&GUID=25C2A19A-2489-4606-96E9-CBCE1BB2117A"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397014&GUID=34A75780-0978-4449-8488-82A23FCDE5E5"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 11 - STREETS"
+src = "legistar"
+title_num = "11"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

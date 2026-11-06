@@ -1,0 +1,184 @@
+committee = "Committee on Finance"
+file_created = "2012-01-26"
+file_number = "120009"
+file_year = "2012"
+final_action = "2012-11-01"
+index_terms = ["CONTRACTS AND PROCUREMENT"]
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ENACTED"
+title = 'Amending Title 17 of The Philadelphia Code, entitled "Contracts and Procurement," by adding a new Chapter, entitled "First Source Jobs Policy," requiring the creation of a registry of City residents for the purpose of employment referral and further requiring that Beneficiaries of certain City Financial Assistance use such registry as the first source for all hiring related to any new, entry-level job created as a result of such Financial Assistance, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235981&GUID=F6BAEB93-F249-4D87-9685-443FB8EEACCF&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2012-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6432695&GUID=DDC2DCF6-C9BF-4743-AC0C-0899811744E0"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6399242&GUID=C4301F9F-1B2B-423C-9833-53E39243128B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424612&GUID=C36699EC-1E9E-40DB-A36C-506C6E698A22"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424613&GUID=B3567681-669B-4E90-B4BF-39FE1F01FA76"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-10-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6424618&GUID=D9C01562-E1A8-49D7-BE8D-D138D527EE54"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398817&GUID=BFC32E58-4710-475D-BDC5-6E19C200C1AB"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2012-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398818&GUID=2DA578CF-C32B-462A-8792-74AD18DD7ABC"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398567&GUID=E137EDF0-24CC-452F-98C3-B1B1A88B7D61"
+seq = 7
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398665&GUID=64563555-1CC1-46B5-95E9-1117C077CA1B"
+seq = 8
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2012-10-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398666&GUID=8AEE6214-EC07-4AF1-B024-7AA1589A4E56"
+seq = 9
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395220&GUID=1E9E8B10-FDBA-459A-9D2B-45ECF796EFE0"
+result = "Pass"
+seq = 10
+
+[[code_sections]]
+section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
+src = "legistar"
+title_num = "17"
+
+[[roll_calls]]
+date = "2012-11-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6399242&GUID=C4301F9F-1B2B-423C-9833-53E39243128B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 8
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 9

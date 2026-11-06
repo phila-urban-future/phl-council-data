@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2012-01-26"
+file_number = "120015"
+file_year = "2012"
+final_action = "2012-05-24"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = """To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Broad Street, Master Street, Carlisle Street, and Thompson Street; and amending Section 14-305 of The Philadelphia Code, entitled "'C-4' Commercial and 'C-5' Commercial District"; all under certain terms and conditions."""
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235987&GUID=CEF7F8A4-08BC-4B97-93CF-0CD64D55261A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2012
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2012-06-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397451&GUID=716F2805-8B7E-4234-BB48-1595BE821E31"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396743&GUID=D40B6630-0AC2-4139-8F35-577B50F52A28"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396077&GUID=0A51EB5D-4D41-499C-9AEF-39C7A1F54FA6"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396078&GUID=B0015242-9E04-4DAB-8BA9-C8BF9FB0801F"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-04-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396084&GUID=BDFC164E-EFE5-4B9D-BC8A-32F2ED7BAA81"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2012-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395557&GUID=EF7C3620-69A1-4FC8-8887-A33E04EE19D5"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2012-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395848&GUID=E5238CFE-3AC4-4A0F-8143-001331B49DAA"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2012-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395849&GUID=B3C01F6A-DB51-4A1C-83C6-D91700493963"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2012-03-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395850&GUID=00D3D4EC-BC7F-41C7-91B4-D5F4BB5606C3"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395280&GUID=9BAFAE4C-60D1-404F-8B95-7A25E51F8E68"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = '14-305 - "C-4" Commercial and "C-5" Commercial Districts, Title 14 - ZONING AND PLANNING'
+src = "legistar"
+title_num = "14"
+
+[[roll_calls]]
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396743&GUID=D40B6630-0AC2-4139-8F35-577B50F52A28"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

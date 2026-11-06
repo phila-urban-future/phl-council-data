@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-14"
+file_number = "120607"
+file_year = "2012"
+final_action = "2012-06-14"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Locust Street between 12th and 13th Streets as "Barbara Gittings Way."'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236584&GUID=D00553E2-D147-48CC-9D85-2DE72FB5E3AE&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397828&GUID=416CA710-B77A-4474-A2CE-050F0535E385"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397865&GUID=84633DB6-4061-4006-9AD0-BF5B77A1D09C"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-14"
+file_number = "120601"
+file_year = "2012"
+final_action = "2012-06-21"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Calling upon the United States Congress to defend democracy from the undue influence of corporations by passing and sending to the states for ratification a constitutional amendment which overturns the Supreme Court's ruling in Citizens United v. Federal Election Commission and establishes that only human beings, not corporations, are endowed with constitutional rights, and that money is not speech so that regulating political contributions and spending is not equivalent to limiting political speech and calling upon the Pennsylvania General Assembly to adopt a similar resolution."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236578&GUID=8DA7108C-69AD-4B1E-AD36-90C8968094B1&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397715&GUID=B6DB5EE9-B9D6-4560-B0DC-1451D57D01BD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397834&GUID=3C5B9146-E7F7-4E8A-86EB-21E1C97B1AF1"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 3

@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-21"
+file_number = "120627"
+file_year = "2012"
+final_action = "2012-06-21"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring the late historian Dr. Edward Robinson (1918 - 2012) for his unbridled passion and dedication to the study of African Ancestry, his many lessons on culture, anthropology, and heritage, and his commitment to the Philadelphia community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236604&GUID=027119CD-E1C4-4C9C-9DBE-F825E4505D3A&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398067&GUID=83CEA8A5-AE4B-4943-8CB4-EAED549367E5"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398081&GUID=2B85B1C4-6862-4C96-B520-DA1AEFAC229B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 3

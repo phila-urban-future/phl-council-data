@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-14"
+file_number = "120608"
+file_year = "2012"
+final_action = "2012-06-21"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Nominating 25 individuals for consideration by the Mayor as appointees to the Commission on Parks and Recreation."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236585&GUID=0C8A39C6-764B-4CFF-8644-5410D6A49703&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397723&GUID=9F8BA322-6784-42C2-9CF9-14933A79D41D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397827&GUID=FD4FBDA2-CB89-454E-9278-BEF7678FDAD0"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

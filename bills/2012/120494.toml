@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-24"
+file_number = "120494"
+file_year = "2012"
+final_action = "2012-05-31"
+index_terms = ["BREWERYTOWN URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Brewerytown Urban Renewal Area, identified by house numbers and street addresses as 1237 North Thirty-first street, 1239 North Thirty-first street, 3010 Baltz street, 3011 Baltz street, 3014 Baltz street and 3007 West Stiles street; authorizing the Redevelopment Authority to execute the redevelopment contract with Steph-Sin Development LLC and to take such action as may be necessary to effectuate the redevelopment contract and d"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236470&GUID=BDBC7AF4-222F-4522-9544-0B276372B842&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396881&GUID=DEB7EB32-AF18-4B86-9209-1B49DA55D12A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396905&GUID=B0EBE95F-7CD8-421D-A906-4EBE915232F8"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "Committee on Licenses and Inspections"
+file_created = "2012-01-26"
+file_number = "120017"
+file_year = "2012"
+index_terms = ["SIGNS"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = 'Amending Chapter 10-1200 of The Philadelphia Code, entitled "Posting of Signs," by allowing the posting of temporary signs on utility poles and streetlights in certain permitted areas and in accordance with certain requirements, adding definitions, providing for penalties and making certain technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1235989&GUID=3CE014D7-4EEB-4948-AC5A-94156DF29C19&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395278&GUID=17682E84-CA80-423A-9467-8F4EDA461000"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-1200 - Posting of Temporary Signs"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 1

@@ -1,0 +1,37 @@
+committee = "Committee on Finance"
+file_created = "2012-05-10"
+file_number = "120385"
+file_year = "2012"
+outcome = "died"
+prime_sponsor = "blackwell"
+status = "LAPSED"
+title = 'Amending Title 20 of The Philadelphia Code, entitled "Officers and Employees," by allowing persons offered employment with the City to enter into payment agreements for debts owed to the City or City agencies without a down payment, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236360&GUID=10DD1EDA-D90C-4E17-A05A-9491D6693E11&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396557&GUID=890C7E89-1A45-49CA-8DD7-585168A169F0"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 20 - OFFICERS AND EMPLOYEES"
+src = "legistar"
+title_num = "20"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

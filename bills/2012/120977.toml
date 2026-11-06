@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-11-29"
+file_number = "120977"
+file_year = "2012"
+final_action = "2013-01-24"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Vernell Tate as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1243252&GUID=E311BC53-7EB6-4865-B097-43079F8B91D2&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6606901&GUID=40181FA5-3DB8-42A7-A4B3-539A8328334B"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603479&GUID=5608C541-8A86-48CF-A124-6077AE951D22"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6460045&GUID=E0455574-4A48-40A6-A93E-C6A30A6515F6"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534744&GUID=6E855D7B-0248-4A89-846F-4783D8A6FF91"
+seq = 3
+
+[[actions]]
+action = "WITHOUT RECOMMENDATION"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534745&GUID=C0E782C0-779A-4112-8C87-6BA3379CC0CE"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6459545&GUID=699D3ABB-272F-4562-943A-29A4E89128A1"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

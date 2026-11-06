@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-07"
+file_number = "120575"
+file_year = "2012"
+final_action = "2012-06-14"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Amending Resolution No. 120001, as amended, which provides Rules for the Government of the Council of the City of Philadelphia, by revising the procedures for Council's consideration of bills that authorize the City to acquire, convey or lease to a third party any interest in real estate that includes park or recreation land or facilities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236552&GUID=F63D957E-D982-4B60-BF9D-9D234A3D9518&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397421&GUID=73728C15-5180-44B3-8D79-0CC30B898F6A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397569&GUID=72BBDCB1-85EC-4CED-A96F-59CB11B782AC"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

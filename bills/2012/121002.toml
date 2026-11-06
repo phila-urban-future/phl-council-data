@@ -1,0 +1,116 @@
+committee = "CITY COUNCIL"
+file_created = "2012-12-06"
+file_number = "121002"
+file_year = "2012"
+final_action = "2013-02-21"
+index_terms = ["ANIMALS"]
+outcome = "passed"
+prime_sponsor = "greenlee"
+status = "ENACTED"
+title = 'Amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," to provide for the licensing of certain horses, to provide for requirements with respect to keeping certain horses, and to further provide for penalties and enforcement, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1253109&GUID=CC16F641-EBC0-4A51-9200-92130DABA23D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6780122&GUID=A7A3F0DB-40E9-4A09-AB11-CF3E65788269"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6694688&GUID=CCCD8A87-BBB0-4108-95D0-A8B2C8B5D391"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696916&GUID=1BC5D20D-B472-4483-B063-B2C256ADF078"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6696917&GUID=F0E2D29D-AC3E-4F79-B8F9-EE0D2299CB73"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-02-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6697133&GUID=1A3ACA79-2AFC-449A-9EE5-8D71E90FC0F4"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Law and Government"
+date = "2013-02-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6670204&GUID=776BDB75-3F1B-4F14-B483-EDE459661C03"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Law and Government"
+date = "2013-02-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6686975&GUID=841A52B0-7CA1-4E5A-A7A6-CBDD27D34957"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Law and Government"
+date = "2013-02-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6686976&GUID=31CCC04B-5CAA-4293-9DDF-40075895F780"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534192&GUID=1258C3D1-FB7F-4FA7-8C1A-FDA6F5066FDD"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "10-100 - Animals, Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"
+src = "legistar"
+title_num = "10"
+
+[[roll_calls]]
+date = "2013-02-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6694688&GUID=CCCD8A87-BBB0-4108-95D0-A8B2C8B5D391"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "prime"
+seq = 0

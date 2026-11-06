@@ -1,0 +1,110 @@
+committee = "Committee of the Whole"
+file_created = "2012-05-10"
+file_number = "120394"
+file_year = "2012"
+final_action = "2012-06-07"
+index_terms = ["AGREEMENTS"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "Authorizing the Streets Commissioner to enter into a multi-year agreement with Waste Management of Pennsylvania, Inc. for the receipt, transfer, and disposal of municipal solid waste, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236369&GUID=6BCF72D3-A4FE-4E69-B182-25017AD8DB45&Options=Advanced&Search="
+work_kind = "contract"
+year = 2012
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2012-06-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398115&GUID=21EB3B80-2306-4931-95C4-D25EAE0F8B2C"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397102&GUID=25891A58-A02B-4593-80B9-08F044A2E48B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397173&GUID=6FA6D9B2-7EAE-45CC-87BB-528DC669BC6D"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397174&GUID=76686CAA-56FB-427F-A386-92C121406FC2"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396765&GUID=EFCCE590-DB54-481B-9A98-E7DD00DAA124"
+seq = 4
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396980&GUID=26D74132-9002-48E7-8370-F3747F8ED83F"
+seq = 5
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2012-05-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396981&GUID=F3486DE8-1409-4F72-910E-2D9F84242741"
+seq = 6
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396552&GUID=C54F962B-DD6D-4DE1-8F3A-C302F26ECB56"
+result = "Pass"
+seq = 7
+
+[[roll_calls]]
+date = "2012-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397102&GUID=25891A58-A02B-4593-80B9-08F044A2E48B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

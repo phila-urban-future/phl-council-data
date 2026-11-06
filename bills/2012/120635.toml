@@ -1,0 +1,39 @@
+committee = "Committee on Rules"
+file_created = "2012-06-28"
+file_number = "120635"
+file_year = "2012"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "jones"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Parkside Avenue, 50th Street (Extended), Merion Avenue, 52nd Street, Columbia Avenue, and 51st Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236612&GUID=A4415FD0-3681-4A2F-88B7-5BAA7F2B597D&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2012
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6858656&GUID=9E741BA3-1CF8-4F9D-8F8B-DA92580891AE"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-06-28"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398161&GUID=30C203F1-2A41-41B0-AB46-314ABA2A49D3"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0

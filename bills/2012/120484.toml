@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2012-05-24"
+file_number = "120484"
+file_year = "2012"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning and Planning," by revising the definition of the pending ordinance doctrine; amending certain procedures and requirements relating to Civic Design Review; amending certain provisions and requirements relating to stream buffers; amending and modifying parking requirements in certain districts and by making certain technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236460&GUID=2A8FCFC0-7357-4DD8-83FA-FDA96CCF60E8&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397002&GUID=C0D32A6E-9500-4E37-B11D-047415A8BE2D"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 - ZONING AND PLANNING"
+src = "legistar"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

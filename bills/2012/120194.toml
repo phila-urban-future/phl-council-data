@@ -1,0 +1,70 @@
+committee = "CITY COUNCIL"
+file_created = "2012-03-08"
+file_number = "120194"
+file_year = "2012"
+final_action = "2012-03-15"
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Authorizing Council's Committee on Public Safety to investigate and hold hearings on the impact of prioritizing prison space in secure facilities for violent offenders and offenders with illegal guns as a means of decreasing serious crimes while examining the efficiency and effectiveness of alternative means of housing non-violent and low risk offenders."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236169&GUID=70026179-76A0-4BC5-B85D-C2F4AE750984&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395549&GUID=22E22826-8DD6-47CB-AFAB-D0BFA0D85E6A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-03-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395614&GUID=B544B238-8F36-48FD-95C4-19FB153425A9"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 6

@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-02-02"
+file_number = "120075"
+file_year = "2012"
+final_action = "2012-03-22"
+index_terms = ["PHILADELPHIA MUNICIPAL AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Emily Bittenbender to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236047&GUID=E9CB05FD-9BCE-4292-8593-D559002F2C7A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395670&GUID=BEF2FAA3-4410-47D1-9E46-D14CFC4FFCFF"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395498&GUID=4D43E1C9-73E3-4F03-BB41-50FB2C9BA324"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395592&GUID=708E1840-DDC6-485C-A06B-7F1ABD21E585"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395593&GUID=F80F262F-CCAB-4887-BB98-8C8A5D58B859"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395699&GUID=5A3CBEE7-6E4D-44D2-ABD4-C87F36A8E2C0"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-02-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395336&GUID=58112155-3259-4C4C-9EEE-38F45E9081E2"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

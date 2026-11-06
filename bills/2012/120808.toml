@@ -1,0 +1,109 @@
+committee = "CITY COUNCIL"
+file_created = "2012-10-11"
+file_number = "120808"
+file_year = "2012"
+final_action = "2012-10-18"
+index_terms = ["FUND FOR PHILADELPHIA"]
+outcome = "passed"
+prime_sponsor = "oh"
+status = "ADOPTED"
+title = "Authorizing The Establishment Of A Fund For Philadelphia City Council As A Nonprofit Corporation Under The Laws Of The Commonwealth Of Pennsylvania And That It Seek Tax-Exempt Status Under Section 501(c)(3) Of The United States Internal Revenue Code."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236792&GUID=E9E8FA80-8E32-4823-A6A5-2DB50BF476C6&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398638&GUID=284A7F60-479F-4845-A7D4-7655886BFACB"
+result = "Pass"
+seq = 0
+tally = "16:1"
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398683&GUID=EB51293F-60CC-4747-942B-B2B868EAAEC9"
+result = "Pass"
+seq = 1
+
+[[roll_calls]]
+date = "2012-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398638&GUID=284A7F60-479F-4845-A7D4-7655886BFACB"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Nays"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 7
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "co"
+seq = 8

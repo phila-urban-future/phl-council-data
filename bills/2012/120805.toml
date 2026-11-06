@@ -1,0 +1,35 @@
+committee = "CITY COUNCIL"
+file_created = "2012-10-11"
+file_number = "120805"
+file_year = "2012"
+final_action = "2012-10-18"
+index_terms = ["RESPONSIBLE BANKING COMMITTEE"]
+outcome = "passed"
+prime_sponsor = "goode"
+status = "ADOPTED"
+title = 'Appointing a five (5) person committee entitled the "Responsible Banking Review Committee" pursuant to §19-201 of The Philadelphia Code.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236789&GUID=7104FCA9-C140-49FE-B5A2-1251D8A4A4B7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398639&GUID=D2736B5F-A3E7-44B9-B674-6BA98B839542"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398673&GUID=E947F542-2059-40D4-BF43-95FEAB1C1EAD"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "prime"
+seq = 0

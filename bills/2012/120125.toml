@@ -1,0 +1,45 @@
+committee = "Committee on Public Safety"
+file_created = "2012-02-16"
+file_number = "120125"
+file_year = "2012"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing City Council's Committee on Public Safety to hold hearings to investigate the quality of life as it pertains to personal safety and security for residents of public housing in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236100&GUID=A4822FF7-4B19-43DE-999E-437DC4320A11&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2012
+
+[[actions]]
+action = "ADOPTED & REFERRED"
+body = "CITY COUNCIL"
+date = "2012-03-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395384&GUID=F0A5665F-0C54-48D4-B505-C41FC7D1CE82"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-02-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395429&GUID=7F224E95-D2CC-4002-9F9C-DB531C62ADAA"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 2

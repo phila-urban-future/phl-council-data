@@ -1,0 +1,127 @@
+committee = "Committee on Finance"
+file_created = "2012-10-18"
+file_number = "120822"
+file_year = "2012"
+final_action = "2013-04-04"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by changing the interest rate and penalty rate for unpaid taxes; and by making clarifying amendments concerning the suspension or tolling of various statutes of limitations; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236806&GUID=443B102B-E12D-410A-A536-10BD6D59F4EC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-04-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6887203&GUID=C8DBE1D6-74C2-4884-B096-8F3E22A866DF"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6849066&GUID=DCFD4839-B1B5-4700-98F7-FED701D9D499"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534976&GUID=3A8BC4BA-6C3C-47B2-BCAA-488EA33E8C54"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534977&GUID=AD3D6704-83E9-4318-A174-DA7059105128"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6595639&GUID=E201049D-05CC-46A0-BF72-A77C3FBA2538"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6438228&GUID=510DEA60-4ED7-4182-80D9-8B0960480CB4"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6454717&GUID=D9740810-E466-4EC9-9928-18F0E7BE329F"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2012-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6454718&GUID=4E01154B-5388-42DF-805F-E2BD24FE3967"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2012-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6454719&GUID=5C48D7F9-7018-4208-A502-1140E67F50D6"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-10-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398886&GUID=E5270A61-80CF-42A3-8188-7652F57951A6"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2013-04-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6849066&GUID=DCFD4839-B1B5-4700-98F7-FED701D9D499"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1

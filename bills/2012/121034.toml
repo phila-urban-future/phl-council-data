@@ -1,0 +1,46 @@
+committee = "Committee on Rules"
+file_created = "2012-12-13"
+file_number = "121034"
+file_year = "2012"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "WITHDRAWN WHILE IN COMMITTEE"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Miller Street, Madison Street, Belgrade Street and Allegheny Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1264335&GUID=99EB5C72-DF14-4901-9637-619DE1FA0746&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2012
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2013-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6616727&GUID=ACB0FF47-BEBA-4BD3-94B7-A2E16EE54471"
+seq = 0
+
+[[actions]]
+action = "WITHDRAWN"
+body = "Committee on Rules"
+date = "2013-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6726515&GUID=8D6FFABB-B36B-453C-8A9A-4A46BACE2311"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603168&GUID=86A4532B-C6E5-4F1D-AD87-44D4BDAB0A4B"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

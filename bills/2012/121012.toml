@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2012-12-06"
+file_number = "121012"
+file_year = "2012"
+final_action = "2012-12-06"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Recognizing Alejandro Garcia Padilla, Carmen Yullin Cruz Soto, and the Popular Democratic Party of Puerto Rico on its stunning Election Day victories."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1253147&GUID=E65952C5-99A7-4F00-ADA4-58929BB98D55&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534378&GUID=3F59CD5B-1BAB-4D96-9B2A-3D52327EC82D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-12-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534579&GUID=364D9E77-98F2-4A4E-9FAB-2A16EB726E83"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 3

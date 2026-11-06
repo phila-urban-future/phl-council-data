@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-14"
+file_number = "120597"
+file_year = "2012"
+final_action = "2012-06-21"
+index_terms = ["REDEVELOPMENT AUTHORITY", "SOUTHWEST TEMPLE URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Southwest Temple Urban Renewal Area, designated as Parcel Nos. 26 and 27 and also sometimes identified by house numbers and street addresses for Parcel No. 26 as 1221-1233 North Hutchinson street and for Parcel No. 27 as 1224-1238 Rear North Ninth street; authorizing the Redevelopment Authority to execute the redevelopment contract with 9th Street Marketplace, LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236574&GUID=8169C265-A8E5-48D0-9353-F09A17433521&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397719&GUID=E69E5DA9-D183-4402-B094-418B01259D16"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397838&GUID=54F4FDFE-FB38-487D-B5D4-AC9FEE32B412"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

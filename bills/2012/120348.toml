@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-03"
+file_number = "120348"
+file_year = "2012"
+final_action = "2012-05-10"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1709-1711 Olive street; authorizing the Redevelopment Authority to execute the redevelopment contract with Kevin Redding and Whitney Redding and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236324&GUID=B0F31C70-6974-4825-82DA-EC806A3EF6EF&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396295&GUID=FA9D3E20-DE4F-4221-AC79-D3A1DDA401CF"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396333&GUID=8A8725F1-AAE6-4045-80FB-5C40BA3AFDDB"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

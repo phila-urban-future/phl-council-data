@@ -1,0 +1,158 @@
+committee = "Committee on Finance"
+file_created = "2012-05-24"
+file_number = "120489"
+file_year = "2012"
+final_action = "2012-06-21"
+index_terms = ["ADMINISTRATIVE ADJUDICATION OF PARKING VIOLATIONS"]
+outcome = "died"
+prime_sponsor = "squilla"
+status = "VETOED"
+title = 'Amending Chapter 12-2800 of The Philadelphia Code, entitled "Administrative Adjudication of Parking Violations," by providing for an additional fee to be added to the cost of each parking ticket, under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236465&GUID=E66EBC8D-C291-4EB7-912E-5CA0AD00A1A6&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "VETOED"
+body = "MAYOR"
+date = "2012-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398201&GUID=65D8DF43-CCB2-4786-9FBE-033AE666AE8B"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397763&GUID=1ED461F0-F3B9-4727-A623-0EF27948CB89"
+result = "Pass"
+seq = 1
+tally = "16:1"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397878&GUID=1015E4C9-0A78-442E-B02C-EDDAE29C00BC"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397884&GUID=337F11CD-11BD-40A8-98C8-575E33F5851B"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397969&GUID=90836085-3B36-4704-89D3-0B09FD0C8CA0"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397082&GUID=8D6F1F5C-09AE-40AF-8FBD-EF9ED2193135"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397504&GUID=6C866FC3-3A1C-4EC3-BB57-CBB9D5F517F8"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397505&GUID=B54453A4-F952-4860-A1FA-9D788C5026E4"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397016&GUID=1832513D-722E-419D-8789-D8D6D119570A"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "12-2800 - Administrative Adjudication of Parking Violations"
+src = "legistar"
+title_num = "12"
+
+[[roll_calls]]
+date = "2012-06-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397763&GUID=1ED461F0-F3B9-4727-A623-0EF27948CB89"
+tally = "16:1"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Nays"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 6
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 7

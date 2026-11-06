@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-24"
+file_number = "120499"
+file_year = "2012"
+final_action = "2012-05-31"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ADOPTED"
+title = 'Approving the sale by the Philadelphia Authority for Industrial Development of 6975 Norwitch Drive, in the Eastwick Urban Renewal Area - Stage "B" Industrial, containing approximately seven tenths of an acre, to SDA Car Rental LLC.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236475&GUID=DFA21C00-7840-432B-B571-F23997BE791E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396878&GUID=B57AAF87-534C-4D70-BFDB-F61C16455AC3"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397008&GUID=8FF53C97-815F-4AE8-BF1F-5D00855CDF03"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

@@ -1,0 +1,66 @@
+committee = "CITY COUNCIL"
+file_created = "2012-06-07"
+file_number = "120568"
+file_year = "2012"
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = "Authorizing the Committee on Labor and Civil Service to hold public hearings reviewing past and ongoing external evaluations of the Philadelphia Fire Department's management, operations, structure, system performance and service, with a particular focus on determining if adequate safety controls were in place during the warehouse fire of April 9, 2012."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236545&GUID=4F68B3B9-25CD-424D-ADBE-A848FB76198A&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2012
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Labor and Civil Service"
+date = "2012-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398457&GUID=7DD89D55-C22F-4FDE-B034-3BC8C4AA8FDE"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Labor and Civil Service"
+date = "2012-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398651&GUID=BF48B5F2-FC80-428C-B220-494ECC09FEBB"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Labor and Civil Service"
+date = "2012-10-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398652&GUID=8133A8B4-C81F-4849-9C45-E08827900D9A"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397560&GUID=95BFF6D1-EC06-4C98-AA9B-45EA52CCD816"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397577&GUID=3A95128E-5D65-4578-A372-177F86DDE83E"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 2

@@ -1,0 +1,96 @@
+committee = "Committee on Finance"
+file_created = "2012-05-24"
+file_number = "120485"
+file_year = "2012"
+index_terms = ["LICENSES"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes and Collections," by providing for the inclusion of notices regarding Housing Inspection License requirements in certain City tax and utility bills, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236461&GUID=EAEEB4E1-137A-457D-93CC-6914D5A9907F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2012
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2014-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8109731&GUID=876F567A-B9B9-4853-B8A7-49D704C55E41"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ORDER THE BILL PLACED ON NEXT WEEK'S SUSPENSION CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8160779&GUID=0BB12211-13AC-4730-8CA0-98BCF95804A0"
+seq = 1
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397885&GUID=065C8C2C-7BAF-4E64-921C-2D5056985906"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397886&GUID=9E957D2C-37FC-4789-91F0-2F939DEC6DE1"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2012-06-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397970&GUID=7253C589-A00B-4081-B870-E57EBEEA2A52"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397081&GUID=5FEF1BE7-50F9-47D0-9C7A-677AA3050100"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397502&GUID=EB1AD212-DC32-46FF-8704-2FBF695EDC5A"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2012-06-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397503&GUID=A50B6BE4-A670-448F-A79D-DD78B8EE2A12"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6397001&GUID=1229D02A-8B51-4763-9A72-6B9C20A84635"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,116 @@
+committee = "Committee on Rules"
+file_created = "2012-12-13"
+file_number = "121033"
+file_year = "2012"
+final_action = "2013-02-07"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Grant Avenue, Lavender Street, Primrose Road, Holyoke Road, and Academy Road."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1264334&GUID=0BC2F6A3-0E56-4B48-94D4-0F11E844BD51&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2013
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2013-02-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7041170&GUID=26FFD20F-C4AF-48E1-A5B0-6B628137B57D"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2013-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674302&GUID=10CFAD08-E0C8-4E26-8185-21D4C3B7C9FF"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674298&GUID=BEC3DA21-2C59-4419-8A5F-DBD98CFF64EF"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2013-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674303&GUID=E77E45D2-C185-4CE8-902D-3E4FFBEA835C"
+seq = 3
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2013-01-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674304&GUID=5778DE8D-AAAA-4B50-8EB4-EAFF2135F274"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2013-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6616728&GUID=0C0002CB-A182-4A60-BA48-9DAD552F5CBA"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2013-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674299&GUID=94AC1E1A-74AF-4B1D-999C-8DA06C900635"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2013-01-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674300&GUID=C9B42200-92C5-41BC-BAEF-E385E382530E"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603169&GUID=B62CCDDE-168A-4C84-9EDA-AAFCDB0890C0"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2013-02-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6674302&GUID=10CFAD08-E0C8-4E26-8185-21D4C3B7C9FF"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+green_bill = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

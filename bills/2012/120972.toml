@@ -1,0 +1,69 @@
+committee = "Committee of the Whole"
+file_created = "2012-11-29"
+file_number = "120972"
+file_year = "2012"
+final_action = "2013-01-24"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the appointment of Joan Markman, Esq. as a member of the Board of Commissioners of the Philadelphia Housing Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1243247&GUID=85C37B43-8BD1-4493-A899-C2840B49620D&Options=Advanced&Search="
+work_kind = "appointment"
+year = 2013
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2013-01-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6606896&GUID=5D758065-1C51-4F26-88D5-450A409F3C97"
+seq = 0
+
+[[actions]]
+action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
+body = "CITY COUNCIL"
+date = "2012-12-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6603463&GUID=18089375-793D-44FA-966A-9A26CD5171F8"
+seq = 1
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6460040&GUID=C617F20A-5D47-4F78-B144-E662E8184F24"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534686&GUID=5E2A179F-003C-46A3-A359-BBB37D3A21D5"
+seq = 3
+
+[[actions]]
+action = "WITHOUT RECOMMENDATION"
+body = "Committee of the Whole"
+date = "2012-12-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6534701&GUID=AA3F2956-DF0D-4CE2-94C1-FB3B6EADEACA"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2012-11-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6459534&GUID=0D59017C-3F89-41E3-B665-5516AB44C66F"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

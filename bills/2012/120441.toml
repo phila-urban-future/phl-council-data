@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-17"
+file_number = "120441"
+file_year = "2012"
+final_action = "2012-05-24"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 1815 North Gratz street; authorizing the Redevelopment Authority to execute the redevelopment contract with Habitat for Humanity Philadelphia, Inc. and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236417&GUID=3B4B95AB-5BF3-49DE-889C-6B39C90F8397&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396750&GUID=1FAC53C1-CDDA-43A7-9E1D-4D3E044E8FDC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396812&GUID=263D4F9F-B94D-4BAF-B126-194A01405005"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

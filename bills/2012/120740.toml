@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2012-09-20"
+file_number = "120740"
+file_year = "2012"
+final_action = "2012-09-27"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Supporting the Commonwealth Court decision which found Act 13 unconstitutional because it removes from local governments the ability to meaningfully legislate in a manner that protects the health, safety, and welfare of its citizens by addressing localized concerns to oil and gas development and violates both the Pennsylvania and U.S. Constitutions, creating a zoning scheme that supersedes the protections local officials are sworn to uphold; as well as the health, safety and welfare of its residents that local officials must protect."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236724&GUID=5433A52F-2AB0-423D-8907-94D23C90D783&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-09-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398329&GUID=9D4F19BD-D462-4ED7-AC4B-D18184FD8A79"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-09-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6398412&GUID=6FFC621D-51F5-4216-B8FB-0E99495F34B0"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

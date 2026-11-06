@@ -1,0 +1,64 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-17"
+file_number = "120446"
+file_year = "2012"
+final_action = "2012-05-17"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Recognizing and honoring the officers of the Philadelphia Police Force and declaring Thursday, May 17th, 2012, "Law Enforcement Appreciation Day," in Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236422&GUID=6B17BD42-F5FE-4770-9032-96AECF9AF914&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396829&GUID=E61B5BAA-B583-4507-8691-A4830697034D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396843&GUID=C2591CBF-7516-4CB0-A11C-17C762EE8BEE"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 5

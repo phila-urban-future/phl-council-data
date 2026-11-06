@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2012-03-15"
+file_number = "120221"
+file_year = "2012"
+final_action = "2012-03-15"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Honoring and Congratulating The Reverend Canon Thomas Wilson Stearly Logan, Sr. for over 73 years of devoted service to the Episcopal Church, and on the great occasion of his 100th Birthday."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236196&GUID=C13257EE-FB1C-44F2-B67C-6418B69C6561&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395725&GUID=1A22246A-0632-4437-A596-CCA81DB2B989"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-03-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395730&GUID=2E89A1D4-63E4-4BE6-9E97-2247A4ED5820"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 2

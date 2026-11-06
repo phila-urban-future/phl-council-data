@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2012-05-24"
+file_number = "120497"
+file_year = "2012"
+final_action = "2012-05-31"
+index_terms = ["REDEVELOPMENT AUTHORITY", "STRAWBERRY MANSION UBRAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract and disposition supplement of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Strawberry Mansion Urban Renewal Area, designated as Parcel No. 17 and also sometimes identified by house number and street address as 3127-3129 West Cumberland street; authorizing the Redevelopment Authority to execute the redevelopment contract with Church of the Living God-Strawberry Mansion, Inc. and to take such action as may be necessary to effectuate the redevelopment contract and disposition supplement."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236473&GUID=4ADF1C8C-9830-44EF-857C-0027C541831E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-05-31"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396879&GUID=1C20A82B-C468-4056-8D7F-7F5E713529B7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-05-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6396902&GUID=92DF0074-9B1E-48FC-9A22-1D91B51922BA"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

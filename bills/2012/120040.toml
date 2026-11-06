@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2012-01-26"
+file_number = "120040"
+file_year = "2012"
+final_action = "2012-01-26"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Acknowledging January 2012, as "National Mentoring Month" on their 11th Anniversary, and proclaiming January 26, 2012 as "Thank Your Mentor Day" -here in Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1236012&GUID=8C7D8DF8-E331-4C75-B1B5-DF261581356C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2012
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395274&GUID=C03F92A8-A2F6-41D5-8BC4-889149FE42D1"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2012-01-26"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=6395289&GUID=59AC6AE9-24D3-41CA-B14E-D4A3D49F5976"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 4
