@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-04-24"
+file_number = "140369"
+file_year = "2014"
+final_action = "2014-04-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and recognizing Jennifer Leary, on behalf of Red Paw Emergency Relief Team for her work with community residents with their pet needs after residents have experienced life altering situations."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1737650&GUID=CB308621-2E37-45A0-A8F8-3DB107BF9C72&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8300794&GUID=EB95B579-9F12-47EC-8D36-5E2AD78CA23D"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8317806&GUID=EB568DD8-2992-46A0-9DBC-D68EFD21AE32"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

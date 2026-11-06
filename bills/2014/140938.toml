@@ -1,0 +1,44 @@
+committee = "Committee on Commerce & Economic Development"
+file_created = "2014-11-20"
+file_number = "140938"
+file_year = "2014"
+index_terms = ["JOB CREATION TAX CREDIT"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = 'Amending Chapter 19-2600 of The Philadelphia Code, entitled "Business Income and Receipts Taxes," to revise the Credit for New Job Creation by increasing the credit for the creation of jobs by certain manufacturers; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2071809&GUID=62921CA4-43EB-4F72-8F5F-0B839D103813&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9209289&GUID=3F243A88-EBDB-487B-A982-215AB40F0F53"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-2600 - Business Income and Reciepts Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2

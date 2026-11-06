@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2014-05-08"
+file_number = "140410"
+file_year = "2014"
+final_action = "2014-06-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 18th Street, Wood Street, 19th Street, and Vine Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1748408&GUID=33C381A4-046A-4E15-AD80-4FF3B763EB92&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8545663&GUID=FEF943D0-0337-41CE-B632-A847490820BF"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516080&GUID=7556D967-947F-4F6A-992C-C1A0CF0DDF43"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516532&GUID=C78E3A96-BE39-4E0C-9207-67260CB61F7D"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516558&GUID=AF6F8B97-7167-46BE-9928-0FBFB6AA786B"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8518728&GUID=D89B7E3D-8E5D-46B5-AFD2-36E0A2534F97"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8423289&GUID=BD9BD6F1-24B6-4303-B9EA-5F9CBAC3E48C"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499029&GUID=D8403867-09A0-42A7-A825-99652884DC6F"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499030&GUID=10A2D189-EAE3-474D-92B7-9725D0E90954"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499031&GUID=543BB344-EAFC-4982-9498-F3E7E9FBEEE1"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8414901&GUID=8F2DA320-9F51-47D9-BC90-92620514B51B"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516080&GUID=7556D967-947F-4F6A-992C-C1A0CF0DDF43"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

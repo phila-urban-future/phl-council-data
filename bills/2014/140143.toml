@@ -1,0 +1,36 @@
+committee = "Committee on the Environment"
+file_created = "2014-03-06"
+file_number = "140143"
+file_year = "2014"
+index_terms = ["BUILDING CODE", "PROPERTY MAINTENANCE CODE"]
+outcome = "died"
+prime_sponsor = "reynolds_brown"
+status = "LAPSED"
+title = 'Amending Title 4 of The Philadelphia Code, entitled "The Philadelphia Building Construction and Occupancy Code," by amending Subcode "PM", entitled The Philadelphia Property Maintenance Code, by requiring the registration of placement of solar panels on roofs, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1678199&GUID=1F2F15B6-3FAD-4CF2-AE0B-2DE792725E03&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8082766&GUID=2576BE7C-4639-4319-99C9-50A5EC143B77"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = 'SUBCODE "PM" - (THE PHILADELPHIA PROPERTY MAINTENANCE CODE)'
+src = "legistar"
+
+[[code_sections]]
+section_ref = "Title 4 - THE PHILADELPHIA BUILDING CONSTRUCTION AND OCCUPANCY CODE"
+src = "legistar"
+title_num = "4"
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0

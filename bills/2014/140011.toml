@@ -1,0 +1,38 @@
+committee = "Committee on Public Health and Human Services"
+file_created = "2014-01-23"
+file_number = "140011"
+file_year = "2014"
+index_terms = ["ELECTRONIC CIGARETTES"]
+outcome = "died"
+prime_sponsor = "green_bill"
+status = "LAPSED"
+title = 'Amending Chapter 10-600 of The Philadelphia Code, entitled "Public Places - Prohibited Conduct," by prohibiting the use of electronic-cigarettes in public places and in the workplace, and providing for penalties, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1638639&GUID=088F511A-2E05-4155-A37A-27597800703A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7935903&GUID=C1894A30-7A72-4F6F-A77E-355F96B3A523"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "10-600 - Public Places-Prohibited Conduct"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

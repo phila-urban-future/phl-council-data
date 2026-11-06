@@ -1,0 +1,53 @@
+committee = "Committee on Finance"
+file_created = "2014-03-27"
+file_number = "140238"
+file_year = "2014"
+index_terms = ["TAXES"]
+outcome = "died"
+prime_sponsor = "oh"
+status = "LAPSED"
+title = 'Amending Title 19 of The Philadelphia Code, entitled "Finance, Taxes And Collections," to provide for automatic transfer of delinquent taxes and fees to a qualified third party law firm or collection agency; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1689382&GUID=4BC29CA5-F9EF-4E47-893E-A64225A10076&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9208214&GUID=B1925C55-C77F-499B-8A7B-409B263B05BF"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9225669&GUID=FEDFD363-9ACC-4625-A420-E6BF62CE3197"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9225670&GUID=BCAD2AAB-F4B2-4EDF-A214-71ED0D17FC24"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8142976&GUID=AD670F79-3237-4919-AE2F-96CBEF3A412E"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "prime"
+seq = 0

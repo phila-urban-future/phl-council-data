@@ -1,0 +1,145 @@
+committee = "Committee on Finance"
+file_created = "2014-10-23"
+file_number = "140828"
+file_year = "2014"
+final_action = "2014-12-11"
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'Amending Chapter 19-3900 of The Philadelphia Code, entitled "Tax Exemptions for Longtime Owner-Occupants of Residential Properties," by extending the deadline to apply for the exemption authorized by this Chapter on behalf of certain property owners who were eligible for the exemption in the first year that it was available, but who missed the deadline to apply; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1947900&GUID=C420DD5D-35EF-4718-AB4E-BD9AE2F1FA89&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9351879&GUID=FF7E71CB-B4BB-4F7C-BBD3-ABDB1C4552A7"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248888&GUID=DA9342EF-0431-4D01-8500-7633E14F03F8"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9328105&GUID=AABD3E69-C43B-44F0-A6EA-4B807B69F190"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9328106&GUID=B7959FAD-2E00-4067-BC11-8095D226E052"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9330056&GUID=BE348035-D115-42E3-A3D6-E162B965E052"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9208216&GUID=F1129886-B77A-4745-A6C3-B56978413FC5"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9225673&GUID=FB47DD0B-5E5D-47CE-900D-D91E8FC6B3DA"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2014-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9225674&GUID=415E02A7-E5C7-4BE1-8C11-6CD9BA3E6392"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9120799&GUID=3B377498-CF27-40E2-8A26-445F27C8E788"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "19-3900 - Realty Use an Occupancy Tax"
+src = "legistar"
+title_num = "19"
+
+[[roll_calls]]
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248888&GUID=DA9342EF-0431-4D01-8500-7633E14F03F8"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 5

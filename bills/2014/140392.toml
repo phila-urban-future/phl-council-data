@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-01"
+file_number = "140392"
+file_year = "2014"
+final_action = "2014-05-08"
+index_terms = ["PHILADELPHIA HOUSING AUTHORITY", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the Agreement of Agency Designation pursuant to the Redevelopment Cooperation Law between the Philadelphia Redevelopment Authority and the Philadelphia Housing Authority for the purpose of considering the acquisition of property by the Philadelphia Housing Authority to support its Blumberg Project."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1744618&GUID=E1E7E8BA-13D3-4013-88AE-5BBEF9DD43BD&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-05-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8312513&GUID=15EB427E-13AC-4844-B94B-3CCEECCD9DD7"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8327471&GUID=02E522FD-037A-490F-A226-B923146E89FD"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

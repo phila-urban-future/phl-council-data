@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-01-23"
+file_number = "140030"
+file_year = "2014"
+final_action = "2014-01-23"
+outcome = "passed"
+prime_sponsor = "green_bill"
+status = "ADOPTED"
+title = "A Resolution honoring the accomplishments of Holy Family University President Sister Francesca Onley."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1638875&GUID=F0E3352B-F583-4A0E-86B5-9933BCE74A9E&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7935901&GUID=AE8153EC-F855-4892-9D4F-A668BD2DC76C"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7945377&GUID=4CD68822-6EEB-4FD4-BECD-A3D145B88C5F"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Green"
+member_id = "green_bill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 2

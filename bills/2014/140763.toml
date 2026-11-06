@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-02"
+file_number = "140763"
+file_year = "2014"
+final_action = "2014-10-09"
+index_terms = ["REDEVELOPMENT AUTHORITY", "VACANT PROPERTY"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority, without consideration, deeds conveying conditional fee simple title to certain City-owned lots or pieces of ground with the buildings and improvements thereon, situate in the Seventh, Sixteenth, Nineteenth and Forty-third Wards of the City of Philadelphia, pursuant to Chapter 16-400 of The Philadelphia Code and authorizing the Philadelphia Redevelopment Authority to dispose of such properties for rehabilitation and/or improvements in accordance with the terms of Chapter l6-400 of"
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1935672&GUID=E3E12140-5BA5-4091-A30D-D109609DB246&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9005053&GUID=63ECB2D6-101E-4C24-A609-6BDA28F9BE8C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9015844&GUID=DBF127A9-2256-473C-AD44-9AC350C0DE74"
+result = "Pass"
+seq = 1
+
+[[code_sections]]
+section_ref = "16-400 - Vacant and Surplus Properties"
+src = "legistar"
+title_num = "16"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0

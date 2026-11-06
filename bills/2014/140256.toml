@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-27"
+file_number = "140256"
+file_year = "2014"
+final_action = "2014-03-27"
+outcome = "passed"
+prime_sponsor = "bass"
+status = "ADOPTED"
+title = "Recognizing and honoring the achievements of the 2013-14 Martin Luther King High School Boys' Basketball Team."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1689491&GUID=C948B761-6CE9-4F39-8F68-99F94A238737&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8143189&GUID=E6310592-CAB5-4809-BC81-FF89AC920497"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8149458&GUID=650BD9AD-B7DB-4CE2-A357-6A7C10F33BEF"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1

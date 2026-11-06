@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-01-30"
+file_number = "140066"
+file_year = "2014"
+final_action = "2014-01-30"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Honoring and recognizing Ricardeau Scutt, business owner in the 4th Councilmanic district, for his hard work and success which proves the American Dream is still achievable when immigrants are given an opportunity at success."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1653945&GUID=A34C81A8-858A-4B0C-8005-91EB92DCA656&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7962384&GUID=D166D741-3C8F-496E-87EE-8CDBA7C939BB"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11320864&GUID=7C73927C-1B5E-4DC6-812D-C429F85532A0"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 1

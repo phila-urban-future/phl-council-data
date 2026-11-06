@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-06"
+file_number = "140157"
+file_year = "2014"
+final_action = "2014-03-13"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Recognizing and honoring the partnership between the Salvation Army and Walmart to support a peer mentoring program in North Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1678242&GUID=8C35931A-F35F-4046-B307-E715909B3132&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8069097&GUID=EB6D6545-37A2-4263-B823-42AD0D9D691B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8082768&GUID=713E8D2B-95D8-44E1-A440-4F8D6C221935"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

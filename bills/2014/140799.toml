@@ -1,0 +1,128 @@
+committee = "Committee on Rules"
+file_created = "2014-10-16"
+file_number = "140799"
+file_year = "2014"
+final_action = "2014-11-20"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 25th Street, North College Avenue, West College Avenue, Girard Avenue, 31st Street, Master Street, 32nd Street, Jefferson Street, 31st Street, and Oxford Avenue."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1943988&GUID=75C7D0CB-1C3E-4DF8-97E6-CB312DEE14C1&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-12-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9319330&GUID=0435F1E5-F967-414C-B5B9-C9D20FA21732"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9181606&GUID=94FAF063-C736-4FD8-A246-CFE55778547A"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9186674&GUID=59A84DB9-0E83-4C0C-98DC-8CCD928ABAC6"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9186675&GUID=4C51D7CF-A3D0-4418-AD4C-87C24D5938AC"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9186794&GUID=75E075E1-8598-4114-8490-C3EFBB2BF62C"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9059600&GUID=25916514-8B25-4B55-9D58-D62FA1988396"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9148174&GUID=AE8C3F0D-6260-426E-B975-14B168035388"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9148175&GUID=369F149F-D8FD-4BBF-969B-F7175D025530"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-11-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9148176&GUID=C7742C3C-70D6-40FF-AA9D-3DB8F59EA977"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068656&GUID=F4E1FBC6-5DE2-4253-8B03-9FAA5F570593"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9181606&GUID=94FAF063-C736-4FD8-A246-CFE55778547A"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

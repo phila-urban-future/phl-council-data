@@ -1,0 +1,55 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-22"
+file_number = "140500"
+file_year = "2014"
+index_terms = ["TAXES"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Authorizing the Committee on Finance to conduct hearings concerning the collection of delinquent taxes owed to the City of Philadelphia and the use of third-party collection agencies."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1801884&GUID=26BCA4D6-AE90-423A-BE8A-69D28E6D9FAE&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Finance"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9135241&GUID=FA8818DD-5FFD-427F-B2A1-81591D43999E"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Finance"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9164138&GUID=26806477-9B42-46ED-B502-C1BED2CEC35E"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Finance"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9164139&GUID=C05774BB-7216-4ABC-A2C1-AC9B24500912"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8469244&GUID=61A6D2E9-ED4F-4456-8A9C-3B6FCC66CFEC"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8469288&GUID=C7A60B23-1FD0-4077-9E84-99627DFC0FFC"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

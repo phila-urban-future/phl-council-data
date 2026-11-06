@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-30"
+file_number = "140871"
+file_year = "2014"
+final_action = "2014-10-30"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = 'Proclaiming November 14, 2014 through November 22, 2014 as "State of Young Philly Week" in Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1988547&GUID=1B95275B-3F00-46E5-A7EB-06D6044A9FFF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9132482&GUID=67B54534-969E-42BC-B924-FF3217845328"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9132510&GUID=90F69833-5D06-4526-94BF-B768106395D9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Oh"
+member_id = "oh"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 3

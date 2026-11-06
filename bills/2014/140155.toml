@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-06"
+file_number = "140155"
+file_year = "2014"
+final_action = "2014-03-13"
+index_terms = ["CECIL B. MOORE URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Cecil B. Moore Avenue Urban Renewal Area, identified by house numbers and street addresses as 1725-1727 Cecil B. Moore avenue and 1735 Cecil B. Moore avenue; authorizing the Redevelopment Authority to execute the redevelopment contract with HMZ One LLC and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1678240&GUID=D7AB7540-77A2-4D0A-9B15-E8E3ACB57B04&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8069090&GUID=8CA79BB3-FA15-4309-896E-D7332FB0F074"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8082770&GUID=8088486A-FF70-4EEA-B2EC-F65C53E7FBCA"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

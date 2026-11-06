@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-11-13"
+file_number = "140913"
+file_year = "2014"
+final_action = "2014-11-20"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = """Supporting the clients and their lawyers, the Public Interest Law Center of Philadelphia and the Education Law Center - Pennsylvania, in their suit to enforce Pennsylvania's constitutional guarantee of "a thorough and efficient system of public education," and urging the Pennsylvania General Assembly to provide a fair and predictable formula funded by adequate revenues that reflects the Commonwealth's values."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2016362&GUID=EA817C84-00E0-452A-BD57-A22E145F0478&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9181515&GUID=E8614F0F-41A0-4560-BA60-518D3B33052D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9195757&GUID=42D7B2DB-09C9-49DD-9521-46CEAFD4D3F5"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

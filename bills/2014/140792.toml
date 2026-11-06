@@ -1,0 +1,70 @@
+committee = "Committee of the Whole"
+file_created = "2014-10-09"
+file_number = "140792"
+file_year = "2014"
+final_action = "2014-12-04"
+index_terms = ["PHILADELPHIA MUNICIPAL AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Appointing Michelle Lai to the Board of Directors of the Philadelphia Municipal Authority."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1940292&GUID=E4002660-6E5D-4C1B-942C-1F551828D3B7&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9204113&GUID=B6D9F982-3AD1-450E-80AE-7D8167D662DA"
+seq = 0
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9157975&GUID=711076FB-69FE-4154-B276-0D7AE4280A9D"
+seq = 1
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9198256&GUID=D5414BF5-7BB0-470C-A7DE-68430839A047"
+seq = 2
+
+[[actions]]
+action = "REPORTED FAVORABLY"
+body = "Committee of the Whole"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9198257&GUID=68ECBD73-7383-4217-B14E-C06B4657B948"
+seq = 3
+
+[[actions]]
+action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
+body = "CITY COUNCIL"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9245563&GUID=6123A20C-2F68-4875-8DFC-50511D2124F3"
+result = "Pass"
+seq = 4
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9036040&GUID=4508B9B8-1737-4017-89AF-6CA473213F5F"
+result = "Pass"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

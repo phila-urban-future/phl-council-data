@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-12-04"
+file_number = "140991"
+file_year = "2014"
+final_action = "2014-12-11"
+index_terms = ["PHILADELPHIA LAND BANK"]
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Appointing Jennifer Kates, Courtney Voss, Herb Wetzel, Anjali Chainani, and Angel Rodriquez to the Board of Directors of the Philadelphia Land Bank."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2079181&GUID=BA86CDD4-2B44-4D2C-BCCC-E6BB331499DC&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248836&GUID=F3DDD123-12D8-4EC2-BD27-E28FA159D926"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9319394&GUID=4DDFD98F-1E51-4F9A-9580-34F798B11885"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-06-05"
+file_number = "140541"
+file_year = "2014"
+final_action = "2014-06-12"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = """Supporting the Environmental Protection Agencies' and the Army Corps of Engineers' proposed definition of "Waters of the United States" under the Clean Water Act to help enhance the protection of our nation's public health and aquatic resources, and increase the Clean Water Act's program predictability and consistency by increasing clarity as to the scope of "Waters of the United States" protected under the Act."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1811036&GUID=E8DE0AC5-EDF5-4CC2-BF98-F0629F8EE9B8&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516017&GUID=E18DA1A3-6E50-4524-BE65-0167633496B4"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8529119&GUID=7CEB154D-7F86-49E9-A284-4F0FD00B186C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+committee = "CITY COUNCIL"
+file_created = "2014-02-06"
+file_number = "140078"
+file_year = "2014"
+index_terms = ["SIDEWALK SALES", "VENDORS"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Title 9 of The Philadelphia Code, by amending Section 9-203 relating to Street Vendors and Section 9-205 relating to Sidewalk Sales by prohibiting street and sidewalk vending in certain portions of the 8th Ward; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1657865&GUID=9C8BA265-8B6A-41CD-B818-60C02906FB83&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-02-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7984706&GUID=E5034503-2CAB-4B08-8870-8A3C3D8D1054"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-203 - Street Vendors, 9-205 - Sidewalk Sales, Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

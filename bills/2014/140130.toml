@@ -1,0 +1,37 @@
+committee = "CITY COUNCIL"
+file_created = "2014-02-27"
+file_number = "140130"
+file_year = "2014"
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = "Amending Title 9 of The Philadelphia Code, by amending Section 9-212 relating to newsstands by prohibiting newsstands in the area bounded by Spring Garden Street, Broad Street, Callowhill Street, and 16th Street; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1673664&GUID=F70728A7-9F1F-4FC0-B0A4-309BAC6BED86&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8060003&GUID=96097265-ECFD-47C7-9FB2-9010B470D24F"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "9-212 - Newsstands, Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"
+src = "legistar"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

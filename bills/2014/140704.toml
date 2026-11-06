@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-09-18"
+file_number = "140704"
+file_year = "2014"
+final_action = "2014-09-25"
+outcome = "passed"
+prime_sponsor = "reynolds_brown"
+status = "ADOPTED"
+title = "Calling on the Pennsylvania Department of Education and the Pennsylvania Secretary of Education to thoroughly investigate any and all allegations of curriculum deficiencies reported within the School District of Philadelphia that have been properly filed and received by the Secretary."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1910284&GUID=E5263DAE-938F-42B1-A5FE-3F5FC1FC4EC9&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8941806&GUID=FB7069DE-DF46-4B88-87A2-4B0F666E3F05"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-09-18"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8950192&GUID=764F59F8-4C82-4A05-8577-40FA751F074F"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

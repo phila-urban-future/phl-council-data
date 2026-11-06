@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-22"
+file_number = "140498"
+file_year = "2014"
+final_action = "2014-06-05"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the conveyance of a certain property from the Philadelphia Redevelopment Authority to the City of Philadelphia, which are located in the Model Cities Urban Renewal Area and identified by house number and street address as 2800-2850 West Dauphin street; and authorizing the Redevelopment Authority to prepare and execute all documents and instruments necessary to effectuate this conveyance."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1801881&GUID=145FD3DB-1E9F-4E22-85E4-E2C5FB6A6ABB&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8462752&GUID=EC12429B-E73D-4ED3-8E88-6B3556019E1A"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8468894&GUID=952A3551-FEC9-4171-AFF9-C91936E791AC"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

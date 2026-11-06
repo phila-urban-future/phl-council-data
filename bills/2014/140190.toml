@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-13"
+file_number = "140190"
+file_year = "2014"
+final_action = "2014-03-13"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Recognizing the week of May 5, 2014 as Correctional Employees Week for the City of Philadelphia for these dedicated employees and their tireless work within the Philadelphia Prison System."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1682374&GUID=0F28C440-2BD0-4B63-9850-8513B427D083&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8104203&GUID=60C5EFA0-73EE-4D2C-AF96-6710D2BC96F1"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8131548&GUID=78D70D0D-8253-46E2-959B-7605C00062E4"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 2

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-30"
+file_number = "140868"
+file_year = "2014"
+final_action = "2014-11-13"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house number and street address as 3146 Diamond street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Diamond Street Housing Partnership II, LP and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1988544&GUID=3ADFB26F-7A9C-427C-A956-820F09A8D1CA&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9185770&GUID=ABE4FC0B-9D79-46C1-B504-362C85F07F12"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9132169&GUID=94181806-609A-4E03-B281-AC41297776DF"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

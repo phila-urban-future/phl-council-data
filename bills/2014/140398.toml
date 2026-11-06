@@ -1,0 +1,70 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-01"
+file_number = "140398"
+file_year = "2014"
+final_action = "2014-05-01"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Committee on Public Safety to conduct hearings concerning the efficacy, public safety and economic impact of installing and maintaining a network of public emergency call boxes in high-crime areas of the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1744642&GUID=DE8CFFAB-7742-44FE-B6FB-B19374C8D1FC&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8327574&GUID=B440510F-05D1-4DBD-A176-603C9C2FD933"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8332642&GUID=FD3763D9-5981-466D-8132-C8B99760B3F9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Brien"
+member_id = "o_brien"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 5
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 6

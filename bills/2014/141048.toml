@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-12-11"
+file_number = "141048"
+file_year = "2014"
+final_action = "2014-12-11"
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Authorizing the Committee on Streets and Services of the Philadelphia City Council hold hearings to explore best practices within the mobile food truck industry."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2101277&GUID=6696AAF2-AFD1-474C-9990-7CB6FD3DB8E2&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2014
+
+[[actions]]
+action = "Introduced and Moved to Be Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9351124&GUID=DF11E133-57A6-4D15-B1BD-FA50F36C806B"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9351127&GUID=772CF13A-00C7-4EE7-8CF9-40D409DF1B41"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

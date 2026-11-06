@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-02"
+file_number = "140770"
+file_year = "2014"
+final_action = "2014-10-02"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Honoring and recognizing Team Philadelphia on their participation and dominance in the Federation of Gay Games 9 which took place in Cleveland/Akron, Ohio August 9, 2014 through August 16, 2014."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1935720&GUID=24A48BED-03A7-484C-A92D-D88B0BF956BF&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9015990&GUID=C44DB2FE-84FF-45ED-BB17-0E9948E3D903"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9016388&GUID=E8DCD292-8BFD-4AB1-95C9-C425510826B9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

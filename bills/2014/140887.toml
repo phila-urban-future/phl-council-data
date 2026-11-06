@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2014-11-13"
+file_number = "140887"
+file_year = "2014"
+final_action = "2014-12-11"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 33rd Street, Cumberland Street, 22nd Street, Glenwood Avenue, Dauphin Street, Sedgley Avenue, 25th Street, Dauphin Street, 29th Street, and Diamond Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2016336&GUID=D3BC7C5C-BC80-4D1B-B67E-DFAF4371D4C3&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9352642&GUID=A1503C58-541E-4228-B51C-0FE284476CD1"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248893&GUID=9EB7E9CB-1AA2-4517-9B21-772368FA8B3B"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9326660&GUID=8D113215-2730-4CB6-815A-EA3E0A01B2F7"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9326659&GUID=1DB73DD1-98F4-44F6-BFEA-B849E03F4B2A"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9330061&GUID=F0CFF52A-C7EB-492C-B242-F8C2922810CA"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9178783&GUID=B6A0461F-0436-4CC1-8427-C8A4B6F04B79"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230426&GUID=DF610ECF-2D07-440C-910F-65692035873E"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230427&GUID=C17B26D5-3ED2-4FB5-BCF2-E34732DDA49A"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230428&GUID=CD5C55F4-A036-46E0-9E1A-1B25D7DD322F"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-11-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9195075&GUID=6594A818-0209-4703-AC95-A64935E8C307"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248893&GUID=9EB7E9CB-1AA2-4517-9B21-772368FA8B3B"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

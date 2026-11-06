@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-12-04"
+file_number = "140990"
+file_year = "2014"
+final_action = "2014-12-11"
+outcome = "passed"
+prime_sponsor = "quinones_sanchez"
+status = "ADOPTED"
+title = "Supporting the American Postal Workers Union in its efforts to protect living-wage jobs and its insistence on the highest possible standards of customer services, opposing efforts to privatize postal operations, and calling upon Philadelphians to consider this issue when deciding whether to patronize Staples."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2079180&GUID=3F298043-9B55-4BE3-8765-8382D63A625C&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248837&GUID=075F80C1-DAE2-4B03-BA92-DB9B8E0923AC"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9319389&GUID=CA9A694A-9965-481B-9E92-34FA6A72E97E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 2

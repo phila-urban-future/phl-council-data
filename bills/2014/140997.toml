@@ -1,0 +1,52 @@
+committee = "CITY COUNCIL"
+file_created = "2014-12-04"
+file_number = "140997"
+file_year = "2014"
+final_action = "2014-12-11"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = "Calling upon the School District of Philadelphia and the School Reform Commission to analyze the financial and human impact of standardized testing, to identify strategies to minimize its use, and to request a waiver of the Keystone Exams from the Commonwealth of Pennsylvania in order to adopt assessments that better serve local needs and priorities."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=2079187&GUID=CF745B87-D222-4A7A-AFD6-D543BE11BAD5&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248833&GUID=4B0D123C-47B3-4A91-88AB-5A5BB294CF5D"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9319396&GUID=C8480B2A-ACD7-45C7-A388-15963E7D7BFC"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Neilson"
+member_id = "neilson"
+role = "co"
+seq = 3

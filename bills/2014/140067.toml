@@ -1,0 +1,60 @@
+committee = "CITY COUNCIL"
+file_created = "2014-01-30"
+file_number = "140067"
+file_year = "2014"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Authorizing the Committee on Commerce and Economic Development to conduct hearings to examine the minority participation goals and strategies for workforce inclusion by applicants pursuing a casino license in Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1653946&GUID=4BB91AA7-E41A-4DAD-A5E7-1F0649A34C68&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Commerce & Economic Development"
+date = "2014-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8014409&GUID=629636D5-6B1B-436C-8AD6-2476FBC35F0B"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Commerce & Economic Development"
+date = "2014-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8061308&GUID=02795F93-F721-4126-B305-684A7BC872AF"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Commerce & Economic Development"
+date = "2014-03-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8061309&GUID=E446E938-F195-4E6D-A427-5A02B8A7DE20"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7966626&GUID=D8BB964B-2DD5-40A6-83C9-81067212D4D0"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7974106&GUID=1A5F437E-0AD3-468F-958B-23424F0B1DE5"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Goode"
+member_id = "goode"
+role = "co"
+seq = 1

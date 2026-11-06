@@ -1,0 +1,123 @@
+committee = "Committee on Rules"
+file_created = "2014-10-30"
+file_number = "140857"
+file_year = "2014"
+final_action = "2014-12-11"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "johnson_kenyatta"
+status = "ENACTED"
+title = 'To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by South Street, 15th Street, Kater Street, and 16th Street, by amending Section 14-500 of the Zoning Code, entitled "Overlay Zoning Districts," under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1988455&GUID=B2892100-572B-4DF8-AA53-52CF05C91D53&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-12-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9351897&GUID=36D8F39F-1A6B-4953-BDFA-0FC156854DDC"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248896&GUID=F31E1CE3-C5D8-4168-96C9-7FDE67E19E63"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9327188&GUID=EBCC457B-6E79-43CE-91ED-3A718E43B518"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9327666&GUID=0612E510-8955-4083-B390-160202AA2FCD"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-12-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9330064&GUID=E856C58A-BFFE-4B5F-903B-9A2C6B0D53EE"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9178787&GUID=00432D9E-ADC0-4165-95A0-B08B4E2F6680"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230420&GUID=575F3392-4E5C-4A03-B1BA-654ECD3A08F0"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230421&GUID=BF7CDC5F-405D-484B-B466-BC5332D7669D"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9230422&GUID=8A6E3B26-2B7B-4A01-A707-B73C04F79CA4"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-10-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9132179&GUID=0DC11B04-6A13-4D50-ADF6-18FEFF5E7539"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-12-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9248896&GUID=F31E1CE3-C5D8-4168-96C9-7FDE67E19E63"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0

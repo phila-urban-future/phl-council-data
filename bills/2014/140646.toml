@@ -1,0 +1,121 @@
+committee = "Committee on Rules"
+file_created = "2014-09-11"
+file_number = "140646"
+file_year = "2014"
+final_action = "2014-10-23"
+outcome = "passed"
+prime_sponsor = "o_neill"
+status = "ENACTED"
+title = 'Amending Chapter 14-600 of The Philadelphia Code, entitled "Use Regulations," to revise the boundaries of "Area 1" and "Area 2" as defined in §14-603(5)(a)(.2).'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1906127&GUID=59E17F2A-DBDA-4AB8-95A9-2CF416464849&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9180240&GUID=C35EE8C2-B58A-4B39-A63C-923F937F5BCD"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054045&GUID=51BC5B9F-B362-4B89-8E21-3B8CD5C19F69"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068310&GUID=460E0C08-8386-4483-9AE2-022EFB2D65CA"
+seq = 2
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068311&GUID=ADCC7B29-6DCC-45D5-A036-071FB4CC0BFA"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068527&GUID=7EC75C4D-6369-4499-ADA1-7AEBD2251BDB"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8962242&GUID=954C782B-F5D6-495E-A838-7E094AB4AFF2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043001&GUID=35E66E22-1691-474F-8B85-71ADFA608697"
+seq = 6
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043002&GUID=203AB6CA-6341-475C-B5EC-12EC44E6C006"
+seq = 7
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8959457&GUID=B73EB336-AB8E-46FA-802D-6E609A4F5FF1"
+result = "Pass"
+seq = 8
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054045&GUID=51BC5B9F-B362-4B89-8E21-3B8CD5C19F69"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember O'Neill"
+member_id = "o_neill"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "co"
+seq = 1

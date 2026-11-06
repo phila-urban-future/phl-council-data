@@ -1,0 +1,34 @@
+committee = "CITY COUNCIL"
+file_created = "2014-01-23"
+file_number = "140045"
+file_year = "2014"
+index_terms = ["PHILADELPHIA HOME RULE CHARTER", "PRISONS"]
+outcome = "died"
+status = "PLACED ON FILE"
+title = "Transmitting a bill amending Title 2 of The Philadelphia Code to provide for the powers and duties of the Department of Prisons created under Section 3-100 of the Home Rule Charter; and further amending Title 20 of The Philadelphia Code to provide for the salary of the Commissioner of Prisons, all under certain terms and conditions."
+type = "COMMUNICATION"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1652501&GUID=2AC6DFDB-0054-4AB1-BC95-F432FCE67999&Options=Advanced&Search="
+work_kind = "communication"
+year = 2014
+
+[[actions]]
+action = "READ"
+body = "CITY COUNCIL"
+date = "2014-01-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7932671&GUID=D2319E2A-AADE-4F4F-9F19-2AF891FF82CF"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 2 (inferred from title)"
+src = "inferred"
+title_num = "2"
+
+[[code_sections]]
+section_ref = "Title 20 (inferred from title)"
+src = "inferred"
+title_num = "20"
+
+[[code_sections]]
+section_ref = "Title 3 (inferred from title)"
+src = "inferred"
+title_num = "3"

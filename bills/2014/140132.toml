@@ -1,0 +1,65 @@
+committee = "Committee of the Whole"
+file_created = "2014-02-27"
+file_number = "140132"
+file_year = "2014"
+index_terms = ["REAL ESTATE TAX", "SCHOOL TAX AUTHORIZATION"]
+outcome = "died"
+prime_sponsor = "quinones_sanchez"
+status = "LAPSED"
+title = "Amending Section 19-1301 of The Philadelphia Code, relating to real estate taxes imposed by the City, and Section 19-1801 of The Philadelphia Code, relating to real estate taxes imposed by the School District of Philadelphia, by shifting an additional portion of the real estate tax from the City to the School District of Philadelphia, without changing the overall combined rate of the City and School District real estate tax; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1673672&GUID=D5EDF0F5-4EA6-4D9E-83DB-8DAC3709F60E&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2014-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8471219&GUID=1BC4D18D-E436-45FE-83FE-21784CD677DB"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2014-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8502888&GUID=46BB5CE4-4A16-48C9-8735-1DB6ABB1A60B"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2014-06-04"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8502889&GUID=AE64FAF7-11B5-4D6A-BD65-241CC2D6C829"
+seq = 2
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-02-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8060001&GUID=DA19C4BA-75B4-43AF-90D0-5A990EC1D18A"
+result = "Pass"
+seq = 3
+
+[[code_sections]]
+section_ref = "19-1301 - Real Estate Taxes, 19-1801 - Authorization of Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 2

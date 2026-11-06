@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-06-05"
+file_number = "140529"
+file_year = "2014"
+final_action = "2014-06-12"
+index_terms = ["NEW KENSINGTON - FISHTOWN URBAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the New Kensington-Fishtown Urban Renewal Area, identified by house number and street address as 1306-1308 Crease street; and authorizing the Redevelopment Authority to execute the redevelopment contract with James Staab and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1810903&GUID=57F492A6-C4A2-47FE-906E-7C24D6806E3C&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516025&GUID=533BF779-85CC-402F-ACCD-6F3EAE1EF3B1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8527054&GUID=803BB8C5-81DE-41A7-847E-48E5EDCEE48A"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

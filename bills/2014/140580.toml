@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-06-12"
+file_number = "140580"
+file_year = "2014"
+final_action = "2014-06-19"
+index_terms = ["REDEVELOPMENT AUTHORITY", "STRAWBERRY MANSION UBRAN RENEWAL AREA"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Strawberry Mansion Urban Renewal Area, identified by house number and street address as 2459 North Thirty-second street; and authorizing the Redevelopment Authority to execute the redevelopment contract with Kijuana Drayton and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1814354&GUID=338349A4-7C9A-485F-8647-1B464CCEBA83&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8545214&GUID=CBA464F2-AF4F-4620-B960-840733BCDA0C"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8560373&GUID=472BA76C-29C7-4DD6-9EC5-B9532D5E36C9"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

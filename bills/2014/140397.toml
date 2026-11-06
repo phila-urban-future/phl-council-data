@@ -1,0 +1,58 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-01"
+file_number = "140397"
+file_year = "2014"
+final_action = "2014-05-01"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Proclaiming and celebrating May as "Older Americans Month" to recognize the diversity and contributions that older Philadelphians have made and to increase awareness of long-term strategies for safe, healthy living for older citizens in Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1744641&GUID=9523D729-AC1B-4086-A214-2B41D733B544&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8327572&GUID=EB41BE76-A6C1-416A-BF21-ACFCD5BED7C7"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-05-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8332643&GUID=74BBA5DE-F674-42A6-A9B9-6589770A7C9B"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Bass"
+member_id = "bass"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Johnson"
+member_id = "johnson_kenyatta"
+role = "co"
+seq = 4

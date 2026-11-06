@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-09-11"
+file_number = "140654"
+file_year = "2014"
+final_action = "2014-09-11"
+index_terms = ["MARIJUANA POSSESSION"]
+outcome = "passed"
+prime_sponsor = "kenney"
+status = "ADOPTED"
+title = 'Requesting the Mayor to return to Council Bill No. 140377, entitled "An Ordinance amending Title 10 of The Philadelphia Code, entitled "Regulation of Individual Conduct and Activity," by adding a new Chapter 10-2100, entitled "Marijuana Possession," to create a civil penalty for the possession of certain items and to provide for penalties and enforcement procedures for violations of such provisions, all under certain terms and conditions," for the purpose of reconsideration by the Council of the vote by which said bill passed Council.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1906259&GUID=B53FDEE4-F1DF-46DC-823B-2C2278D70C46&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8892017&GUID=60169E55-7369-4995-BAC2-D6674264FD8A"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11320865&GUID=BE4AB155-109B-48EF-887C-6CFA7CB0684C"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 10 (inferred from title)"
+src = "inferred"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0

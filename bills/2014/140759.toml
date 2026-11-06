@@ -1,0 +1,72 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-02"
+file_number = "140759"
+file_year = "2014"
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = "Authorizing Council's Committee on Rules to hold public hearings to investigate the preservation and development of industrial land in the City of Philadelphia."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1935663&GUID=78CB2934-73D2-4C35-94B2-F347C8055BB7&Options=Advanced&Search="
+work_kind = "hearing_authorization"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9186374&GUID=E21FD318-07B3-4ED9-888A-6173D335A64E"
+seq = 0
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9204716&GUID=663B442E-A41B-45CB-973A-8EB26E0C776B"
+seq = 1
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2014-11-21"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9204717&GUID=FE971037-096F-44BC-8E9F-BA4624911687"
+seq = 2
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9015305&GUID=FFA50EF4-BDD3-4928-9D8D-CFB909851837"
+result = "Pass"
+seq = 3
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-10-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9016380&GUID=254A5F5F-CF07-4175-BE41-E37CA0A2DBD9"
+seq = 4
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 3

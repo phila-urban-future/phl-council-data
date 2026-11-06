@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-04-24"
+file_number = "140368"
+file_year = "2014"
+final_action = "2014-04-24"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = 'Proclaiming and designating May 2014 as "Building Safety Month" and encouraging all property owners, developers and residents to learn about the necessities of building safety and to comply with new and improved City policies to preserve building safety and to protect public safety in Philadelphia.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1737649&GUID=63642363-3C01-41D9-8F0E-58290D2E9476&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8300769&GUID=F60A885E-4D4D-4350-B34A-3AF59EA74D81"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8317807&GUID=E48243CD-CA96-4D32-9647-69835BA6DFF9"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "co"
+seq = 2

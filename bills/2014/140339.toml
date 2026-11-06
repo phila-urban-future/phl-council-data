@@ -1,0 +1,38 @@
+committee = "Committee on Rules"
+file_created = "2014-04-24"
+file_number = "140339"
+file_year = "2014"
+index_terms = ["ZONING AND PLANNING"]
+outcome = "died"
+prime_sponsor = "clarke_darrell"
+status = "LAPSED"
+title = 'Amending Title 14 of The Philadelphia Code, entitled "Zoning And Planning," by regulating the placement and location of utility meters in historic districts and on historic buildings and making technical changes, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1737618&GUID=08839B1D-5A9D-4D75-8241-AF55A4DE185A&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8300777&GUID=F357CEE1-0E7D-4FEA-A0CC-8EF5D41C28F8"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

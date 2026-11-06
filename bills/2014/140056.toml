@@ -1,0 +1,126 @@
+committee = "Committee of the Whole"
+file_created = "2014-01-30"
+file_number = "140056"
+file_year = "2014"
+final_action = "2015-10-22"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ENACTED"
+title = 'Amending Chapter 20-300 of The Philadelphia Code, entitled "Compensation and Benefits," by providing for the salary of the Majority Deputy Whip of Council, all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1653905&GUID=17F91619-E31B-4D6B-8949-42CA04615B9B&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2015
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2015-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=11093776&GUID=4F641062-8C57-4A44-8EA1-F8A400D2B0E3"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2015-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10954067&GUID=984E1BB5-E763-4323-87FB-C8C9CD84BC52"
+result = "Pass"
+seq = 1
+tally = "15:0"
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10889279&GUID=0DE46535-74E9-45D5-B393-E9CC0300F0AD"
+seq = 2
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee of the Whole"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10943227&GUID=8AF5E21F-7022-47BC-BDAB-966D0B4681B4"
+seq = 3
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee of the Whole"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10943228&GUID=4CE14AC4-0597-45D5-B8B5-98DADBF8CE46"
+seq = 4
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962958&GUID=ECCB8348-0268-4076-97A8-8A889F31C469"
+seq = 5
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2015-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10962959&GUID=73BAD3B8-B3EC-42AC-AD91-08253BD64772"
+result = "Pass"
+seq = 6
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee of the Whole"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9163009&GUID=58524F63-EA94-4C99-BD5B-258C051C59CF"
+seq = 7
+
+[[actions]]
+action = "Cancellation of Scheduled Public Hearing"
+body = "Committee of the Whole"
+date = "2014-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9167888&GUID=B6C924AD-3BA3-4408-8E05-D844B7204AEC"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7962387&GUID=834EE602-5A40-46C0-BCE5-8AFDE4B7E6DE"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "20-300 - Compensation"
+src = "legistar"
+title_num = "20"
+
+[[roll_calls]]
+date = "2015-10-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=10954067&GUID=984E1BB5-E763-4323-87FB-C8C9CD84BC52"
+tally = "15:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1

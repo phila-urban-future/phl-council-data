@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-13"
+file_number = "140196"
+file_year = "2014"
+final_action = "2014-03-13"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 130908: "An Ordinance to amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Spruce Street, Juniper Street, Cypress Street, Watts Street, Pine Street and Broad Street, by amending Chapter 14-500 of the Zoning Code entitled 'Overlay Zoning', by amending Chapter 14-700 of the Zoning Code entitled 'Development Standards', and by amending Chapter 14-800 of the Zoning Code entitled 'Parking and Loading', under certain terms and conditions," for the purpose of reconsidera"""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1682390&GUID=2581D884-0183-4C6B-BB34-B7CDD2D4C319&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8108809&GUID=CE1A092C-0EDE-4F67-800B-73E3AE3E2C83"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8131547&GUID=5AAF3FDB-BD68-48AE-8A11-AFD5BDD8B838"
+seq = 1
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0

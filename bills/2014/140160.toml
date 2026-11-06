@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-06"
+file_number = "140160"
+file_year = "2014"
+final_action = "2014-03-13"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Proclaiming March 16, 2014 as "Quiara Alegia Hudes Day" in Philadelphia for her award winning contributions to the world of arts, literature and theatre.'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1678264&GUID=AC1AFCE7-554C-4109-B1D0-1FBF6BA0003D&Options=Advanced&Search="
+work_kind = "ceremonial"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8069095&GUID=BA441E4E-D1CE-4C87-A5B4-343828445393"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8083648&GUID=402DCB40-E656-4E50-AC4B-3AC93250F5AE"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

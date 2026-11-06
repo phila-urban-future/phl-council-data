@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-06-19"
+file_number = "140625"
+file_year = "2014"
+final_action = "2014-06-19"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Walnut Street between 5th Street and 6th Street to "World Heritage Way".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1821501&GUID=25335BD5-25FF-454E-B3A3-8A0891DB0FD5&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2014-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8631455&GUID=1853CC4B-7D2B-4529-8D5C-1F5F32438B46"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8631507&GUID=73E4E455-882C-4C61-89E7-E90357B60045"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

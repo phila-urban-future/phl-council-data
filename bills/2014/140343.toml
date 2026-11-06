@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-04-24"
+file_number = "140343"
+file_year = "2014"
+index_terms = ["ZONING"]
+outcome = "died"
+prime_sponsor = "henon"
+status = "LAPSED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Tacony Street, Comly Street extended, the Delaware River, Frankford Creek, and Bridge Street, under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1737622&GUID=1DAE97AF-DF0F-48EE-A403-7C640168DD56&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8283669&GUID=5E72D1AF-6BE1-4A78-B222-96D662E838D3"
+seq = 0
+
+[[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2014-05-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8414052&GUID=8FF289A4-392E-4C4B-B105-8CD88BE0A23D"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-04-24"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8300771&GUID=1E7A4171-97E2-49A5-BB24-68982BF3AFCC"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0

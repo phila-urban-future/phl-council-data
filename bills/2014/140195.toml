@@ -1,0 +1,46 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-13"
+file_number = "140195"
+file_year = "2014"
+final_action = "2014-03-20"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming 3rd Street between Market Street and Girard Avenue to "N3RD Street".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1682381&GUID=24D18E33-7B5A-407B-9AE7-6F805DBED8E9&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-03-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8091014&GUID=E494AB2D-54A9-4788-A120-508E9DD2F4AD"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8108810&GUID=E3D2B231-4838-4897-8438-DC437610B4D0"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

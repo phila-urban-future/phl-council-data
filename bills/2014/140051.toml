@@ -1,0 +1,38 @@
+committee = "Committee on Finance"
+file_created = "2014-01-30"
+file_number = "140051"
+file_year = "2014"
+index_terms = ["TAX AMNESTY PROGRAM"]
+outcome = "died"
+prime_sponsor = "kenney"
+status = "LAPSED"
+title = 'Amending Chapter 19-1800 of The Philadelphia Code, entitled "School Tax Authorization," by providing for a temporary tax amnesty program pertaining to the Net Income Tax authorized by this Chapter under which delinquent taxpayers may satisfy their past due tax obligations with forgiveness of accrued interest and penalties; all under certain terms and conditions.'
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1653883&GUID=359A46B9-1EAD-4BCF-9754-7ED8182C0446&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2014
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-01-30"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=7962226&GUID=7166C698-77CA-47E6-A0C7-922181BB1960"
+result = "Pass"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1800 - School Tax Authorization"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

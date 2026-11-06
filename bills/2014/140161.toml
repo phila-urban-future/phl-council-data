@@ -1,0 +1,45 @@
+committee = "CITY COUNCIL"
+file_created = "2014-03-06"
+file_number = "140161"
+file_year = "2014"
+outcome = "died"
+prime_sponsor = "squilla"
+status = "WITHDRAWN"
+title = 'Also naming 3rd Street between Market and Poplar Streets to "N3RD Street".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1678269&GUID=8E65441C-6C0B-4B01-8A59-AAC7069151F4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "WITHDRAWN"
+body = "CITY COUNCIL"
+date = "2014-03-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8069089&GUID=4C4E23EB-E38C-4D66-93C5-33427F1BF326"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-03-06"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8083548&GUID=E20B87BD-D957-47D4-BDC2-3B2199FD1595"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 2

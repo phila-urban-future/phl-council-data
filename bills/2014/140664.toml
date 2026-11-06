@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-09-11"
+file_number = "140664"
+file_year = "2014"
+final_action = "2014-09-11"
+outcome = "passed"
+prime_sponsor = "jones"
+status = "ADOPTED"
+title = "Supporting the National Minority Business Development Agency and recognizing the 30th Anniversary of Philadelphia Minority Enterprise Development Week, from the 29th of September through the 4th of October 2014, for providing critical information to foster the growth and competitiveness of the minority business community."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1906282&GUID=C89DB5DE-7BCE-45F8-B9BF-00FDD0C394D7&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8892186&GUID=446D2446-723B-494B-AE7B-EB6A4FF0B990"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8896102&GUID=F3C17513-7DCD-4B27-9EDA-38BC9361C7AC"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Reynolds Brown"
+member_id = "reynolds_brown"
+role = "co"
+seq = 1

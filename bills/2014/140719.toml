@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2014-09-25"
+file_number = "140719"
+file_year = "2014"
+final_action = "2014-10-23"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "tasco"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Rising Sun Avenue, Geneva Road, Westford Road, and Tabor Road."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1913557&GUID=C341A625-E87E-415F-B60A-867176387E7F&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9181593&GUID=9D815392-4279-4A7C-85F0-CB922986AD9F"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054054&GUID=D7A2E1C5-CCA0-477D-8740-EC61CF7A1133"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068523&GUID=38DC9988-372E-459B-8E40-347269736437"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068524&GUID=E648D355-8B77-45B8-947F-5279EE684DD8"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068558&GUID=2BE50026-41FA-402D-A830-3E6D22C4107A"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8962391&GUID=032BF3E3-5B61-4F7D-B2AD-C6518BA870B2"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043029&GUID=AD54A435-580E-40DE-A6C2-4A17DA4CA630"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043030&GUID=AD77467A-65C9-4192-B467-DDB382D94350"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043031&GUID=B62C0891-35F5-4E18-B10C-BBD7BC0C3202"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-09-25"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8997929&GUID=E1ACC3FF-D2C4-4F1C-87C1-D0CA5419C05E"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054054&GUID=D7A2E1C5-CCA0-477D-8740-EC61CF7A1133"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Tasco"
+member_id = "tasco"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Quiñones Sánchez"
+member_id = "quinones_sanchez"
+role = "co"
+seq = 1

@@ -1,0 +1,121 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-15"
+file_number = "140436"
+file_year = "2014"
+final_action = "2014-06-12"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "blackwell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 50th Street, Spruce Street, 45th Street, and Market Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1798340&GUID=8C9346AA-306D-40D4-A50D-8A3B16BA6F55&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-06-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8629672&GUID=CD9CC284-DC92-4488-B1B6-B1E4B227FEF5"
+seq = 0
+
+[[actions]]
+action = "READ AND PASSED"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516077&GUID=6524FB45-ECBC-455C-AA9B-093EE95C5206"
+result = "Pass"
+seq = 1
+tally = "16:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516574&GUID=28283563-E625-4EED-AC9A-BE44C222893D"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516575&GUID=3931F398-7CA2-4F8C-AEDE-DA5FEA7CAD02"
+seq = 3
+
+[[actions]]
+action = "ORDERED PLACED ON NEXT WEEK`S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8518725&GUID=BB11D218-AC72-49C7-948F-ECB5B24781F7"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8423285&GUID=81F2834F-06BF-4DF3-ADFE-6A883AF567FD"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499038&GUID=A08EE9AC-E4BC-41D0-BE00-E84517BD8BE9"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499039&GUID=33713C15-D37E-4204-9D2B-EABB5C3DDE79"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-06-03"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8499040&GUID=3A603C26-E964-4297-9D4B-5F4633E82A70"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-05-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8453752&GUID=BD24769A-9B7F-471B-AAB9-810D4208D6A7"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516077&GUID=6524FB45-ECBC-455C-AA9B-093EE95C5206"
+tally = "16:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Councilmember Blackwell"
+member_id = "blackwell"
+role = "prime"
+seq = 0

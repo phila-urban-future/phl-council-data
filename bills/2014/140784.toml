@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-10-09"
+file_number = "140784"
+file_year = "2014"
+final_action = "2014-10-16"
+index_terms = ["HUD"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the City's acceptance of a Choice Neighborhoods Implementation Grant from the United States Department of Housing and Urban Development in the amount of $30,000,000 and authorizing the Director of Housing to enter into agreements with HUD necessary to receive the grant award."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1940209&GUID=9D55D0E7-A30A-47A3-86F0-666F14084796&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9030107&GUID=26F45DA0-B82A-46D8-9E2B-5393168A50F8"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-10-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9035937&GUID=C9420AE0-8098-46C3-ABE6-7D27A0EEB06C"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

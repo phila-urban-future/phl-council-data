@@ -1,0 +1,53 @@
+committee = "CITY COUNCIL"
+file_created = "2014-02-20"
+file_number = "140113"
+file_year = "2014"
+index_terms = ["LICENSES"]
+outcome = "passed"
+prime_sponsor = "henon"
+status = "ADOPTED"
+title = """Requesting the Mayor to return to Council Bill No. 130688-A, entitled "An Ordinance Amending Title 9 of The Philadelphia Code, entitled 'Regulation of Businesses, Trades and Professions', by adding new rules and obligations pertaining to construction licenses and renewals of those licenses; creating demolition licenses and increasing fines for expediters that falsify information, all under certain terms and conditions", for the purpose of reconsideration by the Council of the vote by which said bill passed Council."""
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1664299&GUID=F3695612-E32D-48BE-A05B-92F927BCBB46&Options=Advanced&Search="
+work_kind = "advocacy"
+year = 2014
+
+[[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar - Rules Suspended"
+body = "CITY COUNCIL"
+date = "2014-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8040294&GUID=DAD836E1-5975-41EC-BE40-A0DBB3859DBA"
+result = "Pass"
+seq = 0
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8040334&GUID=89CACD93-DF3D-43E9-8B13-614378463D76"
+seq = 1
+
+[[actions]]
+action = "MOTION"
+body = "CITY COUNCIL"
+date = "2014-02-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8044563&GUID=072AF88B-32F4-44D7-8C3E-764243C6D707"
+result = "Pass"
+seq = 2
+
+[[code_sections]]
+section_ref = "Title 9 (inferred from title)"
+src = "inferred"
+title_num = "9"
+
+[[sponsors]]
+legistar_name = "Councilmember Henon"
+member_id = "henon"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Jones"
+member_id = "jones"
+role = "co"
+seq = 1

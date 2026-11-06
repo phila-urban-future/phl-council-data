@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-22"
+file_number = "140496"
+file_year = "2014"
+final_action = "2014-06-05"
+index_terms = ["MODEL CITIES URBAN RENEWAL AREA", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving the redevelopment contract of the Philadelphia Redevelopment Authority for the redevelopment and urban renewal of a portion of the Model Cities Urban Renewal Area, identified by house numbers and street addresses as 1312 North Sixteenth street and 1314 North Sixteenth street; and authorizing the Redevelopment Authority to execute the redevelopment contract with the City of Philadelphia and to take such action as may be necessary to effectuate the redevelopment contract."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1801856&GUID=DDC619E8-C0D0-406F-B59F-DC70DFB3F7B4&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8462754&GUID=C11B6624-C642-4D09-8F66-05652FFF8CBA"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8468896&GUID=3F28FB14-1991-4FB9-A7E7-210511DFA62E"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

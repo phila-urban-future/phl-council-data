@@ -1,0 +1,40 @@
+committee = "CITY COUNCIL"
+file_created = "2014-05-22"
+file_number = "140501"
+file_year = "2014"
+final_action = "2014-06-05"
+outcome = "passed"
+prime_sponsor = "squilla"
+status = "ADOPTED"
+title = 'Also naming Vollmer Street between 4th and 5th Streets as "Don Ly Way".'
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1801885&GUID=3963C786-82F2-41CB-8439-8BDF005E1BC8&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8462751&GUID=6DCA659B-AF02-46CF-B20B-0F76680FBEC1"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-05-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8469245&GUID=DB4C6A6C-C5BE-4C12-9DF3-399A04672683"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Kenney"
+member_id = "kenney"
+role = "co"
+seq = 1

@@ -1,0 +1,129 @@
+committee = "Committee on Rules"
+file_created = "2014-09-11"
+file_number = "140633"
+file_year = "2014"
+final_action = "2014-10-23"
+index_terms = ["ZONING"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ENACTED"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by 15th Street, Cecil B Moore Avenue, Ridge Avenue, 25th Street, and Diamond Street."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1906030&GUID=2FA98F44-9F3D-4342-B150-1DD2E5F1C1DF&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2014
+
+[[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2014-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9180020&GUID=CEF2B669-0E8F-43CC-84D0-0D0BD79E5065"
+seq = 0
+
+[[actions]]
+action = "PASSED"
+body = "CITY COUNCIL"
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054046&GUID=143C0A40-CF79-421D-B483-FEAA02A3550D"
+result = "Pass"
+seq = 1
+tally = "17:0"
+
+[[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068434&GUID=BBFB44F9-3479-400E-8936-6F3000C6BBB3"
+result = "Pass"
+seq = 2
+
+[[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068437&GUID=C5C66073-AC1C-4169-B65D-67CD3903C53C"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2014-10-16"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9068528&GUID=6B567BD5-343B-4F1D-9860-5A4D5FE3A4D0"
+seq = 4
+
+[[actions]]
+action = "HEARING NOTICES SENT"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8962243&GUID=2C62D66C-AA3C-45D5-A171-6D36DA423044"
+seq = 5
+
+[[actions]]
+action = "HEARING HELD"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043020&GUID=80B00B3D-B52C-40E9-A7DD-8F644A13B3B2"
+seq = 6
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043021&GUID=4A803634-9FE0-49CF-9BEB-E96EE477D4AF"
+seq = 7
+
+[[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2014-10-15"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9043022&GUID=EE58E0F3-F7C4-486D-9F9A-68E676EC364F"
+seq = 8
+
+[[actions]]
+action = "Introduced and Referred"
+body = "CITY COUNCIL"
+date = "2014-09-11"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8892014&GUID=BE5320D9-5139-4656-97F1-27E596241ACB"
+result = "Pass"
+seq = 9
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[roll_calls]]
+date = "2014-10-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=9054046&GUID=143C0A40-CF79-421D-B483-FEAA02A3550D"
+tally = "17:0"
+
+[roll_calls.votes]
+bass = "Ayes"
+blackwell = "Ayes"
+clarke_darrell = "Ayes"
+goode = "Ayes"
+greenlee = "Ayes"
+henon = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+kenney = "Ayes"
+neilson = "Ayes"
+o_brien = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+quinones_sanchez = "Ayes"
+reynolds_brown = "Ayes"
+squilla = "Ayes"
+tasco = "Ayes"
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1

@@ -1,0 +1,41 @@
+committee = "CITY COUNCIL"
+file_created = "2014-06-05"
+file_number = "140533"
+file_year = "2014"
+final_action = "2014-06-12"
+index_terms = ["FRANKLIN TOWN PROJECT", "REDEVELOPMENT AUTHORITY"]
+outcome = "passed"
+prime_sponsor = "clarke_darrell"
+status = "ADOPTED"
+title = "Approving a further amendment to the amended and restated redevelopment contract between the Philadelphia Redevelopment Authority and the Corporation of the Presiding Bishop of The Church of Jesus Christ of Latter-day Saints, the Redeveloper, for a portion of the Franklin Town Project, identified by house number and street address as 1601 Vine street, to allow revised concept drawings as the plans by which the property will be redeveloped."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=1810950&GUID=54B07BAF-B26C-4311-93D1-CCB4F3886B26&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2014
+
+[[actions]]
+action = "ADOPTED"
+body = "CITY COUNCIL"
+date = "2014-06-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8516021&GUID=767B2B01-4ACB-43DE-B1A6-725FB11C956B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2014-06-05"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=8526986&GUID=6B74C7E2-41D6-4907-83D6-6AF8522D2ECA"
+result = "Pass"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Council President Clarke"
+member_id = "clarke_darrell"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Greenlee"
+member_id = "greenlee"
+role = "co"
+seq = 1
