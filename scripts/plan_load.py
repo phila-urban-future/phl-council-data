@@ -1,8 +1,12 @@
-"""Split import NDJSON into per-partition batches and list records to delete.
+"""Split NDJSON into per-partition batches and list records to delete.
+
+Used by check.sh, which still runs on gitsheets-axi: the Python binding's
+record_list can't read the markdown bill_text sheet yet. Loading uses
+load.py, which needs none of this.
 
     python scripts/plan_load.py build/ndjson build/plan
 
-gitsheets upserts get slower than linearly with batch size (27K bills in one
+gitsheets-axi upserts get slower than linearly with batch size (27K bills in one
 batch: ~10 min; the same bills a year at a time: ~3 min), so each sheet is
 loaded one partition at a time. That rules out `upsert --delete-missing`,
 which would treat every other partition as missing, so this script works out
