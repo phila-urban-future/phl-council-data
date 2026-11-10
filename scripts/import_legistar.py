@@ -1,7 +1,7 @@
 """Turn the pipeline's flat CSV export into gitsheets records.
 
     python scripts/import_legistar.py --src ../phl_council_legistar --out build/ndjson
-    scripts/load.sh build/ndjson          # one gitsheets commit per sheet
+    python scripts/load.py build/ndjson   # one gitsheets commit per sheet
 
 `--src` is the pipeline's output folder, which holds the data contract as
 `data/processed/*.csv` plus `data/council_roster.csv`, `export/members.csv` and

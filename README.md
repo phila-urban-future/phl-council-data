@@ -273,8 +273,10 @@ A private CPUF tool collects the records from the sources above and hands them
 to the open [`pipeline/`](pipeline), which builds, classifies and checks them
 and exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
 reshapes those into one JSON record per bill, hearing, member and bill text.
-[`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`, one
-year at a time. That makes a commit for each year in which something changed
-and nothing for the rest. A load stops before writing anything if a sheet
-would lose more than 25 records, because a short export is far likelier to be
-a broken collection run than a real mass deletion.
+[`scripts/load.py`](scripts/load.py) loads them with the [gitsheets](https://github.com/JarvusInnovations/gitsheets)
+Python binding (`pip install -r requirements.txt`), making one commit per
+sheet that changed and none for the rest. A full load takes about 20 seconds.
+It validates every record and works out what to delete before writing
+anything, and stops if any record is invalid or a sheet would lose more than
+25 records, because a short export is far likelier to be a broken harvest
+than a real mass deletion.
