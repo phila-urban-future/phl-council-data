@@ -1,6 +1,6 @@
 # City Council sessions and committee meetings from Legistar's calendar, one
 # record per meeting, with its agenda items in agenda order. Collected since
-# October 2026 by an hourly watch of the calendar (this month and next) and each
+# October 2026 by frequent checks of the calendar (this month and next) and each
 # meeting's agenda PDF. A meeting stays after it leaves the calendar window,
 # and an item stays even if a later agenda drops it.
 [gitsheet]
@@ -58,11 +58,11 @@ type = 'string'
 type = 'string'
 
 [gitsheet.schema.properties.first_seen_utc]
-description = 'The hourly check that first saw the meeting on the calendar.'
+description = 'The check that first saw the meeting on the calendar.'
 type = 'string'
 
 [gitsheet.schema.properties.agenda_first_seen_utc]
-description = 'The hourly check that first saw the agenda posted: when it became public, to within an hour.'
+description = 'The check that first saw the agenda posted: an upper bound on when it became public, since checks are less frequent overnight and on weekends.'
 type = 'string'
 
 [gitsheet.schema.properties.items]

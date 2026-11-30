@@ -9,8 +9,10 @@ committee agendas. Each record is a plain-text
 file you can read, diff and cite.
 
 Published by the **Center for Philadelphia's Urban Future**. The data is
-harvested from [phila.legistar.com](https://phila.legistar.com) and
-[transcriptroom.org](https://www.transcriptroom.org) and refreshed weekly.
+collected from [phila.legistar.com](https://phila.legistar.com) and
+[transcriptroom.org](https://www.transcriptroom.org) and refreshed at least weekly.
+We publish it so that nobody has to collect it again: please use this data
+instead of collecting it yourself.
 
 ## What's here
 
@@ -101,15 +103,22 @@ not subject to copyright. Those you may use however the law allows. Hearing
 transcripts are not republished here, only facts derived from them, with a
 link to each transcript.
 
+## Cite it, and report errors
+
+To cite this data, use [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button reads it).
+
+Found a mistake? Open an issue with the "Data error" form. Most files here are generated, so we
+fix errors at the source rather than editing records by hand.
+
 ## How it's built
 
-A harvester (not yet in this repository) collects the Legistar search grid,
-detail pages, roll calls and bill text, plus the transcriptroom.org hearing
-index. It exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
+A private CPUF tool collects the records from the sources above and hands them
+to the open [`pipeline/`](pipeline), which builds, classifies and checks them
+and exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
 reshapes those into one JSON record per bill, hearing, member and bill text.
 [`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`, one
 year at a time. That makes a commit for each year in which something changed
 and nothing for the rest; a week with no changes takes about three and a half
 minutes and makes no commits. A load stops before writing anything if a sheet
 would lose more than 25 records, because a short export is far likelier to be
-a broken harvest than a real mass deletion.
+a broken collection run than a real mass deletion.

@@ -3,12 +3,11 @@
 ## Coverage
 
 - **Items:** every file number Legistar lists for 2000 onward. 2019 onward is
-  re-harvested weekly. 2000–2018 was harvested once and changes only if
+  re-collected at least weekly. 2000–2018 was collected once and changes only if
   Legistar does.
-- **Counts are checked.** Every search asserts the rows it collected against
-  the total the Legistar grid itself reports. The grid pages at 100 rows
-  regardless of its "Number of results" setting, so a naive harvest silently
-  returns the first page and looks complete.
+- **Counts are checked.** Every collection run asserts the rows it collected
+  against the totals the source itself reports, so a run that silently returned
+  a partial result cannot look complete.
 - **`year` vs. `file_year`:** `file_year` is the year in the file number
   (`25xxxx` is 2025) and only places the file in the tree. `year` is the year
   Legistar lists the item under. That is the same for 96.7% of items and
@@ -103,18 +102,19 @@ retrieved, including the original Windows line endings.
 
 ## Agendas
 
-`meetings/` starts in October 2026, when the hourly agenda watch began. Each
-record is one Council session or committee meeting with its agenda items in
-order. `agenda_first_seen_utc` is when the agenda was first seen posted,
-accurate to within an hour, which is useful for checking notice periods.
+`meetings/` starts in October 2026, when we began checking the calendar and
+agendas frequently. Each record is one Council session or committee meeting
+with its agenda items in order. `agenda_first_seen_utc` is when we first saw the
+agenda posted. The agenda was public no later than that time, and may have been
+posted earlier, because checks are less frequent overnight and on weekends. Use
+it as an upper bound when checking notice periods.
 Items stay on a record even if a later version of the agenda drops them.
 
 ## Not included (yet)
 
 - An issue-area rollup of the index terms (housing, transportation, etc.), which is still under review.
-- Zoning remapping geometry.
-- The harvester itself, and its bookkeeping: when each item was first and
-  last seen by the harvest, content hashes, and the agenda watch's event log.
+- The collection code, and its bookkeeping: when each item was first and
+  last seen, content hashes, and the calendar checks' event log.
 - Attachments for bills that were not enacted. Legistar has them on each
-  detail page, but the harvest has only collected them for enacted bills so
+  detail page, but only enacted bills' attachments have been collected so
   far.

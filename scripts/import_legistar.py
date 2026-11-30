@@ -1,9 +1,9 @@
-"""Turn the Legistar harvest's flat CSV export into gitsheets records.
+"""Turn the pipeline's flat CSV export into gitsheets records.
 
     python scripts/import_legistar.py --src ../phl_council_legistar --out build/ndjson
     scripts/load.sh build/ndjson          # one gitsheets commit per sheet
 
-`--src` is a checkout of the harvester, which publishes its data contract as
+`--src` is the pipeline's output folder, which holds the data contract as
 `data/processed/*.csv` plus `data/council_roster.csv`, `export/members.csv` and
 `data/bill_text/*.json`. This script only reshapes those files: one record per
 bill (sponsors, actions, roll calls, index terms and Code sections nested
@@ -13,7 +13,7 @@ gitsheets owns serialization, canonical form and validation.
 
 Deliberately left out of the public records:
   * issue_bucket / issue_source: the issue-area rollup is still under review.
-  * first_seen / last_seen / content_hash: harvester bookkeeping that would
+  * first_seen / last_seen / content_hash: pipeline bookkeeping that would
     rewrite every record every week. Git history is the change log here.
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ import os
 import sys
 import urllib.parse
 
-# Public IDs are permanent, so the one mangled slug the harvester produced is
+# Public IDs are permanent, so the one mangled slug an earlier collection run produced is
 # cleaned here. The old value is kept on the member record as an alias.
 RENAME = {"qui_ones_s_nchez": "quinones_sanchez"}
 
@@ -246,7 +246,7 @@ def meetings(src: str) -> list[dict]:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", required=True, help="checkout of the harvester repo")
+    ap.add_argument("--src", required=True, help="the pipeline's output folder")
     ap.add_argument("--out", default="build/ndjson")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
