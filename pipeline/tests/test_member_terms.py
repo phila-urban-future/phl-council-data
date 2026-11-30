@@ -82,13 +82,20 @@ class IDs(unittest.TestCase):
             with open(f, "rb") as fh:
                 published.add(tomllib.load(fh)["member_id"])
         self.assertTrue(published, "no member records found")
-        self.assertEqual({r["member_id"] for r in M.build()}, published)
+        self.assertEqual({r["member_id"] for r in M.build()}, published,
+                         "council_members.csv must list every published member under the same ID: "
+                         "add or rename the row, then run `python member_terms.py`")
 
     def test_accented_names_slug_to_the_published_id(self):
         import build_db
         for name in ("Councilmember Quiñones Sánchez", "Councilmember Sanchez"):
             self.assertEqual(build_db.member_id_for(name)[0], "quinones_sanchez", name)
-        self.assertEqual(build_db.member_id_for("Councilmember O'Rourke")[0], "o_rourke")
+        # Characters that are not accented Latin letters still separate, as before.
+        for name in ("Councilmember O'Rourke", "Councilmember O\u2019Rourke"):
+            self.assertEqual(build_db.member_id_for(name)[0], "o_rourke", name)
+        self.assertEqual(build_db.slugify("s\u00f8ren"), "s_ren")
+        with self.assertRaises(ValueError):
+            build_db.slugify("\u0394\u03b7\u03bc")
 
 if __name__ == "__main__":
     unittest.main()

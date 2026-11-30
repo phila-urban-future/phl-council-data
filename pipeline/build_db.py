@@ -171,10 +171,15 @@ BY_TERM = {
 
 
 def slugify(key: str) -> str:
-    """'quiñones sánchez' -> 'quinones_sanchez'. Accents are folded to ASCII first;
-    dropping them instead turned each accented letter into a separator."""
-    folded = unicodedata.normalize("NFKD", key).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "_", folded).strip("_")
+    """'quiñones sánchez' -> 'quinones_sanchez'. Only combining accent marks are
+    removed (é -> e); every other character outside a-z0-9, including a curly
+    apostrophe or a letter like ø, still becomes a separator, as it always did.
+    An empty result is refused rather than issued as an ID."""
+    bare = "".join(c for c in unicodedata.normalize("NFKD", key) if not unicodedata.combining(c))
+    slug = re.sub(r"[^a-z0-9]+", "_", bare).strip("_")
+    if not slug:
+        raise ValueError(f"name {key!r} gives an empty member ID")
+    return slug
 
 
 def member_id_for(name: str, year: int | None = None) -> tuple[str, bool]:
