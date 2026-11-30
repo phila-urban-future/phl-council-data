@@ -351,10 +351,12 @@ def collapse_packages(calls):
     return {h: find(h) for h in calls}
 
 
-def load_floor(start, end, votes=None):
-    """Contested roll calls (>= 1 No, not ceremonial), package votes collapsed.
-    chosen = members voting No; eligible = members casting Yes or No.
-    Returns (event dict, n contested roll calls, n decisions)."""
+def contested_decisions(start, end, votes=None):
+    """Contested roll calls in [start, end]: not ceremonial, at least one No among the
+    votes cast (Ayes/Nays). Package votes collapse (see collapse_packages).
+    Returns (rc, meta, reps): rc = {roll call: {member: cast vote}}, meta = {roll call:
+    (date, file_number)}, reps = {roll call: the roll call that stands for its decision}.
+    The one definition of a "divided decision", shared by every output that uses one."""
     votes = read("votes.csv") if votes is None else votes
     rc = collections.defaultdict(dict)
     meta = collections.defaultdict(set)
@@ -372,9 +374,17 @@ def load_floor(start, end, votes=None):
     for h in rc:
         if len(meta[h]) != 1:
             raise ValueError(f"roll call {h} carries more than one date or file")
-    reps = collapse_packages({h: (next(iter(meta[h])), tuple(sorted(rc[h].items()))) for h in rc})
+    meta = {h: next(iter(meta[h])) for h in rc}
+    reps = collapse_packages({h: (meta[h], tuple(sorted(rc[h].items()))) for h in rc})
+    return rc, meta, reps
+
+
+def load_floor(start, end, votes=None):
+    """Divided decisions as events: chosen = members voting No; eligible = members
+    casting Yes or No. Returns (event dict, n contested roll calls, n decisions)."""
+    rc, meta, reps = contested_decisions(start, end, votes)
     keep = sorted(set(reps.values()))
-    return ({"dates": {h: next(iter(meta[h]))[0] for h in keep},
+    return ({"dates": {h: meta[h][0] for h in keep},
              "elig": {h: set(rc[h]) for h in keep},
              "chosen": {h: {m for m, v in rc[h].items() if v == "Nays"} for h in keep}},
             len(rc), len(keep))
