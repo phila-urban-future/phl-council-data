@@ -173,6 +173,41 @@ class PreviousSnapshot(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(R.load_previous(d), (None, None, None))
 
+    def test_a_missing_folder_or_a_partial_one_is_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(SystemExit):
+                R.load_previous(os.path.join(d, "typo"))
+            open(os.path.join(d, "manifest.json"), "w").write("{}")
+            with self.assertRaises(SystemExit):
+                R.load_previous(d)
+
+    def test_an_empty_pair_signals_is_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            open(os.path.join(d, "pair_signals.csv"), "w").write(",".join(R.HISTORY_COLS) + "\n")
+            put(d, "divided_decisions.csv", [dec("d1", ["d1"])])
+            put(d, "pair_signals_history.csv", [{**sig(1.0, 0.1, 10), "snapshot": "s1"}])
+            with self.assertRaises(SystemExit):
+                R.load_previous(d)
+
+
+class Sequence(unittest.TestCase):
+
+    def hist(self, *snaps):
+        return [{"snapshot": x} for x in snaps for _ in range(2)]
+
+    def test_counts_the_snapshots_in_the_history(self):
+        self.assertEqual(R.sequence(None, "", "a" * 64), 1)
+        h = self.hist("2026-11-05-aaaaaaaa-0001", "2026-11-12-bbbbbbbb-0002")
+        self.assertEqual(R.sequence(h, "2026-11-12-bbbbbbbb-0002", "c" * 64), 3)
+
+    def test_records_returning_to_an_earlier_state_get_a_new_number(self):
+        h = self.hist("2026-11-05-aaaaaaaa-0001", "2026-11-12-bbbbbbbb-0002")
+        self.assertEqual(R.sequence(h, "2026-11-12-bbbbbbbb-0002", "a" * 64), 3)
+
+    def test_rebuilding_the_previous_snapshot_keeps_its_number(self):
+        h = self.hist("2026-11-05-aaaaaaaa-0001", "2026-11-12-bbbbbbbb-0002")
+        self.assertEqual(R.sequence(h, "2026-11-12-bbbbbbbb-0002", "b" * 64), 2)
+
 
 class Coverage(unittest.TestCase):
 
@@ -198,14 +233,36 @@ class Coverage(unittest.TestCase):
 
 class Fingerprint(unittest.TestCase):
 
-    def test_any_input_change_changes_it(self):
+    def test_records_code_and_settings_all_change_it(self):
         with tempfile.TemporaryDirectory() as d:
-            for n in ("a.csv", "b.csv"):
+            for n in ("a.csv", "b.csv", "c.py"):
                 open(os.path.join(d, n), "w").write("x\n")
-            one = R.fingerprint(d, ("a.csv", "b.csv"))
-            self.assertEqual(one, R.fingerprint(d, ("b.csv", "a.csv")))
+            fp = lambda names=("a.csv", "b.csv"), st=None: R.fingerprint(d, names, d, ("c.py",), st)
+            one = fp()
+            self.assertEqual(one, fp(("b.csv", "a.csv")))
+            self.assertNotEqual(one, fp(st={"samples": 5}))
+            open(os.path.join(d, "c.py"), "w").write("y\n")
+            two = fp()
+            self.assertNotEqual(one, two)
             open(os.path.join(d, "b.csv"), "w").write("y\n")
-            self.assertNotEqual(one, R.fingerprint(d, ("a.csv", "b.csv")))
+            self.assertNotEqual(two, fp())
+
+    def test_it_covers_every_record_file_the_build_reads(self):
+        read = []
+        real = R.NM.read
+        R.NM.read = lambda name: read.append(name) or []
+        try:
+            R.NM.load_all()
+        finally:
+            R.NM.read = real
+        self.assertTrue(read)
+        self.assertLessEqual(set(read), set(R.FINGERPRINTED))
+
+    def test_it_covers_the_code_that_builds_the_snapshot(self):
+        for path in R.CODE:
+            self.assertTrue(os.path.exists(os.path.join(HERE, path)), path)
+        imported = {os.path.relpath(m.__file__, HERE) for m in (R.NM, R.DV, R.NM.C, R.NM.T)}
+        self.assertLessEqual(imported, set(R.CODE) | {"analysis/release.py"})
 
 
 if __name__ == "__main__":

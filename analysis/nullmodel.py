@@ -588,6 +588,7 @@ def load_all():
             "win": win, "approx": approx, "pres": presidents_from_members(members),
             "leg": read("legislation.csv"), "sponsors": sponsors, "votes": read("votes.csv"),
             "cmte": read("committee_participation.csv"), "bodies": roll_call_bodies(),
+            "hearings": read("committee_hearings.csv"),
             "prime": {s["file_number"]: s["member_id"] for s in sponsors if s["role"] == "prime"}}
 
 

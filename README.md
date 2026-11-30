@@ -189,11 +189,15 @@ repository's checks, and published as a dated snapshot on this repository's
 [Releases](https://github.com/phila-urban-future/phl-council-data/releases) page.
 They are not committed to the repository.
 
-Each snapshot is tagged `votes-<as_of>-<fingerprint>`. `as_of` is the date of
-the newest record read. The fingerprint is the first eight characters of a hash
-of the records, so a refresh that adds late votes or transcripts without moving
-`as_of` still gets its own snapshot. When the records have not changed, nothing
-is published. Each release holds:
+Each snapshot is tagged `votes-<as_of>-<fingerprint>-<sequence>`:
+- `as_of` is the date of the newest record read;
+- the fingerprint is the first eight characters of a hash of the records, the
+  analysis code and its settings;
+- the sequence numbers snapshots in order.
+
+So a refresh that adds late votes or transcripts without moving `as_of` still
+gets its own snapshot, and so does a change to the analysis code. When nothing
+has changed, nothing is published. Each release holds:
 
 | File | What it is |
 |---|---|

@@ -3,8 +3,10 @@
     python analysis/release.py --out DIR [--previous DIR] [--samples 300] [--seed 7]
 
 Writes, every file carrying `as_of` (the date of the newest record read) and most
-carrying `snapshot` (as_of plus a fingerprint of the records, so two builds from
-different records never share an id even when as_of is the same):
+carrying `snapshot`, the snapshot's id: `<as_of>-<fingerprint>-<sequence>`. The
+fingerprint hashes the records, the analysis code and the settings, so a change to any
+of them gives a new id; the sequence counts the snapshots in the history, so records
+that return to an earlier state still get a new id rather than an old one:
 
   The counted layers, from analysis/divided.py (no model):
     divided_decisions.csv, divided_votes.csv, pair_agreement.csv,
@@ -71,6 +73,8 @@ MOVE_K = 3.0
 RESIDUAL_KINDS = ("other_substantive", "other_resolution")
 FINGERPRINTED = ("actions.csv", "committee_hearings.csv", "committee_participation.csv",
                  "legislation.csv", "members.csv", "sponsors.csv", "votes.csv")
+CODE = ("analysis/divided.py", "analysis/nullmodel.py", "analysis/release.py",
+        "pipeline/classify.py", "pipeline/member_terms.py")
 HISTORY_COLS = ["snapshot", "as_of", "term", "signal", "a", "b", "opportunities", "observed",
                 "expected", "z", "z_noise", "low_expected"]
 CHANGE_COLS = ["snapshot", "as_of", "previous_snapshot", "kind", "term", "signal", "a", "b",
@@ -79,16 +83,24 @@ CHANGE_COLS = ["snapshot", "as_of", "previous_snapshot", "kind", "term", "signal
                "opportunities_before", "opportunities_after"]
 
 
-def fingerprint(folder=NM.CSV, names=FINGERPRINTED):
-    """sha256 over the input files the snapshot reads, in a fixed order."""
+def fingerprint(folder=NM.CSV, names=FINGERPRINTED, code_root=ROOT, code=CODE, settings=None):
+    """sha256 over the records the snapshot reads, the code that builds it and its
+    settings, each in a fixed order. Any change to any of them changes the hash."""
     h = hashlib.sha256()
-    for n in sorted(names):
-        h.update(n.encode() + b"\0")
-        with open(os.path.join(folder, n), "rb") as fh:
-            for chunk in iter(lambda: fh.read(1 << 20), b""):
-                h.update(chunk)
-        h.update(b"\0")
+    for base, files in ((folder, sorted(names)), (code_root, sorted(code))):
+        for n in files:
+            h.update(n.encode() + b"\0")
+            with open(os.path.join(base, n), "rb") as fh:
+                for chunk in iter(lambda: fh.read(1 << 20), b""):
+                    h.update(chunk)
+            h.update(b"\0")
+    h.update(json.dumps(settings or {}, sort_keys=True).encode())
     return h.hexdigest()
+
+
+def settings_of(samples, seed):
+    return {"samples": samples, "seeds": [seed + 1000 * k for k in range(K_SEEDS)],
+            "move_floor": MOVE_FLOOR, "move_k": MOVE_K}
 
 
 def terms_through(first, last):
@@ -253,14 +265,13 @@ def coverage(as_of, leg, votes, hearings, cmte, decisions):
 
 
 def commit():
-    sha = os.environ.get("GITHUB_SHA")
-    if sha:
-        return sha
+    """The commit checked out, which is the one the snapshot was built from. (Under a
+    workflow_run trigger GITHUB_SHA names main's tip, which may have moved on.)"""
     try:
         return subprocess.run(["git", "-C", ROOT, "rev-parse", "HEAD"], capture_output=True,
                               text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
-        return ""
+        return os.environ.get("GITHUB_SHA", "")
 
 
 def notes(manifest, n_decisions, ch):
@@ -285,31 +296,45 @@ def notes(manifest, n_decisions, ch):
 
 def load_previous(previous):
     """(pair_signals, divided_decisions, history) of the previous snapshot, or Nones for
-    a first snapshot. A broken chain is refused."""
+    a first snapshot (no folder given, or an empty one). Anything else that is not a
+    complete snapshot is refused: carrying on would start the history over."""
     if not previous:
+        return None, None, None
+    if not os.path.isdir(previous):
+        raise SystemExit(f"--previous {previous}: no such folder")
+    if not os.listdir(previous):
         return None, None, None
     get = lambda n: read_csv(os.path.join(previous, n))
     sig, dec, hist = get("pair_signals.csv"), get("divided_decisions.csv"), get("pair_signals_history.csv")
-    if sig is None and dec is None and hist is None:
-        return None, None, None
-    if sig is None or dec is None or hist is None:
-        raise SystemExit(f"previous snapshot in {previous} is incomplete: pair_signals {sig is not None}, "
-                         f"divided_decisions {dec is not None}, history {hist is not None}")
-    snap = sig[0].get("snapshot", "") if sig else ""
+    if not sig or dec is None or not hist:
+        raise SystemExit(f"previous snapshot in {previous} is incomplete: pair_signals "
+                         f"{len(sig) if sig is not None else 'missing'}, divided_decisions "
+                         f"{'present' if dec is not None else 'missing'}, history "
+                         f"{len(hist) if hist is not None else 'missing'}")
+    snap = sig[0].get("snapshot", "")
     if snap and not any(r.get("snapshot") == snap for r in hist):
         raise SystemExit(f"previous history does not contain its own snapshot {snap}")
     return sig, dec, hist
 
 
+def sequence(prev_hist, prev_snapshot, fp):
+    """1 + the number of distinct snapshots already in the history. Rebuilding the
+    previous snapshot itself (same fingerprint) keeps its number, so it replaces itself."""
+    parts = prev_snapshot.split("-")
+    if len(parts) == 5 and parts[3] == fp[:8] and parts[4].isdigit():
+        return int(parts[4])
+    return len({r["snapshot"] for r in (prev_hist or []) if r.get("snapshot")}) + 1
+
+
 def build(out, previous=None, samples=300, seed=7):
     data = NM.load_all()
-    hearings = NM.read("committee_hearings.csv")
+    hearings = data["hearings"]
     tables = DV.build(data["leg"], data["sponsors"], data["votes"], hearings, data["bodies"])
     as_of = tables["divided_decisions.csv"][0]["as_of"]
-    fp = fingerprint()
-    snapshot = f"{as_of}-{fp[:8]}"
+    fp = fingerprint(settings=settings_of(samples, seed))
     prev_sig, prev_dec, prev_hist = load_previous(previous)
     prev_snapshot = prev_sig[0].get("snapshot", "") if prev_sig else ""
+    snapshot = f"{as_of}-{fp[:8]}-{sequence(prev_hist, prev_snapshot, fp):04d}"
     prev_as_of = prev_sig[0]["as_of"] if prev_sig else ""
 
     first = min(NM.day(l["file_created"]) for l in data["leg"])
@@ -354,7 +379,7 @@ def main(argv=None):
                          "records already published)")
     a = ap.parse_args(argv)
     if a.fingerprint_only:
-        print(fingerprint())
+        print(fingerprint(settings=settings_of(a.samples, a.seed)))
         return
     if not a.out:
         ap.error("--out is required")
