@@ -31,6 +31,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 import sqlite3
 import sys
 
@@ -156,7 +157,7 @@ MANUAL_ALIASES = {
     "clarke": "clarke_darrell",
     "verna": "verna_anna",
     # María Quiñones Sánchez, rendered both ways; no other Sanchez has sat on Council.
-    "sanchez": "qui_ones_s_nchez",
+    "sanchez": "quinones_sanchez",
 }
 
 # One surname, two people, told apart by Council term. Legistar's dropdown has
@@ -169,6 +170,13 @@ BY_TERM = {
 }
 
 
+def slugify(key: str) -> str:
+    """'quiñones sánchez' -> 'quinones_sanchez'. Accents are folded to ASCII first;
+    dropping them instead turned each accented letter into a separator."""
+    folded = unicodedata.normalize("NFKD", key).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "_", folded).strip("_")
+
+
 def member_id_for(name: str, year: int | None = None) -> tuple[str, bool]:
     """Return (member_id, is_ambiguous). `year` is the bill's year for a
     sponsor, the vote's year for a vote; it splits the surnames in BY_TERM."""
@@ -177,12 +185,11 @@ def member_id_for(name: str, year: int | None = None) -> tuple[str, bool]:
     key = bare.lower()
     if key in BY_TERM:
         if year is None:
-            return re.sub(r"[^a-z0-9]+", "_", key).strip("_"), True
+            return slugify(key), True
         return next(mid for last, mid in BY_TERM[key] if year <= last), False
     if key in MANUAL_ALIASES:
         return MANUAL_ALIASES[key], False
-    slug = re.sub(r"[^a-z0-9]+", "_", key).strip("_")
-    return slug, key in AMBIGUOUS
+    return slugify(key), key in AMBIGUOUS
 
 
 def _year_of(date: str) -> int | None:

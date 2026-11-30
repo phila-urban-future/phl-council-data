@@ -68,5 +68,27 @@ class Roster(unittest.TestCase):
                          "run `python member_terms.py` after editing council_members.csv")
 
 
+
+class IDs(unittest.TestCase):
+    """member_terms.csv is joined to the records on member_id, so its IDs must be
+    the published ones. A term under any other ID drops that member from every
+    join without an error (Quiñones Sánchez was `qui_ones_s_nchez` here)."""
+
+    def test_every_member_id_is_a_published_member(self):
+        import glob
+        import tomllib
+        published = set()
+        for f in glob.glob(os.path.join(os.path.dirname(ROOT), "members", "*.toml")):
+            with open(f, "rb") as fh:
+                published.add(tomllib.load(fh)["member_id"])
+        self.assertTrue(published, "no member records found")
+        self.assertEqual({r["member_id"] for r in M.build()}, published)
+
+    def test_accented_names_slug_to_the_published_id(self):
+        import build_db
+        for name in ("Councilmember Quiñones Sánchez", "Councilmember Sanchez"):
+            self.assertEqual(build_db.member_id_for(name)[0], "quinones_sanchez", name)
+        self.assertEqual(build_db.member_id_for("Councilmember O'Rourke")[0], "o_rourke")
+
 if __name__ == "__main__":
     unittest.main()
