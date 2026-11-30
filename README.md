@@ -73,11 +73,13 @@ first; `pip install numpy` for `nullmodel.py`.
 | `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *contested* roll calls? |
 | `nullmodel.py` | Which pairs co-sign, vote alike on contested roll calls, vote No together, or are recorded as opposed together in committee more often *or less often* than chance, once each member's volume, each event's size and who was in office are held fixed? |
 | `rollcalls.py` | Who votes No, how often, and with whom? Every divided roll call, listed. |
+| `divided.py` | The same questions as tables for reuse, counted directly with no model: every divided decision and how each member voted, how often each pair votes the same way, and per-member and per-year summaries. |
 
 ```bash
 python analysis/network.py --since 2024     # current Council
 python analysis/nullmodel.py --since 2024 --csv pairs.csv
 python analysis/rollcalls.py --since 2020
+python analysis/divided.py                  # writes build/votes/*.csv
 ```
 
 In Philadelphia, raw co-sponsorship counts mostly show how freely a member
@@ -85,6 +87,43 @@ signs things. Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing
 conclusions from any of this. The rules behind `work_kind` (ceremonial or
 substantive), which every measure above depends on, are in
 [`pipeline/classify.py`](pipeline/classify.py).
+
+### Divided votes, counted directly (`divided.py`)
+
+These tables involve no model. Each one is a count you can check against the
+records.
+
+| File | One row per | What it holds |
+|---|---|---|
+| `divided_decisions.csv` | divided decision | date, Council term, file numbers and their kinds, Yes and No counts, and the roll calls it stands for |
+| `divided_votes.csv` | decision x member | the vote recorded (Ayes, Nays, Absent, Excused, Abstain, Present) |
+| `pair_agreement.csv` | term x pair | `n` decisions on which both voted Yes or No, `same` (voted the same way), `agree_rate`, `both_no` |
+| `member_terms.csv` | term x member | divided votes cast, No votes, votes on the losing side, the member(s) they voted the same way as most often, co-sponsorship count and most frequent co-signer(s) |
+| `member_years.csv` | year x member | the same counts by calendar year |
+
+A **divided decision** is a full-Council roll call (not a committee's) with at
+least one Yes and one No among the votes cast, ceremonial items left out. Roll calls with the same
+vote-by-vote split on the same day, or on the same file, count as one decision.
+`nullmodel.py` uses the same definition. Every row carries `as_of`, the date of
+the newest record read.
+
+Reading them:
+
+- **Divided votes are lopsided.** Most roll calls are unanimous and are not
+  here, and a divided one usually has a small minority. So most pairs vote the
+  same way on most decisions. Compare pairs with each other, not with 50%.
+- **A few roll calls record far fewer than 17 votes.** Check `ayes` + `nays`.
+- **The losing side** is the side with fewer Yes-or-No votes cast. A tie has
+  none. This is not the same as whether a bill passed, which takes a majority
+  of the whole Council.
+- **Co-sponsorship counts** include courtesy signatures, and some members sign
+  far more than others. A raw count mostly shows how freely a member signs.
+  The pair scores below adjust for that.
+- **Small counts.** Check `n` before reading a rate. The "voted the same way as
+  most often" partner is named only when the two shared at least 10 decisions.
+  Ties are common, and every tied partner is listed.
+- **Council terms** run four years from the first Monday of January in a year
+  divisible by four.
 
 ### Pair scores against chance (`nullmodel.py`)
 
@@ -97,7 +136,7 @@ were. It scores six measures separately and never combines them:
 |---|---|
 | `cosponsor` | sign the same substantive item (two or more sponsors; the Council President's own items left out) |
 | `ceremonial` | sign the same ceremonial resolution (for contrast) |
-| `floor_agreement` | cast the same vote on a full-Council roll call with at least one No |
+| `floor_agreement` | cast the same vote on a full-Council roll call where both Yes and No were cast |
 | `floor_joint_dissent` | both vote No on such a roll call |
 | `committee_co_dissent` | are both recorded as opposed to a committee motion |
 | `committee_mover_second` | one moves a committee motion and the other seconds it |

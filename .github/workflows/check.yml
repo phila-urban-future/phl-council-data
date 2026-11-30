@@ -39,3 +39,4 @@ jobs:
           python analysis/network.py --since 2024 > /dev/null
           python analysis/rollcalls.py --since 2024 > /dev/null
           python analysis/nullmodel.py --since 2024 --samples 20 > /dev/null
+          python analysis/divided.py --out "$RUNNER_TEMP/votes" > /dev/null
