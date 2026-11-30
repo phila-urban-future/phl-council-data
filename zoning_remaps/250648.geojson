@@ -1,0 +1,98 @@
+{
+ "type": "FeatureCollection",
+ "file_number": "250648",
+ "city_flag": "250648",
+ "bill_url": "https://phila.legistar.com/LegislationDetail.aspx?ID=7436524&GUID=8281CC9A-898E-4356-B395-1EDB430FE888&Options=ID|Text|&Search=250648",
+ "pending_flag": "set",
+ "flag_first_seen": "2026-09-19",
+ "flag_last_seen": "2026-11-23",
+ "flag_cleared_date": null,
+ "before_state_snapshot": "2026-11-23",
+ "polygon_count": 1,
+ "snapshots_seen": 11,
+ "source": {
+  "layer": "Zoning_BaseDistricts (City of Philadelphia, ArcGIS feature service)",
+  "note": "Polygons the City flagged pending for this bill, snapshotted weekly by CPUF. long_code is the district BEFORE the bill. The proposed districts are not in this data."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "file_number": "250648",
+    "city_flag": "250648",
+    "objectid": 3785,
+    "snapshot_date": "2026-11-23",
+    "long_code": "ICMX",
+    "zoninggroup": "Industrial/Industrial Mixed-Use",
+    "area_sqft": 8556.32
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1620355799189,
+       39.9653683158497
+      ],
+      [
+       -75.1620309151732,
+       39.9653906522564
+      ],
+      [
+       -75.1620207019677,
+       39.9654395570344
+      ],
+      [
+       -75.1620049006886,
+       39.9655092150282
+      ],
+      [
+       -75.1619902329646,
+       39.9655769956416
+      ],
+      [
+       -75.1619820034498,
+       39.9656143707006
+      ],
+      [
+       -75.1619742495086,
+       39.9656498048839
+      ],
+      [
+       -75.1619587327537,
+       39.9657244402002
+      ],
+      [
+       -75.1619483587566,
+       39.9657712311656
+      ],
+      [
+       -75.1619465147355,
+       39.9657794618059
+      ],
+      [
+       -75.1619386887708,
+       39.9658143573569
+      ],
+      [
+       -75.1619283296074,
+       39.9658624794573
+      ],
+      [
+       -75.1608879146845,
+       39.9657219276098
+      ],
+      [
+       -75.1609983179992,
+       39.9652268925889
+      ],
+      [
+       -75.1620355799189,
+       39.9653683158497
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

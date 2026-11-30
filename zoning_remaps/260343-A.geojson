@@ -1,0 +1,62 @@
+{
+ "type": "FeatureCollection",
+ "file_number": "260343-A",
+ "city_flag": "260343-A",
+ "bill_url": "https://phila.legistar.com/LegislationDetail.aspx?From=RSS&ID=7984846&GUID=ED57DB3C-089F-48F9-B703-905E0D06A475",
+ "pending_flag": "set",
+ "flag_first_seen": "2026-10-28",
+ "flag_last_seen": "2026-11-23",
+ "flag_cleared_date": null,
+ "before_state_snapshot": "2026-11-23",
+ "polygon_count": 1,
+ "snapshots_seen": 7,
+ "source": {
+  "layer": "Zoning_BaseDistricts (City of Philadelphia, ArcGIS feature service)",
+  "note": "Polygons the City flagged pending for this bill, snapshotted weekly by CPUF. long_code is the district BEFORE the bill. The proposed districts are not in this data."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "file_number": "260343-A",
+    "city_flag": "260343-A",
+    "objectid": 253,
+    "snapshot_date": "2026-11-23",
+    "long_code": "RSA-2",
+    "zoninggroup": "Residential/Multi-Family/Residential Mixed-Use",
+    "area_sqft": 7.1
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1654475637384,
+       40.0571780590998
+      ],
+      [
+       -75.1660619543245,
+       40.0575545466336
+      ],
+      [
+       -75.1657880913169,
+       40.0573876366496
+      ],
+      [
+       -75.1655442143424,
+       40.0572383224202
+      ],
+      [
+       -75.1654947515846,
+       40.0572080385914
+      ],
+      [
+       -75.1654475637384,
+       40.0571780590998
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
