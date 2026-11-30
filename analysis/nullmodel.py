@@ -1,39 +1,100 @@
-"""Is a co-sponsorship affinity real, or just "both of them sign rarely"?
+"""Which pairs of members act together more, or less, often than chance?
 
-A simple lift score uses an independence null: E[c_ab] = N * p(a) * p(b). That
-ignores ITEM SIZE. A 16-name proclamation contributes to 120 pairs, a 2-name
-bill to one. If light signers concentrate their few signatures on the big
-items, independence understates their expected co-occurrence and their lift
-spikes for no political reason. (In the 2024- Council, lift correlated about -0.7
-with how often a pair signs anything at all.)
+Five measures from the public record, each scored on its own and never blended
+into one number:
 
-The fix is the standard bipartite null: randomise the sponsorship matrix while
-holding BOTH margins fixed -- every member keeps their exact number of
-signatures, every item keeps its exact number of sponsors. Curveball trades
-(Strona et al. 2014) do this exactly. What survives that null is structure the
-margins cannot explain; `z` says how far outside it a pair sits.
+  cosponsor               both sign the same substantive item (>= 2 sponsors)
+  ceremonial              the same, on ceremonial resolutions (for contrast)
+  floor_agreement         same vote on a CONTESTED full-Council roll call (>= 1 No)
+  floor_joint_dissent     both vote No on such a roll call
+  committee_co_dissent    both recorded as opposed on a committee motion
 
-    python analysis/nullmodel.py [--since 2024] [--samples 500] [--csv out.csv]
+    python analysis/nullmodel.py [--since 2024] [--until YYYY] [--samples 500]
+                                 [--csv out.csv] [--keep-president] [--single-null]
 
-The Council President's own prime-sponsored items are excluded from the
-substantive matrix by default (`--keep-president` keeps them). The co-sponsor
-on a Council President's bill is usually the member who moved it on the floor,
-not an ally choosing to sign: checked against the agendas' own INTRODUCED BY
-lines, which credit the same member Legistar lists as the first co-sponsor.
-Left in, those procedural signatures read as an alliance with the President.
+THE NULL. A raw count mostly measures volume: two members who sign everything
+co-sign constantly. Each count is therefore compared with a randomised record
+that keeps BOTH margins fixed -- every member keeps their exact number of marks
+(signatures, No votes, recorded objections) and every event keeps its exact
+number -- using curveball trades (Strona et al. 2014). `z` says how far outside
+that null a pair sits, in either direction: a positive z means the pair acts
+together more often than chance, a negative z less often. Both halves are
+published; they are the same measure.
+
+THREE THINGS THE NULL HOLDS FIXED BESIDES THE MARGINS.
+
+1. Roster eras. One null over a span in which members joined and left compares
+   people who never served together. Members who arrived together (or left
+   together) can only have co-signed inside their shared window, while a
+   span-wide null spreads their signatures over items they could never have
+   signed, so they score as acting together for no reason but the calendar.
+   The span is therefore cut into eras at every roster change (from
+   `members.csv`'s `council_terms`), the null runs inside each era, and a
+   pair's observed count, expected count and variance are summed over the eras
+   both served (the eras are disjoint, independent randomisations, so the
+   variances add). This also stops a member whose activity changed from one
+   era to the next from having that change read as a pairing.
+2. Eligibility. A trade may only move a mark onto a member who could have made
+   it on that event: in office on an item's filing date; cast Yes or No on a
+   roll call (Absent, Excused, Abstain and Present are not votes cast); in the
+   room for a committee motion.
+3. Package votes. Contested roll calls with an identical vote-by-vote split
+   collapse to one decision when they fall on the same day (a package voted
+   together) or concern the same file (one bill voted again). Counted
+   separately, one choice would count as several. Two same-day items that
+   merely split alike also merge, which errs toward fewer decisions and smaller
+   z.
+
+COMMITTEE VOTES ARE VOICE VOTES. A `present` member was in the room for a
+motion nobody spoke against; that is not a recorded Yes. So committees give
+no "agreement" measure, only recorded opposition, and the room (everyone
+recorded as present, moving, seconding or voting) is the eligibility mask.
+Recorded opposition is rare, so this measure is thin for any short span.
+
+Who moves and who seconds committee motions is not scored. Seconders are named
+on a minority of motions, often as a run of motions in one hearing with the
+same mover and seconder, and a per-motion null for that run gives expected
+counts with almost no spread, so a pair scores a very large z from a handful
+of motions. That is a property of the null, not of the record.
+
+The Council President's own prime-sponsored items are left out of `cosponsor`
+by default (`--keep-president` keeps them): the co-sponsor on a President's
+bill is usually the member who moved it on the floor, not a choice to sign.
+Who was President on each filing date is read from `members.csv`.
+
+`--single-null` runs the earlier version of this script's null (one
+randomisation over the whole span, no eligibility mask) so the difference can
+be checked. Reruns reproduce exactly: seeds are fixed and every list the null
+walks is sorted first.
 """
 from __future__ import annotations
 
 import argparse
 import collections
 import csv
+import datetime as dt
 import itertools
 import os
+import sys
 
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CSV = os.path.join(os.path.dirname(HERE), "csv")
+ROOT = os.path.dirname(HERE)
+CSV = os.path.join(ROOT, "csv")
+# Term prose is parsed by the pipeline's own parser, so there is one copy of it.
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+import classify as C  # noqa: E402
+import member_terms as T  # noqa: E402
+
+SIGNALS = ("cosponsor", "ceremonial", "floor_agreement", "floor_joint_dissent",
+           "committee_co_dissent")
+KNOWN_VOTES = {"Ayes", "Nays", "Absent", "Abstain", "Present", "Excused"}
+CAST = {"Ayes", "Nays"}
+KNOWN_ROLES = {"mover", "seconder", "present", "absent_at_roll", "opposed", "abstain", "aye", "nay"}
+ROOM = {"mover", "seconder", "present", "opposed", "aye", "nay"}   # abstain / absent are not in the room
+DISSENT = {"opposed", "nay"}
+LOW_EXPECTED = 3.0
 
 
 def read(name):
@@ -41,119 +102,398 @@ def read(name):
         return list(csv.DictReader(fh))
 
 
-def incidence(keep, since, minsig=8):
-    """Item x member 0/1 matrix over items with >= 2 sponsors."""
-    leg = {l["file_number"]: l for l in read("legislation.csv")}
-    items = collections.defaultdict(set)
-    for s in read("sponsors.csv"):
-        l = leg.get(s["file_number"])
-        if l and int(l["year"]) >= since and keep(l):
-            items[s["file_number"]].add(s["member_id"])
-    items = {k: v for k, v in items.items() if len(v) >= 2}
-    cnt = collections.Counter(m for v in items.values() for m in v)
-    mem = sorted(m for m in cnt if cnt[m] >= minsig)
-    idx = {m: i for i, m in enumerate(mem)}
-    B = np.zeros((len(items), len(mem)), dtype=np.int32)   # int32: int8 overflows
-    for r, v in enumerate(items.values()):
-        for m in v:
-            if m in idx:
-                B[r, idx[m]] = 1
-    return B, mem
+def day(s):
+    return dt.date.fromisoformat(s[:10])
 
 
-def curveball(A, rng, trades):
-    """`trades` curveball trades. A is a list of sets of column indices."""
+# ---- service windows and eras --------------------------------------------------------------
+
+def windows_from_members(members):
+    """{member_id: [(start, end_or_None), ...]} from members.csv `council_terms`.
+
+    `end` is exclusive (the successor's first day), as in pipeline/member_terms.py.
+    Returns (windows, approximate): `approximate` names members with a month- or
+    year-precision date, whom the eras can only place approximately.
+    """
+    win, approx = {}, set()
+    for m in members:
+        for t in T.parse_terms(m["council_terms"]):
+            win.setdefault(m["member_id"], []).append(
+                (day(t["start"]), day(t["end"]) if t["end"] else None))
+            if t["start_precision"] != "day" or (t["end"] and t["end_precision"] != "day"):
+                approx.add(m["member_id"])
+    return win, approx
+
+
+def presidents_from_members(members):
+    """[(start, end_or_None, member_id)] from members.csv `president_terms`."""
+    out = []
+    for m in members:
+        for part in filter(None, (p.strip() for p in m.get("president_terms", "").split(";"))):
+            a, b = [x.strip() for x in part.replace("—", "–").split("–")]
+            s, _ = T.parse_date(a, end=False)
+            e, _ = T.parse_date(b, end=True)
+            out.append((day(s), day(e) if e else None, m["member_id"]))
+    return sorted(out)
+
+
+def serving(win, d):
+    return {m for m, ws in win.items() for s, e in ws if s <= d and (e is None or d < e)}
+
+
+def eras_for(win, start, end):
+    """Half-open eras [from, to) covering [start, end], cut at every roster change."""
+    stop = end + dt.timedelta(days=1)
+    cuts = {start, stop}
+    for ws in win.values():
+        for s, e in ws:
+            for x in (s, e):
+                if x is not None and start < x < stop:
+                    cuts.add(x)
+    cuts = sorted(cuts)
+    return list(zip(cuts[:-1], cuts[1:]))
+
+
+# ---- the masked curveball null -------------------------------------------------------------
+
+def masked_curveball(A, E, rng, trades):
+    """Curveball trades on A (list of sets of column indices) that never move a mark
+    onto a member outside E (the eligible set of each row). Row sums, column sums and
+    the mask are preserved exactly."""
     R = len(A)
+    if R < 2:
+        return A
     for _ in range(trades):
         i, j = rng.integers(0, R, 2)
         if i == j:
             continue
         a, b = A[i], A[j]
-        both = a & b
-        ij, ji = a - b, b - a
-        if not ij or not ji:
+        oa = (a - b) & E[j]
+        ob = (b - a) & E[i]
+        if not oa or not ob:
             continue
-        pool = list(ij | ji)
+        pool = sorted(oa | ob)
         rng.shuffle(pool)
-        A[i] = both | set(pool[:len(ij)])
-        A[j] = both | set(pool[len(ij):])
+        A[i] = (a - oa) | set(pool[:len(oa)])
+        A[j] = (b - ob) | set(pool[len(oa):])
     return A
 
 
-def analyse(keep, label, since, NS=500, warm=40000, step=3000, seed=7, names=None):
-    names = names or {}
-    B, mem = incidence(keep, since)
-    N, n = B.shape
-    obs = (B.T @ B).astype(float)
-    rate = B.sum(0) / N
-    ind = N * np.outer(rate, rate)
+def era_null(events, elig, chosen, rng, samples, stat):
+    """Null for one era. events: sorted event ids; elig/chosen: {event: set(member)}.
 
-    rng = np.random.default_rng(seed)
-    A = curveball([set(np.flatnonzero(r)) for r in B], rng, warm)
-    acc = np.zeros((n, n)); acc2 = np.zeros((n, n))
-    for _ in range(NS):
-        A = curveball(A, rng, step)
-        X = np.zeros((N, n), dtype=np.int32)
-        for r, s in enumerate(A):
-            for m in s:
-                X[r, m] = 1
-        c = (X.T @ X).astype(float)
-        acc += c; acc2 += c * c
-    mu = acc / NS
-    sd = np.sqrt(np.maximum(acc2 / NS - mu ** 2, 0)) + 1e-9
+    Returns (members, opp, obs, mu, var, ind): pair matrices over `members`, where
+    `opp` counts events both were eligible for and `ind` is the independence-null
+    expectation (for lift). `stat` is "both" (co-marked) or "same" (both marked, or
+    both eligible and unmarked)."""
+    mem = sorted({m for e in events for m in elig[e]})
+    N, n = len(events), len(mem)
+    if N == 0 or n < 2:
+        return None
+    col = {m: k for k, m in enumerate(mem)}
+    M = np.zeros((N, n))
+    X = np.zeros((N, n))
+    for r, e in enumerate(events):
+        if not chosen[e] <= elig[e]:
+            raise ValueError(f"event {e}: a mark sits outside its eligibility mask")
+        M[r, [col[m] for m in sorted(elig[e])]] = 1
+        if chosen[e]:
+            X[r, [col[m] for m in sorted(chosen[e])]] = 1
 
-    rows = []
-    for a, b in itertools.combinations(range(n), 2):
-        if ind[a, b] < 2:
+    def S(X):
+        both = X.T @ X
+        if stat == "both":
+            return both
+        U = M - X
+        return both + U.T @ U
+
+    obs = S(X)
+    opp = M.T @ M
+    rate = X.sum(0) / np.maximum(M.sum(0), 1)
+    ind = opp * np.outer(rate, rate)
+    if stat == "same":
+        ind = ind + opp * np.outer(1 - rate, 1 - rate)
+    if N == 1:   # nothing to trade: the null IS the observation, but it still counts
+        return mem, opp, obs, obs.copy(), np.zeros_like(obs), ind
+    A = [set(np.flatnonzero(r).tolist()) for r in X]
+    E = [set(np.flatnonzero(r).tolist()) for r in M]
+    A = masked_curveball(A, E, rng, min(40000, 30 * N))
+    acc = np.zeros((n, n))
+    acc2 = np.zeros((n, n))
+    rows = np.arange(N)
+    Xs = X
+    for _ in range(samples):
+        A = masked_curveball(A, E, rng, min(3000, 5 * N))
+        Xs = np.zeros((N, n))
+        Xs[np.repeat(rows, [len(s) for s in A]), [c for s in A for c in sorted(s)]] = 1
+        c = S(Xs)
+        acc += c
+        acc2 += c * c
+    # A null that leaks marks would still give plausible z-scores; refuse it.
+    if not (np.array_equal(Xs.sum(0), X.sum(0)) and np.array_equal(Xs.sum(1), X.sum(1))
+            and not (Xs > M).any()):
+        raise AssertionError("masked curveball broke a margin or the eligibility mask")
+    mu = acc / samples
+    return mem, opp, obs, mu, np.maximum(acc2 / samples - mu ** 2, 0), ind
+
+
+def score(ev, eras, signal, samples, seed, stat="both", single=False):
+    """Run the null era by era and sum per pair.
+
+    ev = {"dates": {event: date}, "elig": {event: set}, "chosen": {event: set}}.
+    single=True is the earlier null: one era, everyone eligible for every event.
+    Returns {(a, b): [opportunities, observed, expected, variance, independence, n_eras]}."""
+    dates, elig, chosen = ev["dates"], ev["elig"], ev["chosen"]
+    if single and dates:
+        everyone = set().union(*elig.values())
+        elig = {e: everyone for e in elig}
+        eras = [(min(dates.values()), max(dates.values()) + dt.timedelta(days=1))]
+    acc = {}
+    sig = SIGNALS.index(signal) if signal in SIGNALS else len(SIGNALS)
+    for k, (lo, hi) in enumerate(eras):
+        events = sorted(e for e, d in dates.items() if lo <= d < hi)
+        rng = np.random.default_rng([seed, sig, k])
+        res = era_null(events, elig, chosen, rng, samples, stat)
+        if res is None:
             continue
-        rows.append({"set": label, "a": mem[a], "b": mem[b], "n": int(obs[a, b]),
-                     "expected": round(mu[a, b], 2),
-                     "lift": round(obs[a, b] / ind[a, b], 3),
-                     "ratio": round(obs[a, b] / mu[a, b], 3),
-                     "z": round((obs[a, b] - mu[a, b]) / sd[a, b], 2),
-                     "mrate": (rate[a] + rate[b]) / 2})
-    L = np.array([r["lift"] for r in rows]); Z = np.array([r["z"] for r in rows])
-    RT = np.array([r["ratio"] for r in rows]); MR = np.array([r["mrate"] for r in rows])
-    nm = lambda m: names.get(m, m)
-    print(f"\n=== {label}: {N} items, {n} members, {len(rows)} pairs")
-    print(f"  lift (independence null)   {L.min():.2f}-{L.max():.2f}   corr with pair signing rate {np.corrcoef(L, MR)[0, 1]:+.2f}")
-    print(f"  ratio (both margins fixed) {RT.min():.2f}-{RT.max():.2f}   corr with pair signing rate {np.corrcoef(RT, MR)[0, 1]:+.2f}")
-    print(f"  corr(lift, ratio) = {np.corrcoef(L, RT)[0, 1]:+.2f}    |z|>2: {(np.abs(Z) > 2).sum()}/{len(rows)}")
-    print("  top 8 by z under the margins-fixed null:")
-    for r in sorted(rows, key=lambda r: -r["z"])[:8]:
-        print(f"     z{r['z']:+5.1f}  ratio {r['ratio']:.2f}  lift {r['lift']:.2f}  {nm(r['a'])} + {nm(r['b'])}")
-    print("  bottom 8 by z (sign together least, given their margins):")
-    for r in sorted(rows, key=lambda r: r["z"])[:8]:
-        print(f"     z{r['z']:+5.1f}  ratio {r['ratio']:.2f}  lift {r['lift']:.2f}  {nm(r['a'])} + {nm(r['b'])}")
+        mem, opp, obs, mu, var, ind = res
+        for a, b in itertools.combinations(range(len(mem)), 2):
+            if opp[a, b] == 0:
+                continue
+            v = acc.setdefault((mem[a], mem[b]), [0.0] * 6)
+            for i, x in enumerate((opp[a, b], obs[a, b], mu[a, b], var[a, b], ind[a, b], 1)):
+                v[i] += x
+    return acc
+
+
+# ---- loaders: each returns {"dates", "elig", "chosen"} -------------------------------------
+
+def load_items(win, start, end, keep, label, leg=None, sponsors=None):
+    """Items filed in [start, end] passing `keep`; eligible = serving on the filing date."""
+    leg = read("legislation.csv") if leg is None else leg
+    sponsors = read("sponsors.csv") if sponsors is None else sponsors
+    spons = collections.defaultdict(set)
+    for s in sponsors:
+        spons[s["file_number"]].add(s["member_id"])
+    dates, elig, chosen = {}, {}, {}
+    dropped = 0
+    for l in leg:
+        f = l["file_number"]
+        d = day(l["file_created"])
+        if not (start <= d <= end) or not keep(l) or len(spons[f]) < 2:
+            continue
+        # A sponsor with no service window at all is an ID mismatch, not a departed
+        # member: left alone it would drop out of every mask without a word.
+        unknown = sorted(spons[f] - win.keys())
+        if unknown:
+            raise SystemExit(f"{f}: sponsor(s) with no council_terms in members.csv: {', '.join(unknown)}")
+        on = serving(win, d)
+        mark = spons[f] & on
+        dropped += len(spons[f] - on)
+        if len(mark) < 2:
+            continue
+        dates[f], elig[f], chosen[f] = d, on, mark
+    if dropped:
+        print(f"  {label}: {dropped} signature(s) by a member not in office on the filing date, left out")
+    return {"dates": dates, "elig": elig, "chosen": chosen}
+
+
+def collapse_packages(calls):
+    """calls = {id: ((date, file), vote_vector)} -> {id: representative id}.
+
+    Roll calls with an identical vote vector are one decision when they share a day
+    or a file; grouping is transitive. The smallest id represents each group."""
+    parent = {h: h for h in calls}
+
+    def find(h):
+        while parent[h] != h:
+            parent[h] = parent[parent[h]]
+            h = parent[h]
+        return h
+
+    for key in (lambda h: (calls[h][1], calls[h][0][0]), lambda h: (calls[h][1], calls[h][0][1])):
+        groups = collections.defaultdict(list)
+        for h in sorted(calls):
+            groups[key(h)].append(h)
+        for g in groups.values():
+            for h in g[1:]:
+                a, b = find(g[0]), find(h)
+                if a != b:
+                    parent[max(a, b)] = min(a, b)
+    return {h: find(h) for h in calls}
+
+
+def load_floor(start, end, votes=None):
+    """Contested roll calls (>= 1 No, not ceremonial), package votes collapsed.
+    chosen = members voting No; eligible = members casting Yes or No.
+    Returns (event dict, n contested roll calls, n decisions)."""
+    votes = read("votes.csv") if votes is None else votes
+    rc = collections.defaultdict(dict)
+    meta = collections.defaultdict(set)
+    for v in votes:
+        if v["vote"] not in KNOWN_VOTES:
+            raise ValueError(f"unknown vote value {v['vote']!r}: decide how it enters the mask")
+        if v["work_kind"] in C.CHEAP or v["vote"] not in CAST:
+            continue
+        d = day(v["action_date"])
+        if not (start <= d <= end):
+            continue
+        rc[v["history_url"]][v["member_id"]] = v["vote"]
+        meta[v["history_url"]].add((d, v["file_number"]))
+    rc = {h: vs for h, vs in rc.items() if "Nays" in vs.values()}
+    for h in rc:
+        if len(meta[h]) != 1:
+            raise ValueError(f"roll call {h} carries more than one date or file")
+    reps = collapse_packages({h: (next(iter(meta[h])), tuple(sorted(rc[h].items()))) for h in rc})
+    keep = sorted(set(reps.values()))
+    return ({"dates": {h: next(iter(meta[h]))[0] for h in keep},
+             "elig": {h: set(rc[h]) for h in keep},
+             "chosen": {h: {m for m, v in rc[h].items() if v == "Nays"} for h in keep}},
+            len(rc), len(keep))
+
+
+def load_committee(start, end, rows=None):
+    """Committee motions in [start, end]. A joint hearing publishes the same motion
+    under two transcripts; those (and in-transcript duplicates) collapse to one.
+    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition))."""
+    rows = read("committee_participation.csv") if rows is None else rows
+    by = collections.defaultdict(list)
     for r in rows:
-        del r["mrate"]
-    return rows
+        if r["role"] not in KNOWN_ROLES:
+            raise ValueError(f"unknown committee role {r['role']!r}: decide how it enters the room")
+        if start <= day(r["hearing_date"]) <= end:
+            by[(r["transcript_key"], int(r["motion_seq"]))].append(r)
+    canon = {}
+    for k in sorted(by):
+        rs = by[k]
+        sig = (rs[0]["hearing_date"], rs[0]["turn"], rs[0]["motion"], rs[0]["file_numbers"],
+               tuple(sorted((r["member_id"], r["role"]) for r in rs)))
+        canon.setdefault(sig, k)
+    motions = sorted(canon.values())
+    dates, room, dissent = {}, {}, {}
+    for k in motions:
+        rs = by[k]
+        dates[k] = day(rs[0]["hearing_date"])
+        room[k] = {r["member_id"] for r in rs if r["role"] in ROOM}
+        dissent[k] = {r["member_id"] for r in rs if r["role"] in DISSENT}
+    dis = [k for k in motions if dissent[k]]
+    co = {"dates": {k: dates[k] for k in dis}, "elig": {k: room[k] for k in dis},
+          "chosen": {k: dissent[k] for k in dis}}
+    return co, (len(by), len(motions), len(dis))
 
 
-def main():
+# ---- output --------------------------------------------------------------------------------
+
+PHRASE = {
+    "cosponsor": "co-sign substantive items",
+    "ceremonial": "co-sign ceremonial resolutions",
+    "floor_agreement": "vote the same way on contested roll calls",
+    "floor_joint_dissent": "both vote No on contested roll calls",
+    "committee_co_dissent": "are both recorded as opposed in committee",
+}
+
+
+def rows_for(signal, acc, names=None):
+    names = names or {}
+    out = []
+    for (a, b), (opp, obs, mu, var, ind, ne) in sorted(acc.items()):
+        sd = var ** 0.5
+        out.append({"signal": signal, "a": a, "b": b,
+                    "a_name": names.get(a, a), "b_name": names.get(b, b),
+                    "opportunities": int(opp), "observed": int(round(obs)),
+                    "expected": round(mu, 3), "sd": round(sd, 3),
+                    "z": round((obs - mu) / sd, 3) if sd > 1e-9 else "",
+                    "ratio": round(obs / mu, 3) if mu > 0 else "",
+                    "lift": round(obs / ind, 3) if ind > 0 and signal in ("cosponsor", "ceremonial") else "",
+                    "rate": round(obs / opp, 3), "n_eras": int(ne),
+                    "low_expected": int(mu < LOW_EXPECTED)})
+    return out
+
+
+def report(signal, rows, header, top=8):
+    print(f"\n=== {signal}: {header}")
+    zs = [r for r in rows if r["z"] != "" and not r["low_expected"]]
+    print(f"  {len(rows)} pairs with a shared opportunity; {len(zs)} with expected >= {LOW_EXPECTED:g} "
+          f"and a non-zero null spread; |z| > 2: {sum(abs(r['z']) > 2 for r in zs)}")
+    if not zs:
+        return
+    for word, side, key in (("MORE", lambda z: z > 0, lambda r: (-r["z"], r["a"], r["b"])),
+                            ("LESS", lambda z: z < 0, lambda r: (r["z"], r["a"], r["b"]))):
+        print(f"  {PHRASE[signal]} {word} often than chance:")
+        for r in sorted((r for r in zs if side(r["z"])), key=key)[:top]:
+            print(f"     z{r['z']:+6.1f}  {r['observed']:>5} vs {r['expected']:8.1f} expected"
+                  f"  {r['a_name']} + {r['b_name']}")
+
+
+def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--since", type=int, default=2024, help="first year (default: current Council, 2024)")
-    ap.add_argument("--samples", type=int, default=500)
-    ap.add_argument("--president", default="johnson_kenyatta",
-                    help="member_id of the Council President for the span")
+    ap.add_argument("--until", type=int, help="last year (default: the newest record)")
+    ap.add_argument("--samples", type=int, default=500, help="null samples per era")
+    ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--keep-president", action="store_true")
+    ap.add_argument("--single-null", action="store_true",
+                    help="the earlier null: one randomisation over the span, no eligibility mask")
     ap.add_argument("--csv", help="write every pair's scores here")
-    a = ap.parse_args()
-    names = {m["member_id"]: m["full_name"] for m in read("members.csv")}
-    prime = {s["file_number"]: s["member_id"] for s in read("sponsors.csv") if s["role"] == "prime"}
+    a = ap.parse_args(argv)
+
+    members = read("members.csv")
+    names = {m["member_id"]: m["full_name"] for m in members}
+    win, approx = windows_from_members(members)
+    pres = presidents_from_members(members)
+    leg = read("legislation.csv")
+    sponsors = read("sponsors.csv")
+    votes = read("votes.csv")
+    cmte = read("committee_participation.csv")
+    prime = {s["file_number"]: s["member_id"] for s in sponsors if s["role"] == "prime"}
+    start = dt.date(a.since, 1, 1)
+    newest = max(max(day(l["file_created"]) for l in leg), max(day(v["action_date"]) for v in votes),
+                 max(day(c["hearing_date"]) for c in cmte))
+    end = min(dt.date(a.until, 12, 31), newest) if a.until else newest
+    eras = eras_for(win, start, end)
+    print(f"{start} .. {end}: {len(eras)} roster era(s)"
+          + ("   [--single-null: eras and eligibility OFF]" if a.single_null else ""))
+    touched = sorted(m for m in approx if any(s <= end and (e is None or e > start) for s, e in win[m]))
+    if touched:
+        print(f"  note: these members' service dates are known only to the month or year, so their "
+              f"era boundaries are approximate: {', '.join(touched)}")
+
+    def president_on(d):
+        return next((m for s, e, m in pres if s <= d and (e is None or d < e)), None)
 
     def substantive(l):
         if l["work_kind"] in ("communication", "ceremonial"):
             return False
-        return a.keep_president or prime.get(l["file_number"]) != a.president
+        return a.keep_president or prime.get(l["file_number"]) != president_on(day(l["file_created"]))
 
-    rows = analyse(substantive, "substantive", a.since, NS=a.samples, names=names)
-    rows += analyse(lambda l: l["work_kind"] == "ceremonial", "ceremonial", a.since,
-                    NS=a.samples, names=names)
-    if a.csv:
-        with open(a.csv, "w", newline="") as fh:
+    rows = []
+
+    def run(ev, sig, header, stat="both"):
+        r = rows_for(sig, score(ev, eras, sig, a.samples, a.seed, stat, a.single_null), names)
+        report(sig, r, header)
+        rows.extend(r)
+
+    co = load_items(win, start, end, substantive, "cosponsor", leg, sponsors)
+    run(co, "cosponsor", f"{len(co['dates'])} substantive items with >= 2 sponsors in office")
+    ce = load_items(win, start, end, lambda l: l["work_kind"] == "ceremonial", "ceremonial", leg, sponsors)
+    run(ce, "ceremonial", f"{len(ce['dates'])} ceremonial items")
+
+    fl, n_rc, n_dec = load_floor(start, end, votes)
+    hdr = f"{n_rc} contested roll calls, {n_dec} decisions once package votes collapse"
+    run(fl, "floor_agreement", hdr, "same")
+    run(fl, "floor_joint_dissent", hdr)
+
+    cd, (n_raw, n_mot, n_dis) = load_committee(start, end, cmte)
+    run(cd, "committee_co_dissent",
+        f"{n_mot} committee motions ({n_raw - n_mot} duplicate publications collapsed), "
+        f"{n_dis} with recorded opposition")
+
+    if a.csv and rows:
+        with open(a.csv, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=list(rows[0]))
-            w.writeheader(); w.writerows(rows)
+            w.writeheader()
+            w.writerows(rows)
+    return rows
 
 
 if __name__ == "__main__":
