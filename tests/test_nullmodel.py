@@ -287,5 +287,71 @@ class AuditGaps(unittest.TestCase):
         self.assertEqual((n_raw, n_mot), (2, 2))
 
 
+def sim_motions(seed, plant=None, hearings=150):
+    """Simulated committee hearings under the null: no partnerships, each member has a
+    habit of seconding, and each run of motions one member moves in a hearing is
+    seconded by ONE colleague drawn from the room by habit -- the clustering real
+    committee records show. `plant=(a, b)` makes b second a's runs 85% of the time."""
+    rng = np.random.default_rng(seed)
+    mem = [chr(ord("a") + i) for i in range(9)]
+    habit = dict(zip(mem, rng.uniform(0.3, 3, len(mem))))
+    ms, room = [], {}
+    for h in range(hearings):
+        rm = sorted(rng.choice(mem, 6, replace=False).tolist())
+        for mv in sorted(rng.choice(rm, 2, replace=False).tolist()):
+            k = 1 + int(rng.poisson(5))
+            cand = [m for m in rm if m != mv]
+            if plant and mv == plant[0] and plant[1] in cand and rng.random() < 0.85:
+                sec = plant[1]
+            else:
+                w = np.array([habit[c] for c in cand])
+                sec = cand[int(rng.choice(len(cand), p=w / w.sum()))]
+            for i in range(k):
+                key = (f"h{h:03d}", f"{mv}{i:02d}")
+                ms.append((key, mv, sec))
+                room[key] = set(rm)
+    return ms, room
+
+
+class MoverSecond(unittest.TestCase):
+
+    def test_a_hearing_run_is_one_block(self):
+        ms = [(("t1", 1), "a", "b"), (("t1", 2), "a", "b"), (("t1", 3), "a", "c")]
+        room = {k: {"a", "b", "c"} for k, _, _ in ms}
+        rows = N.mover_second_blocks(ms, room)
+        self.assertEqual([(r["member"], r["k"], r["seconded"]) for r in rows], [("b", 3, 2), ("c", 3, 1)])
+
+    def test_null_runs_score_like_a_standard_normal(self):
+        zs = np.array([z for s in range(1, 5) for z in z_of(N.mover_second(*sim_motions(s))).values()])
+        self.assertLess(abs(zs.mean()), 0.35, zs.mean())
+        self.assertTrue(0.6 < zs.std() < 1.4, zs.std())
+        self.assertLess((np.abs(zs) > 3).mean(), 0.03)
+
+    def test_a_planted_partnership_is_found(self):
+        z = z_of(N.mover_second(*sim_motions(9, plant=("a", "b"))))
+        self.assertGreater(z[("a", "b")], 3)
+        others = [v for p, v in z.items() if "a" in p and p != ("a", "b")]
+        self.assertGreater(min(others), -5)
+
+    def test_dedicated_seconder(self):
+        # Ten hearings, room {a, b, c, d}. a moves four motions and b seconds all of
+        # them; c moves four and d seconds all of them. b never moves and seconds no
+        # one else. Without leave-this-mover-out, b's own rate absorbs the pairing;
+        # without the pseudo-block, b's rate outside a is 0 and z is undefined.
+        ms, room = [], {}
+        for h in range(10):
+            for mv, sc in (("a", "b"), ("c", "d")):
+                for i in range(4):
+                    key = (f"h{h:02d}", f"{mv}{i}")
+                    ms.append((key, mv, sc))
+                    room[key] = {"a", "b", "c", "d"}
+        acc = N.mover_second(ms, room)
+        opp, obs, mu, var = acc[("a", "b")][:4]
+        self.assertEqual((opp, obs), (40, 40))
+        self.assertGreater(mu, 0)
+        self.assertGreater(var, 0)
+        self.assertGreater((obs - mu) / var ** 0.5, 8)
+
+
 if __name__ == "__main__":
     unittest.main()
