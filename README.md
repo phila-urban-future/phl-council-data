@@ -182,6 +182,65 @@ B moves and A seconds), so it does not say which way the seconds ran. The notes 
 
 Seeds are fixed, so a rerun reproduces the CSV byte for byte.
 
+### Weekly snapshots (`release.py`)
+
+The tables above are rebuilt after every records refresh that passes the
+repository's checks, and published as a dated snapshot on this repository's
+[Releases](https://github.com/phila-urban-future/phl-council-data/releases) page.
+They are not committed to the repository.
+
+Each snapshot is tagged `votes-<as_of>-<fingerprint>-<sequence>`:
+- `as_of` is the date of the newest record read;
+- the fingerprint is the first eight characters of a hash of the records, the
+  analysis code and its settings;
+- the sequence numbers snapshots in order.
+
+So a refresh that adds late votes or transcripts without moving `as_of` still
+gets its own snapshot, and so does a change to the analysis code. When nothing
+has changed, nothing is published. Each release holds:
+
+| File | What it is |
+|---|---|
+| `divided_decisions.csv`, `divided_votes.csv`, `pair_agreement.csv`, `member_terms.csv`, `member_years.csv` | the counted layers above, with no model |
+| `pair_signals.csv` | the pair scores against chance for every Council term, with `z_noise` |
+| `pair_signals_history.csv` | every snapshot's pair scores so far, one block per `snapshot` |
+| `changes.csv` | what changed since the previous snapshot: new divided decisions, decisions regrouped by a correction or backfill, decisions no longer in the record, and pair scores that moved by more than noise |
+| `coverage_years.csv` | how complete the record is, by year |
+| `manifest.json`, `NOTES.md` | the snapshot id, record fingerprint, previous snapshot, code commit and settings; and a short summary |
+
+**`z_noise`** is how much `z` would wobble from the randomization alone. Each
+term is run three times with different seeds; `z` is their mean and `z_noise`
+its standard error. It is not a margin of error for new records, and with only
+three runs it is itself a rough estimate.
+
+**A score is listed as moved** in `changes.csv` only when all three hold:
+- new events reached the pair, in the same term;
+- neither snapshot has `low_expected`;
+- `z` changed by more than 1, and by more than three times the two snapshots'
+  noise combined.
+
+A pair with only a few shared events moves from week to week for no reason
+worth reporting. These rules keep such pairs out of the list. The fixed floor
+of 1 does most of that work.
+
+**`coverage_years.csv` comes before any trend.** A drop in a pair score can be
+a drop in the record. For example, committee transcripts name a seconder on
+most of the motions that name a mover only in 2020–2023 (see
+`seconder_share_of_moved`). The mover/seconder score is therefore mostly a
+measure of those years. Committee motions are counted once even when a joint
+hearing published them twice.
+
+To build a snapshot yourself:
+
+```bash
+python scripts/build_csv.py
+python analysis/release.py --out build/snapshot --previous <folder with the last release's files>
+```
+
+Seeds are fixed, so a snapshot rebuilds the same from its commit. If the
+previous snapshot's history file is missing, the build stops rather than
+starting the history over.
+
 ## License
 
 - **Data** (`bills/`, `members/`, `committee_hearings/`, `bill_text/`, `meetings/`, and

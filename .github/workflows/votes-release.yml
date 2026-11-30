@@ -1,0 +1,106 @@
+name: votes-release
+
+# Publish a dated snapshot of "who votes together" (analysis/release.py) as a GitHub
+# release, after the `check` workflow has passed on a push to main.
+#
+#   * The previous snapshot is the published (not draft, not prerelease) votes-* release
+#     with the highest sequence number (the last part of its tag). Its files are
+#     downloaded first, so pair_signals_history.csv accumulates and changes.csv compares
+#     against it.
+#   * Nothing is published when the fingerprint (records, analysis code and settings)
+#     equals the previous snapshot's. A refresh that adds late votes or transcripts
+#     without moving as_of still publishes, and so does a merged code change.
+#   * Nothing is published from a commit that is no longer main's tip: a newer push's
+#     run will publish instead, so snapshots never go out of order.
+#   * The tag is votes-<snapshot>, where snapshot is <as_of>-<fingerprint>-<sequence>.
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: votes-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push' &&
+       github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SHA }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install numpy
+        run: pip install numpy
+      - name: Build CSVs
+        run: python scripts/build_csv.py
+      - name: Find the previous snapshot
+        id: prev
+        run: |
+          mkdir -p "$RUNNER_TEMP/prev"
+          tag=$(gh release list --limit 500 --exclude-drafts --exclude-pre-releases \
+                  --json tagName,createdAt,isDraft,isPrerelease \
+                  --jq '[.[] | select((.tagName | startswith("votes-")) and (.isDraft | not) and (.isPrerelease | not))]
+                        | sort_by([(.tagName | split("-") | last | tonumber? // 0), .createdAt]) | last | .tagName // ""')
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          if [ -n "$tag" ]; then
+            echo "previous snapshot: $tag"
+            gh release download "$tag" --dir "$RUNNER_TEMP/prev"
+          else
+            echo "no previous snapshot: this is the first"
+          fi
+      - name: Skip if the records are unchanged
+        id: same
+        run: |
+          now=$(python analysis/release.py --fingerprint-only)
+          before=""
+          if [ -f "$RUNNER_TEMP/prev/manifest.json" ]; then
+            before=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('fingerprint',''))" "$RUNNER_TEMP/prev/manifest.json")
+          fi
+          if [ "$now" = "$before" ]; then
+            echo "records unchanged since ${{ steps.prev.outputs.tag }}; nothing to publish"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Skip if main has moved on
+        id: tip
+        if: steps.same.outputs.skip != 'true'
+        run: |
+          tip=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$tip" != "$SHA" ]; then
+            echo "main is now at $tip, not $SHA; that push's run will publish"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build the snapshot
+        if: steps.same.outputs.skip != 'true' && steps.tip.outputs.skip != 'true'
+        run: python analysis/release.py --previous "$RUNNER_TEMP/prev" --out "$RUNNER_TEMP/out"
+      - name: Publish
+        if: steps.same.outputs.skip != 'true' && steps.tip.outputs.skip != 'true'
+        run: |
+          snap=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['snapshot'])" "$RUNNER_TEMP/out/manifest.json")
+          as_of=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['as_of'])" "$RUNNER_TEMP/out/manifest.json")
+          tag="votes-$snap"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "$tag already published"
+            exit 0
+          fi
+          gh release create "$tag" "$RUNNER_TEMP"/out/* \
+            --target "$SHA" \
+            --title "Who votes together, as of $as_of" \
+            --notes-file "$RUNNER_TEMP/out/NOTES.md"

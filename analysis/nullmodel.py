@@ -416,13 +416,10 @@ def load_floor(start, end, votes=None, bodies=None):
             len(rc), len(keep))
 
 
-def load_committee(start, end, rows=None, seconds=False):
-    """Committee motions in [start, end]. A joint hearing publishes the same motion
-    under two transcripts; those (and in-transcript duplicates) collapse to one.
-    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
-    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
-    motions naming exactly one mover and a different seconder, and a count of the
-    motions that name a seconder but cannot be used (no mover, several, or self)."""
+def committee_motions(start, end, rows=None):
+    """({(transcript_key, motion_seq): [rows]}, sorted motion keys after collapse).
+    A joint hearing publishes the same motion under two transcripts; those (and
+    in-transcript duplicates) collapse to one, the smallest key standing for it."""
     rows = read("committee_participation.csv") if rows is None else rows
     by = collections.defaultdict(list)
     for r in rows:
@@ -436,7 +433,17 @@ def load_committee(start, end, rows=None, seconds=False):
         sig = (rs[0]["hearing_date"], rs[0]["turn"], rs[0]["motion"], rs[0]["file_numbers"],
                tuple(sorted((r["member_id"], r["role"]) for r in rs)))
         canon.setdefault(sig, k)
-    motions = sorted(canon.values())
+    return by, sorted(canon.values())
+
+
+def load_committee(start, end, rows=None, seconds=False):
+    """Committee motions in [start, end]. A joint hearing publishes the same motion
+    under two transcripts; those (and in-transcript duplicates) collapse to one.
+    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
+    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
+    motions naming exactly one mover and a different seconder, and a count of the
+    motions that name a seconder but cannot be used (no mover, several, or self)."""
+    by, motions = committee_motions(start, end, rows)
     dates, room, dissent, ms = {}, {}, {}, []
     unusable = 0
     twins = collections.defaultdict(set)
@@ -572,6 +579,66 @@ def report(signal, rows, header, top=8):
                   f"  {r['a_name']} + {r['b_name']}")
 
 
+def load_all():
+    """Every input the null model reads, read once."""
+    members = read("members.csv")
+    win, approx = windows_from_members(members)
+    sponsors = read("sponsors.csv")
+    return {"names": {m["member_id"]: m["full_name"] for m in members},
+            "win": win, "approx": approx, "pres": presidents_from_members(members),
+            "leg": read("legislation.csv"), "sponsors": sponsors, "votes": read("votes.csv"),
+            "cmte": read("committee_participation.csv"), "bodies": roll_call_bodies(),
+            "hearings": read("committee_hearings.csv"),
+            "prime": {s["file_number"]: s["member_id"] for s in sponsors if s["role"] == "prime"}}
+
+
+def newest_record(data):
+    return max(max(day(l["file_created"]) for l in data["leg"]),
+               max(day(v["action_date"]) for v in data["votes"]),
+               max(day(c["hearing_date"]) for c in data["cmte"]))
+
+
+def compute(data, start, end, samples=500, seed=7, keep_president=False, single=False, show=None):
+    """Every signal's pair rows for [start, end]. `show(signal, rows, header)` is called
+    per signal when given (main() prints with report()); otherwise nothing is printed
+    beyond the loaders' own notes."""
+    win, names = data["win"], data["names"]
+    eras = eras_for(win, start, end)
+    substantive = substantive_filter(data["prime"], data["pres"], keep_president)
+    rows = []
+
+    def run(ev, sig, header, stat="both"):
+        r = rows_for(sig, score(ev, eras, sig, samples, seed, stat, single), names)
+        if show:
+            show(sig, r, header)
+        rows.extend(r)
+
+    leg, sponsors = data["leg"], data["sponsors"]
+    co = load_items(win, start, end, substantive, "cosponsor", leg, sponsors)
+    run(co, "cosponsor", f"{len(co['dates'])} substantive items with >= 2 sponsors in office")
+    ce = load_items(win, start, end, lambda l: l["work_kind"] == "ceremonial", "ceremonial", leg, sponsors)
+    run(ce, "ceremonial", f"{len(ce['dates'])} ceremonial items")
+
+    fl, n_rc, n_dec = load_floor(start, end, data["votes"], data["bodies"])
+    hdr = f"{n_rc} contested roll calls, {n_dec} decisions once package votes collapse"
+    run(fl, "floor_agreement", hdr, "same")
+    run(fl, "floor_joint_dissent", hdr)
+
+    cd, (n_raw, n_mot, n_dis), (ms, room, n_unusable) = load_committee(start, end, data["cmte"], seconds=True)
+    run(cd, "committee_co_dissent",
+        f"{n_mot} committee motions ({n_raw - n_mot} duplicate publications collapsed), "
+        f"{n_dis} with recorded opposition")
+    r = rows_for("committee_mover_second", mover_second(ms, room), names)
+    n_blocks = len({(k[0], mv) for k, mv, _ in ms})
+    if show:
+        show("committee_mover_second", r,
+             f"{len(ms)} of {n_mot} motions name one mover and one seconder, in {n_blocks} blocks "
+             f"(one mover, one hearing); {n_unusable} more name a seconder but no single other mover, "
+             f"left out")
+    rows.extend(r)
+    return rows
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--since", type=int, default=2024, help="first year (default: current Council, 2024)")
@@ -584,58 +651,19 @@ def main(argv=None):
     ap.add_argument("--csv", help="write every pair's scores here")
     a = ap.parse_args(argv)
 
-    members = read("members.csv")
-    names = {m["member_id"]: m["full_name"] for m in members}
-    win, approx = windows_from_members(members)
-    pres = presidents_from_members(members)
-    leg = read("legislation.csv")
-    sponsors = read("sponsors.csv")
-    votes = read("votes.csv")
-    cmte = read("committee_participation.csv")
-    prime = {s["file_number"]: s["member_id"] for s in sponsors if s["role"] == "prime"}
+    data = load_all()
     start = dt.date(a.since, 1, 1)
-    newest = max(max(day(l["file_created"]) for l in leg), max(day(v["action_date"]) for v in votes),
-                 max(day(c["hearing_date"]) for c in cmte))
+    newest = newest_record(data)
     end = min(dt.date(a.until, 12, 31), newest) if a.until else newest
-    eras = eras_for(win, start, end)
-    print(f"{start} .. {end}: {len(eras)} roster era(s)"
+    print(f"{start} .. {end}: {len(eras_for(data['win'], start, end))} roster era(s)"
           + ("   [--single-null: eras and eligibility OFF]" if a.single_null else ""))
+    win, approx = data["win"], data["approx"]
     touched = sorted(m for m in approx if any(s <= end and (e is None or e > start) for s, e in win[m]))
     if touched:
         print(f"  note: these members' service dates are known only to the month or year, so their "
               f"era boundaries are approximate: {', '.join(touched)}")
 
-    substantive = substantive_filter(prime, pres, a.keep_president)
-
-    rows = []
-
-    def run(ev, sig, header, stat="both"):
-        r = rows_for(sig, score(ev, eras, sig, a.samples, a.seed, stat, a.single_null), names)
-        report(sig, r, header)
-        rows.extend(r)
-
-    co = load_items(win, start, end, substantive, "cosponsor", leg, sponsors)
-    run(co, "cosponsor", f"{len(co['dates'])} substantive items with >= 2 sponsors in office")
-    ce = load_items(win, start, end, lambda l: l["work_kind"] == "ceremonial", "ceremonial", leg, sponsors)
-    run(ce, "ceremonial", f"{len(ce['dates'])} ceremonial items")
-
-    fl, n_rc, n_dec = load_floor(start, end, votes, roll_call_bodies())
-    hdr = f"{n_rc} contested roll calls, {n_dec} decisions once package votes collapse"
-    run(fl, "floor_agreement", hdr, "same")
-    run(fl, "floor_joint_dissent", hdr)
-
-    cd, (n_raw, n_mot, n_dis), (ms, room, n_unusable) = load_committee(start, end, cmte, seconds=True)
-    run(cd, "committee_co_dissent",
-        f"{n_mot} committee motions ({n_raw - n_mot} duplicate publications collapsed), "
-        f"{n_dis} with recorded opposition")
-    r = rows_for("committee_mover_second", mover_second(ms, room), names)
-    n_blocks = len({(k[0], mv) for k, mv, _ in ms})
-    report("committee_mover_second", r,
-           f"{len(ms)} of {n_mot} motions name one mover and one seconder, in {n_blocks} blocks "
-           f"(one mover, one hearing); {n_unusable} more name a seconder but no single other mover, "
-           f"left out")
-    rows.extend(r)
-
+    rows = compute(data, start, end, a.samples, a.seed, a.keep_president, a.single_null, show=report)
     if a.csv and rows:
         with open(a.csv, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=list(rows[0]))
