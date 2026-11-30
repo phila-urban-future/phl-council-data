@@ -119,8 +119,9 @@ def members(src: str) -> list[dict]:
         out.append(clean(rec))
     cm = {r["slug"]: r for r in rows(os.path.join(src, "data", "council_members.csv"))}
     for rec in out:
+        # The source file may carry the published ID or the old one; try the published first.
         old = next((k for k, v in RENAME.items() if v == rec["member_id"]), rec["member_id"])
-        c = cm.get(old, {})
+        c = cm.get(rec["member_id"]) or cm.get(old, {})
         if c.get("source"):
             rec["source"] = urllib.parse.quote(c["source"], safe=":/#?&=%")
         if c.get("note"):
@@ -266,6 +267,14 @@ def meetings(src: str) -> list[dict]:
     return out
 
 
+def write_ndjson(path: str, recs: list[dict]) -> None:
+    """The one place records are written: old IDs renamed, and refused if any survive."""
+    with open(path, "w", encoding="utf-8") as fh:
+        for r in recs:
+            line = json.dumps(renamed(r), ensure_ascii=False, sort_keys=True)
+            fh.write(assert_no_old_ids(line) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="the pipeline's output folder")
@@ -276,10 +285,7 @@ def main():
                      ("committee_hearings", hearings), ("bill_text", bill_text),
                      ("meetings", meetings)]:
         recs = fn(a.src)
-        with open(os.path.join(a.out, f"{name}.ndjson"), "w", encoding="utf-8") as fh:
-            for r in recs:
-                line = json.dumps(renamed(r), ensure_ascii=False, sort_keys=True)
-                fh.write(assert_no_old_ids(line) + "\n")
+        write_ndjson(os.path.join(a.out, f"{name}.ndjson"), recs)
         print(f"{name:20s} {len(recs):>6,} records", file=sys.stderr)
 
 
