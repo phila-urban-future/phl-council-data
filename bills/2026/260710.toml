@@ -2,9 +2,10 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260710"
 file_year = "2026"
+final_action = "2026-11-12"
 outcome = "pending"
 prime_sponsor = "bass"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Chapter 9-645 of the Philadelphia Code, entitled, Eighth District Commercial Business Hour Restriction, to provide a limited exception to the curfew for a specific area in the Eighth Councilmanic District, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216712&GUID=80C0FAE9-D898-415E-9DB7-DBFA7F9D22AE&Options=Advanced&Search="
@@ -13,8 +14,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661512&GUID=1E100FBC-8237-4B13-AE45-40B37DB73750"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -28,8 +28,8 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
-body = "Committee on Rules"
-date = "2026-10-27"
+body = "CITY COUNCIL"
+date = "2026-10-29"
 seq = 3
 
 [[actions]]
@@ -38,10 +38,16 @@ date = "2026-10-27"
 seq = 4
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 5
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661512&GUID=1E100FBC-8237-4B13-AE45-40B37DB73750"
+seq = 6
 
 [[code_sections]]
 section_ref = "9-645 - EIGHTH DISTRICT COMMERCIAL BUSINESS HOUR RESTRICTIONS"

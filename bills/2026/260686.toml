@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260686"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["Zoning Maps"]
 outcome = "pending"
 prime_sponsor = "phillips"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wyncote Avenue, Ogontz Avenue, and 68th Avenue, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216601&GUID=47FD33BF-9DD5-49E9-9E3C-A8864215E7A7&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661488&GUID=9E94E1B8-89D2-490A-98B8-7F24C73AF528"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,15 +29,21 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 3
+
+[[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661488&GUID=9E94E1B8-89D2-490A-98B8-7F24C73AF528"
+seq = 5
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

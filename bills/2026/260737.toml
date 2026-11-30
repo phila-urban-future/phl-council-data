@@ -12,18 +12,23 @@ work_kind = "hearing_authorization"
 year = 2026
 
 [[actions]]
+body = "Committee on Legislative Oversight"
+date = "2026-11-16"
+seq = 0
+
+[[actions]]
 action = "RECESSED"
 body = "Committee on Legislative Oversight"
 date = "2026-10-26"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37852072&GUID=5E5186E8-0920-4DCD-9577-4A74AB345EA1"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661539&GUID=1E98710D-CD44-4A7F-827B-8EDB08C3F328"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ADOPTED"
@@ -31,7 +36,7 @@ body = "CITY COUNCIL"
 date = "2026-09-17"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661576&GUID=A86109BE-993D-42BC-A0F5-546DD0A2F534"
 result = "Pass"
-seq = 2
+seq = 3
 
 [[code_sections]]
 section_ref = "Title 2 (inferred from title)"

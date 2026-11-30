@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260695"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["USE CATEGORIES"]
 outcome = "pending"
 prime_sponsor = "landau"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 14-601 of The Philadelphia Code, entitled “Use Categories,” to revise the definition of adult cabaret."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216647&GUID=3EB9CBEC-30E0-443C-A414-4881EAB7353A&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661497&GUID=ECF77616-CE41-4FD8-A8C2-DD2A2A84565A"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,15 +29,21 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 3
+
+[[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661497&GUID=ECF77616-CE41-4FD8-A8C2-DD2A2A84565A"
+seq = 5
 
 [[code_sections]]
 section_ref = "14-601 - USE CATEGORIES"

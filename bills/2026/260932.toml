@@ -2,7 +2,6 @@ committee = "CITY COUNCIL"
 file_created = "2026-10-29"
 file_number = "260932"
 file_year = "2026"
-final_action = "2026-10-29"
 outcome = "passed"
 prime_sponsor = "gilmore_richardson"
 status = "ADOPTED"
@@ -13,14 +12,19 @@ work_kind = "hearing_authorization"
 year = 2026
 
 [[actions]]
-body = "CITY COUNCIL"
-date = "2026-10-29"
+body = "Committee of the Whole"
+date = "2026-11-10"
 seq = 0
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2026-10-29"
 seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 2
 
 [[code_sections]]
 section_ref = "Title 17 (inferred from title)"

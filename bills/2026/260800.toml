@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-10-01"
 file_number = "260800"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["Zoning Maps"]
 outcome = "pending"
 prime_sponsor = "squilla"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Lehigh Avenue, Belgrade Street, Aramingo Avenue, and Miller Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258442&GUID=C42F906B-1365-4F4B-B9DA-C93D574B9162&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822189&GUID=BD96FA8D-5E35-4DB2-B6EB-66F6862B1809"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,15 +29,21 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 3
+
+[[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-01"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822189&GUID=BD96FA8D-5E35-4DB2-B6EB-66F6862B1809"
+seq = 5
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

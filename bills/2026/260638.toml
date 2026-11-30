@@ -4,9 +4,9 @@ file_number = "260638"
 file_year = "2026"
 final_action = "2026-10-29"
 index_terms = ["STREET RENAMING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "phillips"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = 'Renaming and designating the building located on the property of the Dorothy Emanuel Recreation Center, commonly referred to as the Dorothy Emanuel Playground Building, located at 8501 Pickering Avenue, as the "Marlene Trice Neighborhood Center" in the City of Philadelphia.'
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8068070&GUID=60946EC7-15E3-469B-BE5A-67FD60B5234B&Options=Advanced&Search="
@@ -14,51 +14,58 @@ work_kind = "ceremonial"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38142249&GUID=44C6FAAE-864F-4FC2-B52E-B3203A5F27CB"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37972816&GUID=FE60992D-891E-462A-AFFE-BE558719C8F2"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990774&GUID=B2EE4A38-18D9-48A8-AE64-D3E0F08EFFEF"
-seq = 1
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37972816&GUID=FE60992D-891E-462A-AFFE-BE558719C8F2"
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990775&GUID=5790F0CC-5DD3-4B6C-92EB-8B5CCCAEB52E"
-seq = 2
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990774&GUID=B2EE4A38-18D9-48A8-AE64-D3E0F08EFFEF"
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37860364&GUID=91F548F7-0212-4118-8A9E-8BA914FBCB7F"
-seq = 3
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990775&GUID=5790F0CC-5DD3-4B6C-92EB-8B5CCCAEB52E"
+seq = 4
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Public Property and Public Works"
 date = "2026-10-21"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37973001&GUID=434B68E5-2785-4826-A307-F70F550BABAD"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37860364&GUID=91F548F7-0212-4118-8A9E-8BA914FBCB7F"
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-10-21"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36987595&GUID=5451D013-1081-4E4C-B0BD-275873E22D6D"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37973001&GUID=434B68E5-2785-4826-A307-F70F550BABAD"
+seq = 6
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-06-11"
-seq = 6
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36987595&GUID=5451D013-1081-4E4C-B0BD-275873E22D6D"
+seq = 7
 
 [[sponsors]]
 legistar_name = "Councilmember Phillips"

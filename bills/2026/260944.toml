@@ -1,10 +1,11 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Public Health and Human Services"
 file_created = "2026-10-29"
 file_number = "260944"
 file_year = "2026"
-outcome = "pending"
+final_action = "2026-11-12"
+outcome = "in-or-held-committee"
 prime_sponsor = "ahmad"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "IN COMMITTEE"
 title = "Authorizing the Committee on Public Health and Human Services to create a task force to study the future of the Academy of Natural Sciences, including options to re-open the public museum, long-term funding options, the Academy's role in science education for Philadelphia’s children, and its contribution to public health and community well-being."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303710&GUID=C92472D7-E7D7-4F0E-B78A-DC75580C3309&Options=Advanced&Search="
@@ -13,8 +14,13 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
+date = "2026-11-12"
 seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Ahmad"

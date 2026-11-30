@@ -1,0 +1,30 @@
+committee = "Committee of the Whole"
+file_created = "2026-11-12"
+file_number = "261005"
+file_year = "2026"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "in-or-held-committee"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COMMITTEE"
+title = "Appointing Audra Pratt, to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8320245&GUID=E0D4E9E2-2992-49DB-9D5C-2375D060CE0A&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

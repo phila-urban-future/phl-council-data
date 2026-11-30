@@ -1,0 +1,24 @@
+committee = "CITY COUNCIL"
+file_created = "2026-11-12"
+file_number = "260977"
+file_year = "2026"
+index_terms = ["TRAFFIC CAMERAS"]
+outcome = "pending"
+prime_sponsor = "driscoll"
+status = "IN COUNCIL"
+title = "Amending Title 12 of The Philadelphia Code, entitled “Traffic Code,” to authorize additional parking violations subject to enforcement through a camera-based system, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319067&GUID=49A563D0-3431-4C58-97B6-87C2519EC37D&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[code_sections]]
+section_ref = "Title 12 - TRAFFIC CODE"
+src = "legistar"
+title_num = "12"
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "prime"
+seq = 0

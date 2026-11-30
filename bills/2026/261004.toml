@@ -1,0 +1,30 @@
+committee = "Committee of the Whole"
+file_created = "2026-11-12"
+file_number = "261004"
+file_year = "2026"
+index_terms = ["CENTER CITY DISTRICT"]
+outcome = "in-or-held-committee"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COMMITTEE"
+title = "Appointing Deborah Buhles, to the Board of Directors of the Center City District."
+type = "Resolution"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8320243&GUID=C860532A-483C-4D5A-A88E-BEAD3EA09D63&Options=Advanced&Search="
+work_kind = "other_resolution"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

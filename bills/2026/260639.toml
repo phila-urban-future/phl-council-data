@@ -2,9 +2,9 @@ committee = "Committee on Commerce & Economic Development"
 file_created = "2026-06-11"
 file_number = "260639"
 file_year = "2026"
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "thomas"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Businesses, Trades and Professions,” by adding a new Chapter to require hotel operators to notify guest of service disruptions which substantially affect or are likely to substantially affect any guest's use of a room or utilization of a hotel service, and providing for enforcement and penalties, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8068275&GUID=92D80936-AC3A-4C5A-9DBB-EEF157BD759C&Options=Advanced&Search="
@@ -12,18 +12,28 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "Committee on Commerce & Economic Development"
+date = "2026-11-23"
+seq = 0
+
+[[actions]]
+body = "Committee on Commerce & Economic Development"
+date = "2026-11-23"
+seq = 1
+
+[[actions]]
 action = "Referred"
 body = "COUNCIL PRESIDENT"
 date = "2026-10-26"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38005219&GUID=E06C6514-A8F4-4F79-BEDF-22385BA51E7B"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-06-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36987575&GUID=69D74F5C-AACE-4C06-9C80-19DDA7213293"
-seq = 1
+seq = 3
 
 [[code_sections]]
 section_ref = "Title 9 - REGULATION OF BUSINESSES, TRADES AND PROFESSIONS"

@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-17"
 file_number = "260703"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["SELF-SERVICE STORAGE FACILITIES"]
 outcome = "pending"
 prime_sponsor = "driscoll"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Chapter 14 of The Philadelphia Code, entitled “Zoning and Planning,” by defining self-service storage facilities and prohibiting them in certain locations and making related technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216674&GUID=73B8584D-2DE2-4739-9668-67E84E9CAAC7&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661505&GUID=E21647CD-C9CE-4830-9FC5-CA515642D71B"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,15 +29,21 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 3
+
+[[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661505&GUID=E21647CD-C9CE-4830-9FC5-CA515642D71B"
+seq = 5
 
 [[code_sections]]
 section_ref = "CHAPTER 14 - ZONING AND PLANNING"

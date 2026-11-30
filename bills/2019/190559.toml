@@ -23,13 +23,11 @@ seq = 0
 [[actions]]
 body = "CITY COUNCIL"
 date = "2019-10-03"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18270903&GUID=251D3098-6523-4859-A97E-C1620CC223B1"
 seq = 1
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2019-09-26"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18015933&GUID=A0095091-3767-4936-9AAD-8A8A4A605D10"
 seq = 2
 
 [[actions]]
@@ -61,12 +59,14 @@ seq = 7
 action = "Re-Referred"
 body = "CITY COUNCIL"
 date = "2019-08-08"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18270903&GUID=251D3098-6523-4859-A97E-C1620CC223B1"
 seq = 8
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=18015933&GUID=A0095091-3767-4936-9AAD-8A8A4A605D10"
 seq = 9
 
 [[code_sections]]

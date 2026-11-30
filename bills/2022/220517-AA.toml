@@ -23,32 +23,28 @@ seq = 0
 [[actions]]
 body = "CITY COUNCIL"
 date = "2023-03-16"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26417020&GUID=15F31884-973A-4C8A-A901-8C63269419C5"
 seq = 1
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2023-03-09"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26988064&GUID=DD8942BF-823D-44A4-BFC5-ABE1004ADCE1"
 seq = 2
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2023-03-09"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714429&GUID=C999EC19-D19A-4614-9A9E-1FA4F15C525E"
 seq = 3
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2023-03-09"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646242&GUID=F31C2BB4-5F71-4AD1-9906-504535C81C74"
 seq = 4
 
 [[actions]]
 action = "RECONSIDERED"
 body = "CITY COUNCIL"
 date = "2022-09-15"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25721726&GUID=052930F5-D7B5-42F9-85BF-275C4C540D3F"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26417020&GUID=15F31884-973A-4C8A-A901-8C63269419C5"
 result = "Pass"
 seq = 5
 
@@ -56,14 +52,14 @@ seq = 5
 action = "ORDERED PLACED ON THIS DAY`S FINAL PASSAGE CALENDAR"
 body = "CITY COUNCIL"
 date = "2022-09-15"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25721727&GUID=ADE47304-C082-4163-A4F8-6835CB74E276"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=26988064&GUID=DD8942BF-823D-44A4-BFC5-ABE1004ADCE1"
 seq = 6
 
 [[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2022-06-23"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672075&GUID=0F618A32-0263-4934-8CA0-CCF0920BA167"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714429&GUID=C999EC19-D19A-4614-9A9E-1FA4F15C525E"
 result = "Pass"
 seq = 7
 tally = "17:0"
@@ -72,65 +68,112 @@ tally = "17:0"
 action = "READ"
 body = "CITY COUNCIL"
 date = "2022-06-16"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672112&GUID=1C7DCE23-B365-42C0-957C-D05E6FA94EFE"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25646242&GUID=F31C2BB4-5F71-4AD1-9906-504535C81C74"
 seq = 8
 
 [[actions]]
 action = "AMENDED"
 body = "CITY COUNCIL"
 date = "2022-06-16"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672930&GUID=C7C56CA2-D4BA-4D22-8D60-F6E2AA056E88"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25721726&GUID=052930F5-D7B5-42F9-85BF-275C4C540D3F"
 seq = 9
 
 [[actions]]
 action = "ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING."
 body = "CITY COUNCIL"
 date = "2022-06-16"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25535217&GUID=481790ED-1A3D-46B6-9EE6-A94E5A965B87"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25721727&GUID=ADE47304-C082-4163-A4F8-6835CB74E276"
 seq = 10
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2022-06-09"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25609410&GUID=72977066-D7D6-437E-B708-2BE437CA6E32"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672075&GUID=0F618A32-0263-4934-8CA0-CCF0920BA167"
 seq = 11
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2022-06-09"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25609411&GUID=D3248CE9-9E74-4134-A7AD-A8224D9BA18C"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672112&GUID=1C7DCE23-B365-42C0-957C-D05E6FA94EFE"
 seq = 12
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2022-06-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25672930&GUID=C7C56CA2-D4BA-4D22-8D60-F6E2AA056E88"
 seq = 13
 
 [[actions]]
 action = "HEARING NOTICES SENT"
 body = "Committee on Streets and Services"
 date = "2022-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25535217&GUID=481790ED-1A3D-46B6-9EE6-A94E5A965B87"
 seq = 14
 
 [[actions]]
 action = "HEARING HELD"
 body = "Committee on Streets and Services"
 date = "2022-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25609410&GUID=72977066-D7D6-437E-B708-2BE437CA6E32"
 seq = 15
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2022-06-07"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25609411&GUID=D3248CE9-9E74-4134-A7AD-A8224D9BA18C"
 seq = 16
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2022-05-26"
 seq = 17
+
+[[roll_calls]]
+date = "2022-06-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=25714429&GUID=C999EC19-D19A-4614-9A9E-1FA4F15C525E"
+tally = "17:0"
+
+[roll_calls.legistar_names]
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+clarke_darrell = "Council President Clarke"
+domb = "Councilmember Domb"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+green_derek = "Councilmember Green"
+gym = "Councilmember Gym"
+johnson_kenyatta = "Councilmember Johnson"
+jones = "Councilmember Jones"
+o_neill = "Councilmember O'Neill"
+oh = "Councilmember Oh"
+parker = "Councilmember Parker"
+quinones_sanchez = "Councilmember Quiñones Sánchez"
+squilla = "Councilmember Squilla"
+thomas = "Councilmember Thomas"
+
+[roll_calls.votes]
+bass = "Ayes"
+brooks = "Ayes"
+clarke_darrell = "Ayes"
+domb = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+green_derek = "Ayes"
+gym = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+o_neill = "Ayes"
+oh = "Ayes"
+parker = "Ayes"
+quinones_sanchez = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Gauthier"

@@ -3,9 +3,9 @@ file_created = "2026-10-22"
 file_number = "260896"
 file_year = "2026"
 index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "squilla"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Section 14-502 of The Philadelphia Code, entitled “/CTR, Center City Overlay District” by allowing certain uses in Old City Residential Area, Core under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297095&GUID=EFCF6F98-931C-4492-8401-3395313E63B5&Options=Advanced&Search="
@@ -13,11 +13,21 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-11-17"
+seq = 0
+
+[[actions]]
+body = "Committee on Rules"
+date = "2026-11-17"
+seq = 1
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999508&GUID=A6497476-4CEA-4A65-95E1-4A94BA7DCF16"
-seq = 0
+seq = 2
 
 [[code_sections]]
 section_ref = "14-502 - CTR, Center City Overlay"

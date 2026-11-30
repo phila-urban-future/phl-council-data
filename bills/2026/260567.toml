@@ -4,9 +4,9 @@ file_number = "260567"
 file_year = "2026"
 final_action = "2026-10-29"
 index_terms = ["STREET RENAMING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "squilla"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Renaming and designating Girard Fountain Park located on the 300 block of Arch Street as “Janet Kalter Park”."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8042516&GUID=44FFCFFA-9C77-4C33-A6C0-1FC6C0EA36DB&Options=Advanced&Search="
@@ -14,44 +14,51 @@ work_kind = "ceremonial"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38142248&GUID=457CB618-BC69-4AEB-8567-81A34C33CC4C"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37972815&GUID=03C6AE38-07E7-425C-84AC-7F99AC597544"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990772&GUID=B24BB60F-1827-47D9-B63E-CF0CD0ACCCC0"
-seq = 1
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37972815&GUID=03C6AE38-07E7-425C-84AC-7F99AC597544"
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990773&GUID=EF756AEF-FC47-414C-9291-71AF4C1B1AE6"
-seq = 2
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990772&GUID=B24BB60F-1827-47D9-B63E-CF0CD0ACCCC0"
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-22"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37860363&GUID=726EA498-BAE8-4C77-93C9-9DB51A7E0D93"
-seq = 3
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37990773&GUID=EF756AEF-FC47-414C-9291-71AF4C1B1AE6"
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2026-10-21"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870346&GUID=403E4469-3302-4242-A380-B33169D0B56C"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37860363&GUID=726EA498-BAE8-4C77-93C9-9DB51A7E0D93"
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-05-28"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870346&GUID=403E4469-3302-4242-A380-B33169D0B56C"
+seq = 6
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

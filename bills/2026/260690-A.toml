@@ -1,7 +1,8 @@
 committee = "Committee on Rules"
 file_created = "2026-09-17"
-file_number = "260690"
+file_number = "260690-A"
 file_year = "2026"
+final_action = "2026-11-12"
 outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
 status = "IN COUNCIL - SECOND READING"
@@ -13,8 +14,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661492&GUID=0D973D7C-E034-48AD-96B8-7A2F263F0CA8"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -28,8 +28,8 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
-body = "Committee on Rules"
-date = "2026-10-27"
+body = "CITY COUNCIL"
+date = "2026-10-29"
 seq = 3
 
 [[actions]]
@@ -38,10 +38,16 @@ date = "2026-10-27"
 seq = 4
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 5
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661492&GUID=0D973D7C-E034-48AD-96B8-7A2F263F0CA8"
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

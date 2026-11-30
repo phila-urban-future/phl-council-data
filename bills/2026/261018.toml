@@ -1,0 +1,30 @@
+committee = "Committee on Appropriations"
+file_created = "2026-11-19"
+file_number = "261018"
+file_year = "2026"
+index_terms = ["GRANTS REVENUE FUND"]
+outcome = "in-or-held-committee"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COMMITTEE"
+title = "Authorizing transfers in appropriations for Fiscal Year 2027 from: the Grants Revenue Fund, all from certain or all City offices, departments, boards and commissions; to: the General Fund, all to certain or all City offices, departments, boards and commissions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326180&GUID=F459EAEC-C171-4C09-A773-CAD33121B428&Options=Advanced&Search="
+work_kind = "fiscal"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

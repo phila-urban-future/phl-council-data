@@ -15,14 +15,13 @@ year = 2024
 [[actions]]
 body = "MAYOR"
 date = "2024-08-12"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782649&GUID=69A5F788-DBDF-44A6-B579-3EAF2140ECD6"
 seq = 0
 
 [[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2024-06-13"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769543&GUID=7BB350E9-3E78-444B-8945-6397DF3ED374"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782649&GUID=69A5F788-DBDF-44A6-B579-3EAF2140ECD6"
 result = "Pass"
 seq = 1
 tally = "17:0"
@@ -31,21 +30,21 @@ tally = "17:0"
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2024-06-06"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769600&GUID=05AD84B5-9BFD-411C-9807-E47BB84055C9"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769543&GUID=7BB350E9-3E78-444B-8945-6397DF3ED374"
 seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2024-06-06"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31383835&GUID=0C385A5A-D7CF-44A0-AA69-27E540D96E1D"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30769600&GUID=05AD84B5-9BFD-411C-9807-E47BB84055C9"
 seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2024-06-06"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30684911&GUID=C8C066E0-5233-4F8D-AABC-432ADE427040"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31383835&GUID=0C385A5A-D7CF-44A0-AA69-27E540D96E1D"
 seq = 4
 
 [[actions]]
@@ -72,12 +71,56 @@ seq = 8
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2024-05-23"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30684911&GUID=C8C066E0-5233-4F8D-AABC-432ADE427040"
 seq = 9
 
 [[code_sections]]
 section_ref = "9-600 - Service and Other Businesses, 9-630 Service and Other Businesses -"
 src = "legistar"
 title_num = "9"
+
+[[roll_calls]]
+date = "2024-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30782649&GUID=69A5F788-DBDF-44A6-B579-3EAF2140ECD6"
+tally = "17:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+squilla = "Councilmember Squilla"
+thomas = "Councilmember Thomas"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

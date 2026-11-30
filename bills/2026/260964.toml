@@ -1,0 +1,35 @@
+committee = "Committee on Finance"
+file_created = "2026-11-12"
+file_number = "260964"
+file_year = "2026"
+index_terms = ["TAXES"]
+outcome = "in-or-held-committee"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COMMITTEE"
+title = "Amending Chapter 19-1400 of The Philadelphia Code, entitled “Realty Transfer Tax,” to exempt certain transactions from payment of realty transfer tax; all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8318878&GUID=23A55DC4-C721-4E3B-ACC5-B12CC2087525&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[code_sections]]
+section_ref = "19-1400 - Realty Transfer Tax"
+src = "legistar"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Gilmore Richardson"
+member_id = "gilmore_richardson"
+role = "co"
+seq = 1

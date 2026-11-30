@@ -1,7 +1,7 @@
 # Philadelphia City Council legislative record, 2000–present
 
 Every Bill, Resolution, Privileged Resolution and Communication filed with
-Philadelphia City Council since 2000. That's 26,983 items, with their
+Philadelphia City Council since 2000. That's 27,089 items, with their
 sponsors, action histories, full-Council roll calls, the Clerk's subject
 tags, the Philadelphia Code sections they amend, the text and attachments of
 enacted bills, member participation in committee hearings, and Council and
@@ -18,11 +18,11 @@ instead of collecting it yourself.
 
 | Folder | One file per | Count |
 |---|---|---:|
-| [`bills/`](bills) `YYYY/<file_number>.toml` | Legistar file number, with its sponsors, actions, roll calls, index terms and Code sections | 26,983 |
+| [`bills/`](bills) `YYYY/<file_number>.toml` | Legistar file number, with its sponsors, actions, roll calls, index terms and Code sections | 27,089 |
 | [`members/`](members) `<member_id>.toml` | Council member since 2000 | 50 |
 | [`committee_hearings/`](committee_hearings) `YYYY/<transcript_key>.toml` | committee hearing transcript, with each motion and who took part | 3,602 |
-| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked, plus links to its attachments | 1,096 |
-| [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 31 |
+| [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked, plus links to its attachments | 1,101 |
+| [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 51 |
 | [`zoning_remaps/`](zoning_remaps) `<file_number>.geojson` | rezoning bill, with the zoning polygons as they stood before it (the City keeps no history) | 14 |
 | [`pipeline/`](pipeline) | the build, classifier, event feed and checks that turn collected records into this data | |
 | [`analysis/`](analysis) | scripts for "who legislates with whom" | |

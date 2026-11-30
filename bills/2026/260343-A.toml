@@ -4,9 +4,9 @@ file_number = "260343-A"
 file_year = "2026"
 final_action = "2026-10-15"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by East Washington Lane, Stenton Avenue, East Haines Street, and Ardleigh Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7984846&GUID=ED57DB3C-089F-48F9-B703-905E0D06A475&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38108412&GUID=26D825EC-E6C7-4FF5-95D9-E9D716F05AF3"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37900658&GUID=564081D2-ED61-411B-8DAF-4FC54FFD3DF2"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,42 +34,42 @@ action = "AMENDED"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823051&GUID=03649A56-96F0-4735-BD14-7FEA97B5E691"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37745386&GUID=B5DEC373-454E-4F90-904E-AE3FD3568F86"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822421&GUID=D777B240-F59A-45FB-B182-0B0F5017E9BD"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822422&GUID=A1A348FA-6732-46C3-8694-0D75C8FA4971"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-09-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37577124&GUID=BB3B8661-AACF-4D7B-9CBA-9A36ED3E453F"
-seq = 5
+seq = 6
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-04-16"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36566065&GUID=F25EDC2A-0985-4378-8B13-4E7A867F23E7"
-seq = 6
+seq = 7
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

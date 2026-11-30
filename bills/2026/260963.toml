@@ -1,0 +1,47 @@
+committee = "Committee on Rules"
+file_created = "2026-11-12"
+file_number = "260963"
+file_year = "2026"
+index_terms = ["ZONING AND PLANNING", "Zoning Maps"]
+outcome = "in-or-held-committee"
+prime_sponsor = "phillips"
+status = "IN COMMITTEE"
+title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Thouron Avenue, Mohican Street, Rugby Street, and Washington Lane."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8317915&GUID=7950FF5B-82FB-44B0-B4A5-2DF0F941299A&Options=Advanced&Search="
+work_kind = "zoning_map"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 14 (inferred from title)"
+src = "inferred"
+title_num = "14"
+
+[[sponsors]]
+legistar_name = "Councilmember Phillips"
+member_id = "phillips"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Thomas"
+member_id = "thomas"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember Harrity"
+member_id = "harrity"
+role = "co"
+seq = 3

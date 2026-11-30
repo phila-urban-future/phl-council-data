@@ -3,9 +3,9 @@ file_created = "2026-10-15"
 file_number = "260851"
 file_year = "2026"
 index_terms = ["TOBACCO RETAILERS", "USE CATEGORIES", "USE REGULATIONS"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "gilmore_richardson"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending?Section 14-601?of The Philadelphia Code, entitled “Use Categories”, Section 14-602, entitled “Use Tables”, and Section 14-603, entitled “Use-Specific Standards” by adding a definition to the retail sales use category for tobacco sales, making changes to the use tables to reflect the updated use category definition, and adding use-specific standards, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8289256&GUID=3E9515D3-0C97-47ED-B466-F86AA4957CF2&Options=Advanced&Search="
@@ -13,11 +13,16 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-11-17"
+seq = 0
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37933686&GUID=B15CB99D-3874-4311-91E5-EB68AAF1BB64"
-seq = 0
+seq = 1
 
 [[code_sections]]
 section_ref = "14-601 - USE CATEGORIES, 14-602 - Use Tables, 14-603 - Use-Specific Standards"

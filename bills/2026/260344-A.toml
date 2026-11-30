@@ -4,9 +4,9 @@ file_number = "260344-A"
 file_year = "2026"
 final_action = "2026-10-15"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by N. 18th Street, Colonial Street, N. 17th Street and Chelten Avenue."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7984847&GUID=C90B16E1-0BD8-49A0-8BC2-1E10CC3A7BEC&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38108413&GUID=5A95A925-4B59-4DD2-9417-BE32D736E16A"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37900660&GUID=21985EF9-B3F2-49EE-A81E-52C201BE9F3F"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,42 +34,42 @@ action = "AMENDED"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823052&GUID=52658ADB-D6CF-468D-A3CE-B36B419A93C3"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37745387&GUID=F7AD24A1-2E2A-4EA3-BF22-F5600F696C7C"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822423&GUID=311A3A6E-A9E0-4193-96DE-E91894AB801E"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822424&GUID=5878DC17-3596-4A57-934C-E7D0C3A18862"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-09-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37577125&GUID=25EA99FD-580F-4D04-9DCD-79234CDB77CC"
-seq = 5
+seq = 6
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-04-16"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36566066&GUID=049FA39C-0152-4CCC-943A-2E79C9B302A9"
-seq = 6
+seq = 7
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

@@ -3,9 +3,9 @@ file_created = "2026-10-08"
 file_number = "260831"
 file_year = "2026"
 index_terms = ["STREET RENAMING"]
-outcome = "in-or-held-committee"
+outcome = "pending"
 prime_sponsor = "gauthier"
-status = "IN COMMITTEE"
+status = "IN COUNCIL - SECOND READING"
 title = "Authorizing and directing the changing of the name of Osler Circle, from Civic Center Boulevard to a terminus northwestwardly therefrom and from Curie Boulevard to a terminus southeastwardly therefrom, to Roberts Way, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8281993&GUID=E89A2B28-011F-4FEB-9DE3-CBFC1ED59E37&Options=Advanced&Search="
@@ -13,11 +13,31 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 2
+
+[[actions]]
+body = "Committee on Streets and Services"
+date = "2026-11-09"
+seq = 3
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879232&GUID=306E7765-7CA7-4467-8405-4D0236E09444"
-seq = 0
+seq = 4
 
 [[sponsors]]
 legistar_name = "Councilmember Gauthier"

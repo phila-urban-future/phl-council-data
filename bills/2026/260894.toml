@@ -1,11 +1,11 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Public Property and Public Works"
 file_created = "2026-10-22"
 file_number = "260894"
 file_year = "2026"
 index_terms = ["LEASE AGREEMENT"]
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "driscoll"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into a lease agreement for use by the City of all or a portion of the premises located at 9300 Ashton Road, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296988&GUID=01F84D73-575A-4714-8212-B797795BBC31&Options=Advanced&Search="
@@ -13,11 +13,18 @@ work_kind = "land_disposition"
 year = 2026
 
 [[actions]]
+action = "Referred"
+body = "COUNCIL PRESIDENT"
+date = "2026-11-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38148376&GUID=E11F6984-B34B-42E5-BAF2-6799CC0F92D1"
+seq = 0
+
+[[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999506&GUID=B2D2BE12-8821-4B27-8F16-D9C227FF4F2A"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Driscoll"

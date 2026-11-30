@@ -4,9 +4,9 @@ file_number = "250649"
 file_year = "2025"
 final_action = "2026-10-15"
 index_terms = ["BICYCLES"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "young"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Amending Section 12-701 of The Philadelphia Code, entitled “Designation of Bicycle Lanes,” to authorize a bicycle lane and removal of a travel lane around City Hall, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7436536&GUID=7DBBE3CB-1FFF-4FFA-931C-0A5D77A8AAEA&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-10-27"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38081007&GUID=5377FEE1-76CC-441C-B107-21F37DFF508E"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37900652&GUID=36C70FBD-46FD-46FD-88C2-C4356F7EE54D"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,31 +34,25 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37862588&GUID=5A612BFA-BC16-4E17-8877-A6B5B4486574"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37880072&GUID=5B4E6587-623B-4BDE-8A13-DE0F1597FF6C"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37880073&GUID=984AE608-FBD1-4E1A-B848-BF052D74FDAA"
-seq = 3
-
-[[actions]]
-body = "Committee on Streets and Services"
-date = "2026-10-05"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726669&GUID=902441AF-EC2B-4612-AF89-7DEC0657A61F"
 seq = 4
 
 [[actions]]
 body = "Committee on Streets and Services"
-date = "2025-09-29"
+date = "2026-10-05"
 seq = 5
 
 [[actions]]
@@ -65,10 +66,16 @@ date = "2025-09-29"
 seq = 7
 
 [[actions]]
+body = "Committee on Streets and Services"
+date = "2025-09-29"
+seq = 8
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2025-06-12"
-seq = 8
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=33726669&GUID=902441AF-EC2B-4612-AF89-7DEC0657A61F"
+seq = 9
 
 [[code_sections]]
 section_ref = "Title 12 (inferred from title)"

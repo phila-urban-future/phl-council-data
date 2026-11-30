@@ -1,0 +1,34 @@
+committee = "Committee on Finance"
+file_created = "2026-11-19"
+file_number = "261019"
+file_year = "2026"
+outcome = "in-or-held-committee"
+prime_sponsor = "johnson_kenyatta"
+status = "IN COMMITTEE"
+title = "Amending Chapter 19-3400 of The Philadelphia Code, entitled “Excise Tax On Outdoor Advertising Transactions,” to expand the excise tax to apply to all forms of advertising purchased so that it may be seen, read or heard in Philadelphia, through any medium, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326181&GUID=6F501B6B-774B-4C34-BF37-99E0CF9A89CC&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[code_sections]]
+section_ref = "Title 19 (inferred from title)"
+src = "inferred"
+title_num = "19"
+
+[[sponsors]]
+legistar_name = "Council President Johnson"
+member_id = "johnson_kenyatta"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Squilla"
+member_id = "squilla"
+role = "co"
+seq = 1

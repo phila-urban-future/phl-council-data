@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-24"
 file_number = "260759"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["ZONING", "Zoning Maps"]
 outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, 28th Street, Reed Street, and Newkirk Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237646&GUID=D4F5570B-E04D-4457-9027-BA6034A5D75B&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739438&GUID=1E441B75-FB95-4286-A67A-DD05CD5F8D4F"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,15 +29,21 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 3
+
+[[actions]]
 body = "Committee on Rules"
 date = "2026-10-27"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-24"
-seq = 4
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739438&GUID=1E441B75-FB95-4286-A67A-DD05CD5F8D4F"
+seq = 5
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

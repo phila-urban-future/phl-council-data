@@ -13,18 +13,23 @@ work_kind = "hearing_authorization"
 year = 2026
 
 [[actions]]
+body = "Committee on Housing, Neighborhood Development and The Homeless"
+date = "2026-11-09"
+seq = 0
+
+[[actions]]
 action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-02-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36025228&GUID=0DA2D510-6C28-40AA-82AB-F35341686D01"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-02-12"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36025526&GUID=E3276CF7-87A9-4B3C-AE42-B312F4717015"
-seq = 1
+seq = 2
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

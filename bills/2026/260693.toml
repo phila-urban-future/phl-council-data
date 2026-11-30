@@ -4,9 +4,9 @@ file_number = "260693"
 file_year = "2026"
 final_action = "2026-10-22"
 index_terms = ["SIDEWALK CAFES"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "jones"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "Authorizing encroachments in the nature of a sidewalk café in the vicinity of 4201 Manayunk Ave, Philadelphia, PA, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8216636&GUID=3C7815E0-1738-4449-A4E3-95A6AEB8ACFC&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "SIGNED"
+body = "MAYOR"
+date = "2026-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38142250&GUID=FBFCA65A-DD2D-4974-A8F4-B02D34438F37"
+seq = 0
+
+[[actions]]
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37946498&GUID=754B1F52-2BF0-457C-9095-B94FD327D7E5"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "16:0"
 
 [[actions]]
@@ -27,33 +34,33 @@ action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37862592&GUID=2242495F-9739-4139-86D8-849C0A1E66A2"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37880307&GUID=743C8A4B-B1A7-46F4-B619-BA6DAECCFB39"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37880308&GUID=63051D97-7089-4D3C-9194-D1C1A9AAF519"
-seq = 3
+seq = 4
 
 [[actions]]
 body = "Committee on Streets and Services"
 date = "2026-10-05"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661495&GUID=9E8478A3-0C1C-454D-99CE-08646B571639"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-17"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37661495&GUID=9E8478A3-0C1C-454D-99CE-08646B571639"
+seq = 6
 
 [[code_sections]]
 section_ref = "9-208 - Sidewalk Cafes"

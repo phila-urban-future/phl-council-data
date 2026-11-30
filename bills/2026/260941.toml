@@ -2,9 +2,10 @@ committee = "CITY COUNCIL"
 file_created = "2026-10-29"
 file_number = "260941"
 file_year = "2026"
-outcome = "pending"
+final_action = "2026-11-12"
+outcome = "passed"
 prime_sponsor = "o_rourke"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Calling upon the General Assembly of the Commonwealth of Pennsylvania to enact Senate Bill SB906, the “Family Care Act,” which would establish a statewide paid family medical leave program, and recognizing the passage of parental leave legislation in Allegheny County."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303674&GUID=DEB88DAC-9DA0-419B-A8EF-F7FD1A44049C&Options=Advanced&Search="
@@ -13,8 +14,13 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
+date = "2026-11-12"
 seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-10-29"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember O'Rourke"

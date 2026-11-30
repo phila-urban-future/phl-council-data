@@ -3,9 +3,9 @@ file_created = "2026-10-01"
 file_number = "260794"
 file_year = "2026"
 index_terms = ["WASTE DISPOSAL", "WASTE MANAGEMENT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing the Sanitation Commissioner and Procurement Commissioner, on behalf of the City of Philadelphia, to enter into agreements for the collection, transfer and disposal of municipal solid waste, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8258411&GUID=7183CB85-9CD0-4B89-92AF-B8717F8071AF&Options=Advanced&Search="
@@ -13,18 +13,28 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "Committee on the Environment"
+date = "2026-11-18"
+seq = 0
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2026-11-18"
+seq = 1
+
+[[actions]]
 action = "Referred"
 body = "COUNCIL PRESIDENT"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37984047&GUID=7F899C6E-E418-45EC-8002-1E5A86D5BDE1"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822183&GUID=29E609F9-A109-4107-AD7E-B217CB2030C0"
-seq = 1
+seq = 3
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

@@ -4,9 +4,9 @@ file_number = "260345-A"
 file_year = "2026"
 final_action = "2026-10-15"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "bass"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by West Seymour Street, Knox Street, West Logan Street and Keyser Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7984848&GUID=6C5917A7-8323-4818-9840-4467030B51C8&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38108645&GUID=4D1C924C-72C8-40D5-99FB-F8C5B8AF44DF"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37900661&GUID=A2B593E1-3632-4E2B-AF8C-168BA778D80A"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,42 +34,42 @@ action = "AMENDED"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823053&GUID=32B0BAC1-5EF3-431A-BD67-968F294C3375"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37745388&GUID=34A82A3A-9B19-4544-B872-097E2AFE35A7"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822425&GUID=FF80BFED-2E6F-441A-8F6F-BA51F113C6B9"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822426&GUID=14F6B80B-47C3-4EAE-8552-84300926B1E0"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-09-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37577126&GUID=AD3E1038-4F97-4F6B-ABAF-CF75506BBD8C"
-seq = 5
+seq = 6
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-04-16"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36566067&GUID=31F8E767-B909-411A-AE5B-FCCC725F372A"
-seq = 6
+seq = 7
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

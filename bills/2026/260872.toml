@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-10-15"
 file_number = "260872"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["NUTRITION SECURITY", "SCHOOL DISTRICT OF PHILADELPHIA"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "phillips"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Calling on the School District of Philadelphia to reexamine its policies and practices concerning the provision of healthy, nutritious, and high-quality meals to Philadelphia public school students."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8290237&GUID=D4D2832D-7F41-402E-A859-E95172B13B6A&Options=Advanced&Search="
@@ -13,11 +14,16 @@ work_kind = "advocacy"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 0
+
+[[actions]]
 action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37933707&GUID=A705D048-3768-4CD8-A522-4294AE82110F"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Phillips"

@@ -3,9 +3,9 @@ file_created = "2026-10-22"
 file_number = "260895"
 file_year = "2026"
 index_terms = ["BUSINESS IMPROVEMENT DISTRICT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "squilla"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Approving a new plan, estimated costs and proposed method of assessment of the Old City Special Services District of Philadelphia for and concerning business improvements and administrative services to the Old City area of the City of Philadelphia, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8297094&GUID=5A414263-8DF9-4E53-9E32-28CB8D6E2C73&Options=Advanced&Search="
@@ -13,11 +13,16 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-11-17"
+seq = 0
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999507&GUID=06DA80AB-0D0C-460E-9BAC-9CD10BE443F3"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

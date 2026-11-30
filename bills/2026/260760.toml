@@ -2,10 +2,11 @@ committee = "Committee on Rules"
 file_created = "2026-09-24"
 file_number = "260760"
 file_year = "2026"
+final_action = "2026-11-12"
 index_terms = ["ZONING", "Zoning Maps"]
 outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Wharton Street, Broad Street, Reed Street, and Carlisle Street."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8237647&GUID=B243ACAE-A05E-4FC1-8E21-5D4C7B03CE70&Options=Advanced&Search="
@@ -14,8 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-10-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739439&GUID=0C707D27-4B39-4623-B5F2-BBCF408D3AF8"
+date = "2026-11-12"
 seq = 0
 
 [[actions]]
@@ -29,8 +29,8 @@ date = "2026-10-29"
 seq = 2
 
 [[actions]]
-body = "Committee on Rules"
-date = "2026-10-27"
+body = "CITY COUNCIL"
+date = "2026-10-29"
 seq = 3
 
 [[actions]]
@@ -39,10 +39,16 @@ date = "2026-10-27"
 seq = 4
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-10-27"
+seq = 5
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-09-24"
-seq = 5
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739439&GUID=0C707D27-4B39-4623-B5F2-BBCF408D3AF8"
+seq = 6
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

@@ -4,9 +4,9 @@ file_number = "260298"
 file_year = "2026"
 final_action = "2026-10-15"
 index_terms = ["Zoning Maps"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "jones"
-status = "IN MAYOR'S OFFICE"
+status = "ENACTED"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Ridge Avenue, Spring Lane, Hagy’s Mill Road, Port Royal Avenue, River Road, and the Montgomery County Line."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=7977166&GUID=059DA3A2-0118-43E0-AA49-66222268AB2F&Options=Advanced&Search="
@@ -14,12 +14,19 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "NO ACTION TAKEN"
+body = "MAYOR"
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38108028&GUID=3BB35DCB-B164-4331-82CC-0556B1207569"
+seq = 0
+
+[[actions]]
 action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37900656&GUID=BD92641A-B2F3-4FC6-9BF1-44F26BF84E5E"
 result = "Pass"
-seq = 0
+seq = 1
 tally = "17:0"
 
 [[actions]]
@@ -27,17 +34,11 @@ action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37823020&GUID=793FDB0C-3E3A-4394-B2AA-644EDEB60F32"
-seq = 1
+seq = 2
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2026-05-14"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36520354&GUID=65AE5CEF-5D55-425E-8852-22E042961B01"
-seq = 2
-
-[[actions]]
-body = "Committee on Rules"
-date = "2026-05-13"
 seq = 3
 
 [[actions]]
@@ -56,10 +57,16 @@ date = "2026-05-13"
 seq = 6
 
 [[actions]]
+body = "Committee on Rules"
+date = "2026-05-13"
+seq = 7
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-04-09"
-seq = 7
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36520354&GUID=65AE5CEF-5D55-425E-8852-22E042961B01"
+seq = 8
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

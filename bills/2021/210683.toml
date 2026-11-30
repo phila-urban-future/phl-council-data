@@ -24,7 +24,6 @@ seq = 0
 action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2022-01-20"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23413961&GUID=04E02182-982A-494C-B6FC-30BE4899060D"
 result = "Pass"
 seq = 1
 tally = "16:0"
@@ -32,43 +31,44 @@ tally = "16:0"
 [[actions]]
 body = "CITY COUNCIL"
 date = "2021-12-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548946&GUID=473BFDD2-FB6F-46AC-8133-E497908F7205"
 seq = 2
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2021-12-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548947&GUID=8051FAE9-FE2C-469D-81F1-21B8BF24D47D"
 seq = 3
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2021-12-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136782&GUID=B57524DD-E2AD-4338-9344-6FAAC5B9F38E"
 seq = 4
 
 [[actions]]
 action = "HEARING NOTICES SENT"
 body = "Committee on Rules"
 date = "2021-11-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23413961&GUID=04E02182-982A-494C-B6FC-30BE4899060D"
 seq = 5
 
 [[actions]]
 action = "HEARING HELD"
 body = "Committee on Rules"
 date = "2021-11-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548946&GUID=473BFDD2-FB6F-46AC-8133-E497908F7205"
 seq = 6
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2021-11-22"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23548947&GUID=8051FAE9-FE2C-469D-81F1-21B8BF24D47D"
 seq = 7
 
 [[actions]]
 action = "Introduced"
 body = "CITY COUNCIL"
 date = "2021-09-17"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=23136782&GUID=B57524DD-E2AD-4338-9344-6FAAC5B9F38E"
 seq = 8
 
 [[sponsors]]
