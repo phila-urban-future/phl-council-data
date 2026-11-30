@@ -1,0 +1,69 @@
+action,body_class,event_types,alert,note
+INTRODUCED,,introduced,1,
+INTRODUCED AND REFERRED,,introduced;referred,1,
+INTRODUCED (BY REQUEST) AND REFERRED,,introduced;referred,1,Introduced at the Administration's request
+INTRODUCED AND ORDERED PLACED ON THIS WEEK'S FINAL PASSAGE CALENDAR,,introduced;calendared,1,Skips committee
+INTRODUCED AND ORDERED PLACED ON NEXT WEEK'S FINAL PASSAGE CALENDAR,,introduced;calendared,1,Skips committee
+INTRODUCED AND ORDERED PLACED ON THIS WEEK'S FINAL PASSAGE CALENDAR - RULES SUSPENDED,,introduced;calendared,1,Skips committee
+INTRODUCED AND MOVED TO BE PLACED ON THIS WEEK'S FINAL PASSAGE CALENDAR - RULES SUSPENDED,,introduced;calendared,1,Skips committee
+INTRODUCED (BY REQUEST) AND ORDERED PLACED ON NEXT WEEK'S FINAL PASSAGE CALENDAR,,introduced;calendared,1,
+"INTRODUCED, READ AND ADOPTED",,introduced;passed,1,Same-day adoption
+"INTRODUCED, READ, ADOPTED & REFERRED",,introduced;passed;referred,1,
+REFERRED,,referred,1,
+RE-REFERRED,,referred,1,
+RECOMMITTED,,referred,1,Sent back to committee
+ADOPTED & REFERRED,,passed;referred,1,Usually a hearing resolution adopted and sent to committee
+HEARING NOTICES SENT,,hearing_noticed,1,Earliest sign of a committee hearing in the action record
+CANCELLATION OF SCHEDULED PUBLIC HEARING,,hearing_cancelled,1,
+POSTPONED,,hearing_cancelled,1,
+HEARING HELD,,hearing_held,1,
+RECESSED,,hearing_recessed,1,Hearing recessed; the item stays in committee
+AMENDED,,amended,1,
+REPORTED FAVORABLY,,reported,1,
+"REPORTED FAVORABLY, RULE SUSPENSION REQUESTED",,reported,1,
+"REPORTED UNFAVORABLY, RULE SUSPENSION REQUESTED",,reported_unfavorably,1,
+WITHOUT RECOMMENDATION,,reported_without_recommendation,1,
+"NO RECOMMENDATION, RULE SUSPENSION",,reported_without_recommendation,1,
+FAVORABLY RECOMMENDED; CONSIDERATION AT END OF CALENDAR,,reported,1,
+FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING,,reported,1,
+FAVORABLY RECOMMENDED - RULES SUSPENDED; ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR,,reported;calendared,1,
+FAVORABLY RECOMMENDED - RULES SUSPENDED; CONSIDERATION AT END OF CALENDAR,,reported,1,
+FAVORABLY RECOMMENDED AND ADOPTED,,reported;passed,1,
+REPORT ISSUED,,report_issued,1,Committee report on a hearing resolution
+ORDERED PLACED ON THIS DAY'S FIRST READING CALENDAR,,first_reading,0,
+ORDERED PRINTED AND PLACED ON NEXT FIRST READING CALENDAR,,first_reading,0,
+ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,,calendared,1,
+READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR,,calendared,1,
+ORDERED PLACED ON THIS DAY'S SECOND READING CALENDAR,,calendared,1,
+ORDERED PLACED ON FINAL PASSAGE CALENDAR FOR NEXT MEETING.,,calendared,1,
+ORDERED PLACED ON THIS DAY'S FINAL PASSAGE CALENDAR,,calendared,1,
+ORDERED PLACED ON THIS DAY'S CALENDAR,,calendared,1,
+ORDERED PLACED ON NEXT WEEK'S CALENDAR,,calendared,1,
+READ AND ORDERED PLACED ON THIS DAY'S CALENDAR,,calendared,1,
+ORDER THE BILL PLACED ON NEXT WEEK'S SUSPENSION CALENDAR,,calendared,1,
+ORDER THE RESOLUTION PLACED ON NEXT WEEK'S SUSPENSION CALENDAR,,calendared,1,
+"ORDERED REMOVED FROM SUSPENSION CALENDAR, READ AND PLACED ON NEXT WEEK'S FINAL PASSAGE CALENDAR",,calendared,1,
+WITHDRAWN FROM CALENDAR,,removed_from_calendar,1,
+TABLED,,tabled,1,
+ADOPTED,,passed,1,result Fail turns this into failed
+ADOPTED BY STANDING VOTE,,passed,1,
+PASSED,,passed,1,result Fail turns this into failed
+READ AND PASSED,,passed,1,
+PASSED ON CONSENT,,passed,1,
+FAILED,,failed,1,
+RECONSIDERED,,reconsidered,1,
+SIGNED,,signed,1,
+VETOED,,vetoed,1,
+NO ACTION TAKEN - POCKET VETO,,vetoed,1,
+NO ACTION TAKEN,MAYOR,mayor_no_action,1,Mayor neither signed nor vetoed
+NO ACTION TAKEN,,other,0,
+VETO OVERRIDDEN,,veto_overridden,1,
+WITHDRAWN,,withdrawn,1,
+WITHDRAWN WHILE IN COMMITTEE,,withdrawn,1,
+READ AND FILED,,filed,0,Communications
+READ,,other,0,
+WHICH WAS READ,,other,0,
+SUSPEND THE RULES OF THE COUNCIL,,other,0,
+SUSPEND THE RULES,,other,0,
+MOTION,,other,0,
+RECALLED,,other,0,

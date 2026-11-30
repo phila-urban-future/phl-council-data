@@ -22,6 +22,7 @@ harvested from [phila.legistar.com](https://phila.legistar.com) and
 | [`bill_text/`](bill_text) `YYYY/<file_number>.md` | enacted bill, full text with additions and deletions marked, plus links to its attachments | 1,096 |
 | [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 31 |
 | [`zoning_remaps/`](zoning_remaps) `<file_number>.geojson` | rezoning bill, with the zoning polygons as they stood before it (the City keeps no history) | 14 |
+| [`pipeline/`](pipeline) | the build, classifier, event feed and checks that turn collected records into this data | |
 | [`analysis/`](analysis) | scripts for "who legislates with whom" | |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
