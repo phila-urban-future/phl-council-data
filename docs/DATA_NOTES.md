@@ -25,7 +25,7 @@
 - **55% of substantive items have a single sponsor.** That's district
   housekeeping that councilmanic prerogative reserves to the district member.
   Any co-sponsorship measure that keeps them in the denominator makes every
-  prolific district member look shunned. `analysis/network.py` counts only
+  prolific district member look as though colleagues rarely sign their bills. `analysis/network.py` counts only
   items with at least two sponsors.
 - **Ceremonial resolutions** (38% of the docket in recent years) are signed
   by nearly the whole body as a courtesy. Separate them with `work_kind`
