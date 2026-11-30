@@ -4,8 +4,9 @@
 
 Writes five CSVs (default directory: build/votes):
 
-  divided_decisions.csv   one row per divided decision: a full-Council roll call with
-                          at least one No among the votes cast, ceremonial items left out.
+  divided_decisions.csv   one row per divided decision: a full-Council roll call (not a
+                          committee's) with at least one Yes and one No among the votes
+                          cast, ceremonial items left out.
                           Roll calls with an identical vote-by-vote split on the same day,
                           or on the same file, are one decision (a package voted together,
                           or one bill voted again), as in analysis/nullmodel.py.
@@ -14,8 +15,9 @@ Writes five CSVs (default directory: build/votes):
   pair_agreement.csv      per Council term and pair: decisions on which both cast Yes or
                           No (n), how many they voted the same way, and how many both No.
   member_terms.csv        per term and member: divided votes cast, No votes, votes on the
-                          losing side, the partner they voted with most often, and
-                          co-sponsorship volume and most frequent co-signer.
+                          losing side, the partner(s) they voted the same way as most
+                          often, and co-sponsorship volume and most frequent co-signer(s).
+                          Ties are common, so every tied partner is listed.
   member_years.csv        the same counts by calendar year, for time series.
 
 Every row carries `as_of`, the date of the newest record the build read, so files
@@ -23,9 +25,9 @@ from different weeks can sit side by side.
 
 How to read it:
   * Philadelphia Council votes are lopsided. Most roll calls are unanimous and are not
-    here at all; most divided ones are 16 to 1 or similar. So two members "voting the
-    same way" mostly means neither was the lone No. agree_rate is high for nearly every
-    pair; compare pairs with each other, never with 50%.
+    here at all, and a divided one usually has a small minority. So most pairs vote the
+    same way on most decisions; compare pairs with each other, never with 50%.
+  * A few roll calls record far fewer than 17 votes. Check ayes + nays.
   * "Losing side" is the side with fewer Yes-or-No votes cast. A tie has no losing side.
     It is not the same as whether the bill passed, which needs a majority of the whole
     Council, not of those voting.
@@ -73,13 +75,13 @@ def as_of(leg, votes, hearings):
     return max(dates).isoformat()
 
 
-def decisions(votes):
+def decisions(votes, bodies=None):
     """[(decision_id, date, [roll calls], {member: recorded vote})], date-sorted.
 
     decision_id is the roll call standing for the group (collapse_packages' choice);
     the votes are that roll call's full record, including Absent and the like."""
     lo, hi = dt.date.min, dt.date.max
-    rc, meta, reps = NM.contested_decisions(lo, hi, votes)
+    rc, meta, reps = NM.contested_decisions(lo, hi, votes, bodies)
     groups = collections.defaultdict(list)
     for h, r in reps.items():
         groups[r].append(h)
@@ -88,7 +90,11 @@ def decisions(votes):
     for v in votes:
         if v["history_url"] in keep:
             full[v["history_url"]][v["member_id"]] = v["vote"]
-    out = [(r, min(meta[h][0] for h in hs), sorted(hs), full[r]) for r, hs in groups.items()]
+    out = []
+    for r, hs in groups.items():
+        if meta[r][0] != min(meta[h][0] for h in hs):
+            raise AssertionError(f"decision {r} is not its group's earliest roll call")
+        out.append((r, meta[r][0], sorted(hs), full[r]))
     return sorted(out, key=lambda x: (x[1], x[0])), meta
 
 
@@ -113,9 +119,9 @@ def cosponsor_items(leg, sponsors):
     return out
 
 
-def build(leg, sponsors, votes, hearings):
+def build(leg, sponsors, votes, hearings, bodies=None):
     stamp = as_of(leg, votes, hearings)
-    decs, meta = decisions(votes)
+    decs, meta = decisions(votes, bodies)
     work = {l["file_number"]: l["work_kind"] for l in leg}
 
     dec_rows, vote_rows = [], []
@@ -126,7 +132,8 @@ def build(leg, sponsors, votes, hearings):
         lose = losing_side(cast)
         files = sorted({meta[h][1] for h in hs})
         dec_rows.append({"as_of": stamp, "decision_id": did, "date": d.isoformat(), "term": term_of(d),
-                         "file_numbers": ";".join(files), "work_kind": work.get(meta[did][1], ""),
+                         "file_numbers": ";".join(files),
+                         "work_kinds": ";".join(sorted({work.get(f, "") for f in files})),
                          "n_roll_calls": len(hs), "ayes": sum(v == "Ayes" for v in cast.values()),
                          "nays": sum(v == "Nays" for v in cast.values()),
                          "not_cast": len(rec) - len(cast), "roll_calls": ";".join(hs)})
@@ -161,11 +168,14 @@ def build(leg, sponsors, votes, hearings):
                  for (t, a, b), (n, same, both_no) in sorted(pair.items())]
 
     def top(t, m, score):
-        """m's highest-scoring partner in term t as (partner, value); ties go to the
-        lower member_id. Pairs scored None are not eligible."""
+        """m's highest-scoring partners in term t as ('a;b', value). Every partner tied
+        at the top is listed (ids in order); pairs scored None are not eligible."""
         cands = [((b if a == m else a), v) for (tt, a, b), v in score.items()
                  if tt == t and m in (a, b) and v is not None]
-        return min(cands, key=lambda x: (-x[1], x[0])) if cands else ("", "")
+        if not cands:
+            return "", ""
+        best = max(v for _, v in cands)
+        return ";".join(sorted(o for o, v in cands if v == best)), best
 
     agree = {k: (round(same / n, 4) if n >= MIN_SHARED else None) for k, (n, same, _) in pair.items()}
     term_rows, year_rows = [], []
@@ -180,8 +190,8 @@ def build(leg, sponsors, votes, hearings):
         if kind == "term":
             pa, ra = top(period, m, agree)
             pc, rc_ = top(period, m, cosig)
-            row.update({"top_agreement_partner": pa, "top_agreement_rate": ra,
-                        "top_cosigner": pc, "top_cosigner_items": rc_})
+            row.update({"top_agreement_partners": pa, "top_agreement_rate": ra,
+                        "top_cosigners": pc, "top_cosigner_items": rc_})
             term_rows.append(row)
         else:
             year_rows.append(row)
@@ -207,7 +217,7 @@ def main(argv=None):
     ap.add_argument("--out", default=os.path.join(os.path.dirname(HERE), "build", "votes"))
     a = ap.parse_args(argv)
     tables = build(NM.read("legislation.csv"), NM.read("sponsors.csv"), NM.read("votes.csv"),
-                   NM.read("committee_hearings.csv"))
+                   NM.read("committee_hearings.csv"), NM.roll_call_bodies())
     write(tables, a.out)
 
 

@@ -5,7 +5,7 @@ into one number:
 
   cosponsor               both sign the same substantive item (>= 2 sponsors)
   ceremonial              the same, on ceremonial resolutions (for contrast)
-  floor_agreement         same vote on a CONTESTED full-Council roll call (>= 1 No)
+  floor_agreement         same vote on a CONTESTED full-Council roll call (Yes and No both cast)
   floor_joint_dissent     both vote No on such a roll call
   committee_co_dissent    both recorded as opposed on a committee motion
   committee_mover_second  one moves a committee motion and the other seconds it
@@ -330,7 +330,8 @@ def collapse_packages(calls):
     """calls = {id: ((date, file), vote_vector)} -> {id: representative id}.
 
     Roll calls with an identical vote vector are one decision when they share a day
-    or a file; grouping is transitive. The smallest id represents each group."""
+    or a file; grouping is transitive. The earliest roll call represents each group
+    (ties by id), so a decision's date is its representative's own date."""
     parent = {h: h for h in calls}
 
     def find(h):
@@ -347,17 +348,35 @@ def collapse_packages(calls):
             for h in g[1:]:
                 a, b = find(g[0]), find(h)
                 if a != b:
-                    parent[max(a, b)] = min(a, b)
+                    first, later = sorted((a, b), key=lambda x: (calls[x][0][0], x))
+                    parent[later] = first
     return {h: find(h) for h in calls}
 
 
-def contested_decisions(start, end, votes=None):
-    """Contested roll calls in [start, end]: not ceremonial, at least one No among the
-    votes cast (Ayes/Nays). Package votes collapse (see collapse_packages).
+FULL_COUNCIL = "CITY COUNCIL"
+
+
+def roll_call_bodies(actions=None):
+    """{history_url: body} from actions.csv: which body took each recorded vote."""
+    actions = read("actions.csv") if actions is None else actions
+    out = {}
+    for a in actions:
+        if a["history_url"]:
+            out.setdefault(a["history_url"], set()).add(a["body"])
+    return out
+
+
+def contested_decisions(start, end, votes=None, bodies=None):
+    """Contested roll calls in [start, end]: full Council only, not ceremonial, at least
+    one Yes and one No among the votes cast. Package votes collapse (see
+    collapse_packages). `bodies` ({history_url: set of bodies}) is read from actions.csv
+    when `votes` is; pass it with synthetic `votes`, or None to skip the body check.
     Returns (rc, meta, reps): rc = {roll call: {member: cast vote}}, meta = {roll call:
     (date, file_number)}, reps = {roll call: the roll call that stands for its decision}.
     The one definition of a "divided decision", shared by every output that uses one."""
-    votes = read("votes.csv") if votes is None else votes
+    if votes is None:
+        votes = read("votes.csv")
+        bodies = roll_call_bodies() if bodies is None else bodies
     rc = collections.defaultdict(dict)
     meta = collections.defaultdict(set)
     for v in votes:
@@ -370,7 +389,14 @@ def contested_decisions(start, end, votes=None):
             continue
         rc[v["history_url"]][v["member_id"]] = v["vote"]
         meta[v["history_url"]].add((d, v["file_number"]))
-    rc = {h: vs for h, vs in rc.items() if "Nays" in vs.values()}
+    rc = {h: vs for h, vs in rc.items() if "Nays" in vs.values() and "Ayes" in vs.values()}
+    if bodies is not None:
+        # A committee roll call is not a full-Council vote. A roll call with no recorded
+        # body is refused rather than guessed at.
+        unknown = sorted(h for h in rc if not bodies.get(h))
+        if unknown:
+            raise ValueError(f"{len(unknown)} roll call(s) with no body in actions.csv, e.g. {unknown[0]}")
+        rc = {h: vs for h, vs in rc.items() if bodies[h] == {FULL_COUNCIL}}
     for h in rc:
         if len(meta[h]) != 1:
             raise ValueError(f"roll call {h} carries more than one date or file")
@@ -379,10 +405,10 @@ def contested_decisions(start, end, votes=None):
     return rc, meta, reps
 
 
-def load_floor(start, end, votes=None):
+def load_floor(start, end, votes=None, bodies=None):
     """Divided decisions as events: chosen = members voting No; eligible = members
     casting Yes or No. Returns (event dict, n contested roll calls, n decisions)."""
-    rc, meta, reps = contested_decisions(start, end, votes)
+    rc, meta, reps = contested_decisions(start, end, votes, bodies)
     keep = sorted(set(reps.values()))
     return ({"dates": {h: meta[h][0] for h in keep},
              "elig": {h: set(rc[h]) for h in keep},
@@ -593,7 +619,7 @@ def main(argv=None):
     ce = load_items(win, start, end, lambda l: l["work_kind"] == "ceremonial", "ceremonial", leg, sponsors)
     run(ce, "ceremonial", f"{len(ce['dates'])} ceremonial items")
 
-    fl, n_rc, n_dec = load_floor(start, end, votes)
+    fl, n_rc, n_dec = load_floor(start, end, votes, roll_call_bodies())
     hdr = f"{n_rc} contested roll calls, {n_dec} decisions once package votes collapse"
     run(fl, "floor_agreement", hdr, "same")
     run(fl, "floor_joint_dissent", hdr)
