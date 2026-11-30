@@ -25,16 +25,38 @@ import datetime as dt
 import glob
 import json
 import os
+import re
 import sys
 import urllib.parse
 
 # Public IDs are permanent, so the one mangled slug an earlier collection run produced is
-# cleaned here. The old value is kept on the member record as an alias.
+# cleaned here. IDs also turn up inside free text (term_evidence names the members who
+# started or left on the same day), so renamed() applies the map to every string in a
+# record, and main() refuses to write a record that still carries an old ID.
 RENAME = {"qui_ones_s_nchez": "quinones_sanchez"}
+OLD_ID = re.compile(r"\b(" + "|".join(map(re.escape, RENAME)) + r")\b")
 
 
 def mid(m: str) -> str:
     return RENAME.get(m, m)
+
+
+def renamed(v):
+    """Apply RENAME to every whole-word ID inside a record, nested values included."""
+    if isinstance(v, str):
+        return OLD_ID.sub(lambda m: RENAME[m.group(1)], v)
+    if isinstance(v, list):
+        return [renamed(x) for x in v]
+    if isinstance(v, dict):
+        return {renamed(k): renamed(x) for k, x in v.items()}
+    return v
+
+
+def assert_no_old_ids(line: str) -> str:
+    hit = OLD_ID.search(line)
+    if hit:
+        raise SystemExit(f"old member ID {hit.group(1)!r} survived into a record: {line[:200]}")
+    return line
 
 
 def iso(d: str) -> str | None:
@@ -97,8 +119,9 @@ def members(src: str) -> list[dict]:
         out.append(clean(rec))
     cm = {r["slug"]: r for r in rows(os.path.join(src, "data", "council_members.csv"))}
     for rec in out:
+        # The source file may carry the published ID or the old one; try the published first.
         old = next((k for k, v in RENAME.items() if v == rec["member_id"]), rec["member_id"])
-        c = cm.get(old, {})
+        c = cm.get(rec["member_id"]) or cm.get(old, {})
         if c.get("source"):
             rec["source"] = urllib.parse.quote(c["source"], safe=":/#?&=%")
         if c.get("note"):
@@ -244,6 +267,14 @@ def meetings(src: str) -> list[dict]:
     return out
 
 
+def write_ndjson(path: str, recs: list[dict]) -> None:
+    """The one place records are written: old IDs renamed, and refused if any survive."""
+    with open(path, "w", encoding="utf-8") as fh:
+        for r in recs:
+            line = json.dumps(renamed(r), ensure_ascii=False, sort_keys=True)
+            fh.write(assert_no_old_ids(line) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True, help="the pipeline's output folder")
@@ -254,9 +285,7 @@ def main():
                      ("committee_hearings", hearings), ("bill_text", bill_text),
                      ("meetings", meetings)]:
         recs = fn(a.src)
-        with open(os.path.join(a.out, f"{name}.ndjson"), "w", encoding="utf-8") as fh:
-            for r in recs:
-                fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
+        write_ndjson(os.path.join(a.out, f"{name}.ndjson"), recs)
         print(f"{name:20s} {len(recs):>6,} records", file=sys.stderr)
 
 
