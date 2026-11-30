@@ -1,0 +1,62 @@
+name: votes-release
+
+# After every push to main (a weekly records refresh, usually), build a dated snapshot of
+# "who votes together" with analysis/release.py and publish it as a GitHub release
+# tagged votes-<as_of>, the date of the newest record. The previous snapshot's files are
+# downloaded first, so pair_signals_history.csv accumulates and changes.csv compares
+# against them. If a release for this as_of already exists, nothing is published: a
+# snapshot is keyed by the record date, not by the commit.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: votes-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install numpy
+        run: pip install numpy
+      - name: Build CSVs
+        run: python scripts/build_csv.py
+      - name: Download the previous snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/prev"
+          tag=$(gh release list --limit 200 --json tagName,createdAt \
+                --jq '[.[] | select(.tagName | startswith("votes-"))] | sort_by(.createdAt) | last | .tagName // ""')
+          if [ -n "$tag" ]; then
+            echo "previous snapshot: $tag"
+            gh release download "$tag" --dir "$RUNNER_TEMP/prev"
+          else
+            echo "no previous snapshot: this is the first"
+          fi
+      - name: Build the snapshot
+        run: python analysis/release.py --previous "$RUNNER_TEMP/prev" --out "$RUNNER_TEMP/out"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          as_of=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['as_of'])" "$RUNNER_TEMP/out/manifest.json")
+          tag="votes-$as_of"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "$tag already published; nothing new to release"
+            exit 0
+          fi
+          gh release create "$tag" "$RUNNER_TEMP"/out/* \
+            --target "$GITHUB_SHA" \
+            --title "Who votes together, as of $as_of" \
+            --notes-file "$RUNNER_TEMP/out/NOTES.md"
