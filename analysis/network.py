@@ -22,10 +22,10 @@ Two corrections:
          lift(A,B)     = observed(A,B) / expected(A,B)
 
      Lift near 1 means "A signs B's bills about as often as A signs anything."
-     Lift well above 1 is a real alliance; well below 1, given enough
-     opportunities, is a real distance. The under-signing is often the more
-     informative half, because a refusal to sign is a choice and near-universal
-     signing is not.
+     Lift well above 1 means A signs B's bills more often than A's own rate
+     predicts; well below 1, given enough opportunities, less often. The low
+     end is often the more informative half, because near-universal signing
+     says little about any one pair.
 
   3. Only count a chance when the signer was in office. Over the full
      2000-2026 record most pairs never served together, so a signer's rate and
@@ -133,7 +133,7 @@ def load(kinds=None, types=None, min_sponsors=2):
     55% of substantive items are SOLO-sponsored — district housekeeping that
     councilmanic prerogative reserves to the district member, which nobody else
     would sign whatever their politics. Leaving them in the denominator makes
-    every prolific district member look shunned. `min_sponsors=2` restricts the
+    every prolific district member look as though colleagues rarely sign their bills. `min_sponsors=2` restricts the
     measure to items that attracted at least one signature, i.e. items where
     signing or not signing was a choice.
     """
@@ -199,13 +199,13 @@ def network(items, label, min_opportunities=15, top=25):
         rows.append({"signer": signer, "prime": prime, "obs": o,
                      "opp": opp, "exp": exp, "lift": o / exp})
 
-    print(f"\n### Strongest alliances — A signs B's items far more than A's own rate predicts")
+    print(f"\n### Highest lift — A signs B's items more often than A's own rate predicts")
     print(f"{'signer (A)':<24}{'author (B)':<24}{'signed':>8}{'of':>5}{'exp':>7}{'lift':>7}")
     for r in sorted(rows, key=lambda r: -r["lift"])[:top]:
         print(f"{SHORT(r['signer'])[:24]:<24}{SHORT(r['prime'])[:24]:<24}"
               f"{r['obs']:>8}{r['opp']:>5}{r['exp']:>7.1f}{r['lift']:>7.2f}")
 
-    print(f"\n### Widest distances — A avoids B's items (>= {min_opportunities} chances)")
+    print(f"\n### Lowest lift — A signs B's items less often than A's own rate predicts (>= {min_opportunities} chances)")
     print(f"{'signer (A)':<24}{'author (B)':<24}{'signed':>8}{'of':>5}{'exp':>7}{'lift':>7}")
     for r in sorted(rows, key=lambda r: r["lift"])[:top]:
         print(f"{SHORT(r['signer'])[:24]:<24}{SHORT(r['prime'])[:24]:<24}"
@@ -301,7 +301,7 @@ def agreement(rcs, label, min_shared=20, top=25):
         print(f"{SHORT(a)[:24]:<24}{SHORT(b)[:24]:<24}{ag:>7}{n:>6}{r:>7.1%}{bn:>10}")
 
     # Agreement alone is dominated by the 16:1 votes everyone else wins
-    # together; the dissent bloc is clearer from who votes No together.
+    # together; who votes No together separates pairs more clearly.
     print(f"\n### Most frequent joint Nays (n >= {min_shared})")
     print(hdr)
     for r, n, ag, bn, a, b in sorted(rows, key=lambda x: (-x[3], x[0]))[:top]:
