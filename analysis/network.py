@@ -55,9 +55,11 @@ import itertools
 import os
 import sys
 
-import classify as C
-
 HERE = os.path.dirname(os.path.abspath(__file__))
+# The classifier lives in pipeline/; this analysis reads it from there, so there is one copy.
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "pipeline"))
+import classify as C  # noqa: E402
+
 PROCESSED = os.path.join(os.path.dirname(HERE), "csv")
 
 SHORT = lambda m: (m.replace("Councilmember ", "")
