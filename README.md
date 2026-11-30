@@ -71,12 +71,12 @@ first; `pip install numpy` for `nullmodel.py`.
 | Script | Question |
 |---|---|
 | `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *contested* roll calls? |
-| `nullmodel.py` | Which of those co-sponsorship affinities survive a null model that holds every member's signing volume and every bill's sponsor count fixed? |
+| `nullmodel.py` | Which pairs co-sign, vote alike on contested roll calls, vote No together, or are recorded as opposed together in committee more often *or less often* than chance, once each member's volume, each event's size and who was in office are held fixed? |
 | `rollcalls.py` | Who votes No, how often, and with whom? Every divided roll call, listed. |
 
 ```bash
 python analysis/network.py --since 2024     # current Council
-python analysis/nullmodel.py --since 2024
+python analysis/nullmodel.py --since 2024 --csv pairs.csv
 python analysis/rollcalls.py --since 2020
 ```
 
@@ -85,6 +85,55 @@ signs things. Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing
 conclusions from any of this. The rules behind `work_kind` (ceremonial or
 substantive), which every measure above depends on, are in
 [`pipeline/classify.py`](pipeline/classify.py).
+
+### Pair scores against chance (`nullmodel.py`)
+
+For each pair of members, `nullmodel.py` compares what they did with a
+randomised record that keeps every member's number of marks (signatures, No
+votes, recorded objections) and every event's number of marks exactly as they
+were. It scores five measures separately and never combines them:
+
+| `signal` | A pair counts when both members... |
+|---|---|
+| `cosponsor` | sign the same substantive item (two or more sponsors; the Council President's own items left out) |
+| `ceremonial` | sign the same ceremonial resolution (for contrast) |
+| `floor_agreement` | cast the same vote on a full-Council roll call with at least one No |
+| `floor_joint_dissent` | both vote No on such a roll call |
+| `committee_co_dissent` | are both recorded as opposed to a committee motion |
+
+`z` is signed. A positive `z` means the pair does this more often than chance.
+A negative `z` means less often than chance. Both are the same measure, and the
+CSV carries every pair. Each row also has `observed`, `expected`, `sd`,
+`opportunities` (events on which both could have acted; for
+`committee_co_dissent` the events are only motions with recorded opposition), `rate`, `n_eras`, and
+`low_expected` (1 when the expected count is under 3, too few for `z` to mean
+much).
+
+**Who could have acted.** A member counts only on events where they could have
+acted: in office on an item's filing date, casting Yes or No on a roll call,
+or in the room for a committee motion. Committee votes are voice votes, so a
+member recorded as `present` was in the room. That is not a recorded Yes, and
+committees therefore get no agreement measure.
+
+**Roster eras.** Members who joined or left Council together share a narrow
+window of service, and one null over a span that covers their arrivals or
+departures scores them as signing together far more than chance. On 2019–2023,
+for example, the four members who left in January 2020 and the four who
+arrived in late 2022 topped the old single-null ranking. So
+`nullmodel.py` cuts the span into eras at every roster change, from
+`council_terms` in `members.csv`. It runs the null inside each era and sums each
+pair's observed count, expected count and variance across the eras both served.
+`--single-null` runs the earlier randomization (one null over the whole span,
+everyone eligible for everything) for comparison. It is meaningful only for the
+co-signing measures. On the current Council, where the roster barely changes,
+the co-signing scores come out nearly the same either way.
+
+**Package votes.** Contested roll calls with identical vote-by-vote splits
+count as one decision when they fall on the same day or concern the same file.
+
+Seeds are fixed, so a rerun reproduces the CSV byte for byte. The script does
+not score who moves and who seconds committee motions. The notes at the top of
+the script explain why.
 
 ## License
 
