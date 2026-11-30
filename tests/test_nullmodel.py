@@ -269,6 +269,7 @@ class AuditGaps(unittest.TestCase):
         self.assertTrue(keep(item("B", "2024-06-01")))      # Clarke's item under Johnson
         self.assertFalse(keep(item("C", "2024-06-01")))
         self.assertTrue(keep(item("D", "2024-01-01")))      # no prime, no President that day
+        self.assertTrue(keep(item("B", "2024-01-01")))      # a term's end date is exclusive
         self.assertFalse(keep(item("E", "2020-05-01", "ceremonial")))
         self.assertTrue(N.substantive_filter(prime, pres, keep_president=True)(item("A", "2020-05-01")))
 
