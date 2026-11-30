@@ -156,7 +156,7 @@ def _rows(raw: str, path: str) -> int:
 
 def _bills_that_shrank(head_raw: str, new_raw: str, path: str, show: int = 8) -> str:
     """For a per-bill file, which bills lost rows: tells a Legistar edit to one
-    bill (a roll call withdrawn, a renumbering) from a scrape that silently
+    bill (a roll call withdrawn, a renumbering) from a collection run that silently
     came back short. Empty for a file without a file_number column."""
     if not path.endswith(".csv"):
         return ""

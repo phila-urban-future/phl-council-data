@@ -6,7 +6,7 @@ strings.
 
 Inputs
     data/processed/actions.csv   every procedural step (weekly harvest, daily pending refresh)
-    data/watch_log.csv           new file numbers, agenda items and meetings (hourly watch)
+    data/watch_log.csv           new file numbers, agenda items and meetings (the agenda watch)
     data/action_event_map.csv    action string -> event type(s); edit this, not code
     data/processed/events.csv    the previous publish, read back for first_seen_utc
 
@@ -22,7 +22,7 @@ be added.
 
 `first_seen_utc` is when this pipeline first published the event, and is the
 time an alert should key on: Legistar often posts an action days after its
-date. For the hourly watch it is the watch's own `seen_utc`. `baseline` is 1
+date. For the agenda watch it is the watch's own `seen_utc`. `baseline` is 1
 for events present when tracking began, which must never be alerted.
 
 **After editing data/action_event_map.csv, run `python events.py --retype`.** A

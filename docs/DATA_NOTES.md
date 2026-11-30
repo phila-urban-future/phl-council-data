@@ -41,7 +41,7 @@ What an item *does*: `code_amendment`, `zoning_map`, `fiscal`,
 `land_disposition`, `contract`, `appointment`, `other_substantive`,
 `other_resolution`, `advocacy`, `hearing_authorization`, `procedural`,
 `ceremonial`, `communication`. It is assigned by the title rules in
-`analysis/classify.py`. Each rule is a named regex, so a disputed
+`pipeline/classify.py`. Each rule is a named regex, so a disputed
 classification can be traced to one line. "Substantive" in the analysis
 scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
 `contract` and `other_substantive`.
@@ -112,7 +112,7 @@ Items stay on a record even if a later version of the agenda drops them.
 
 ## Not included (yet)
 
-- An issue-area rollup of the index terms (housing, transportation, etc.), which is still under review.
+- Subject areas are in [`taxonomy/`](../taxonomy), not in the records. They are version 1 and rule-based, and we will keep refining them.
 - The collection code, and its bookkeeping: when each item was first and
   last seen, content hashes, and the calendar checks' event log.
 - Attachments for bills that were not enacted. Legistar has them on each

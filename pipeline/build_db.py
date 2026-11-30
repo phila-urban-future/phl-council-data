@@ -10,7 +10,7 @@ pipe-delimited strings.
 
 Two things are deliberately DATA, not code:
 
-  * `index_bucket` maps Legistar index terms to BPN issue buckets. Editing a
+  * `index_bucket` maps Legistar index terms to issue buckets. Editing a
     row re-buckets everything downstream; nobody has to touch a regex to move
     STREETERIES from Transportation to Commerce.
   * `member` maps Legistar's display strings to a stable person id. Legistar
@@ -104,7 +104,7 @@ CREATE TABLE IF NOT EXISTS index_term (
 
 CREATE TABLE IF NOT EXISTS index_bucket (
   term   TEXT PRIMARY KEY,   -- Legistar index term
-  bucket TEXT,               -- BPN issue bucket  <-- EDIT THIS TABLE, not code
+  bucket TEXT,               -- issue bucket  <-- EDIT THIS TABLE, not code
   n_uses INTEGER,
   source TEXT                -- auto | manual
 );
@@ -836,7 +836,7 @@ def export_processed(con, skip_pending: bool = False):
     if other:
         print(f"  {other} bill(s) from years this run did not search kept as published")
     if missing:
-        # A GitHub Actions annotation, so a run that published partly from the
+        # A CI annotation, so a run that published partly from the
         # last publish is visible on the run page, not just in the log.
         print(f"::warning::{len(missing)} bill(s) not seen this run kept their last "
               f"published rows (e.g. {', '.join(missing[:5])})")

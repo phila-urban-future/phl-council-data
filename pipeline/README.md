@@ -33,9 +33,8 @@ it instead of collecting it yourself.
 ## A note on `issue_bucket`
 
 `classify.py` also derives `issue_bucket`, an older 18-way rollup of the Clerk's subject tags. It is
-kept for continuity and is **not** the recommended way to sort bills by subject. The subject areas
-and topics in [`taxonomy/`](../taxonomy) are the shared set; they are version 1, rule-based, and we
-will keep refining them.
+kept for continuity. To sort bills by subject, use the areas and topics in
+[`taxonomy/`](../taxonomy). They are version 1 and rule-based, and we will keep refining them.
 
 ## Running it
 
@@ -49,8 +48,8 @@ python /path/to/pipeline/verify_history.py            # fail if history regresse
 python /path/to/pipeline/events.py                    # rebuild data/processed/events.csv
 ```
 
-Inputs, read from the working directory: `grid/`, `details.jsonl`, `rollcalls.jsonl`,
-`data/watch_log.csv`, and `data/council_members.csv`. `build_db.load_all()` is the contract.
+Inputs, read from the working directory: the collector's raw files (`details.jsonl`,
+`rollcalls.jsonl` and the like), `data/watch_log.csv` and `data/council_members.csv`. `build_db.load_all()` is the contract.
 
 ## Tests
 

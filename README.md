@@ -1,17 +1,17 @@
 # Philadelphia City Council legislative record, 2000–present
 
 Every Bill, Resolution, Privileged Resolution and Communication filed with
-Philadelphia City Council since 2000. That's 27,089 items, with their
-sponsors, action histories, full-Council roll calls, the Clerk's subject
-tags, the Philadelphia Code sections they amend, the text and attachments of
-enacted bills, member participation in committee hearings, and Council and
-committee agendas. Each record is a plain-text
-file you can read, diff and cite.
+Philadelphia City Council since 2000: 27,089 items. Each comes with its
+sponsors, action history, full-Council roll calls, the Clerk's subject tags and
+the Philadelphia Code sections it amends. Enacted bills also have their text and
+attachments. The data covers member participation in committee hearings and
+Council and committee agendas too. Every record is a plain-text file you can
+read, diff and cite.
 
 Published by the **Center for Philadelphia's Urban Future**. The data is
 collected from [phila.legistar.com](https://phila.legistar.com) and
 [transcriptroom.org](https://www.transcriptroom.org) and refreshed at least weekly.
-We publish it so that nobody has to collect it again: please use this data
+We publish it so nobody has to collect it again. Please use this data
 instead of collecting it yourself.
 
 ## What's here
@@ -25,13 +25,14 @@ instead of collecting it yourself.
 | [`meetings/`](meetings) `YYYY/<meeting_id>.toml` | Council session or committee meeting since October 2026, with its agenda items | 51 |
 | [`zoning_remaps/`](zoning_remaps) `<file_number>.geojson` | rezoning bill, with the zoning polygons as they stood before it (the City keeps no history) | 14 |
 | [`pipeline/`](pipeline) | the build, classifier, event feed and checks that turn collected records into this data | |
+| [`taxonomy/`](taxonomy) | a subject area and topics for every bill, rule-based (version 1) | 27,089 |
 | [`analysis/`](analysis) | scripts for "who legislates with whom" | |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets), with
 a JSON Schema that every write is validated against. So
 `git log bills/2025/250574.toml` is that bill's history, and the diff of a
-weekly refresh is "what moved this week."
+weekly refresh shows what moved that week.
 
 ### Member IDs
 
@@ -44,7 +45,7 @@ Joining on display names silently merges or splits people.
 
 ## Getting tables
 
-gitsheets is good at "show me this bill" and "what changed." For analysis you
+gitsheets suits looking up one bill and seeing what changed. For analysis, you
 want long tables:
 
 ```bash
@@ -54,7 +55,6 @@ python scripts/build_csv.py        # Python 3.11+, no dependencies -> csv/*.csv
 That writes `legislation`, `sponsors`, `votes`, `actions`, `index_terms`,
 `code_sections`, `members`, `committee_hearings`, `committee_participation`,
 `bill_text`, `bill_attachments`, `meetings` and `agenda_items` CSVs. Read them with DuckDB, R, pandas or a spreadsheet.
-Each weekly release attaches the same CSVs, if you'd rather not clone.
 
 To query the records directly:
 
@@ -73,7 +73,6 @@ first; `pip install numpy` for `nullmodel.py`.
 | `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *contested* roll calls? |
 | `nullmodel.py` | Which of those co-sponsorship affinities survive a null model that holds every member's signing volume and every bill's sponsor count fixed? |
 | `rollcalls.py` | Who votes No, how often, and with whom? Every divided roll call, listed. |
-| `classify.py` | The rules behind `work_kind`: ceremonial vs. substantive, which every measure above depends on. |
 
 ```bash
 python analysis/network.py --since 2024     # current Council
@@ -81,9 +80,11 @@ python analysis/nullmodel.py --since 2024
 python analysis/rollcalls.py --since 2020
 ```
 
-Raw co-sponsorship counts in Philadelphia mostly measure how freely a member
+In Philadelphia, raw co-sponsorship counts mostly show how freely a member
 signs things. Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing
-conclusions from any of this.
+conclusions from any of this. The rules behind `work_kind` (ceremonial or
+substantive), which every measure above depends on, are in
+[`pipeline/classify.py`](pipeline/classify.py).
 
 ## License
 
@@ -118,7 +119,6 @@ and exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py
 reshapes those into one JSON record per bill, hearing, member and bill text.
 [`scripts/load.sh`](scripts/load.sh) loads them with `gitsheets-axi upsert`, one
 year at a time. That makes a commit for each year in which something changed
-and nothing for the rest; a week with no changes takes about three and a half
-minutes and makes no commits. A load stops before writing anything if a sheet
+and nothing for the rest. A load stops before writing anything if a sheet
 would lose more than 25 records, because a short export is far likelier to be
 a broken collection run than a real mass deletion.

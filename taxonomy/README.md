@@ -1,6 +1,6 @@
 # Issue taxonomy for Philadelphia legislation (v1)
 
-A shared way to sort Council legislation by subject, so that bills, hearings, testimony and other records can be grouped the same way. **This is version 1. It is rule-based, and we will keep refining the buckets as we go.**
+A shared way to sort Council legislation by subject, so bills, hearings, testimony and other records can be grouped the same way. This is version 1. It is rule-based, and we will keep refining the buckets as we go.
 
 ## What is here
 
@@ -17,19 +17,19 @@ A shared way to sort Council legislation by subject, so that bills, hearings, te
 2. **Title patterns second**, only where the Clerk tagged nothing. This is weaker evidence, so at most two topics are kept, and `tag_basis` says which route was used.
 3. **Resolutions that only honor or recognize someone** get a single "Ceremonial & recognition" tag.
 
-Each topic belongs to one subject area, and `shared_area_from_topics` is the area most of a bill's topics fall in. `shared_area_from_bucket` is the same bill's area from Legistar's older 18-way `issue_bucket`, kept so the two can be compared. The older bucket is a coarse rollup the Clerk's office does not document. We publish it for continuity, not as the recommended way to sort bills.
+Each topic belongs to one subject area, and `shared_area_from_topics` is the area most of a bill's topics fall in. `shared_area_from_bucket` is the same bill's area from Legistar's older 18-way `issue_bucket`, kept so the two can be compared. The older bucket is a coarse rollup that the Clerk's office does not document. We keep it for continuity. To sort bills by subject, use the areas and topics here.
 
-## Kind of act is its own question
+## Kind of act is separate from subject
 
-A resolution that "urges or calls for action" is a statement of Council's position. It still has a subject, so it is tagged with one, and the kind of act sits beside it in `bill_acts.csv`.
+A resolution that urges or calls for action is a statement of Council's position. It still has a subject, so it gets a topic, and `bill_acts.csv` records the kind of act beside it.
 
 ## How much to trust it
 
-We checked a sample against hand labels from people who work on city policy. The sample was drawn to include hard cases, so it understates how well the rules do on ordinary bills, but agreement was only about half. Common disagreements were pensions (labor or budget), street plans and street vendors (streets or economic development), and property-maintenance codes (housing or licensing). v1.1 moves several of these. Treat the tags as a starting point, not a verdict, and tell us where they are wrong.
+We checked a sample of bills against hand labels from people who work on city policy. The sample was drawn to include hard cases, so it understates how the rules do on ordinary bills. Even so, agreement was only about half. Common disagreements were pensions (labor or budget), street plans and street vendors (streets or economic development), and property-maintenance codes (housing or licensing). v1.1 moves several of these. Treat the tags as a starting point, and tell us where they are wrong.
 
 ## Report a problem or suggest a bucket
 
-Open an issue using the "Data error" form, or suggest a change to the rules in a pull request. Changes to the rules change the tags for many bills at once, so a good report names a few bills the current rules get wrong.
+Open an issue using the "Data error" form, or suggest a change to the rules in a pull request. A change to the rules retags many bills at once, so the most useful report names a few bills the current rules get wrong.
 
 ## License
 
