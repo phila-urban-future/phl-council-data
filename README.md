@@ -91,7 +91,7 @@ substantive), which every measure above depends on, are in
 For each pair of members, `nullmodel.py` compares what they did with a
 randomised record that keeps every member's number of marks (signatures, No
 votes, recorded objections) and every event's number of marks exactly as they
-were. It scores five measures separately and never combines them:
+were. It scores six measures separately and never combines them:
 
 | `signal` | A pair counts when both members... |
 |---|---|
@@ -100,6 +100,7 @@ were. It scores five measures separately and never combines them:
 | `floor_agreement` | cast the same vote on a full-Council roll call with at least one No |
 | `floor_joint_dissent` | both vote No on such a roll call |
 | `committee_co_dissent` | are both recorded as opposed to a committee motion |
+| `committee_mover_second` | one moves a committee motion and the other seconds it |
 
 `z` is signed. A positive `z` means the pair does this more often than chance.
 A negative `z` means less often than chance. Both are the same measure, and the
@@ -131,9 +132,16 @@ the co-signing scores come out nearly the same either way.
 **Package votes.** Contested roll calls with identical vote-by-vote splits
 count as one decision when they fall on the same day or concern the same file.
 
-Seeds are fixed, so a rerun reproduces the CSV byte for byte. The script does
-not score who moves and who seconds committee motions. The notes at the top of
-the script explain why.
+**Movers and seconders.** The committee record names a seconder on a minority
+of motions, so `committee_mover_second` is thin, and the script prints how
+many motions it rests on. A chair often moves a run of motions in one hearing
+that one colleague seconds, which is one choice rather than one per motion.
+So one mover's motions in one hearing count as a single draw of seconder,
+and each member's expected rate leaves out the motions of the mover being
+scored. A pair's score pools both directions (A moves and B seconds, or
+B moves and A seconds), so it does not say which way the seconds ran. The notes at the top of the script give the details.
+
+Seeds are fixed, so a rerun reproduces the CSV byte for byte.
 
 ## License
 

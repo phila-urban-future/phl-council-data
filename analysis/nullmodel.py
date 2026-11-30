@@ -1,6 +1,6 @@
 """Which pairs of members act together more, or less, often than chance?
 
-Five measures from the public record, each scored on its own and never blended
+Six measures from the public record, each scored on its own and never blended
 into one number:
 
   cosponsor               both sign the same substantive item (>= 2 sponsors)
@@ -8,6 +8,7 @@ into one number:
   floor_agreement         same vote on a CONTESTED full-Council roll call (>= 1 No)
   floor_joint_dissent     both vote No on such a roll call
   committee_co_dissent    both recorded as opposed on a committee motion
+  committee_mover_second  one moves a committee motion and the other seconds it
 
     python analysis/nullmodel.py [--since 2024] [--until YYYY] [--samples 500]
                                  [--csv out.csv] [--keep-president] [--single-null]
@@ -50,11 +51,16 @@ no "agreement" measure, only recorded opposition, and the room (everyone
 recorded as present, moving, seconding or voting) is the eligibility mask.
 Recorded opposition is rare, so this measure is thin for any short span.
 
-Who moves and who seconds committee motions is not scored. Seconders are named
-on a minority of motions, often as a run of motions in one hearing with the
-same mover and seconder, and a per-motion null for that run gives expected
-counts with almost no spread, so a pair scores a very large z from a handful
-of motions. That is a property of the null, not of the record.
+MOVER AND SECONDER. The committee record names a seconder on a minority of
+motions ("duly seconded" is the usual entry), so this measure is thin. A chair
+often moves a run of motions in one hearing that one colleague seconds: one
+choice, not one per motion. So the unit is a BLOCK, one mover's motions in one
+hearing, and its seconder is treated as one draw for all k motions (expected
+k*p, variance k^2*p*(1-p); observed and expected stay in motions). p is each
+member's seconding rate leaving out blocks this mover led, shrunk by one
+pseudo-block toward the room-wide rate, then normalized over the room. The
+null is analytic, not a curveball. Scored per motion, a run inflated every
+z for the pair and against everyone else in the room.
 
 The Council President's own prime-sponsored items are left out of `cosponsor`
 by default (`--keep-president` keeps them): the co-sponsor on a President's
@@ -89,7 +95,7 @@ import classify as C  # noqa: E402
 import member_terms as T  # noqa: E402
 
 SIGNALS = ("cosponsor", "ceremonial", "floor_agreement", "floor_joint_dissent",
-           "committee_co_dissent")
+           "committee_co_dissent", "committee_mover_second")
 KNOWN_VOTES = {"Ayes", "Nays", "Absent", "Abstain", "Present", "Excused"}
 CAST = {"Ayes", "Nays"}
 KNOWN_ROLES = {"mover", "seconder", "present", "absent_at_roll", "opposed", "abstain", "aye", "nay"}
@@ -374,10 +380,13 @@ def load_floor(start, end, votes=None):
             len(rc), len(keep))
 
 
-def load_committee(start, end, rows=None):
+def load_committee(start, end, rows=None, seconds=False):
     """Committee motions in [start, end]. A joint hearing publishes the same motion
     under two transcripts; those (and in-transcript duplicates) collapse to one.
-    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition))."""
+    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
+    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
+    motions naming exactly one mover and a different seconder, and a count of the
+    motions that name a seconder but cannot be used (no mover, several, or self)."""
     rows = read("committee_participation.csv") if rows is None else rows
     by = collections.defaultdict(list)
     for r in rows:
@@ -392,16 +401,95 @@ def load_committee(start, end, rows=None):
                tuple(sorted((r["member_id"], r["role"]) for r in rs)))
         canon.setdefault(sig, k)
     motions = sorted(canon.values())
-    dates, room, dissent = {}, {}, {}
+    dates, room, dissent, ms = {}, {}, {}, []
+    unusable = 0
+    twins = collections.defaultdict(set)
     for k in motions:
         rs = by[k]
         dates[k] = day(rs[0]["hearing_date"])
         room[k] = {r["member_id"] for r in rs if r["role"] in ROOM}
         dissent[k] = {r["member_id"] for r in rs if r["role"] in DISSENT}
+        mv = sorted(r["member_id"] for r in rs if r["role"] == "mover")
+        sc = sorted(r["member_id"] for r in rs if r["role"] == "seconder")
+        if len(mv) == 1 and len(sc) == 1 and mv != sc:
+            ms.append((k, mv[0], sc[0]))
+            r0 = rs[0]
+            twins[(r0["hearing_date"], r0["turn"], r0["motion"], r0["file_numbers"], mv[0], sc[0])].add(k[0])
+        elif sc:
+            unusable += 1
+    # A joint hearing collapses motion by motion. If only some of its motions collapse,
+    # one mover's run would split into two blocks and count twice: refuse that.
+    split = sorted(t for t, tks in twins.items() if len(tks) > 1)
+    if seconds and split:
+        raise SystemExit(f"joint hearing only partly collapsed (same motion under two transcripts): {split[0]}")
     dis = [k for k in motions if dissent[k]]
     co = {"dates": {k: dates[k] for k in dis}, "elig": {k: room[k] for k in dis},
           "chosen": {k: dissent[k] for k in dis}}
-    return co, (len(by), len(motions), len(dis))
+    counts = (len(by), len(motions), len(dis))
+    return (co, counts, (ms, room, unusable)) if seconds else (co, counts)
+
+
+def mover_second_blocks(ms, room):
+    """One row per (block, candidate seconder). A block is one mover's motions in one
+    hearing transcript: a run of motions seconded by one colleague is one choice, not k.
+
+    ms = [(motion_key, mover, seconder)] with motion_key = (transcript_key, seq);
+    room = {motion_key: set(member)}. Returns sorted rows
+    {"block", "mover", "member", "k", "seconded", "f"}; the mover is never a candidate."""
+    blocks = collections.defaultdict(list)
+    for key, mv, sc in ms:
+        blocks[(key[0], mv)].append((key, sc))
+    rows = []
+    for (tk, mv), mot in sorted(blocks.items()):
+        k = len(mot)
+        cands = set().union(*(room[key] for key, _ in mot)) - {mv}
+        secs = collections.Counter(sc for _, sc in mot)
+        for b in sorted(cands):
+            rows.append({"block": (tk, mv), "mover": mv, "member": b, "k": k,
+                         "seconded": secs[b], "f": secs[b] / k})
+    return rows
+
+
+def mover_second(ms, room):
+    """Analytic null for who seconds whose committee motions, on blocks.
+
+    Each block's seconder is one draw that applies to all k of its motions: expected
+    k*p, variance k^2*p*(1-p). p is b's seconding rate, leaving out blocks this mover
+    led (so a pair's own history does not set its own expectation) and shrunk by one
+    pseudo-block toward the room-wide rate (so a member who seconds only one mover
+    keeps a positive rate), normalized over the room in that block.
+    Returns {(a, b): [opportunities, observed, expected, variance, expected, 1]} with
+    counts in motions."""
+    rows = mover_second_blocks(ms, room)
+    if not rows:
+        return {}
+    rbar = sum(r["f"] for r in rows) / len(rows)
+    tot = collections.defaultdict(lambda: [0.0, 0])
+    pair = collections.defaultdict(lambda: [0.0, 0])
+    for r in rows:
+        for t in (tot[r["member"]], pair[(r["mover"], r["member"])]):
+            t[0] += r["f"]
+            t[1] += 1
+    by_block = collections.defaultdict(list)
+    for r in rows:
+        ft, nt = tot[r["member"]]
+        fp, np_ = pair[(r["mover"], r["member"])]
+        r["w"] = (ft - fp + rbar) / (nt - np_ + 1)
+        by_block[r["block"]].append(r)
+    acc = {}
+    for blk in sorted(by_block):
+        rs = by_block[blk]
+        s = sum(r["w"] for r in rs)
+        for r in rs:
+            p = r["w"] / s if s > 0 else 1 / len(rs)
+            k = r["k"]
+            v = acc.setdefault(tuple(sorted((r["mover"], r["member"]))), [0.0, 0.0, 0.0, 0.0, 0.0, 1])
+            v[0] += k
+            v[1] += r["seconded"]
+            v[2] += k * p
+            v[3] += k * k * p * (1 - p)
+            v[4] += k * p
+    return acc
 
 
 # ---- output --------------------------------------------------------------------------------
@@ -412,6 +500,7 @@ PHRASE = {
     "floor_agreement": "vote the same way on contested roll calls",
     "floor_joint_dissent": "both vote No on contested roll calls",
     "committee_co_dissent": "are both recorded as opposed in committee",
+    "committee_mover_second": "are mover and seconder on the same motion (either one moving)",
 }
 
 
@@ -499,10 +588,17 @@ def main(argv=None):
     run(fl, "floor_agreement", hdr, "same")
     run(fl, "floor_joint_dissent", hdr)
 
-    cd, (n_raw, n_mot, n_dis) = load_committee(start, end, cmte)
+    cd, (n_raw, n_mot, n_dis), (ms, room, n_unusable) = load_committee(start, end, cmte, seconds=True)
     run(cd, "committee_co_dissent",
         f"{n_mot} committee motions ({n_raw - n_mot} duplicate publications collapsed), "
         f"{n_dis} with recorded opposition")
+    r = rows_for("committee_mover_second", mover_second(ms, room), names)
+    n_blocks = len({(k[0], mv) for k, mv, _ in ms})
+    report("committee_mover_second", r,
+           f"{len(ms)} of {n_mot} motions name one mover and one seconder, in {n_blocks} blocks "
+           f"(one mover, one hearing); {n_unusable} more name a seconder but no single other mover, "
+           f"left out")
+    rows.extend(r)
 
     if a.csv and rows:
         with open(a.csv, "w", newline="", encoding="utf-8") as fh:
