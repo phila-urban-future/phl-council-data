@@ -416,13 +416,10 @@ def load_floor(start, end, votes=None, bodies=None):
             len(rc), len(keep))
 
 
-def load_committee(start, end, rows=None, seconds=False):
-    """Committee motions in [start, end]. A joint hearing publishes the same motion
-    under two transcripts; those (and in-transcript duplicates) collapse to one.
-    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
-    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
-    motions naming exactly one mover and a different seconder, and a count of the
-    motions that name a seconder but cannot be used (no mover, several, or self)."""
+def committee_motions(start, end, rows=None):
+    """({(transcript_key, motion_seq): [rows]}, sorted motion keys after collapse).
+    A joint hearing publishes the same motion under two transcripts; those (and
+    in-transcript duplicates) collapse to one, the smallest key standing for it."""
     rows = read("committee_participation.csv") if rows is None else rows
     by = collections.defaultdict(list)
     for r in rows:
@@ -436,7 +433,17 @@ def load_committee(start, end, rows=None, seconds=False):
         sig = (rs[0]["hearing_date"], rs[0]["turn"], rs[0]["motion"], rs[0]["file_numbers"],
                tuple(sorted((r["member_id"], r["role"]) for r in rs)))
         canon.setdefault(sig, k)
-    motions = sorted(canon.values())
+    return by, sorted(canon.values())
+
+
+def load_committee(start, end, rows=None, seconds=False):
+    """Committee motions in [start, end]. A joint hearing publishes the same motion
+    under two transcripts; those (and in-transcript duplicates) collapse to one.
+    Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
+    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
+    motions naming exactly one mover and a different seconder, and a count of the
+    motions that name a seconder but cannot be used (no mover, several, or self)."""
+    by, motions = committee_motions(start, end, rows)
     dates, room, dissent, ms = {}, {}, {}, []
     unusable = 0
     twins = collections.defaultdict(set)

@@ -2,7 +2,9 @@
 
     python analysis/release.py --out DIR [--previous DIR] [--samples 300] [--seed 7]
 
-Writes, every file carrying `as_of` (the date of the newest record read):
+Writes, every file carrying `as_of` (the date of the newest record read) and most
+carrying `snapshot` (as_of plus a fingerprint of the records, so two builds from
+different records never share an id even when as_of is the same):
 
   The counted layers, from analysis/divided.py (no model):
     divided_decisions.csv, divided_votes.csv, pair_agreement.csv,
@@ -12,25 +14,32 @@ Writes, every file carrying `as_of` (the date of the newest record read):
   Keeping it current:
     pair_signals_history.csv  the previous snapshot's history plus this snapshot's
                               pair_signals, so a pair's z can be followed over time
-    changes.csv               what is new since the previous snapshot: divided decisions
-                              not in it, and pair signals that moved by more than noise
+    changes.csv               what changed since the previous snapshot: new divided
+                              decisions, decisions regrouped or gone, and pair signals
+                              that moved by more than noise
     coverage_years.csv        how complete the record is, by year
-    manifest.json             as_of, the previous as_of, the code commit, seeds, settings
+    manifest.json             snapshot id, as_of, fingerprint, the previous snapshot,
+                              the code commit, seeds and settings
     NOTES.md                  a short summary for the release page
 
-`--previous` is the directory holding the previous snapshot's files. Without it this is
-a first snapshot: history holds only this one and changes.csv lists nothing as moved.
+`--previous` is the directory holding the previous snapshot's files. Without it (or
+with an empty one) this is a first snapshot: history holds only this one and
+changes.csv lists nothing. A previous snapshot whose history file is missing, or does
+not contain that snapshot, is refused: carrying on would silently drop the history.
 
 z AND ITS NOISE. Each term's null model is run K times with different seeds. `z` is the
 mean over the runs; `z_noise` is its Monte Carlo standard error (the spread across runs
 divided by sqrt(K)). It says how much `z` would wobble from the randomization alone, not
-how much new records could move it. The analytic mover/seconder measure has no
-randomization, so its z_noise is 0.
+how much new records could move it. With three runs the spread is itself rough, which is
+why the move rule below also has a fixed floor. The analytic mover/seconder measure has
+no randomization, so its z_noise is 0.
 
 WHAT COUNTS AS "MOVED". A pair signal is listed in changes.csv only when all of these hold:
-  * the pair was scored in both snapshots and neither has low_expected (expected < 3);
+  * the pair was scored in the same term in both snapshots, and neither has
+    low_expected (expected < 3);
   * its opportunities changed (new events reached it; otherwise any change is noise);
-  * |z_after - z_before| > max(MOVE_FLOOR, MOVE_K * the two snapshots' noise combined).
+  * |z_after - z_before| > max(MOVE_FLOOR, MOVE_K * the two snapshots' noise combined
+    as the root of the sum of squares).
 
 A snapshot reproduces from its commit: seeds are fixed, every list is sorted before the
 null walks it, and history is carried forward from the files the previous release
@@ -42,6 +51,7 @@ import argparse
 import collections
 import csv
 import datetime as dt
+import hashlib
 import json
 import os
 import subprocess
@@ -59,8 +69,26 @@ K_SEEDS = 3
 MOVE_FLOOR = 1.0
 MOVE_K = 3.0
 RESIDUAL_KINDS = ("other_substantive", "other_resolution")
-HISTORY_COLS = ["as_of", "term", "signal", "a", "b", "opportunities", "observed",
+FINGERPRINTED = ("actions.csv", "committee_hearings.csv", "committee_participation.csv",
+                 "legislation.csv", "members.csv", "sponsors.csv", "votes.csv")
+HISTORY_COLS = ["snapshot", "as_of", "term", "signal", "a", "b", "opportunities", "observed",
                 "expected", "z", "z_noise", "low_expected"]
+CHANGE_COLS = ["snapshot", "as_of", "previous_snapshot", "kind", "term", "signal", "a", "b",
+               "decision_id", "previous_decision_ids", "date", "file_numbers",
+               "z_before", "z_after", "z_noise", "observed_before", "observed_after",
+               "opportunities_before", "opportunities_after"]
+
+
+def fingerprint(folder=NM.CSV, names=FINGERPRINTED):
+    """sha256 over the input files the snapshot reads, in a fixed order."""
+    h = hashlib.sha256()
+    for n in sorted(names):
+        h.update(n.encode() + b"\0")
+        with open(os.path.join(folder, n), "rb") as fh:
+            for chunk in iter(lambda: fh.read(1 << 20), b""):
+                h.update(chunk)
+        h.update(b"\0")
+    return h.hexdigest()
 
 
 def terms_through(first, last):
@@ -77,32 +105,38 @@ def terms_through(first, last):
     return out
 
 
-def pair_signals(data, as_of, samples, seed, terms):
-    """Per term, the null model run K times; rows keyed (term, signal, a, b)."""
+def combine_seeds(label, runs, as_of, snapshot):
+    """Rows from K seeded runs of one term -> one row per (signal, a, b)."""
+    by = collections.defaultdict(list)
+    for rows in runs:
+        for r in rows:
+            by[(r["signal"], r["a"], r["b"])].append(r)
+    out = []
+    for (sig, a, b), rs in sorted(by.items()):
+        if len(rs) != len(runs):
+            raise AssertionError(f"{label} {sig} {a}|{b}: scored in {len(rs)} of {len(runs)} runs")
+        first = rs[0]
+        if any(r["observed"] != first["observed"] or r["opportunities"] != first["opportunities"] for r in rs):
+            raise AssertionError(f"{label} {sig} {a}|{b}: counts differ between seeds")
+        zs = [r["z"] for r in rs]
+        defined = all(z != "" for z in zs)
+        exp = float(np.mean([r["expected"] for r in rs]))
+        out.append({"snapshot": snapshot, "as_of": as_of, "term": label, "signal": sig, "a": a, "b": b,
+                    "a_name": first["a_name"], "b_name": first["b_name"],
+                    "opportunities": first["opportunities"], "observed": first["observed"],
+                    "expected": round(exp, 3),
+                    "z": round(float(np.mean(zs)), 3) if defined else "",
+                    "z_noise": round(float(np.std(zs, ddof=1) / np.sqrt(len(zs))), 3) if defined else "",
+                    "rate": first["rate"], "n_eras": first["n_eras"],
+                    "low_expected": int(exp < NM.LOW_EXPECTED)})
+    return out
+
+
+def pair_signals(data, as_of, snapshot, samples, seed, terms):
     out = []
     for label, start, end in terms:
         runs = [NM.compute(data, start, end, samples, seed + 1000 * k) for k in range(K_SEEDS)]
-        by = collections.defaultdict(list)
-        for rows in runs:
-            for r in rows:
-                by[(r["signal"], r["a"], r["b"])].append(r)
-        for (sig, a, b), rs in sorted(by.items()):
-            if len(rs) != K_SEEDS:
-                raise AssertionError(f"{label} {sig} {a}|{b}: scored in {len(rs)} of {K_SEEDS} runs")
-            zs = [r["z"] for r in rs]
-            first = rs[0]
-            if any(r["observed"] != first["observed"] or r["opportunities"] != first["opportunities"] for r in rs):
-                raise AssertionError(f"{label} {sig} {a}|{b}: counts differ between seeds")
-            defined = all(z != "" for z in zs)
-            zbar = float(np.mean(zs)) if defined else ""
-            noise = float(np.std(zs, ddof=1) / np.sqrt(K_SEEDS)) if defined else ""
-            exp = float(np.mean([r["expected"] for r in rs]))
-            out.append({"as_of": as_of, "term": label, "signal": sig, "a": a, "b": b,
-                        "a_name": first["a_name"], "b_name": first["b_name"],
-                        "opportunities": first["opportunities"], "observed": first["observed"],
-                        "expected": round(exp, 3), "z": round(zbar, 3) if defined else "",
-                        "z_noise": round(noise, 3) if defined else "", "rate": first["rate"],
-                        "n_eras": first["n_eras"], "low_expected": int(exp < NM.LOW_EXPECTED)})
+        out += combine_seeds(label, runs, as_of, snapshot)
     return out
 
 
@@ -113,12 +147,17 @@ def read_csv(path):
         return list(csv.DictReader(fh))
 
 
-def history(previous, signals, as_of):
-    """Previous history (minus any rows for this as_of, so a rebuild replaces itself)
-    plus this snapshot."""
-    rows = [r for r in (previous or []) if r["as_of"] != as_of]
+def history(previous, signals, snapshot):
+    """Previous history (minus rows for this same snapshot, so a rebuild replaces itself)
+    plus this snapshot, every row in HISTORY_COLS: a column added later reads blank in
+    older rows, and a column dropped later is dropped from them."""
+    rows = [{k: r.get(k, "") for k in HISTORY_COLS} for r in (previous or []) if r.get("snapshot") != snapshot]
     rows += [{k: s[k] for k in HISTORY_COLS} for s in signals]
-    return sorted(rows, key=lambda r: (r["as_of"], r["term"], r["signal"], r["a"], r["b"]))
+    return sorted(rows, key=lambda r: (r["as_of"], r["snapshot"], r["term"], r["signal"], r["a"], r["b"]))
+
+
+def noise_of(before, after):
+    return (float(before["z_noise"] or 0) ** 2 + float(after["z_noise"] or 0) ** 2) ** 0.5
 
 
 def moved(before, after):
@@ -129,21 +168,35 @@ def moved(before, after):
         return False
     if int(before["opportunities"]) == int(after["opportunities"]):
         return False
-    noise = (float(before["z_noise"] or 0) ** 2 + float(after["z_noise"] or 0) ** 2) ** 0.5
-    return abs(float(after["z"]) - float(before["z"])) > max(MOVE_FLOOR, MOVE_K * noise)
+    return abs(float(after["z"]) - float(before["z"])) > max(MOVE_FLOOR, MOVE_K * noise_of(before, after))
 
 
-def changes(prev_dec, prev_sig, decisions, signals, as_of, prev_as_of):
-    base = {"as_of": as_of, "previous_as_of": prev_as_of or ""}
-    blank = dict.fromkeys(["term", "signal", "a", "b", "decision_id", "date", "file_numbers",
-                           "z_before", "z_after", "z_noise", "observed_before", "observed_after",
-                           "opportunities_before", "opportunities_after"], "")
+def changes(prev_dec, prev_sig, decisions, signals, snapshot, as_of, prev_snapshot):
+    base = {"snapshot": snapshot, "as_of": as_of, "previous_snapshot": prev_snapshot or ""}
+    blank = dict.fromkeys(CHANGE_COLS, "")
     out = []
     if prev_dec is not None:
-        seen = {d["decision_id"] for d in prev_dec}
+        # A decision is identified by its roll calls. If a backfilled or corrected roll
+        # call changes how a package groups, the decision's id can change: report that
+        # as regrouped, not as a new decision plus a silent disappearance.
+        old_of = {}
+        for d in prev_dec:
+            for h in d["roll_calls"].split(";"):
+                old_of[h] = d["decision_id"]
+        now_ids = {d["decision_id"] for d in decisions}
+        carried = set()
         for d in decisions:
-            if d["decision_id"] not in seen:
-                out.append({**base, "kind": "new_decision", **blank, "term": d["term"],
+            before = sorted({old_of[h] for h in d["roll_calls"].split(";") if h in old_of})
+            carried.update(before)
+            if before == [d["decision_id"]]:
+                continue
+            kind = "regrouped_decision" if before else "new_decision"
+            out.append({**blank, **base, "kind": kind, "term": d["term"], "decision_id": d["decision_id"],
+                        "previous_decision_ids": ";".join(before), "date": d["date"],
+                        "file_numbers": d["file_numbers"]})
+        for d in prev_dec:
+            if d["decision_id"] not in now_ids and d["decision_id"] not in carried:
+                out.append({**blank, **base, "kind": "removed_decision", "term": d["term"],
                             "decision_id": d["decision_id"], "date": d["date"],
                             "file_numbers": d["file_numbers"]})
     if prev_sig is not None:
@@ -151,10 +204,9 @@ def changes(prev_dec, prev_sig, decisions, signals, as_of, prev_as_of):
         for s in signals:
             b = old.get((s["term"], s["signal"], s["a"], s["b"]))
             if moved(b, s):
-                noise = (float(b["z_noise"] or 0) ** 2 + float(s["z_noise"] or 0) ** 2) ** 0.5
-                out.append({**base, "kind": "signal_moved", **blank, "term": s["term"],
+                out.append({**blank, **base, "kind": "signal_moved", "term": s["term"],
                             "signal": s["signal"], "a": s["a"], "b": s["b"],
-                            "z_before": b["z"], "z_after": s["z"], "z_noise": round(noise, 3),
+                            "z_before": b["z"], "z_after": s["z"], "z_noise": round(noise_of(b, s), 3),
                             "observed_before": b["observed"], "observed_after": s["observed"],
                             "opportunities_before": b["opportunities"],
                             "opportunities_after": s["opportunities"]})
@@ -163,16 +215,17 @@ def changes(prev_dec, prev_sig, decisions, signals, as_of, prev_as_of):
 
 def coverage(as_of, leg, votes, hearings, cmte, decisions):
     """Per year: how much record there is, so a drop in a signal can be told apart from
-    a drop in the record."""
+    a drop in the record. Committee motions are counted after joint-hearing duplicates
+    collapse, as the null model counts them."""
     y = collections.defaultdict(collections.Counter)
     for h in hearings:
         if h.get("hearing_date"):
             y[h["hearing_date"][:4]]["transcripts"] += 1
-    motions = collections.defaultdict(set)
-    for r in cmte:
-        motions[(r["transcript_key"], r["motion_seq"], r["hearing_date"][:4])].add(r["role"])
-    for (_, _, yr), roles in motions.items():
-        c = y[yr]
+    by, motions = NM.committee_motions(dt.date.min, dt.date.max, cmte)
+    for k in motions:
+        rs = by[k]
+        roles = {r["role"] for r in rs}
+        c = y[rs[0]["hearing_date"][:4]]
         c["committee_motions"] += 1
         if "mover" in roles:
             c["motions_with_mover"] += 1
@@ -192,7 +245,7 @@ def coverage(as_of, leg, votes, hearings, cmte, decisions):
         rows.append({"as_of": as_of, "year": yr, "transcripts": c["transcripts"],
                      "committee_motions": c["committee_motions"],
                      "motions_with_mover": c["motions_with_mover"],
-                     "seconder_named_share": share(c["motions_with_mover_and_seconder"], c["motions_with_mover"]),
+                     "seconder_share_of_moved": share(c["motions_with_mover_and_seconder"], c["motions_with_mover"]),
                      "items_filed": c["items_filed"],
                      "other_kind_share": share(c["items_other_kind"], c["items_filed"]),
                      "roll_calls": c["roll_calls"], "divided_decisions": c["divided_decisions"]})
@@ -210,19 +263,42 @@ def commit():
         return ""
 
 
-def notes(manifest, counts, ch):
-    new_dec = sum(c["kind"] == "new_decision" for c in ch)
-    mv = sum(c["kind"] == "signal_moved" for c in ch)
-    since = f" since {manifest['previous_as_of']}" if manifest["previous_as_of"] else ""
-    return (f"# Who votes together, as of {manifest['as_of']}\n\n"
-            f"Built from the records at commit {manifest['commit'][:12]}.\n\n"
-            f"- {counts['divided_decisions']} divided decisions in the record; "
-            f"{new_dec} new{since}.\n"
-            f"- {mv} pair signal(s) moved by more than noise{since} (see changes.csv).\n\n"
-            "The counted files (divided_*, pair_agreement, member_*) involve no model. "
-            "pair_signals.csv compares each pair with chance; z above 0 means more often "
-            "than chance, below 0 less often. See the repository README for how to read "
-            "each file, including the caveats on courtesy co-signing and committee voice votes.\n")
+def notes(manifest, n_decisions, ch):
+    kinds = collections.Counter(c["kind"] for c in ch)
+    since = f" since snapshot {manifest['previous_snapshot']}" if manifest["previous_snapshot"] else ""
+    lines = [f"# Who votes together, as of {manifest['as_of']}", "",
+             f"Snapshot {manifest['snapshot']}, built from the records at commit {manifest['commit'][:12]}.", "",
+             f"- {n_decisions} divided decisions in the record; {kinds['new_decision']} new{since}."]
+    if kinds["regrouped_decision"] or kinds["removed_decision"]:
+        lines.append(f"- {kinds['regrouped_decision']} regrouped and {kinds['removed_decision']} no longer "
+                     f"in the record (corrections or backfill).")
+    lines.append(f"- {kinds['signal_moved']} pair signal(s) moved by more than noise{since} (see changes.csv).")
+    if manifest.get("as_of_earlier_than_previous"):
+        lines.append("- This snapshot's as_of is earlier than the previous one's: a record dated later "
+                     "was corrected or withdrawn.")
+    lines += ["", "The counted files (divided_*, pair_agreement, member_*) involve no model. "
+              "pair_signals.csv compares each pair with chance; z above 0 means more often "
+              "than chance, below 0 less often. See the repository README for how to read "
+              "each file, including the caveats on courtesy co-signing and committee voice votes.", ""]
+    return "\n".join(lines)
+
+
+def load_previous(previous):
+    """(pair_signals, divided_decisions, history) of the previous snapshot, or Nones for
+    a first snapshot. A broken chain is refused."""
+    if not previous:
+        return None, None, None
+    get = lambda n: read_csv(os.path.join(previous, n))
+    sig, dec, hist = get("pair_signals.csv"), get("divided_decisions.csv"), get("pair_signals_history.csv")
+    if sig is None and dec is None and hist is None:
+        return None, None, None
+    if sig is None or dec is None or hist is None:
+        raise SystemExit(f"previous snapshot in {previous} is incomplete: pair_signals {sig is not None}, "
+                         f"divided_decisions {dec is not None}, history {hist is not None}")
+    snap = sig[0].get("snapshot", "") if sig else ""
+    if snap and not any(r.get("snapshot") == snap for r in hist):
+        raise SystemExit(f"previous history does not contain its own snapshot {snap}")
+    return sig, dec, hist
 
 
 def build(out, previous=None, samples=300, seed=7):
@@ -230,51 +306,60 @@ def build(out, previous=None, samples=300, seed=7):
     hearings = NM.read("committee_hearings.csv")
     tables = DV.build(data["leg"], data["sponsors"], data["votes"], hearings, data["bodies"])
     as_of = tables["divided_decisions.csv"][0]["as_of"]
-    first = min(NM.day(l["file_created"]) for l in data["leg"])
-    signals = pair_signals(data, as_of, samples, seed, terms_through(first, dt.date.fromisoformat(as_of)))
-
-    prev = (lambda n: read_csv(os.path.join(previous, n))) if previous else (lambda n: None)
-    prev_sig, prev_dec = prev("pair_signals.csv"), prev("divided_decisions.csv")
+    fp = fingerprint()
+    snapshot = f"{as_of}-{fp[:8]}"
+    prev_sig, prev_dec, prev_hist = load_previous(previous)
+    prev_snapshot = prev_sig[0].get("snapshot", "") if prev_sig else ""
     prev_as_of = prev_sig[0]["as_of"] if prev_sig else ""
-    if prev_as_of and prev_as_of > as_of:
-        raise SystemExit(f"previous snapshot is {prev_as_of}, newer than this one ({as_of})")
-    ch = changes(prev_dec, prev_sig, tables["divided_decisions.csv"], signals, as_of, prev_as_of)
+
+    first = min(NM.day(l["file_created"]) for l in data["leg"])
+    signals = pair_signals(data, as_of, snapshot, samples, seed,
+                           terms_through(first, dt.date.fromisoformat(as_of)))
+    ch = changes(prev_dec, prev_sig, tables["divided_decisions.csv"], signals, snapshot, as_of, prev_snapshot)
     tables.update({
         "pair_signals.csv": signals,
-        "pair_signals_history.csv": history(prev("pair_signals_history.csv"), signals, as_of),
+        "pair_signals_history.csv": history(prev_hist, signals, snapshot),
         "coverage_years.csv": coverage(as_of, data["leg"], data["votes"], hearings, data["cmte"],
                                        tables["divided_decisions.csv"]),
     })
     DV.write(tables, out)
-    ch_cols = ["as_of", "previous_as_of", "kind", "term", "signal", "a", "b", "decision_id", "date",
-               "file_numbers", "z_before", "z_after", "z_noise", "observed_before", "observed_after",
-               "opportunities_before", "opportunities_after"]
     with open(os.path.join(out, "changes.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=ch_cols)        # may be empty: header only
+        w = csv.DictWriter(fh, fieldnames=CHANGE_COLS)        # may be empty: header only
         w.writeheader()
         w.writerows(ch)
     print(f"  {'changes.csv':24s} {len(ch):>8,} rows")
-    manifest = {"as_of": as_of, "previous_as_of": prev_as_of, "commit": commit(),
-                "samples_per_era": samples, "seeds": [seed + 1000 * k for k in range(K_SEEDS)],
+    manifest = {"snapshot": snapshot, "as_of": as_of, "fingerprint": fp,
+                "previous_snapshot": prev_snapshot, "previous_as_of": prev_as_of,
+                "as_of_earlier_than_previous": bool(prev_as_of and as_of < prev_as_of),
+                "commit": commit(), "samples_per_era": samples,
+                "seeds": [seed + 1000 * k for k in range(K_SEEDS)],
                 "move_rule": {"floor": MOVE_FLOOR, "k_noise": MOVE_K, "requires_new_opportunities": True,
                               "excludes_low_expected": True}}
     with open(os.path.join(out, "manifest.json"), "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=2, sort_keys=True)
         fh.write("\n")
     with open(os.path.join(out, "NOTES.md"), "w", encoding="utf-8") as fh:
-        fh.write(notes(manifest, {"divided_decisions": len(tables["divided_decisions.csv"])}, ch))
+        fh.write(notes(manifest, len(tables["divided_decisions.csv"]), ch))
     return manifest
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--out", required=True)
+    ap.add_argument("--out")
     ap.add_argument("--previous", help="directory holding the previous snapshot's files")
     ap.add_argument("--samples", type=int, default=300, help="null samples per era per run")
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--fingerprint-only", action="store_true",
+                    help="print the records' fingerprint and exit (the workflow uses it to skip "
+                         "records already published)")
     a = ap.parse_args(argv)
+    if a.fingerprint_only:
+        print(fingerprint())
+        return
+    if not a.out:
+        ap.error("--out is required")
     m = build(a.out, a.previous, a.samples, a.seed)
-    print(f"snapshot as of {m['as_of']} written to {a.out}")
+    print(f"snapshot {m['snapshot']} written to {a.out}")
 
 
 if __name__ == "__main__":
