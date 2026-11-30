@@ -138,7 +138,8 @@ many motions it rests on. A chair often moves a run of motions in one hearing
 that one colleague seconds, which is one choice rather than one per motion.
 So one mover's motions in one hearing count as a single draw of seconder,
 and each member's expected rate leaves out the motions of the mover being
-scored. The notes at the top of the script give the details.
+scored. A pair's score pools both directions (A moves and B seconds, or
+B moves and A seconds), so it does not say which way the seconds ran. The notes at the top of the script give the details.
 
 Seeds are fixed, so a rerun reproduces the CSV byte for byte.
 

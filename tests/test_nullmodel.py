@@ -353,5 +353,50 @@ class MoverSecond(unittest.TestCase):
         self.assertGreater((obs - mu) / var ** 0.5, 8)
 
 
+
+class MoverSecondEdges(unittest.TestCase):
+    """Cases a review found that the first mover/seconder tests did not cover."""
+
+    def test_which_motions_are_used(self):
+        rows = ([part("T1", 1, "a", "mover"), part("T1", 1, "b", "seconder"), part("T1", 1, "c", "present")]
+                + [part("T1", 2, "a", "mover", turn="20"), part("T1", 2, "a", "seconder", turn="20")]   # self
+                + [part("T1", 3, "b", "seconder", turn="30"), part("T1", 3, "c", "present", turn="30")]  # no mover
+                + [part("T1", 4, "a", "mover", turn="40"), part("T1", 4, "c", "mover", turn="40"),
+                   part("T1", 4, "b", "seconder", turn="40")])                                           # two movers
+        _, _, (ms, room, unusable) = N.load_committee(D(2024, 1, 1), D(2024, 12, 31), rows, seconds=True)
+        self.assertEqual(ms, [(("T1", 1), "a", "b")])
+        self.assertEqual(unusable, 3)
+
+    def test_partly_collapsed_joint_hearing_is_refused(self):
+        rows = []
+        for tk in ("T1", "T2"):
+            for seq, turn in ((1, "10"), (2, "20")):
+                rows += [part(tk, seq, "a", "mover", turn=turn), part(tk, seq, "b", "seconder", turn=turn)]
+        rows.append(part("T2", 2, "d", "present", turn="20"))   # T2's second motion now differs
+        with self.assertRaises(SystemExit):
+            N.load_committee(D(2024, 1, 1), D(2024, 12, 31), rows, seconds=True)
+        N.load_committee(D(2024, 1, 1), D(2024, 12, 31), rows[:-1], seconds=True)   # full collapse: fine
+
+    def test_block_candidates_are_the_whole_room(self):
+        ms = [(("t1", 1), "a", "b"), (("t1", 2), "a", "b")]
+        rows = N.mover_second_blocks(ms, {("t1", 1): {"a", "b"}, ("t1", 2): {"a", "b", "c"}})
+        self.assertEqual([r["member"] for r in rows], ["b", "c"])
+
+    def test_exact_values_pool_both_directions(self):
+        # T1: a moves 2, b seconds both; room {a, b, c}. T2: c moves 1, a seconds; room
+        # {a, b, c}. T3: b moves 1, c seconds; room {a, b, c, d}. Seven (block, candidate)
+        # rows, f summing to 3, so the pseudo-block rate is 3/7. Worked by hand:
+        #   a moving, b candidate:  w_b = (1 - 1 + 3/7) / (2 - 1 + 1) = 3/14,
+        #                           w_c = (1 - 0 + 3/7) / 2 = 5/7, so p_b = 3/13 (k = 2)
+        #   b moving, a candidate:  w_a = 5/7, w_c = 3/14, w_d = 3/7, so p_a = 10/19 (k = 1)
+        ms = [(("T1", 1), "a", "b"), (("T1", 2), "a", "b"), (("T2", 1), "c", "a"), (("T3", 1), "b", "c")]
+        room = {("T1", 1): {"a", "b", "c"}, ("T1", 2): {"a", "b", "c"},
+                ("T2", 1): {"a", "b", "c"}, ("T3", 1): {"a", "b", "c", "d"}}
+        opp, obs, mu, var = N.mover_second(ms, room)[("a", "b")][:4]
+        self.assertEqual((opp, obs), (3, 2))
+        self.assertAlmostEqual(mu, 2 * 3 / 13 + 10 / 19)
+        self.assertAlmostEqual(var, 4 * (3 / 13) * (10 / 13) + (10 / 19) * (9 / 19))
+
+
 if __name__ == "__main__":
     unittest.main()

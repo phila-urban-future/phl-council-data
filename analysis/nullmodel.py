@@ -384,8 +384,9 @@ def load_committee(start, end, rows=None, seconds=False):
     """Committee motions in [start, end]. A joint hearing publishes the same motion
     under two transcripts; those (and in-transcript duplicates) collapse to one.
     Returns (co-dissent event dict, (rows' motions, motions after collapse, with opposition)),
-    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}) for motions
-    naming exactly one mover and one seconder."""
+    plus, with seconds=True, ([(motion, mover, seconder)], {motion: room}, n_unusable):
+    motions naming exactly one mover and a different seconder, and a count of the
+    motions that name a seconder but cannot be used (no mover, several, or self)."""
     rows = read("committee_participation.csv") if rows is None else rows
     by = collections.defaultdict(list)
     for r in rows:
@@ -401,6 +402,8 @@ def load_committee(start, end, rows=None, seconds=False):
         canon.setdefault(sig, k)
     motions = sorted(canon.values())
     dates, room, dissent, ms = {}, {}, {}, []
+    unusable = 0
+    twins = collections.defaultdict(set)
     for k in motions:
         rs = by[k]
         dates[k] = day(rs[0]["hearing_date"])
@@ -410,11 +413,20 @@ def load_committee(start, end, rows=None, seconds=False):
         sc = sorted(r["member_id"] for r in rs if r["role"] == "seconder")
         if len(mv) == 1 and len(sc) == 1 and mv != sc:
             ms.append((k, mv[0], sc[0]))
+            r0 = rs[0]
+            twins[(r0["hearing_date"], r0["turn"], r0["motion"], r0["file_numbers"], mv[0], sc[0])].add(k[0])
+        elif sc:
+            unusable += 1
+    # A joint hearing collapses motion by motion. If only some of its motions collapse,
+    # one mover's run would split into two blocks and count twice: refuse that.
+    split = sorted(t for t, tks in twins.items() if len(tks) > 1)
+    if seconds and split:
+        raise SystemExit(f"joint hearing only partly collapsed (same motion under two transcripts): {split[0]}")
     dis = [k for k in motions if dissent[k]]
     co = {"dates": {k: dates[k] for k in dis}, "elig": {k: room[k] for k in dis},
           "chosen": {k: dissent[k] for k in dis}}
     counts = (len(by), len(motions), len(dis))
-    return (co, counts, (ms, room)) if seconds else (co, counts)
+    return (co, counts, (ms, room, unusable)) if seconds else (co, counts)
 
 
 def mover_second_blocks(ms, room):
@@ -488,7 +500,7 @@ PHRASE = {
     "floor_agreement": "vote the same way on contested roll calls",
     "floor_joint_dissent": "both vote No on contested roll calls",
     "committee_co_dissent": "are both recorded as opposed in committee",
-    "committee_mover_second": "move and second each other's committee motions",
+    "committee_mover_second": "are mover and seconder on the same motion (either one moving)",
 }
 
 
@@ -576,7 +588,7 @@ def main(argv=None):
     run(fl, "floor_agreement", hdr, "same")
     run(fl, "floor_joint_dissent", hdr)
 
-    cd, (n_raw, n_mot, n_dis), (ms, room) = load_committee(start, end, cmte, seconds=True)
+    cd, (n_raw, n_mot, n_dis), (ms, room, n_unusable) = load_committee(start, end, cmte, seconds=True)
     run(cd, "committee_co_dissent",
         f"{n_mot} committee motions ({n_raw - n_mot} duplicate publications collapsed), "
         f"{n_dis} with recorded opposition")
@@ -584,7 +596,8 @@ def main(argv=None):
     n_blocks = len({(k[0], mv) for k, mv, _ in ms})
     report("committee_mover_second", r,
            f"{len(ms)} of {n_mot} motions name one mover and one seconder, in {n_blocks} blocks "
-           f"(one mover, one hearing)")
+           f"(one mover, one hearing); {n_unusable} more name a seconder but no single other mover, "
+           f"left out")
     rows.extend(r)
 
     if a.csv and rows:
