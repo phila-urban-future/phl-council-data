@@ -30,6 +30,13 @@ it instead of collecting it yourself.
 | `data/action_event_map.csv` | Action string to event type. **Edit this, not code**, then run `python events.py --retype` |
 | `data/council_members.csv` | Hand-curated seats and terms, from public sources. Edit it, then run `python member_terms.py` |
 
+## A note on `issue_bucket`
+
+`classify.py` also derives `issue_bucket`, an older 18-way rollup of the Clerk's subject tags. It is
+kept for continuity and is **not** the recommended way to sort bills by subject. The subject areas
+and topics in [`taxonomy/`](../taxonomy) are the shared set; they are version 1, rule-based, and we
+will keep refining them.
+
 ## Running it
 
 The scripts read and write relative to the working directory, which must be a git checkout whose
