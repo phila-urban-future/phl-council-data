@@ -42,8 +42,7 @@ THREE THINGS THE NULL HOLDS FIXED BESIDES THE MARGINS.
    collapse to one decision when they fall on the same day (a package voted
    together) or concern the same file (one bill voted again). Counted
    separately, one choice would count as several. Two same-day items that
-   merely split alike also merge, which errs toward fewer decisions and smaller
-   z.
+   merely split alike also merge, which errs toward fewer decisions.
 
 COMMITTEE VOTES ARE VOICE VOTES. A `present` member was in the room for a
 motion nobody spoke against; that is not a recorded Yes. So committees give
@@ -62,9 +61,11 @@ by default (`--keep-president` keeps them): the co-sponsor on a President's
 bill is usually the member who moved it on the floor, not a choice to sign.
 Who was President on each filing date is read from `members.csv`.
 
-`--single-null` runs the earlier version of this script's null (one
-randomisation over the whole span, no eligibility mask) so the difference can
-be checked. Reruns reproduce exactly: seeds are fixed and every list the null
+`--single-null` runs the earlier randomization (one null over the whole span,
+everyone eligible for every event) so the effect of the eras and the mask can
+be checked. It is not a replica of the earlier script's output, which also
+dropped light signers, and it is only meaningful for the co-signing measures:
+with everyone eligible, two members who both did not vote count as agreeing. Reruns reproduce exactly: seeds are fixed and every list the null
 walks is sorted first.
 """
 from __future__ import annotations
@@ -135,6 +136,18 @@ def presidents_from_members(members):
             e, _ = T.parse_date(b, end=True)
             out.append((day(s), day(e) if e else None, m["member_id"]))
     return sorted(out)
+
+
+def substantive_filter(prime, pres, keep_president=False):
+    """Predicate for the `cosponsor` item set: not ceremonial or a communication, and
+    not prime-sponsored by whoever was Council President on the filing date."""
+    def substantive(l):
+        if l["work_kind"] in ("communication", "ceremonial"):
+            return False
+        d = day(l["file_created"])
+        cp = next((m for s, e, m in pres if s <= d and (e is None or d < e)), None)
+        return keep_president or cp is None or prime.get(l["file_number"]) != cp
+    return substantive
 
 
 def serving(win, d):
@@ -276,7 +289,8 @@ def load_items(win, start, end, keep, label, leg=None, sponsors=None):
     for s in sponsors:
         spons[s["file_number"]].add(s["member_id"])
     dates, elig, chosen = {}, {}, {}
-    dropped = 0
+    dropped = collections.defaultdict(list)   # member -> filing dates of signatures left out
+    thin = 0
     for l in leg:
         f = l["file_number"]
         d = day(l["file_created"])
@@ -289,12 +303,20 @@ def load_items(win, start, end, keep, label, leg=None, sponsors=None):
             raise SystemExit(f"{f}: sponsor(s) with no council_terms in members.csv: {', '.join(unknown)}")
         on = serving(win, d)
         mark = spons[f] & on
-        dropped += len(spons[f] - on)
+        for m in spons[f] - on:
+            dropped[m].append(d)
         if len(mark) < 2:
+            thin += 1
             continue
         dates[f], elig[f], chosen[f] = d, on, mark
-    if dropped:
-        print(f"  {label}: {dropped} signature(s) by a member not in office on the filing date, left out")
+    # Named, with dates: a signature outside a member's recorded service is as likely
+    # to be an error in the service dates as a late or early signature.
+    for m in sorted(dropped):
+        ds = sorted(dropped[m])
+        print(f"  {label}: {len(ds)} signature(s) by {m} on items filed outside their recorded "
+              f"service ({ds[0]} .. {ds[-1]}), left out; check their council_terms")
+    if thin:
+        print(f"  {label}: {thin} item(s) left with fewer than two sponsors in office, left out")
     return {"dates": dates, "elig": elig, "chosen": chosen}
 
 
@@ -458,13 +480,7 @@ def main(argv=None):
         print(f"  note: these members' service dates are known only to the month or year, so their "
               f"era boundaries are approximate: {', '.join(touched)}")
 
-    def president_on(d):
-        return next((m for s, e, m in pres if s <= d and (e is None or d < e)), None)
-
-    def substantive(l):
-        if l["work_kind"] in ("communication", "ceremonial"):
-            return False
-        return a.keep_president or prime.get(l["file_number"]) != president_on(day(l["file_created"]))
+    substantive = substantive_filter(prime, pres, a.keep_president)
 
     rows = []
 

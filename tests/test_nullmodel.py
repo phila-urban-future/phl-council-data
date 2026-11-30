@@ -228,5 +228,63 @@ class Items(unittest.TestCase):
                          sp + [{"file_number": "F1", "member_id": "nobody"}])
 
 
+
+class AuditGaps(unittest.TestCase):
+    """Cases a review found that no earlier test covered."""
+
+    def test_eras_sum_observed_expected_and_variance(self):
+        ev = synthetic_items(lambda m, y: 0.35)
+        eras = N.eras_for(roster(), START, END)
+        acc = N.score(ev, eras, "cosponsor", 60, 7)
+        want = np.zeros(4)
+        for k, (lo, hi) in enumerate(eras):
+            events = sorted(e for e, d in ev["dates"].items() if lo <= d < hi)
+            rng = np.random.default_rng([7, N.SIGNALS.index("cosponsor"), k])
+            mem, opp, obs, mu, var, _ = N.era_null(events, ev["elig"], ev["chosen"], rng, 60, "both")
+            i, j = mem.index("s1"), mem.index("s2")
+            want += [opp[i, j], obs[i, j], mu[i, j], var[i, j]]
+        np.testing.assert_allclose(acc[("s1", "s2")][:4], want)
+
+    def test_an_event_on_a_roster_change_counts_once(self):
+        ev = synthetic_items(lambda m, y: 0.35)
+        self.assertIn(CUT, ev["dates"].values())
+        acc = N.score(ev, N.eras_for(roster(), START, END), "cosponsor", 5, 7)
+        both = sum(1 for e in ev["dates"] if {"s1", "s2"} <= ev["elig"][e])
+        self.assertEqual(acc[("s1", "s2")][0], both)
+
+    def test_same_counts_both_marked_or_both_eligible_and_unmarked(self):
+        ev = {"dates": {e: D(2024, 2, 1) for e in ("e1", "e2", "e3", "e4")},
+              "elig": {"e1": {"p", "q", "r"}, "e2": {"p", "q", "r"}, "e3": {"p", "q", "r"}, "e4": {"p", "r"}},
+              "chosen": {"e1": {"p", "q"}, "e2": {"r"}, "e3": {"p"}, "e4": {"r"}}}
+        acc = N.score(ev, [(D(2024, 1, 1), D(2025, 1, 1))], "floor_agreement", 5, 7, stat="same")
+        # p and q: e1 both marked, e2 both unmarked, e3 split; q not eligible on e4.
+        self.assertEqual(acc[("p", "q")][:2], [3.0, 2.0])
+
+    def test_president_items_left_out_by_filing_date(self):
+        pres = [(D(2012, 1, 2), D(2024, 1, 1), "clarke"), (D(2024, 1, 2), None, "johnson")]
+        prime = {"A": "clarke", "B": "clarke", "C": "johnson"}
+        keep = N.substantive_filter(prime, pres)
+        item = lambda f, d, kind="fiscal": {"file_number": f, "file_created": d, "work_kind": kind}
+        self.assertFalse(keep(item("A", "2020-05-01")))     # Clarke's own item while President
+        self.assertTrue(keep(item("B", "2024-06-01")))      # Clarke's item under Johnson
+        self.assertFalse(keep(item("C", "2024-06-01")))
+        self.assertTrue(keep(item("D", "2024-01-01")))      # no prime, no President that day
+        self.assertFalse(keep(item("E", "2020-05-01", "ceremonial")))
+        self.assertTrue(N.substantive_filter(prime, pres, keep_president=True)(item("A", "2020-05-01")))
+
+    def test_package_collapse_is_transitive(self):
+        v = ("a", "Nays"), ("b", "Ayes")
+        calls = {"u1": ((D(2024, 5, 1), "F1"), v), "u3": ((D(2024, 5, 1), "F3"), v),
+                 "u2": ((D(2024, 6, 1), "F3"), v)}
+        self.assertEqual(N.collapse_packages(calls), {"u1": "u1", "u2": "u1", "u3": "u1"})
+
+    def test_motions_at_different_turns_stay_apart(self):
+        one = [("a", "mover"), ("b", "opposed"), ("c", "present")]
+        rows = [part("T1", 1, m, r, turn="249") for m, r in one] + \
+               [part("T1", 4, m, r, turn="259") for m, r in one]
+        co, (n_raw, n_mot, n_dis) = N.load_committee(D(2024, 1, 1), D(2024, 12, 31), rows)
+        self.assertEqual((n_raw, n_mot), (2, 2))
+
+
 if __name__ == "__main__":
     unittest.main()

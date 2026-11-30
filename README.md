@@ -104,7 +104,8 @@ were. It scores five measures separately and never combines them:
 `z` is signed. A positive `z` means the pair does this more often than chance.
 A negative `z` means less often than chance. Both are the same measure, and the
 CSV carries every pair. Each row also has `observed`, `expected`, `sd`,
-`opportunities` (events on which both could have acted), `rate`, `n_eras`, and
+`opportunities` (events on which both could have acted; for
+`committee_co_dissent` the events are only motions with recorded opposition), `rate`, `n_eras`, and
 `low_expected` (1 when the expected count is under 3, too few for `z` to mean
 much).
 
@@ -122,8 +123,10 @@ arrived in late 2022 topped the old single-null ranking. So
 `nullmodel.py` cuts the span into eras at every roster change, from
 `council_terms` in `members.csv`. It runs the null inside each era and sums each
 pair's observed count, expected count and variance across the eras both served.
-`--single-null` reproduces the old calculation for comparison. Within a span
-whose roster never changes (2024 on), the two agree closely.
+`--single-null` runs the earlier randomization (one null over the whole span,
+everyone eligible for everything) for comparison. It is meaningful only for the
+co-signing measures. On the current Council, where the roster barely changes,
+the co-signing scores come out nearly the same either way.
 
 **Package votes.** Contested roll calls with identical vote-by-vote splits
 count as one decision when they fall on the same day or concern the same file.
