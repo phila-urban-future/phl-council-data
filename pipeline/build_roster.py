@@ -34,9 +34,9 @@ LOW_ACTIVITY_THRESHOLD = 20
 # (alias_slug, canonical_slug, reason) — verified against raw legistar_name
 # strings before merging, never assumed from slug similarity alone.
 MERGE_ALIASES = [
-    ("sanchez", "qui_ones_s_nchez",
+    ("sanchez", "quinones_sanchez",
      "Legistar rendered her name as bare 'Councilmember Sanchez' on 7 items "
-     "2020-09-24..2021-11-18; all 7 fall inside qui_ones_s_nchez's window and "
+     "2020-09-24..2021-11-18; all 7 fall inside quinones_sanchez's window and "
      "her other 696 items all render as the full 'Councilmember Quiñones "
      "Sánchez'."),
 ]
