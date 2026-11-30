@@ -113,6 +113,21 @@ class Build(unittest.TestCase):
         # b and z tie for c (half of c's votes go each way), so both are named.
         self.assertEqual(mt["c"]["top_agreement_partners"], "a;b;z")
 
+    def test_rates_that_only_round_alike_do_not_tie(self):
+        # c agrees with a on 199 of 200 decisions and with b on 198 of 199: both round to
+        # 0.995, but only a is the top partner.
+        votes = []
+        for i in range(200):
+            v = {"a": "Ayes", "c": "Ayes", "z": "Nays"}
+            if i < 199:
+                v["b"] = "Nays" if i == 0 else "Ayes"
+            if i == 1:
+                v["a"] = "Nays"
+            day = (D(2024, 1, 2) + dt.timedelta(days=i)).isoformat()   # separate days: not one package
+            votes += roll(f"x{i:03d}", day, f"H{i}", v)
+        mt = {r["member_id"]: r for r in V.build(self.leg, self.sponsors, votes, [])["member_terms.csv"]}
+        self.assertEqual((mt["c"]["top_agreement_partners"], mt["c"]["top_agreement_rate"]), ("a", 0.995))
+
     def test_empty_table_is_refused(self):
         with tempfile.TemporaryDirectory() as d, self.assertRaises(SystemExit):
             V.write({"x.csv": []}, d)

@@ -47,6 +47,7 @@ import datetime as dt
 import itertools
 import os
 import sys
+from fractions import Fraction
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -177,7 +178,8 @@ def build(leg, sponsors, votes, hearings, bodies=None):
         best = max(v for _, v in cands)
         return ";".join(sorted(o for o, v in cands if v == best)), best
 
-    agree = {k: (round(same / n, 4) if n >= MIN_SHARED else None) for k, (n, same, _) in pair.items()}
+    # Exact fractions, so two rates that only round alike (198/199 and 199/200) never tie.
+    agree = {k: (Fraction(same, n) if n >= MIN_SHARED else None) for k, (n, same, _) in pair.items()}
     term_rows, year_rows = [], []
     for (key, m), c in sorted(mem.items()):
         period, kind = key
@@ -190,7 +192,8 @@ def build(leg, sponsors, votes, hearings, bodies=None):
         if kind == "term":
             pa, ra = top(period, m, agree)
             pc, rc_ = top(period, m, cosig)
-            row.update({"top_agreement_partners": pa, "top_agreement_rate": ra,
+            row.update({"top_agreement_partners": pa,
+                        "top_agreement_rate": round(float(ra), 4) if ra != "" else "",
                         "top_cosigners": pc, "top_cosigner_items": rc_})
             term_rows.append(row)
         else:
