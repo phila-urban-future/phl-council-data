@@ -44,14 +44,28 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ env.SHA }}
+      # First, before anything reads the checkout: a commit that is no longer main's tip
+      # may predate this workflow's scripts, and a newer push's run will publish anyway.
+      - name: Skip if main has moved on
+        id: tip
+        run: |
+          tip=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$tip" != "$SHA" ]; then
+            echo "main is now at $tip, not $SHA; that push's run will publish"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.tip.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Install numpy
+        if: steps.tip.outputs.skip != 'true'
         run: pip install numpy
       - name: Build CSVs
+        if: steps.tip.outputs.skip != 'true'
         run: python scripts/build_csv.py
       - name: Find the previous snapshot
+        if: steps.tip.outputs.skip != 'true'
         id: prev
         run: |
           mkdir -p "$RUNNER_TEMP/prev"
@@ -67,6 +81,7 @@ jobs:
             echo "no previous snapshot: this is the first"
           fi
       - name: Skip if the records are unchanged
+        if: steps.tip.outputs.skip != 'true'
         id: same
         run: |
           now=$(python analysis/release.py --fingerprint-only)
@@ -76,15 +91,6 @@ jobs:
           fi
           if [ "$now" = "$before" ]; then
             echo "records unchanged since ${{ steps.prev.outputs.tag }}; nothing to publish"
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Skip if main has moved on
-        id: tip
-        if: steps.same.outputs.skip != 'true'
-        run: |
-          tip=$(git ls-remote origin refs/heads/main | cut -f1)
-          if [ "$tip" != "$SHA" ]; then
-            echo "main is now at $tip, not $SHA; that push's run will publish"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Build the snapshot
