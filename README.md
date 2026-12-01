@@ -70,9 +70,9 @@ first; `pip install numpy` for `nullmodel.py`.
 
 | Script | Question |
 |---|---|
-| `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *contested* roll calls? |
+| `network.py` | Who co-sponsors whose bills more (or less) than their own signing habits predict? And, separately, which pairs vote the same way on *divided* decisions? |
 | `nullmodel.py` | Which pairs co-sign, vote alike on contested roll calls, vote No together, or are recorded as opposed together in committee more often *or less often* than chance, once each member's volume, each event's size and who was in office are held fixed? |
-| `rollcalls.py` | Who votes No, how often, and with whom? Every divided roll call, listed. |
+| `rollcalls.py` | Who votes No, how often, and with whom? Every divided decision, listed. |
 | `divided.py` | The same questions as tables for reuse, counted directly with no model: every divided decision and how each member voted, how often each pair votes the same way, and per-member and per-year summaries. |
 
 ```bash
@@ -102,7 +102,8 @@ records.
 | `member_years.csv` | year x member | the same counts by calendar year |
 
 A **divided decision** is a full-Council roll call (not a committee's) with at
-least one Yes and one No among the votes cast, ceremonial items left out. Roll calls with the same
+least one Yes and one No among the votes cast, ceremonial items left out. The definition lives in one place,
+`analysis/decisions.py`, and every script that counts divided votes uses it. Roll calls with the same
 vote-by-vote split on the same day, or on the same file, count as one decision.
 `nullmodel.py` uses the same definition. Every row carries `as_of`, the date of
 the newest record read.

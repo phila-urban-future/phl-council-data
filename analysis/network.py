@@ -34,13 +34,14 @@ Two corrections:
      "widest distances" table is just pairs whose terms did not overlap.
 
 A second, independent measure sits beside it: VOTE AGREEMENT. For every pair,
-the share of contested full-Council roll calls (at least one Nay) on which the
-two cast the same vote, counting only roll calls where both cast Aye or Nay —
-Absent, Excused, Abstain and Present leave the denominator. Unanimous votes are
-dropped because 17:0 tells you nothing about who aligns with whom. Ceremonial
-items are excluded, the same `classify.CHEAP` rule as the co-sponsorship side.
-Every pair prints its `n` of shared contested votes, because members whose terms
-barely overlapped can share only a handful.
+the share of divided decisions on which the two cast the same vote, counting only
+decisions where both cast Aye or Nay: Absent, Excused, Abstain and Present leave
+the denominator. A divided decision is defined once, in analysis/decisions.py: a
+full-Council roll call (not a committee's), not ceremonial, with at least one Aye
+and one Nay, and a package of identical roll calls on one day or one file counts
+once. Unanimous votes are dropped because 17:0 tells you nothing about who aligns
+with whom. Every pair prints its `n` of shared decisions, because members whose
+terms barely overlapped can share only a handful.
 
 Data source: `csv/*.csv`, built from the records by `scripts/build_csv.py`.
 `--since YYYY` / `--until YYYY`
@@ -51,6 +52,7 @@ from __future__ import annotations
 
 import collections
 import csv
+import datetime as dt
 import itertools
 import os
 import sys
@@ -59,6 +61,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # The classifier lives in pipeline/; this analysis reads it from there, so there is one copy.
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "pipeline"))
 import classify as C  # noqa: E402
+sys.path.insert(0, HERE)
+import decisions as DEC  # noqa: E402
 
 PROCESSED = os.path.join(os.path.dirname(HERE), "csv")
 
@@ -227,41 +231,38 @@ def network(items, label, min_opportunities=15, top=25):
     return rows
 
 
-CAST = {"Ayes", "Nays"}    # anything else (Absent, Excused, Abstain, Present) is not a vote cast
+def load_rollcalls(kinds=None):
+    """Divided decisions in the span (see analysis/decisions.py) ->
+    {decision_id: {"date", "year", "file_number", "work_kind", "votes": {member_id: cast vote}}}.
 
-
-def load_rollcalls(exclude_kinds=C.CHEAP, kinds=None):
-    """votes.csv -> {history_url: {"date", "file_number", "work_kind", "votes": {member_id: vote}}}.
-
-    A roll call is keyed by its HistoryDetail URL (one bill can have several).
-    Year filtering uses the vote's own action_date, not the file's year.
+    `kinds` keeps only decisions whose standing roll call is on an item of those kinds.
+    Year filtering uses the vote's own date, not the file's year.
     """
-    rcs = {}
-    for v in read_processed("votes.csv"):
-        if v["work_kind"] in exclude_kinds:
+    votes = read_processed("votes.csv")
+    lo = dt.date(SINCE, 1, 1) if SINCE else dt.date.min
+    hi = dt.date(UNTIL, 12, 31) if UNTIL < 9999 else dt.date.max
+    rc, meta, reps = DEC.contested_decisions(lo, hi, votes, DEC.roll_call_bodies(read_processed("actions.csv")))
+    kind = {v["history_url"]: v["work_kind"] for v in votes}
+    out = {}
+    for r in sorted(set(reps.values())):
+        if kinds and kind[r] not in kinds:
             continue
-        if kinds and v["work_kind"] not in kinds:
-            continue
-        y = _year(v["action_date"].split("/")[-1])
-        if not _in_span(y):
-            continue
-        rc = rcs.setdefault(v["history_url"], {
-            "date": v["action_date"], "year": y, "file_number": v["file_number"],
-            "work_kind": v["work_kind"], "votes": {}})
-        rc["votes"][v["member_id"]] = v["vote"]
-    return rcs
+        d, f = meta[r]
+        out[r] = {"date": d.isoformat(), "year": d.year, "file_number": f,
+                  "work_kind": kind[r], "votes": dict(rc[r])}
+    return out
 
 
 def agreement(rcs, label, min_shared=20, top=25):
-    contested = [rc for rc in rcs.values() if "Nays" in rc["votes"].values()]
-    shared = collections.Counter()      # (a, b) -> contested votes both cast
+    contested = list(rcs.values())
+    shared = collections.Counter()      # (a, b) -> divided decisions both voted on
     agree = collections.Counter()       # (a, b) -> same vote
     both_no = collections.Counter()     # (a, b) -> both Nay
-    cast = collections.Counter()        # member -> contested votes cast
+    cast = collections.Counter()        # member -> divided decisions voted on
     nays = collections.Counter()
     years = collections.defaultdict(set)
     for rc in contested:
-        cv = {m: v for m, v in rc["votes"].items() if v in CAST}
+        cv = {m: v for m, v in rc["votes"].items() if v in DEC.CAST}
         for m, v in cv.items():
             cast[m] += 1
             nays[m] += v == "Nays"
@@ -272,12 +273,13 @@ def agreement(rcs, label, min_shared=20, top=25):
                 agree[(a, b)] += 1
                 both_no[(a, b)] += cv[a] == "Nays"
 
-    print(f"\n\n{'='*78}\n## {label}  —  {len(contested)} contested of {len(rcs)} "
-          f"roll calls, {len(cast)} members\n{'='*78}")
-    print("\nContested = at least one Nay. Only Aye/Nay count; Absent, Excused, Abstain\n"
-          "and Present leave the denominator. n = contested votes the pair both cast.")
+    print(f"\n\n{'='*78}\n## {label}  —  {len(contested)} divided decisions, "
+          f"{len(cast)} members\n{'='*78}")
+    print("\nDivided = a full-Council roll call with at least one Aye and one Nay (see\n"
+          "analysis/decisions.py). Only Aye/Nay count; Absent, Excused, Abstain and Present\n"
+          "leave the denominator. n = divided decisions the pair both voted on.")
 
-    print(f"\n### Contested votes cast, by member")
+    print(f"\n### Divided decisions voted on, by member")
     print(f"{'member':<26}{'years':>11}{'cast':>7}{'nay':>6}{'nay%':>7}")
     for m in sorted(cast, key=lambda m: -nays[m] / cast[m]):
         span = f"{min(years[m])}-{max(years[m])}"
@@ -289,13 +291,13 @@ def agreement(rcs, label, min_shared=20, top=25):
     small = sum(1 for n in shared.values() if n < min_shared)
     hdr = f"{'member A':<24}{'member B':<24}{'agree':>7}{'n':>6}{'rate':>7}{'both nay':>10}"
 
-    print(f"\n### Highest agreement on contested votes (n >= {min_shared}; "
+    print(f"\n### Highest agreement on divided decisions (n >= {min_shared}; "
           f"{small} pairs with smaller n not ranked)")
     print(hdr)
     for r, n, ag, bn, a, b in sorted(rows, key=lambda x: (-x[0], -x[1]))[:top]:
         print(f"{SHORT(a)[:24]:<24}{SHORT(b)[:24]:<24}{ag:>7}{n:>6}{r:>7.1%}{bn:>10}")
 
-    print(f"\n### Lowest agreement on contested votes (n >= {min_shared})")
+    print(f"\n### Lowest agreement on divided decisions (n >= {min_shared})")
     print(hdr)
     for r, n, ag, bn, a, b in sorted(rows, key=lambda x: (x[0], -x[1]))[:top]:
         print(f"{SHORT(a)[:24]:<24}{SHORT(b)[:24]:<24}{ag:>7}{n:>6}{r:>7.1%}{bn:>10}")
@@ -328,7 +330,7 @@ if __name__ == "__main__":
                 min_opportunities=8, top=18)
     if run_ag:
         min_shared = int(_arg("--min-shared", 20))
-        agreement(load_rollcalls(), "VOTE AGREEMENT — CONTESTED ROLL CALLS, CEREMONIAL EXCLUDED",
+        agreement(load_rollcalls(), "VOTE AGREEMENT — DIVIDED DECISIONS (CEREMONIAL EXCLUDED)",
                   min_shared=min_shared)
         agreement(load_rollcalls(kinds=C.SUBSTANTIVE),
                   "VOTE AGREEMENT — SUBSTANTIVE ITEMS ONLY", min_shared=min_shared, top=15)
