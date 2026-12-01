@@ -1,9 +1,9 @@
 """Turn the pipeline's flat CSV export into gitsheets records.
 
-    python scripts/import_legistar.py --src ../phl_council_legistar --out build/ndjson
+    python scripts/import_legistar.py --src . --out build/ndjson
     scripts/load.sh build/ndjson          # one gitsheets commit per sheet
 
-`--src` is the pipeline's output folder, which holds the data contract as
+`--src` is the folder holding the data contract as
 `data/processed/*.csv` plus `data/council_roster.csv`, `export/members.csv` and
 `data/bill_text/*.json`. This script only reshapes those files: one record per
 bill (sponsors, actions, roll calls, index terms and Code sections nested
@@ -28,36 +28,6 @@ import os
 import re
 import sys
 import urllib.parse
-
-# Public IDs are permanent, so the one mangled slug an earlier collection run produced is
-# cleaned here. IDs also turn up inside free text (term_evidence names the members who
-# started or left on the same day), so renamed() applies the map to every string in a
-# record, and main() refuses to write a record that still carries an old ID.
-RENAME = {"qui_ones_s_nchez": "quinones_sanchez"}
-OLD_ID = re.compile(r"\b(" + "|".join(map(re.escape, RENAME)) + r")\b")
-
-
-def mid(m: str) -> str:
-    return RENAME.get(m, m)
-
-
-def renamed(v):
-    """Apply RENAME to every whole-word ID inside a record, nested values included."""
-    if isinstance(v, str):
-        return OLD_ID.sub(lambda m: RENAME[m.group(1)], v)
-    if isinstance(v, list):
-        return [renamed(x) for x in v]
-    if isinstance(v, dict):
-        return {renamed(k): renamed(x) for k, x in v.items()}
-    return v
-
-
-def assert_no_old_ids(line: str) -> str:
-    hit = OLD_ID.search(line)
-    if hit:
-        raise SystemExit(f"old member ID {hit.group(1)!r} survived into a record: {line[:200]}")
-    return line
-
 
 def iso(d: str) -> str | None:
     """Legistar M/D/YYYY (or already-ISO) -> YYYY-MM-DD; '' -> None."""
@@ -109,7 +79,7 @@ def members(src: str) -> list[dict]:
         ln = names.get(m) or {r["legistar_name"]}
         ln.add(r["legistar_name"])
         rec = {
-            "member_id": mid(m), "full_name": r["full_name"],
+            "member_id": m, "full_name": r["full_name"],
             "first_name": r["first_name"], "legistar_names": sorted(ln),
             "council_terms": r["council_terms"],
             "president_terms": r["president_terms"],
@@ -119,9 +89,7 @@ def members(src: str) -> list[dict]:
         out.append(clean(rec))
     cm = {r["slug"]: r for r in rows(os.path.join(src, "data", "council_members.csv"))}
     for rec in out:
-        # The source file may carry the published ID or the old one; try the published first.
-        old = next((k for k, v in RENAME.items() if v == rec["member_id"]), rec["member_id"])
-        c = cm.get(rec["member_id"]) or cm.get(old, {})
+        c = cm.get(rec["member_id"], {})
         if c.get("source"):
             rec["source"] = urllib.parse.quote(c["source"], safe=":/#?&=%")
         if c.get("note"):
@@ -138,7 +106,7 @@ def bills(src: str) -> list[dict]:
     for l in rows(f"{P}/legislation.csv"):
         fn = l["file_number"]
         ss = sorted(spons.get(fn, []), key=lambda s: int(s["seq"]))
-        sponsors = [clean({"member_id": mid(s["member_id"]),
+        sponsors = [clean({"member_id": s["member_id"],
                            "legistar_name": s["legistar_name"],
                            "role": s["role"], "seq": int(s["seq"])}) for s in ss]
         rc = {}
@@ -146,9 +114,9 @@ def bills(src: str) -> list[dict]:
             r = rc.setdefault(v["history_url"], {
                 "date": iso(v["action_date"]), "tally": v["tally"],
                 "history_url": v["history_url"], "votes": {}, "legistar_names": {}})
-            r["votes"][mid(v["member_id"])] = v["vote"]
+            r["votes"][v["member_id"]] = v["vote"]
             if v["legistar_name"]:
-                r["legistar_names"][mid(v["member_id"])] = v["legistar_name"]
+                r["legistar_names"][v["member_id"]] = v["legistar_name"]
         cs = {(c["title_num"], c["section_ref"], c["src"]) for c in codes.get(fn, [])}
         rec = {
             "file_number": fn, "file_year": file_year(fn), "year": int(l["year"]),
@@ -186,7 +154,7 @@ def hearings(src: str) -> list[dict]:
             m["file_numbers"].add(r["file_number"])
             if r["legistar_action_matched"] == "true":
                 m["legistar_action_matched"].add(r["file_number"])
-        m["participants"].add((mid(r["member_id"]), r["role"], r["presence_basis"]))
+        m["participants"].add((r["member_id"], r["role"], r["presence_basis"]))
     tr_ids = {f'{r["transcript_id"]}-{r["doc_type"]}': r["committee_id"]
               for r in rows(os.path.join(src, "data", "committee_transcripts_manifest.csv"))}
     out = []
@@ -206,7 +174,7 @@ def hearings(src: str) -> list[dict]:
             "transcript_room_committee": h["transcript_room_committee"],
             "transcript_room_committee_id": tr_ids.get(h["transcript_key"]),
             "file_name": h["file_name"], "url": h["url"],
-            "members_present": sorted({mid(x) for x in h["caption_present"].split()}),
+            "members_present": sorted({x for x in h["caption_present"].split()}),
             "unresolved_labels": sorted({x for x in h["unresolved_labels"].split("|") if x.strip()}),
             "motions": ms,
         }
@@ -268,11 +236,10 @@ def meetings(src: str) -> list[dict]:
 
 
 def write_ndjson(path: str, recs: list[dict]) -> None:
-    """The one place records are written: old IDs renamed, and refused if any survive."""
+    """The one place records are written."""
     with open(path, "w", encoding="utf-8") as fh:
         for r in recs:
-            line = json.dumps(renamed(r), ensure_ascii=False, sort_keys=True)
-            fh.write(assert_no_old_ids(line) + "\n")
+            fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
 
 
 def main():
