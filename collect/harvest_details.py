@@ -28,7 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 OUT = "details.jsonl"
 BASE_H = "https://phila.legistar.com/"
-UA = "Mozilla/5.0 (compatible; CPUF-legislative-tracker/1.0)"
+UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 LOCK = threading.Lock()
 
 # Stamped on every details.jsonl record. main() resumes only over records with

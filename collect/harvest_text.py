@@ -48,7 +48,7 @@ OUT_DIR = Path("data/bill_text")
 LEGISLATION = Path("data/processed/legislation.csv")
 CODE_SECTIONS = Path("data/processed/code_sections.csv")
 BASE = "https://phila.legistar.com/"
-UA = "Mozilla/5.0 (compatible; CPUF-legislative-tracker/1.0)"
+UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 PREFIX = "ctl00_ContentPlaceHolder1_"
 LOCK = threading.Lock()
 

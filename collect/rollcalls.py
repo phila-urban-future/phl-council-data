@@ -29,7 +29,7 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-UA = "Mozilla/5.0 (compatible; CPUF-legislative-tracker/1.0)"
+UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 LOCK = threading.Lock()
 OUT = "rollcalls.jsonl"
 
