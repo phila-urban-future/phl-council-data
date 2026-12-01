@@ -48,21 +48,26 @@ scripts means `code_amendment`, `zoning_map`, `fiscal`, `land_disposition`,
 
 ## Votes
 
-- **Full-Council roll calls only.** `roll_calls` on a bill record maps each
+- **Almost all roll calls are full-Council.** Four in the record are a
+  committee's (Finance, Rules, Committee of the Whole); `actions.csv` names the
+  body for each. `roll_calls` on a bill record maps each
   `member_id` to `Ayes`, `Nays`, `Absent`, `Abstain`, `Present` or
   `Excused`. A bill can have several roll calls (amendments,
   reconsideration). Each is keyed by its Legistar `history_url`.
   `legistar_names` keeps the name Legistar printed for each member on that
   roll call, so the `member_id` assignment can be checked.
 - **Nearly everything is unanimous.** About 1.4% of member votes are Nays.
-  For "who votes with whom," use only *contested* roll calls (at least one
-  Nay). `analysis/network.py` does this and counts only Aye/Nay in the
-  denominator.
+  For "who votes with whom," use only *divided decisions*: full-Council roll
+  calls with at least one Aye and one Nay, ceremonial items left out, with a
+  package of identical roll calls on one day or one file counted once. The
+  definition is in `analysis/decisions.py`, and every analysis script uses it,
+  counting only Aye/Nay in the denominator.
 
 ## Committees
 
-- **Legistar publishes no committee roll calls.** Committee rows in a bill's
-  action history carry no result and no tally.
+- **Legistar publishes almost no committee roll calls.** Committee rows in a
+  bill's action history usually carry no result and no tally; the record holds
+  four committee roll calls in all.
 - **`committee_hearings/` comes from the stenographer's transcripts** on
   transcriptroom.org. A committee vote is almost always a *voice* vote, so a
   motion's `participants` record who **moved**, who **seconded**, who was

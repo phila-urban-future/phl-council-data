@@ -235,7 +235,9 @@ def load_rollcalls(kinds=None):
     """Divided decisions in the span (see analysis/decisions.py) ->
     {decision_id: {"date", "year", "file_number", "work_kind", "votes": {member_id: cast vote}}}.
 
-    `kinds` keeps only decisions whose standing roll call is on an item of those kinds.
+    `kinds` keeps a decision when any roll call in it is on an item of those kinds: a
+    package voted together can mix kinds, and which roll call stands for it is an
+    accident of ordering.
     Year filtering uses the vote's own date, not the file's year.
     """
     votes = read_processed("votes.csv")
@@ -243,9 +245,12 @@ def load_rollcalls(kinds=None):
     hi = dt.date(UNTIL, 12, 31) if UNTIL < 9999 else dt.date.max
     rc, meta, reps = DEC.contested_decisions(lo, hi, votes, DEC.roll_call_bodies(read_processed("actions.csv")))
     kind = {v["history_url"]: v["work_kind"] for v in votes}
+    kinds_of = collections.defaultdict(set)
+    for h, r in reps.items():
+        kinds_of[r].add(kind[h])
     out = {}
     for r in sorted(set(reps.values())):
-        if kinds and kind[r] not in kinds:
+        if kinds and not kinds_of[r] & set(kinds):
             continue
         d, f = meta[r]
         out[r] = {"date": d.isoformat(), "year": d.year, "file_number": f,
