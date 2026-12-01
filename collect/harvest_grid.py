@@ -30,7 +30,7 @@ def main(years: list[str]):
 
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
-        page = browser.new_page(viewport={"width": 1500, "height": 1200})
+        page = browser.new_page(viewport={"width": 1500, "height": 1200}, user_agent=L.UA)
 
         for year in years:
             for t in TYPES:

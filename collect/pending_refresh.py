@@ -1,8 +1,8 @@
 """Prepare a restored weekly scrape so the daily run re-fetches only what moves.
 
-The weekly harvest (harvest.yml) re-scrapes 2019 onward from nothing, which
-takes hours. Alerts need status changes within a day. Between Mondays,
-pending.yml restores the latest weekly scrape from its `harvest-*` release
+The weekly harvest re-scrapes 2019 onward from nothing, which takes hours,
+and status changes should show up within a day. Between Mondays, the daily
+refresh restores the latest weekly scrape from its `harvest-*` release
 (grid/, details.jsonl, rollcalls.jsonl), runs this, then runs the same
 stages as Monday. The stages are resumable, so they fetch only what this
 script cleared:

@@ -68,7 +68,7 @@ def main(today=None):
     con = sqlite3.connect(DB)
     con.executescript(DDL)
 
-    # philacouncil.sqlite is no longer committed (RECONCILIATION.md Job 3) —
+    # philacouncil.sqlite is no longer committed —
     # a fresh checkout has neither of these tables. Restore them from the
     # last committed data/processed/*.csv BEFORE this run's update logic
     # below touches anything, or every bill's first_seen/resolved_date

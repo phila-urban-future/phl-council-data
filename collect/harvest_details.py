@@ -166,8 +166,7 @@ def parse_detail(body: str, file_number: str, url: str) -> dict:
 # ---------------------------------------------------------------------------
 # Optional stage: exhibit maps for zoning-map bills.
 #
-# Folded in from Meeting-agendas/legistar_bills.py (retired 2026-09-19; see
-# RECONCILIATION.md). Zoning-map bills carry their exhibit maps INLINE as
+# Folded in from an earlier bill harvester (retired 2026-09-19). Zoning-map bills carry their exhibit maps INLINE as
 # base64 PNGs, normally a before/after pair with the subject parcel outlined —
 # e.g. bill 260342 embeds two 1023x767 images showing a Germantown parcel
 # going from RSA-2 to SP-CIV. That is the substance of a rezoning and is not
@@ -179,7 +178,7 @@ def parse_detail(body: str, file_number: str, url: str) -> dict:
 # discipline is "only for work_kind='zoning_map' bills, only on first sight or
 # status change," but that classification doesn't exist until build_db.py
 # (Stage 6) runs — four stages after harvest_details.py (Stage 2), where this
-# function lives. No stage in .github/workflows/harvest.yml calls it. Wiring
+# function lives. No stage of the weekly harvest calls it. Wiring
 # it in for real needs a stage AFTER build_db.py that reads work_kind='zoning_
 # map' + first_seen==today-or-status-changed from the just-built store, then
 # calls this function per matching bill and commits the saved map files

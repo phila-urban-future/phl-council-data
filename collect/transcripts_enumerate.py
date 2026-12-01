@@ -278,6 +278,6 @@ def main(years, committees=None, out_dir="."):
 
 if __name__ == "__main__":
     import os
-    # TRANSCRIPTS_DIR keeps the cache and manifest on the drive, not in the repo.
+    # TRANSCRIPTS_DIR keeps the cache and manifest outside the repository.
     yrs = sys.argv[1:] or [str(y) for y in range(2019, 2027)]
     main(yrs, out_dir=os.environ.get("TRANSCRIPTS_DIR", "."))

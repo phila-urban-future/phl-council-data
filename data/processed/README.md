@@ -1,9 +1,8 @@
 # Published contract: `data/processed/*.csv`
 
-This is the versioned, generic export other projects read **in place**: via a
-local filesystem path if on the same drive, or via `git pull`/clone of this
-repo otherwise. Regenerated weekly by
-`.github/workflows/harvest.yml` via `build_db.py`'s `export_processed()`.
+This is the versioned, generic export other projects read **in place**, from
+a clone of this repository. Regenerated weekly by the harvest, through
+`build_db.py`'s `export_processed()`.
 
 **Recommended read path for a DuckDB consumer: read these files directly,
 don't import them.** `read_csv_auto('data/processed/legislation.csv')` (or a
@@ -231,8 +230,7 @@ to (`export/index_bucket_crosswalk.csv`). Tags cover roughly 39% of items.
 
 **Coverage caveat:** Legistar's own field is populated on roughly a third of
 bills; the rest fall back to a title-text regex. The union covers the vast
-majority but 2 cases across 8 years remain unresolved either way (see
-`RECONCILIATION.md`).
+majority but 2 cases across 8 years remain unresolved either way.
 
 ## `zoning_map_amendments.csv` — the zoning-map subset of `legislation.csv`
 
@@ -240,8 +238,7 @@ majority but 2 cases across 8 years remain unresolved either way (see
 
 Same shape as `legislation.csv` plus `source`: `title` \| `index` \| `both`
 — which lever (title regex vs. Clerk's `Zoning Maps` index tag) classified
-this bill as a zoning-map amendment. See `RECONCILIATION.md` §2 for the full
-union-lever methodology and recomputed counts.
+this bill as a zoning-map amendment.
 
 ## `pending_remap.csv` / `pending_bill_status.csv` — before-state snapshots
 

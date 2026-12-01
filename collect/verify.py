@@ -8,7 +8,7 @@ that reads it.
 """
 import sqlite3, random, re, html, urllib.request, collections, json
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; CPUF-verify/1.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"}
 PREFIX = "ctl00_ContentPlaceHolder1_"
 con = sqlite3.connect("philacouncil.sqlite")
 

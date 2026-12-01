@@ -1,12 +1,8 @@
 """Generalized Legistar advanced-search harvester for phila.legistar.com.
 
-Extends the proven approach originally prototyped in
-`legistar_bills.py` in github.com/jongeeting/Meeting-agendas- (retired
-2026-09-19; see that repo's docs/LEGISTAR_HARVEST.md for the
-Telerik/Playwright gotchas, and RECONCILIATION.md in this repo for what
-replaced it — the two repos were adjacent on disk when that doc was written,
-not after this repo's 2026-09 relocation to the platform drive) to arbitrary
-filter combinations: year, type, status, index (subject), sponsor, committee.
+Extends an earlier single-purpose bill harvester (retired 2026-09-19) to
+arbitrary filter combinations: year, type, status, index (subject), sponsor,
+committee.
 
 Everything here drives the public web UI with Playwright. The JSON API
 (webapi.legistar.com) returns 403 for Philadelphia and is not used.
@@ -26,6 +22,9 @@ import json
 import re
 import sys
 import time
+
+# Browser-driven requests identify the project too, like the HTTP fetchers.
+UA = "Mozilla/5.0 (compatible; CPUF-civic-record/1.0)"
 
 SEARCH_URL = "https://phila.legistar.com/Legislation.aspx"
 BASE = "https://phila.legistar.com/"
@@ -194,7 +193,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox"])
-        pg = b.new_page(viewport={"width": 1500, "height": 1200})
+        pg = b.new_page(viewport={"width": 1500, "height": 1200}, user_agent=UA)
         rows, adv, applied = search(pg, year=a.year, type_=a.type,
                                     status=a.status, index=a.index,
                                     sponsor=a.sponsor)

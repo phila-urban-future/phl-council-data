@@ -22,8 +22,8 @@ So what is published is per-member PARTICIPATION in each committee motion:
 Nothing here reads "present at a unanimous voice vote" as "voted aye"; that
 inference belongs to whoever analyses the file, and vote_basis says which it is.
 
-Stages, each resumable and cached under $PPI_DATA_ROOT/philly-platform/
-committee-transcripts (PDFs and text stay on the drive, never in git):
+Stages, each resumable and cached under $TRANSCRIPTS_DIR (default
+build/committee-transcripts; PDFs and text are never committed):
 
     python committee_votes.py fetch     # manifest -> pdf/ -> txt/ (pdftotext -layout)
     python committee_votes.py parse     # txt/ -> data/processed/committee_*.csv
@@ -44,8 +44,7 @@ import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime
 
-ROOT = os.path.join(os.environ.get("PPI_DATA_ROOT", "/Volumes/Elements"),
-                    "philly-platform", "committee-transcripts")
+ROOT = os.environ.get("TRANSCRIPTS_DIR", os.path.join("build", "committee-transcripts"))
 PDF_DIR, TXT_DIR = os.path.join(ROOT, "pdf"), os.path.join(ROOT, "txt")
 MANIFEST = os.path.join(ROOT, "transcripts_manifest.csv")
 OUT_VOTES = "data/processed/committee_votes.csv"

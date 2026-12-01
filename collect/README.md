@@ -6,8 +6,10 @@ writes raw records (`details.jsonl`, `rollcalls.jsonl`, the grid manifest). [`pi
 turns those into the published data in this repository.
 
 Please use the published data instead of collecting it yourself. Legistar's JSON API refuses
-Philadelphia, so this reads the public pages. Every request carries a User-Agent that names the tool
-(`CPUF-…`), and requests are sequential and spaced.
+Philadelphia, so this reads the public pages. Every request, including the browser-driven searches,
+carries the User-Agent `CPUF-civic-record/1.0`. The searches run one at a time; detail, text,
+roll-call and zoning-map fetches use a small pool of parallel workers (at most eight by default), with retries
+and backoff.
 
 | Script | What it fetches |
 |---|---|
@@ -19,7 +21,6 @@ Philadelphia, so this reads the public pages. Every request carries a User-Agent
 | `remap_*.py` | the zoning map service: bills' pending remaps |
 | `pending_refresh.py` | which bills to re-fetch between weekly runs |
 | `verify.py` | checks a harvest against Legistar's own counts |
-| `scripts/code_refresh_worklist.py` | the monthly Code-section refresh worklist |
 
 Tests: `python -m unittest discover -s collect/tests` (they import `pipeline/build_db.py`, so run them
 from a full checkout). Dependencies: `pip install -r collect/requirements.txt`.
