@@ -3,18 +3,18 @@
 Everything between "records collected from the sources" and the published data in this repo. It
 builds the store, says what each bill **does** and what it is **about**, derives the typed event
 feed, derives the Council roster and member terms, and checks that nothing regressed. It contains no
-code that talks to the sources.
+code that talks to the sources; that is in [`collect/`](../collect).
 
 ```
-sources  ->  collector (private, CPUF)  ->  raw records  ->  pipeline/build_db.py
+sources  ->  collect/  ->  raw records  ->  pipeline/build_db.py
                                                             ->  data/processed/*.csv
                                                             ->  scripts/import_legistar.py
                                                             ->  the records in this repo
 ```
 
-The records are collected from the Clerk's public Legistar site and the Transcript Room by a private
-tool maintained by CPUF. The data is published here so that nobody has to collect it again: please use
-it instead of collecting it yourself.
+The records are collected from the Clerk's public Legistar site and the Transcript Room by
+[`collect/`](../collect), maintained by CPUF. The data is published here so that nobody has to
+collect it again: please use it instead of collecting it yourself.
 
 ## What is here
 
@@ -48,7 +48,7 @@ python /path/to/pipeline/verify_history.py            # fail if history regresse
 python /path/to/pipeline/events.py                    # rebuild data/processed/events.csv
 ```
 
-Inputs, read from the working directory: the collector's raw files (`details.jsonl`,
+Inputs, read from the working directory: the raw files from `collect/` (`details.jsonl`,
 `rollcalls.jsonl` and the like), `data/watch_log.csv` and `data/council_members.csv`. `build_db.load_all()` is the contract.
 
 ## Tests

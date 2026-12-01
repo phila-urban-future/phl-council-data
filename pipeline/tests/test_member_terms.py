@@ -6,8 +6,9 @@ import os
 import sys
 import unittest
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+PIPELINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(PIPELINE)  # the repository root, where data/ is committed
+sys.path.insert(0, PIPELINE)
 os.chdir(ROOT)
 import member_terms as M  # noqa: E402
 
@@ -78,7 +79,7 @@ class IDs(unittest.TestCase):
         import glob
         import tomllib
         published = set()
-        for f in glob.glob(os.path.join(os.path.dirname(ROOT), "members", "*.toml")):
+        for f in glob.glob(os.path.join(ROOT, "members", "*.toml")):
             with open(f, "rb") as fh:
                 published.add(tomllib.load(fh)["member_id"])
         self.assertTrue(published, "no member records found")
