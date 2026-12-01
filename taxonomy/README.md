@@ -10,8 +10,10 @@ A shared way to sort Council legislation by subject, so bills, hearings, testimo
 | `bill_acts.csv` | One row per bill: the kind of act it is (amends the Code, sells city land, urges action, and so on). This is separate from the subject |
 | `shared_areas.csv` | The 13 subject areas plus "Other" (v2), with what belongs in each |
 | `bill_areas.csv` | One row per bill: its single subject area and how it was decided. **Use this to sort bills by subject** |
-| `build_areas.py` | Builds `bill_areas.csv` from the topics and the feed. Rerun it when `rules.py` or the feed changes |
+| `build_areas.py` | Builds `bill_areas.csv` from the topics and the feed. Rerun it when `rules.py` changes, or to pick up new bills |
 | `rules.py` | The tagging rules, readable and runnable |
+
+`tests/test_taxonomy_areas.py` (run in CI) checks that the rules run over every bill in `data/processed/legislation.csv` without stopping, and that every row of `bill_areas.csv` names a bill in the feed and equals what the rules give that bill now. Bills the weekly harvest added after the file was built are allowed: the test prints how many and does not fail.
 
 ## How a bill gets tagged
 

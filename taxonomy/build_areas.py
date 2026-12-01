@@ -80,21 +80,21 @@ def pick_area(topics, t2a, order):
     return min(tied, key=order.index)
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--legislation", default=os.path.join(HERE, "..", "data", "processed", "legislation.csv"))
-    ap.add_argument("--out", default=os.path.join(HERE, "bill_areas.csv"))
-    a = ap.parse_args()
+def area_order():
     with open(os.path.join(HERE, "shared_areas.csv"), newline="", encoding="utf-8") as fh:
-        order = [r["area_id"] for r in csv.DictReader(fh)]
-    t2a = topic_areas()
+        return [r["area_id"] for r in csv.DictReader(fh)]
+
+
+def bill_topics():
+    with open(os.path.join(HERE, "bill_topics.csv"), newline="", encoding="utf-8") as fh:
+        return {r["file_number"]: [t for t in r["topics"].split("; ") if t] for r in csv.DictReader(fh)}
+
+
+def classify(leg, topics, t2a, order):
+    """One row per legislation.csv row. A bill with a topic rules.py does not have stops the build."""
     unknown_area = sorted(set(t2a.values()) - set(order))
     if unknown_area:
         raise SystemExit(f"topics roll up to areas missing from shared_areas.csv: {unknown_area}")
-    with open(os.path.join(HERE, "bill_topics.csv"), newline="", encoding="utf-8") as fh:
-        topics = {r["file_number"]: [t for t in r["topics"].split("; ") if t] for r in csv.DictReader(fh)}
-    with open(a.legislation, newline="", encoding="utf-8") as fh:
-        leg = list(csv.DictReader(fh))
     rows = []
     for r in leg:
         fn = r["file_number"]
@@ -111,6 +111,18 @@ def main():
         else:
             area, basis = "other", "none"
         rows.append({"file_number": fn, "area_id": area, "area_basis": basis})
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--legislation", default=os.path.join(HERE, "..", "data", "processed", "legislation.csv"))
+    ap.add_argument("--out", default=os.path.join(HERE, "bill_areas.csv"))
+    a = ap.parse_args(argv)
+    order = area_order()
+    with open(a.legislation, newline="", encoding="utf-8") as fh:
+        leg = list(csv.DictReader(fh))
+    rows = classify(leg, bill_topics(), topic_areas(), order)
     with open(a.out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["file_number", "area_id", "area_basis"])
         w.writeheader()

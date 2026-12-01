@@ -3,8 +3,10 @@
 Reads the committed file and the feed, and checks what a reader relies on: every bill has exactly
 one area, from the published list; a bill with topics lands in an area one of its topics belongs
 to (so no rule can quietly send a tagged bill elsewhere); ceremonial and honorary bills are
-ceremonial; and the file is complete against the feed. Set LEGISLATION to point at another
-legislation.csv. A missing file is an error.
+ceremonial; every row names a bill in the feed and is what the rules give that bill now; and the
+rules run over every bill in the feed without stopping. Bills the weekly harvest added after the file
+was built are counted, not failed. Set LEGISLATION to point at another legislation.csv. A missing
+file is an error.
 """
 import collections
 import csv
@@ -15,6 +17,9 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "taxonomy"))
 import build_areas as B  # noqa: E402
+
+for _m in ("build_areas", "rules"):
+    sys.modules.pop(_m, None)
 
 
 def read(path):
@@ -33,12 +38,26 @@ class BillAreas(unittest.TestCase):
         cls.topics = {r["file_number"]: [t for t in r["topics"].split("; ") if t]
                       for r in read(os.path.join(ROOT, "taxonomy", "bill_topics.csv"))}
         cls.t2a = B.topic_areas()
+        # stops (SystemExit) if any bill in the feed cannot be classified
+        cls.current = {r["file_number"]: r for r in B.classify(cls.leg, cls.topics, cls.t2a, B.area_order())}
 
-    def test_one_area_per_bill_and_complete(self):
+    def test_one_area_per_bill(self):
         got = collections.Counter(r["file_number"] for r in self.areas)
         self.assertEqual([k for k, n in got.items() if n > 1], [], "a bill appears twice")
-        self.assertEqual(sorted({r["file_number"] for r in self.leg} ^ set(got)), [],
-                         "bill_areas.csv and the feed disagree on which bills exist: rerun build_areas.py")
+        self.assertTrue(got)
+
+    def test_the_rules_run_over_every_bill_in_the_feed(self):
+        self.assertEqual(len(self.current), len({r["file_number"] for r in self.leg}))
+
+    def test_every_row_is_a_bill_in_the_feed_and_is_current(self):
+        missing = [r["file_number"] for r in self.areas if r["file_number"] not in self.current]
+        self.assertEqual(missing[:10], [], f"{len(missing)} rows name no bill in the feed")
+        stale = [r["file_number"] for r in self.areas if r != self.current[r["file_number"]]]
+        self.assertEqual(stale[:10], [], f"{len(stale)} rows are stale: rerun python taxonomy/build_areas.py")
+
+    def test_newer_bills_are_counted_not_failed(self):
+        newer = set(self.current) - {r["file_number"] for r in self.areas}
+        print(f"\nbill_areas.csv: {len(self.areas)} rows; {len(newer)} newer bills not in it yet", file=sys.stderr)
 
     def test_every_area_is_published(self):
         self.assertEqual(sorted({r["area_id"] for r in self.areas} - set(self.ids)), [])
@@ -57,7 +76,9 @@ class BillAreas(unittest.TestCase):
     def test_ceremonial_follows_work_kind_and_honorary_titles(self):
         kind = {r["file_number"]: r for r in self.leg}
         for r in self.areas:
-            leg = kind[r["file_number"]]
+            leg = kind.get(r["file_number"])
+            if leg is None:
+                continue  # reported by test_every_row_is_a_bill_in_the_feed_and_is_current
             if leg["work_kind"] == "ceremonial":
                 self.assertEqual(r["area_id"], "ceremonial", r["file_number"])
             if r["area_basis"] == "honorary_title":
