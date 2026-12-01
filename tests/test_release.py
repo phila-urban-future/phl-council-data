@@ -261,7 +261,13 @@ class Fingerprint(unittest.TestCase):
     def test_it_covers_the_code_that_builds_the_snapshot(self):
         for path in R.CODE:
             self.assertTrue(os.path.exists(os.path.join(HERE, path)), path)
-        imported = {os.path.relpath(m.__file__, HERE) for m in (R.NM, R.DV, R.NM.C, R.NM.T)}
+        # Every module from this repository that is loaded once release.py is, except
+        # the tests themselves, must be fingerprinted.
+        import sys
+        imported = {os.path.relpath(m.__file__, HERE) for m in list(sys.modules.values())
+                    if getattr(m, "__file__", None) and os.path.abspath(m.__file__).startswith(HERE + os.sep)}
+        imported = {p for p in imported if not p.startswith("tests" + os.sep) and not p.startswith("analysis/_mut")}
+        self.assertIn("analysis/decisions.py", imported)
         self.assertLessEqual(imported, set(R.CODE) | {"analysis/release.py"})
 
 

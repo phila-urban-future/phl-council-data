@@ -73,7 +73,7 @@ MOVE_K = 3.0
 RESIDUAL_KINDS = ("other_substantive", "other_resolution")
 FINGERPRINTED = ("actions.csv", "committee_hearings.csv", "committee_participation.csv",
                  "legislation.csv", "members.csv", "sponsors.csv", "votes.csv")
-CODE = ("analysis/divided.py", "analysis/nullmodel.py", "analysis/release.py",
+CODE = ("analysis/decisions.py", "analysis/divided.py", "analysis/nullmodel.py", "analysis/release.py",
         "pipeline/classify.py", "pipeline/member_terms.py")
 HISTORY_COLS = ["snapshot", "as_of", "term", "signal", "a", "b", "opportunities", "observed",
                 "expected", "z", "z_noise", "low_expected"]
