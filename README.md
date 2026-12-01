@@ -269,9 +269,11 @@ fix errors at the source rather than editing records by hand.
 
 ## How it's built
 
-A private CPUF tool collects the records from the sources above and hands them
-to the open [`pipeline/`](pipeline), which builds, classifies and checks them
-and exports flat CSVs. [`scripts/import_legistar.py`](scripts/import_legistar.py)
+[`collect/`](collect) fetches the records from the sources above. It is open and says so in its User-Agent. It
+hands them to [`pipeline/`](pipeline), which builds, classifies and checks them
+and exports flat CSVs into [`data/`](data) (the full feed, with first-seen and
+last-changed times, the older issue bucket, committee votes, events and the
+roster). [`scripts/import_legistar.py`](scripts/import_legistar.py)
 reshapes those into one JSON record per bill, hearing, member and bill text.
 [`scripts/load.py`](scripts/load.py) loads them with the [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 Python binding (`pip install -r requirements.txt`), making one commit per

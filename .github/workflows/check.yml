@@ -28,6 +28,8 @@ jobs:
         env:
           ACTIONS_CSV: ${{ github.workspace }}/csv/actions.csv
         run: python -m unittest discover -s pipeline/tests
+      - name: Collection code tests (these import the pipeline, so they run in the same checkout)
+        run: python -m unittest discover -s collect/tests
       - name: Zoning remaps are consistent
         run: python scripts/zoning_remaps.py check
       - name: Plain counting scripts run without numpy

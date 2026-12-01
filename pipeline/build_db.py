@@ -4,8 +4,8 @@ Design notes
 ------------
 SQLite rather than a spreadsheet because the data is one-to-many in four
 directions at once (sponsors, index terms, code sections, actions/votes).
-Flattening it once, here, and exporting CSVs keeps every consumer — R in the IE
-project, a notebook, a dashboard, a tracker website — reading the same join rather than each re-parsing its own
+Flattening it once, here, and exporting CSVs keeps every consumer — an R script,
+a notebook, a dashboard, a website — reading the same join rather than each re-parsing its own
 pipe-delimited strings.
 
 Two things are deliberately DATA, not code:

@@ -212,7 +212,7 @@ def check_no_published_row_loss() -> list[str]:
 
 def main():
     con = sqlite3.connect(DB)
-    # The daily pending refresh (pending.yml) builds with --skip-pending: it
+    # The daily pending refresh builds with --skip-pending: it
     # does not run the pending-remap step, so the pending tables are not in this
     # build and pending_remap.csv / pending_bill_status.csv are left as
     # published. The row-loss check below still covers those two files.

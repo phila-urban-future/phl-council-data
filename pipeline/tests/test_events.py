@@ -9,8 +9,9 @@ import os
 import sys
 import unittest
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+PIPELINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(PIPELINE)  # the repository root, where data/ is committed
+sys.path.insert(0, PIPELINE)
 import events as E  # noqa: E402
 
 AMAP = E.load_map(os.path.join(ROOT, E.ACTION_MAP))
