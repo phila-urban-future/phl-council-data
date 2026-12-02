@@ -1,0 +1,239 @@
+name: Weekly Legistar harvest
+
+# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
+# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
+# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+#
+# Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
+# root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
+# bypass), after the same checks the repository's own `check` job runs.
+
+on:
+  # schedule:
+    # Mondays 09:00 UTC (~4-5am Philadelphia, depending on DST). Council is in
+    # session roughly September-June; the harvest is cheap enough to just run
+    # year-round rather than special-case recess.
+    #
+    # Verified 2026-09-20: temporarily moved to fire imminently (run
+    # 35497612722, event=schedule) to confirm a genuine scheduled trigger
+    # takes the same code path as workflow_dispatch through "Resolve and
+    # validate the years scope" — it does. Reverted here now that's confirmed.
+  #   - cron: "0 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: >-
+          Leave true to run everything except the push (the default for a hand-started run). Set false only
+          after the cutover, to publish.
+        type: boolean
+        default: true
+      years:
+        description: >-
+          Years to re-harvest (space-separated 4-digit years). Leave at the
+          default to run the real production scope — the FULL 2019-2026
+          history, not just recent years: philacouncil.sqlite is never
+          persisted between CI runs, so a narrower scope can never
+          legitimately reconstruct the published corpus. Anything narrower
+          than the default is treated as a TEST run: it executes normally
+          but never commits — see "Resolve and validate the years scope"
+          below. This is a hard rule, not a suggestion: a scoped
+          workflow_dispatch test run on 2026-09-19 committed its partial
+          output over the full published corpus and silently deleted 7,091
+          rows before being caught by hand; a second one immediately after,
+          scoped to just "recent years", failed the safety check that
+          replaced it for the same underlying reason. See RECONCILIATION.md.
+        required: false
+        default: "2026 2025 2024 2023 2022 2021 2020 2019"
+      allow_row_loss:
+        description: >-
+          Leave blank. Only after a run failed the history check and the
+          bills it named were checked on Legistar: the reason those rows
+          really went away. It lets this one run publish with them gone,
+          and the reason is printed in the run log.
+        required: false
+        default: ""
+
+permissions:
+  contents: write   # releases (the raw scrape); pushes to main use the App token
+
+# Shared with pending.yml: the daily refresh restores this run's release, so
+# the two must never run at once.
+concurrency:
+  group: legistar-record
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: pipeline
+  # Single source of truth for "the real production scope" — every stage and
+  # the commit gate below all compare against this ONE string, not their own
+  # independently-typed copies. Two stages here used to carry the same years
+  # as separate default fallbacks in different orders ('2026 2025 2024' vs
+  # '2024 2025 2026') — harmless for the harvest itself (order doesn't affect
+  # coverage), but exactly the kind of drift that would have made a
+  # string-equality commit gate silently wrong.
+  #
+  # This MUST be the true full historical range (2019-2026, per README.md's
+  # own stated coverage), not just "the recent years that usually change."
+  # Found by actually dispatching this workflow after the SCOPED_RUN gate
+  # above went in: a 3-years-only run still failed verify_history.py, because
+  # philacouncil.sqlite is never persisted between CI runs (Job 3,
+  # RECONCILIATION.md) — there is no local state left to carry 2019-2023
+  # forward between runs the way a developer's own machine always could. A
+  # narrower scope here isn't a faster incremental update in this stateless
+  # environment; it's a run that can never legitimately reconstruct the
+  # published corpus and would be permanently blocked from committing.
+  FULL_YEARS: "2026 2025 2024 2023 2022 2021 2020 2019"
+
+jobs:
+  harvest:
+    # Pinned, not ubuntu-latest: when -latest moved to 26.04, Playwright 1.58 refused to install
+    # chromium there ("does not support chromium on ubuntu26.04-x64") and every weekly run from
+    # 2026-10-05 failed before harvesting. Move this only together with a Playwright that supports it.
+    runs-on: ubuntu-24.04
+    # Widened from 90: the default scope is now the full 8-year history
+    # (2019-2026), not a 3-year window, so grid search alone is ~32 searches
+    # instead of ~12.
+    timeout-minutes: 180
+    steps:
+      - name: Token that may push to main (the publish bot, this repository only)
+        id: app
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
+        with:
+          app-id: ${{ secrets.PUBLIC_APP_ID }}
+          private-key: ${{ secrets.PUBLIC_APP_PRIVATE_KEY }}
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          # The tip of main when the job starts, not the commit that was latest when the schedule fired.
+          ref: main
+          token: ${{ steps.app.outputs.token }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt -r collect/requirements.txt numpy
+          python -m playwright install --with-deps chromium
+
+      - name: Resolve and validate the years scope
+        # SECURITY: github.event.inputs.years is unvalidated free text from
+        # workflow_dispatch. Never interpolate it directly into a `run:`
+        # shell block via ${{ }} — Actions substitutes that as raw text into
+        # the script BEFORE bash parses it, so 'years' could carry
+        # `; curl evil | bash` and execute with this job's contents:write
+        # token. Passing it through `env:` here is the safe pattern: the
+        # value becomes an environment variable's CONTENT, never source text,
+        # so it cannot inject a second shell command regardless of what it
+        # contains. The regex check below is defense in depth on top of that,
+        # not the primary defense.
+        env:
+          YEARS_INPUT: ${{ github.event.inputs.years }}
+        run: |
+          YEARS="${YEARS_INPUT:-$FULL_YEARS}"
+          if ! [[ "$YEARS" =~ ^[0-9]{4}([[:space:]]+[0-9]{4})*$ ]]; then
+            echo "::error::years must be space-separated 4-digit years, got: $YEARS"
+            exit 1
+          fi
+          echo "YEARS=$YEARS" >> "$GITHUB_ENV"
+          if [ "$YEARS" != "$FULL_YEARS" ]; then
+            echo "SCOPED_RUN=1" >> "$GITHUB_ENV"
+            echo "::warning::Scoped run (years='$YEARS', full scope is '$FULL_YEARS') — this run will execute normally but will NOT commit its output, because a scoped run's data/processed/*.csv is a strict subset of the published contract and committing it would delete every row outside that scope, exactly as happened on 2026-09-19."
+          fi
+
+      - name: Stage 1 — grid search
+        run: python collect/harvest_grid.py $YEARS
+
+      - name: Stage 2 — bill detail pages
+        run: python collect/harvest_details.py 8
+
+      - name: Stage 3 — items.json (rollcalls.py's input)
+        run: python pipeline/analyze.py $YEARS
+
+      - name: Stage 4 — roll calls
+        run: python collect/rollcalls.py
+
+      - name: Stage 5 — pending zoning-remap snapshot
+        run: python collect/remap_pending.py
+
+      - name: Stage 6 — build the store and publish CSVs
+        run: python pipeline/build_db.py
+
+      - name: Stage 7 — enacted bill text (append-only cache, new bills only)
+        # data/bill_text/ is committed: enacted text does not change, so this
+        # stateless runner only fetches bills with no file yet (a few per week
+        # in session). Reads data/processed/legislation.csv from Stage 6.
+        # Limited to the code titles the zoning/building JSON refresh uses until
+        # the other ~1,480 enacted bills are backfilled in a reviewed PR; drop
+        # --titles then. Bill text is an add-on: a Legistar hiccup here must not
+        # block the commit of the roll-call, sponsor and status data, so the step
+        # may fail (it still shows red) and the commit step runs regardless.
+        # Scoped test runs never commit, so they skip it.
+        if: env.SCOPED_RUN != '1'
+        continue-on-error: true
+        run: python collect/harvest_text.py --titles 14 4 15
+
+      - name: Verify no genuine history regressed (fails the run, blocks the commit)
+        env:
+          ALLOW_ROW_LOSS: ${{ github.event.inputs.allow_row_loss }}
+        run: python pipeline/verify_history.py
+
+      - name: Corpus floor check (fails the run, blocks the commit)
+        # 2fe3c32 (2026-09-19) published legislation.csv with 786 of 7,877
+        # bills -- a 90% silent truncation, fixed by hand in c00b12e. Nothing
+        # else here catches an absolute collapse in row count, so fail loudly
+        # rather than let a narration task read a truncated corpus and report
+        # a calm quiet week.
+        run: |
+          rows=$(( $(wc -l < data/processed/legislation.csv) - 1 ))
+          echo "legislation.csv has $rows data rows"
+          if [ "$rows" -lt 7000 ]; then
+            echo "::error::legislation.csv has only $rows data rows (floor: 7000) -- corpus looks truncated, refusing to commit"
+            exit 1
+          fi
+
+      - name: Commit refreshed data, if anything changed
+        # The structural fix, not just a downstream check: a scoped test
+        # dispatch cannot reach this step at all, regardless of what
+        # verify_history.py would or wouldn't have caught. Do not weaken
+        # this to "warn and continue" — the whole point is that a partial
+        # run has no path to `git push`.
+        # The hourly agenda watch (watch.yml) pushes during this run, and both
+        # change data/processed/events.csv. publish.sh commits on top of the
+        # latest main, takes the watch's files from there and rebuilds
+        # events.csv, instead of rebasing into a conflict.
+        if: env.SCOPED_RUN != '1'
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+        run: |
+          scripts/publish.sh record "Weekly Legistar harvest refresh $(date -u +%Y-%m-%d)" \
+            data/processed data/bill_text export/index_bucket_crosswalk.csv \
+            export/members.csv export/zoning_map_amendments.csv \
+            export/title_forms.csv remap_pending/
+
+      - name: Archive the raw scrape as a release
+        # Everything this run scraped, before any parsing choice: the search
+        # grid, every detail page's fields, the roll calls, and the built
+        # SQLite (votes, actions, index terms included). The CI machine is
+        # thrown away after the run, and Legistar may not always be
+        # scrapeable; a release asset is kept indefinitely (unlike an Actions
+        # artifact, 90 days at most), so any week can be re-parsed later.
+        # A hand-started dry run must not leave a harvest-* release: the daily refresh restores the latest one.
+        if: env.SCOPED_RUN != '1' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(date -u +%Y-%m-%d)
+          tag="harvest-${day}-${GITHUB_RUN_ID}"
+          tar czf "raw-scrape-${day}.tar.gz" grid details.jsonl items.json \
+                  rollcalls.jsonl philacouncil.sqlite
+          ls -la "raw-scrape-${day}.tar.gz"
+          gh release create "$tag" "raw-scrape-${day}.tar.gz" \
+            --target "$(git rev-parse HEAD)" \
+            --title "Raw Legistar scrape ${day}" \
+            --notes "Weekly harvest run ${GITHUB_RUN_ID}: search grid, detail-page fields, roll calls and the built philacouncil.sqlite. Published CSVs are in data/processed/ at this commit."

@@ -1,0 +1,147 @@
+name: Daily pending refresh
+
+# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
+# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
+# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+#
+# Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
+# root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
+# bypass), after the same checks the repository's own `check` job runs.
+
+# Between Monday harvests: re-fetch the current year's grid and the detail
+# page of every live item (about 220 in November 2026), then rebuild and
+# publish exactly as the weekly run does. Status changes, new actions and new
+# roll calls reach data/processed/ and events.csv within a day instead of a
+# week. See pending_refresh.py for how the restored scrape is cleared.
+
+on:
+  # schedule:
+    # Tue-Fri 10:30 UTC (5:30-6:30am Philadelphia). Monday is the weekly harvest.
+  #   - cron: "30 10 * * 2-5"
+    # Thursday session night, 01:30 UTC Friday (8:30-9:30pm Thursday Philadelphia).
+  #   - cron: "30 1 * * 5"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: >-
+          Leave true to run everything except the push (the default for a hand-started run). Set false only
+          after the cutover, to publish.
+        type: boolean
+        default: true
+      allow_row_loss:
+        description: >-
+          Leave blank. Only after a run failed the history check and the
+          bills it named were checked on Legistar: the reason those rows
+          really went away. It lets this one run publish with them gone,
+          and the reason is printed in the run log.
+        required: false
+
+permissions:
+  contents: write   # releases (the raw scrape); pushes to main use the App token
+
+# Shared with harvest.yml: this run restores that run's release.
+concurrency:
+  group: legistar-record
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: pipeline
+  # Keep equal to harvest.yml's FULL_YEARS. analyze.py writes items.json, the
+  # roll-call stage's input, from these years.
+  FULL_YEARS: "2026 2025 2024 2023 2022 2021 2020 2019"
+
+jobs:
+  refresh:
+    # Pinned for Playwright, as in harvest.yml.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Token that may push to main (the publish bot, this repository only)
+        id: app
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
+        with:
+          app-id: ${{ secrets.PUBLIC_APP_ID }}
+          private-key: ${{ secrets.PUBLIC_APP_PRIVATE_KEY }}
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          # The tip of main when the job starts, not the commit that was latest when the schedule fired.
+          ref: main
+          token: ${{ steps.app.outputs.token }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt -r collect/requirements.txt numpy
+          python -m playwright install --with-deps chromium
+
+      - name: Restore the latest weekly scrape
+        # The weekly run attaches its raw scrape to a harvest-* release. Its
+        # SQLite is left out: build_db.py starts from nothing every week, and
+        # so does this run.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list --limit 20 --json tagName,createdAt \
+                  --jq '[.[] | select(.tagName | startswith("harvest-"))] | sort_by(.createdAt) | last | .tagName')
+          [ -n "$tag" ] || { echo "::error::no harvest-* release to restore"; exit 1; }
+          echo "restoring $tag"
+          echo "WEEKLY_TAG=$tag" >> "$GITHUB_ENV"
+          gh release download "$tag" --pattern 'raw-scrape-*.tar.gz' --dir "$RUNNER_TEMP/scrape"
+          tar xzf "$RUNNER_TEMP"/scrape/raw-scrape-*.tar.gz grid details.jsonl rollcalls.jsonl
+          ls -la grid/_manifest.json details.jsonl rollcalls.jsonl
+
+      - name: Clear what can have moved
+        # --since-tag: also re-fetch every bill an earlier daily run changed.
+        # Each run restarts from the weekly scrape, so a bill that moved and
+        # then stopped being live would otherwise revert and fail the
+        # history check (2026-11-29).
+        run: python collect/pending_refresh.py "$(date -u +%Y)" --since-tag "$WEEKLY_TAG"
+
+      - name: Stage 1 — this year's grid
+        run: python collect/harvest_grid.py "$(date -u +%Y)"
+
+      - name: Stage 2 — detail pages (live and new items only)
+        run: python collect/harvest_details.py 8
+
+      - name: Stage 3 — items.json
+        run: python pipeline/analyze.py $FULL_YEARS > /dev/null
+
+      - name: Stage 4 — roll calls (new actions only)
+        run: python collect/rollcalls.py
+
+      - name: Stage 6 — build the store and publish CSVs
+        # --skip-pending: the zoning-remap snapshot stays weekly
+        # (remap_pending.py keeps every snapshot it takes).
+        # --keep-last-seen: only the weekly harvest advances last_seen, so a
+        # daily run's diff shows the bills that changed, not all 8,000 rows.
+        run: python pipeline/build_db.py --skip-pending --keep-last-seen
+
+      - name: Verify no genuine history regressed
+        env:
+          SKIP_PENDING: "1"
+          ALLOW_ROW_LOSS: ${{ github.event.inputs.allow_row_loss }}
+        run: python pipeline/verify_history.py
+
+      - name: Corpus floor check
+        run: |
+          rows=$(( $(wc -l < data/processed/legislation.csv) - 1 ))
+          echo "legislation.csv has $rows data rows"
+          if [ "$rows" -lt 7000 ]; then
+            echo "::error::legislation.csv has only $rows data rows (floor: 7000), refusing to commit"
+            exit 1
+          fi
+
+      - name: Commit, if anything changed
+        # data/processed only: bill text, export/ and the remap snapshot stay
+        # on the weekly run.
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+        run: scripts/publish.sh record "Daily pending refresh $(date -u +%Y-%m-%d)" data/processed

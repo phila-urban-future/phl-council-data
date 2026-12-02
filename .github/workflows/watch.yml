@@ -1,0 +1,86 @@
+name: Agenda watch
+
+# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
+# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
+# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+#
+# Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
+# root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
+# bypass), after the same checks the repository's own `check` job runs.
+
+# Hourly on weekdays: Council and committee agendas, meeting changes, and file
+# numbers introduced at a session before the weekly harvest has them. Plain
+# HTTP and one PDF tool, so a run is seconds of work and about one billed minute.
+#
+# Started 2026-10-30 as a one-week measurement: data/watch_log.csv records when
+# each agenda and new bill first appeared, and the schedule gets tightened
+# around the windows that log shows.
+
+on:
+  # schedule:
+    # 07:15–22:15 Eastern during daylight time (06:15–21:15 in winter), Mon–Fri.
+  #   - cron: "15 11-23 * * 1-5"
+  #   - cron: "15 0-2 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: >-
+          Leave true to run everything except the push (the default for a hand-started run). Set false only
+          after the cutover, to publish.
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # releases (the raw scrape); pushes to main use the App token
+
+concurrency:
+  group: agenda-watch
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: pipeline
+
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Token that may push to main (the publish bot, this repository only)
+        id: app
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
+        with:
+          app-id: ${{ secrets.PUBLIC_APP_ID }}
+          private-key: ${{ secrets.PUBLIC_APP_PRIVATE_KEY }}
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          # The tip of main when the job starts, not the commit that was latest when the schedule fired.
+          ref: main
+          token: ${{ steps.app.outputs.token }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: 22
+
+      - name: Install the loader, the checks' dependencies and pdftotext
+        run: |
+          pip install -r requirements.txt -r collect/requirements.txt numpy
+          sudo apt-get install -y --no-install-recommends poppler-utils >/dev/null
+
+      - name: Refresh agendas
+        run: python collect/agendas.py
+
+      - name: Commit, if anything changed
+        # Rebuilds data/processed/events.csv too, so agenda items and new file
+        # numbers reach the event feed within the hour. publish.sh commits on
+        # top of the latest main: the weekly harvest and daily refresh also
+        # change events.csv, and a rebase would conflict.
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+        run: |
+          scripts/publish.sh watch "Agenda watch $(date -u +%Y-%m-%dT%H:%MZ)" \
+            data/processed/meetings.csv data/processed/agenda_items.csv data/watch_log.csv
