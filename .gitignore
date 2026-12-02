@@ -2,3 +2,16 @@ build/
 node_modules/
 csv/
 __pycache__/
+
+# The raw scrape and caches a harvest run leaves in the working tree (archived as a release, never committed)
+/grid/
+/details.jsonl
+/items.json
+/rollcalls.jsonl
+/philacouncil.sqlite
+/philacouncil.sqlite.gz
+/philacouncil.sqlite-shm
+/philacouncil.sqlite-wal
+/tr_cache/
+/remap_cache/
+/plans/
