@@ -62,8 +62,8 @@ repository's analysis scripts on the personal account.
 
 ## Not ported, on purpose or not yet
 
-- **The monthly code-refresh worklist** (`code_refresh.yml`) feeds BuildPhillyNow's own code refresh, so it is not an
-  open-data job. It stays where it is until someone decides it belongs here.
+- **The monthly code-refresh worklist** (`code_refresh.yml`) serves a separate, non-open-data job, so it does not belong
+  in this repository. It stays where it is until someone decides otherwise.
 - `scripts/parity_check.py` compared the old feed with these records during the move; it is no longer needed.
 - `tests.yml` is covered by this repository's `check.yml`.
 - `TRANSCRIPT_ROOM.md` (notes on another project's internals) is still left out.
