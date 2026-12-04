@@ -2,14 +2,25 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261021"
 file_year = "2026"
+final_action = "2026-11-19"
 outcome = "pending"
 prime_sponsor = "lozada"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Recognizing November 14 as Ruby Bridges Walk to School Day in the City of Philadelphia and honoring Ruby Bridges’ courage, perseverance, and lifelong commitment to education, equality, love, and acceptance."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326183&GUID=34B49FFE-91FF-4427-B740-C9B91A53F39A&Options=Advanced&Search="
 work_kind = "ceremonial"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

@@ -2,10 +2,11 @@ committee = "Committee on Streets and Services"
 file_created = "2026-10-08"
 file_number = "260830"
 file_year = "2026"
+final_action = "2026-11-19"
 index_terms = ["ENCROACHMENT"]
 outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Authorizing encroachments in the nature of a sidewalk café in the vicinity of 2655 South 18th St., under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8281764&GUID=5AA8339B-E4FE-4A14-A069-19CF4DFEABD5&Options=Advanced&Search="
@@ -14,7 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-12"
+date = "2026-11-19"
 seq = 0
 
 [[actions]]
@@ -28,16 +29,21 @@ date = "2026-11-12"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 3
+
+[[actions]]
 body = "Committee on Streets and Services"
 date = "2026-11-09"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879231&GUID=A628646D-F13C-420C-A72E-EE7F80A3BE27"
-seq = 4
+seq = 5
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

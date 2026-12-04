@@ -2,14 +2,25 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261027"
 file_year = "2026"
+final_action = "2026-11-19"
 outcome = "pending"
 prime_sponsor = "brooks"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Celebrating and honoring the Sixth Annual Philadelphia Palestine Day and the International Day of Solidarity with the Palestinian People."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326255&GUID=E0AEC38E-6AF3-4853-A18C-1D6E727F0D0F&Options=Advanced&Search="
 work_kind = "ceremonial"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Brooks"

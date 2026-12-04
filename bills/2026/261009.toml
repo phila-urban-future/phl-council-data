@@ -3,9 +3,9 @@ file_created = "2026-11-19"
 file_number = "261009"
 file_year = "2026"
 index_terms = ["LINES AND GRADES (REVISING)"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "jones"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing the revision of lines and grades on a portion of City Plan No. 230 by striking from the City Plan and vacating Harvey Street from Main Street to Cresson Street, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8327395&GUID=4048A174-EEDB-4D83-AA21-07F87C53F980&Options=Advanced&Search="
@@ -13,9 +13,14 @@ work_kind = "land_disposition"
 year = 2026
 
 [[actions]]
+body = "Committee on Streets and Services"
+date = "2026-11-30"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-11-19"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Jones"

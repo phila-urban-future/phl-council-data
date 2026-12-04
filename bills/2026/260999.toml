@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-12"
 file_number = "260999"
 file_year = "2026"
+final_action = "2026-11-19"
 index_terms = ["BLOCK RENAMING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "squilla"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Honoring the late Paul Staico by renaming the 1900 Block of South 11th Street between McKean Street and Mifflin Street as “Paul Staico Way” in recognition of his lasting contributions to the South Philadelphia community and the legacy of friendship, loyalty, and community he built through Big Charlie’s."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319552&GUID=B5CCB0B6-B950-4364-B3CD-DF19C1F683A9&Options=Advanced&Search="
@@ -14,8 +15,13 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-12"
+date = "2026-11-19"
 seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

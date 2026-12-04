@@ -13,34 +13,33 @@ work_kind = "code_amendment"
 year = 2025
 
 [[actions]]
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35478894&GUID=E4863D7F-8B3D-4FEE-BDFE-CB70CAA2F32C"
-seq = 0
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521336&GUID=7E2CB05E-892E-4EBA-93B2-D3D309887528"
-seq = 1
+seq = 3
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-11-20"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35521472&GUID=C93C8070-16BC-4C0C-A59D-A979F185F755"
-seq = 2
-
-[[actions]]
-body = "Committee on the Environment"
-date = "2025-11-17"
-seq = 3
-
-[[actions]]
-body = "Committee on the Environment"
-date = "2025-11-17"
 seq = 4
 
 [[actions]]
@@ -49,11 +48,21 @@ date = "2025-11-17"
 seq = 5
 
 [[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 6
+
+[[actions]]
+body = "Committee on the Environment"
+date = "2025-11-17"
+seq = 7
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2025-09-18"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=34983589&GUID=00BAAC47-2FC2-49F0-A385-8E338E3BF3BB"
-seq = 6
+seq = 8
 
 [[code_sections]]
 section_ref = "Title 17 - CONTRACTS AND PROCUREMENT"
