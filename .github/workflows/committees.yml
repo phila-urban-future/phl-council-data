@@ -95,7 +95,10 @@ jobs:
           mkdir -p "$TRANSCRIPTS_DIR"
           gh release download "$tag" --pattern 'committee-transcripts-cache.tar.gz' --dir "$RUNNER_TEMP"
           tar xzf "$RUNNER_TEMP/committee-transcripts-cache.tar.gz" -C "$TRANSCRIPTS_DIR"
-          cp data/committee_transcripts_first_seen.csv "$TRANSCRIPTS_DIR/transcripts_first_seen.csv"
+          # Without a committed copy the enumerator starts a new sidecar, marking everything in the manifest as
+          # baseline rather than as posted today.
+          [ ! -f data/committee_transcripts_first_seen.csv ] ||
+            cp data/committee_transcripts_first_seen.csv "$TRANSCRIPTS_DIR/transcripts_first_seen.csv"
           cp data/committee_transcripts_manifest.csv "$TRANSCRIPTS_DIR/transcripts_manifest.csv"
           echo "TXT_BEFORE=$(ls "$TRANSCRIPTS_DIR/txt" | wc -l)" >> "$GITHUB_ENV"
 
