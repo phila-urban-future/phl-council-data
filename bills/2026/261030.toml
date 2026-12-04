@@ -5,12 +5,17 @@ file_year = "2026"
 index_terms = ["LAND BANK"]
 outcome = "pending"
 prime_sponsor = "gauthier"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1352 S. Lindenwood Street in the 3rd Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326271&GUID=B0079488-1D3D-4581-B6FD-E8DA68D38D77&Options=Advanced&Search="
 work_kind = "land_disposition"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
 
 [[code_sections]]
 section_ref = "Title 16 (inferred from title)"

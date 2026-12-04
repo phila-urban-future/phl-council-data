@@ -3,9 +3,9 @@ file_created = "2026-10-29"
 file_number = "260922"
 file_year = "2026"
 index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "phillips"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing encroachments in the nature of a sidewalk café in the vicinity of 1638 West Porter Street, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303613&GUID=78D3709A-75B7-4323-BD90-489F62EE7F7D&Options=Advanced&Search="
@@ -13,9 +13,14 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+body = "Committee on Streets and Services"
+date = "2026-11-30"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-10-29"
-seq = 0
+seq = 1
 
 [[code_sections]]
 section_ref = "14-520 - /NDO, NINTH DISTRICT OVERLAY DISTRICT"

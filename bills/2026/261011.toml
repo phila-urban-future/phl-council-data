@@ -2,9 +2,9 @@ committee = "Committee on Streets and Services"
 file_created = "2026-11-19"
 file_number = "261011"
 file_year = "2026"
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "squilla"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Title 10 of The Philadelphia Code, entitled “Refuse and Littering,” to require locking dumpsters, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8327397&GUID=7A224676-F34D-48A7-AF49-D89C7A225020&Options=Advanced&Search="
@@ -12,9 +12,14 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+body = "Committee on Streets and Services"
+date = "2026-11-30"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-11-19"
-seq = 0
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 10 - REGULATION OF INDIVIDUAL CONDUCT AND ACTIVITY"

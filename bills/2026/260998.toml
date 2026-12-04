@@ -2,9 +2,10 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-12"
 file_number = "260998"
 file_year = "2026"
-outcome = "pending"
+final_action = "2026-11-19"
+outcome = "passed"
 prime_sponsor = "harrity"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Calling upon the General Assembly of the Commonwealth of Pennsylvania to enact legislation regarding adult-use cannabis and establish a responsible regulatory framework given the new Democratic majorities in both the Pennsylvania Senate and Pennsylvania House of Representatives"
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319551&GUID=41CB38EE-E699-4942-AFDB-79DEF4714D6A&Options=Advanced&Search="
@@ -13,8 +14,13 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-12"
+date = "2026-11-19"
 seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Harrity"

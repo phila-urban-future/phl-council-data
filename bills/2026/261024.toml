@@ -1,16 +1,27 @@
-committee = "CITY COUNCIL"
+committee = "Joint Committees on Legislative Oversight and Licenses & Inspections"
 file_created = "2026-11-19"
 file_number = "261024"
 file_year = "2026"
+final_action = "2026-11-19"
 index_terms = ["COMMITTEE INVESTIGATIONS"]
 outcome = "pending"
 prime_sponsor = "thomas"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Authorizing the Committees on Legislative Oversight and Licenses and Inspections to hold hearings on the current operations of the Department of Licenses and Inspections and how Philadelphia can create a safe and sustainable construction and building sector."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326252&GUID=A020A844-97ED-45DB-8077-9CE82EB4EFF3&Options=Advanced&Search="
 work_kind = "other_resolution"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Thomas"

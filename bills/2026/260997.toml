@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-12"
 file_number = "260997"
 file_year = "2026"
+final_action = "2026-11-19"
 index_terms = ["BLOCK RENAMING"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "jones"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Renaming the 6100 Block of Haverford Avenue, adjacent to the 19th Police District Headquarters, as “Sergeant Shane J. Seiber Way” in honor of Philadelphia Police Sergeant Shane J. Seiber and his ultimate sacrifice in the line of duty on October 10, 2026."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319549&GUID=0D30F54B-B994-4C29-A5F1-807DD348F335&Options=Advanced&Search="
@@ -14,8 +15,13 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-12"
+date = "2026-11-19"
 seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Jones"

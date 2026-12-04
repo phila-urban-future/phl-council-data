@@ -13,57 +13,57 @@ work_kind = "contract"
 year = 2025
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35583283&GUID=B9080EBC-7C94-4E05-91DC-71B27ED2BB94"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35613254&GUID=5FDC6D03-D052-4A11-8FA6-4EF3310D02B5"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35613259&GUID=C1FC625E-848C-4E98-9B76-43F0C85C7013"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "HEARING NOTICES SENT"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35540022&GUID=48DD0BC2-C192-4CDE-AB96-48F3337EDEF5"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "HEARING HELD"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597759&GUID=5FC04BB7-524E-4805-B6EC-427ACA6F33BA"
-seq = 4
+seq = 5
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597760&GUID=A573099B-CF76-44CD-B26F-2B4E96D70534"
-seq = 5
+seq = 6
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Public Property and Public Works"
 date = "2025-12-11"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35597761&GUID=D9C321D7-50BB-4667-98CC-38189834C70E"
-seq = 6
-
-[[actions]]
-body = "Committee on Public Property and Public Works"
-date = "2025-12-01"
 seq = 7
 
 [[actions]]
@@ -82,11 +82,16 @@ date = "2025-12-01"
 seq = 10
 
 [[actions]]
+body = "Committee on Public Property and Public Works"
+date = "2025-12-01"
+seq = 11
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2025-09-25"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=35079993&GUID=FC30F45A-2728-4DE5-8056-17B33CA6FB49"
-seq = 11
+seq = 12
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

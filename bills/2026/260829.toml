@@ -3,9 +3,9 @@ file_created = "2026-10-08"
 file_number = "260829"
 file_year = "2026"
 index_terms = ["FOOD", "NUTRITION SECURITY"]
-outcome = "other"
+outcome = "pending"
 prime_sponsor = "johnson_kenyatta"
-status = "REPORTED FAVORABLY, SUSPENSION"
+status = "IN COUNCIL - SECOND READING"
 title = "Providing for the submission to the qualified electors of the City of Philadelphia of the proposal set forth in a Resolution approved by Council proposing an amendment to the Philadelphia Home Rule Charter relating to the creation of the Office of Food and Nutrition Security and the Food and Nutrition Security Advisory Commission; and authorizing and directing the appropriate officers to publish notice and to make arrangements for the special election."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8281763&GUID=23568A5D-7F23-41FA-94E7-2E06AE0E8EB6&Options=Advanced&Search="
@@ -13,16 +13,31 @@ work_kind = "procedural"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 2
+
+[[actions]]
 body = "Committee on Law and Government"
 date = "2026-11-18"
-seq = 0
+seq = 3
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-08"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37879230&GUID=65543681-A8AE-4988-91C3-554F87C2A7CE"
-seq = 1
+seq = 4
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

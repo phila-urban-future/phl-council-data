@@ -3,9 +3,9 @@ file_created = "2026-11-12"
 file_number = "260979"
 file_year = "2026"
 index_terms = ["BUS PARKING", "PHILADELPHIA PARKING AUTHORITY"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing an agreement between the City and the Philadelphia Parking Authority to expand operations at a Bus Parking Terminal to such persons or entities as the City shall deem appropriate, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319104&GUID=26603670-7BAF-45C2-81B9-10D06F5C957B&Options=Advanced&Search="
@@ -13,9 +13,14 @@ work_kind = "fiscal"
 year = 2026
 
 [[actions]]
+body = "Committee on Transportation and Public Utilities"
+date = "2026-11-30"
+seq = 0
+
+[[actions]]
 body = "CITY COUNCIL"
 date = "2026-11-12"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

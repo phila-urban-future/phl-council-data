@@ -2,14 +2,25 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261028"
 file_year = "2026"
+final_action = "2026-11-19"
 outcome = "pending"
 prime_sponsor = "ahmad"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Honoring and recognizing the National Association for the Advancement of Colored People (NAACP) Philadelphia Branch on the occasion of International Tolerance Day on November 16, 2026, and celebrating its historic and ongoing contributions to civil rights, educational equity, economic justice, and human harmony across the City of Philadelphia."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326256&GUID=D333385D-2ADC-4A81-A853-5E06FF4C00AE&Options=Advanced&Search="
 work_kind = "ceremonial"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Ahmad"

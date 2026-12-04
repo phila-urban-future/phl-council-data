@@ -2,14 +2,25 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261026"
 file_year = "2026"
+final_action = "2026-11-19"
 outcome = "pending"
 prime_sponsor = "brooks"
-status = "IN COUNCIL"
+status = "IN COUNCIL - FINAL PASSAGE"
 title = "Honoring and congratulating North Philadelphia native and Preparatory Charter High School graduate Kahleah Copper on winning the gold medal with Team USA at the 2026 FIBA Women’s Basketball World Cup and recognizing her outstanding contributions to basketball and the pride she has brought to her hometown of Philadelphia."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326254&GUID=5FF5FEC2-CD2A-4239-BDBB-64F6B16B2C1C&Options=Advanced&Search="
 work_kind = "ceremonial"
 year = 2026
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Brooks"

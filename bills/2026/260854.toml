@@ -2,10 +2,11 @@ committee = "Committee on Streets and Services"
 file_created = "2026-10-15"
 file_number = "260854"
 file_year = "2026"
+final_action = "2026-11-19"
 index_terms = ["TOWING AND IMMOBILIZATION"]
 outcome = "pending"
 prime_sponsor = "squilla"
-status = "IN COUNCIL - SECOND READING"
+status = "IN MAYOR'S OFFICE"
 title = "Amending Section 12-2405 of The Philadelphia Code (“Removal or Immobilization of Parked Vehicles; Notice”) by modifying certain requirements related to the removal or immobilization of certain boats, motor homes, truck campers, and vending carts, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8289381&GUID=30C6C73E-68D2-48E7-8D31-7CDD0643F3A5&Options=Advanced&Search="
@@ -14,7 +15,7 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-12"
+date = "2026-11-19"
 seq = 0
 
 [[actions]]
@@ -28,16 +29,21 @@ date = "2026-11-12"
 seq = 2
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-12"
+seq = 3
+
+[[actions]]
 body = "Committee on Streets and Services"
 date = "2026-11-09"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-15"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37933689&GUID=7132B27D-07C6-4B44-B1DD-38131CCAA3C5"
-seq = 4
+seq = 5
 
 [[code_sections]]
 section_ref = "12-2405 - Removal or Immobilization of Parked Vehicles"
