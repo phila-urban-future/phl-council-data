@@ -1,0 +1,140 @@
+name: Weekly committee transcripts
+
+# Committee hearing transcripts from transcriptroom.org: Legistar publishes no committee roll calls, so who moved,
+# seconded or opposed a committee motion is known only from these. See collect/committee_votes.py.
+#
+# LIVE, unlike harvest.yml, pending.yml and watch.yml. Those wait for the cutover because the same jobs still run in
+# jongeeting/phl_council_legistar; this one never had a schedule anywhere, so nothing is doubled. It does not touch
+# Legistar at all.
+#
+# Each run:
+#   1. restores the text of every transcript fetched so far, and the per-(committee, year) listing cache, from the
+#      latest committee-transcripts-* release (pdftotext output, about 200 MB packed; PDFs are not kept);
+#   2. re-lists the current and previous year for every committee (earlier years come from the cache; the previous
+#      year is re-listed too because a December hearing's transcript is posted in January or later);
+#   3. downloads and converts only transcripts it has no text for, then re-parses all of them, so a parser change
+#      merged since the last run reaches every hearing;
+#   4. publishes the committee files with scripts/publish.sh (kind "committee"), which loads the records and runs
+#      the repository's checks before pushing;
+#   5. if any new transcript arrived, archives the updated text as a new release for the next run.
+#
+# The first-seen stamps (data/committee_transcripts_first_seen.csv) are append-only and committed, so the run
+# seeds the enumerator's sidecar from the committed copy instead of from the release.
+
+on:
+  schedule:
+    # Saturdays 12:00 UTC (7-8am Philadelphia). Transcripts post three to five weeks after a hearing, so the day
+    # matters little; Saturday keeps it clear of Monday's harvest and the weekday refreshes.
+    - cron: "0 12 * * 6"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Run everything except the push and the release.
+        type: boolean
+        default: true
+  pull_request:
+    # A change to this job is tested by running it, as a dry run.
+    paths:
+      - .github/workflows/committees.yml
+      - collect/committee_votes.py
+      - collect/transcripts_enumerate.py
+      - scripts/publish.sh
+
+permissions:
+  contents: write   # the text-cache release; pushes to main use the App token
+
+concurrency:
+  group: committee-transcripts
+  cancel-in-progress: false
+
+env:
+  TRANSCRIPTS_DIR: ${{ github.workspace }}/../committee-transcripts
+  # Scheduled runs publish. Hand-started runs follow their input; pull-request runs never publish.
+  DRY_RUN: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.dry_run)) && '1' || '' }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Token that may push to main (the publish bot, this repository only)
+        id: app
+        if: github.event_name != 'pull_request'
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547  # v1
+        with:
+          app-id: ${{ secrets.PUBLIC_APP_ID }}
+          private-key: ${{ secrets.PUBLIC_APP_PRIVATE_KEY }}
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          # Scheduled and hand-started runs: the tip of main. A pull request: its own head, so its changes are tested.
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || 'main' }}
+          token: ${{ steps.app.outputs.token || github.token }}
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
+        with:
+          node-version: 22   # scripts/check.sh runs gitsheets-axi with npx
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get install -y -q poppler-utils > /dev/null   # pdftotext
+          pip install -q -r requirements.txt -r collect/requirements.txt numpy
+
+      - name: Restore the transcript text and listing cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release list --limit 50 --json tagName,createdAt \
+                  --jq '[.[] | select(.tagName | startswith("committee-transcripts-"))] | sort_by(.createdAt) | last | .tagName')
+          [ -n "$tag" ] || { echo "::error::no committee-transcripts-* release to restore"; exit 1; }
+          echo "restoring $tag"
+          mkdir -p "$TRANSCRIPTS_DIR"
+          gh release download "$tag" --pattern 'committee-transcripts-cache.tar.gz' --dir "$RUNNER_TEMP"
+          tar xzf "$RUNNER_TEMP/committee-transcripts-cache.tar.gz" -C "$TRANSCRIPTS_DIR"
+          cp data/committee_transcripts_first_seen.csv "$TRANSCRIPTS_DIR/transcripts_first_seen.csv"
+          cp data/committee_transcripts_manifest.csv "$TRANSCRIPTS_DIR/transcripts_manifest.csv"
+          echo "TXT_BEFORE=$(ls "$TRANSCRIPTS_DIR/txt" | wc -l)" >> "$GITHUB_ENV"
+
+      - name: List every committee's transcripts
+        run: |
+          this=$(date -u +%Y)
+          export TRANSCRIPTS_REFRESH_YEARS="$this $((this - 1))"
+          python collect/transcripts_enumerate.py $(seq 2000 "$this") | tail -25
+
+      - name: Download and convert new transcripts
+        run: python collect/committee_votes.py fetch | tail -3
+
+      - name: Parse every transcript
+        run: python collect/committee_votes.py parse
+
+      - name: Floor check
+        run: |
+          rows=$(( $(wc -l < data/processed/committee_hearings.csv) - 1 ))
+          echo "committee_hearings.csv has $rows data rows"
+          if [ "$rows" -lt 3500 ]; then
+            echo "::error::committee_hearings.csv has only $rows rows (floor: 3500), refusing to publish"
+            exit 1
+          fi
+
+      - name: Publish, if anything changed
+        run: |
+          scripts/publish.sh committee "Committee transcripts refresh $(date -u +%Y-%m-%d)" \
+            data/processed/committee_hearings.csv data/processed/committee_votes.csv \
+            data/committee_transcripts_manifest.csv data/committee_transcripts_first_seen.csv
+
+      - name: Archive the transcript text, if any arrived
+        if: env.DRY_RUN != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          after=$(ls "$TRANSCRIPTS_DIR/txt" | wc -l)
+          echo "transcript texts: $TXT_BEFORE before, $after after"
+          [ "$after" -gt "$TXT_BEFORE" ] || { echo "No new transcripts; keeping the last release."; exit 0; }
+          tag="committee-transcripts-$(date -u +%Y-%m-%dT%H%MZ)"
+          tar czf "$RUNNER_TEMP/committee-transcripts-cache.tar.gz" -C "$TRANSCRIPTS_DIR" txt tr_cache
+          gh release create "$tag" "$RUNNER_TEMP/committee-transcripts-cache.tar.gz" \
+            --title "$tag" --notes "Text of $after committee hearing transcripts (pdftotext -layout) and the per-(committee, year) listing cache, restored by the next weekly run. Not a data release: the records are on main."

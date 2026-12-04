@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Commit this run's outputs on top of the latest main, rebuild events.csv there, update the records, check, push.
 #
-# usage: scripts/publish.sh <watch|record> "<commit message>" <path>...
+# usage: scripts/publish.sh <watch|record|committee> "<commit message>" <path>...
 #
 # Three workflows publish, and all three change data/processed/events.csv: the hourly agenda watch (kind
 # "watch": meetings, agenda items, watch_log) and the weekly harvest and daily pending refresh (kind "record":
-# everything else). A rebase would conflict on events.csv whenever two of them overlap. So each attempt starts
+# everything else), plus the weekly committee-transcript refresh (kind "committee": the committee_* files only).
+# A rebase would conflict on events.csv whenever two of them overlap. So each attempt starts
 # from the latest main instead:
 #
 #   1. reset HEAD and the index to origin/main, keeping this run's outputs in the working tree;
@@ -27,10 +28,15 @@ msg=${2:?commit message}
 shift 2
 [ "$#" -gt 0 ] || { echo "publish.sh: no paths to publish" >&2; exit 2; }
 
+# A record run publishes all of data/processed, so the committee run's two files are foreign to it too: without
+# them here, a harvest that started before a committee refresh would publish its stale copies over it.
+committee_files=(data/processed/committee_hearings.csv data/processed/committee_votes.csv)
 case "$kind" in
-  watch)  foreign=(data/processed/actions.csv) ;;
-  record) foreign=(data/watch_log.csv data/processed/meetings.csv data/processed/agenda_items.csv) ;;
-  *) echo "publish.sh: kind must be watch or record, got $kind" >&2; exit 2 ;;
+  watch)     foreign=(data/processed/actions.csv) ;;
+  record)    foreign=(data/watch_log.csv data/processed/meetings.csv data/processed/agenda_items.csv "${committee_files[@]}") ;;
+  # Set per attempt below: every feed file on main except the ones this run publishes.
+  committee) foreign=() ;;
+  *) echo "publish.sh: kind must be watch, record or committee, got $kind" >&2; exit 2 ;;
 esac
 
 git config user.name "cpuf-publish-bot"
@@ -41,6 +47,11 @@ work=${RUNNER_TEMP:-/tmp}
 for attempt in 1 2 3 4 5; do
   git fetch -q origin main
   git reset -q origin/main
+  if [ "$kind" = committee ]; then
+    # The records are built from the whole working tree (import_legistar.py reads data/ and export/), and this
+    # run's checkout of everything but its own files may be older than main by now. Take all of it from main.
+    mapfile -t foreign < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
+  fi
   for f in "${foreign[@]}" data/processed/events.csv; do
     if git cat-file -e "origin/main:$f" 2>/dev/null; then
       git checkout origin/main -- "$f"
