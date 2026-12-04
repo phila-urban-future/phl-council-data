@@ -392,13 +392,18 @@ def seed_pending_remap(con) -> int:
     today's. That step only ever inserts TODAY's snapshot — a fresh checkout
     with no sqlite would otherwise silently drop every past snapshot_date from
     data/processed/pending_remap.csv the next time it's exported. Schema comes
-    from pending_schema.DDL, same reasoning as seed_pending_bill_status."""
+    from pending_schema.DDL, same reasoning as seed_pending_bill_status.
+
+    area_sqft is re-measured from the stored geometry rather than read back:
+    rows written before 2026-12-04 hold the layer's Web Mercator Shape__Area
+    (~6.3x too small), and this way they correct themselves on the next export."""
     import pending_schema as R
     return _seed_from_csv(
         con, "pending_remap.csv", R.DDL,
         "INSERT OR IGNORE INTO pending_remap VALUES (?,?,?,?,?,?,?,?)",
         lambda row: (row["snapshot_date"], row["bill_number"], row["objectid"],
-                     row["long_code"], row["zoninggroup"], row["area_sqft"] or None,
+                     row["long_code"], row["zoninggroup"],
+                     R.polygon_sqft(row["geometry"]) or row["area_sqft"] or None,
                      row["bill_url"], row["geometry"]))
 
 

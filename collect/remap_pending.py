@@ -77,6 +77,7 @@ def main(today=None):
     # the raw remap_pending/*.geojson for those dates is still sitting right
     # here in git. See build_db.py's seed_pending_* for why.
     import build_db as B
+    from pending_schema import polygon_sqft
     B.seed_pending_bill_status(con)
     B.seed_pending_remap(con)
 
@@ -87,7 +88,7 @@ def main(today=None):
         if not bill or bill == "N/A":
             continue                      # flagged pending with no bill named
         rows.append((today, bill, p.get("objectid"), p.get("long_code"),
-                     p.get("zoninggroup"), p.get("Shape__Area"),
+                     p.get("zoninggroup"), polygon_sqft(f.get("geometry")),
                      p.get("pendingbillurl"), json.dumps(f.get("geometry"))))
         bills.setdefault(bill, {"n": 0, "url": p.get("pendingbillurl")})
         bills[bill]["n"] += 1
