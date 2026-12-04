@@ -5,11 +5,11 @@
  "bill_url": "https://phila.legistar.com/LegislationDetail.aspx?ID=8216713&GUID=C642E343-3898-4CA0-97CB-A474A5E537B0&Options=ID|Text|&Search=260711",
  "pending_flag": "set",
  "flag_first_seen": "2026-11-02",
- "flag_last_seen": "2026-11-23",
+ "flag_last_seen": "2026-11-30",
  "flag_cleared_date": null,
- "before_state_snapshot": "2026-11-23",
+ "before_state_snapshot": "2026-11-30",
  "polygon_count": 13,
- "snapshots_seen": 5,
+ "snapshots_seen": 6,
  "source": {
   "layer": "Zoning_BaseDistricts (City of Philadelphia, ArcGIS feature service)",
   "note": "Polygons the City flagged pending for this bill, snapshotted weekly by CPUF. long_code is the district BEFORE the bill. The proposed districts are not in this data."
@@ -21,7 +21,7 @@
     "file_number": "260711",
     "city_flag": "260711",
     "objectid": 221,
-    "snapshot_date": "2026-11-23",
+    "snapshot_date": "2026-11-30",
     "long_code": "RSA-5",
     "zoninggroup": "Residential/Multi-Family/Residential Mixed-Use",
     "area_sqft": 15654.32
@@ -152,7 +152,7 @@
     "file_number": "260711",
     "city_flag": "260711",
     "objectid": 222,
-    "snapshot_date": "2026-11-23",
+    "snapshot_date": "2026-11-30",
     "long_code": "RSA-5",
     "zoninggroup": "Residential/Multi-Family/Residential Mixed-Use",
     "area_sqft": 28399.97
@@ -351,7 +351,7 @@
     "file_number": "260711",
     "city_flag": "260711",
     "objectid": 223,
-    "snapshot_date": "2026-11-23",
+    "snapshot_date": "2026-11-30",
     "long_code": "RSA-5",
     "zoninggroup": "Residential/Multi-Family/Residential Mixed-Use",
     "area_sqft": 167778.04
@@ -581,8 +581,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 8090,
-    "snapshot_date": "2026-11-23",
+    "objectid": 8094,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-3",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 16938.37
@@ -684,8 +684,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 8224,
-    "snapshot_date": "2026-11-23",
+    "objectid": 8228,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-2",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 53053.48
@@ -931,8 +931,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12019,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12021,
+    "snapshot_date": "2026-11-30",
     "long_code": "SP-PO-A",
     "zoninggroup": "Special Purpose",
     "area_sqft": 115554.07
@@ -1078,8 +1078,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12020,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12022,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-2",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 8700.05
@@ -1157,8 +1157,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12021,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12023,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-2",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 23207.29
@@ -1292,8 +1292,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12022,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12024,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-2",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 11065.08
@@ -1363,8 +1363,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12071,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12073,
+    "snapshot_date": "2026-11-30",
     "long_code": "RSA-5",
     "zoninggroup": "Residential/Multi-Family/Residential Mixed-Use",
     "area_sqft": 19250.68
@@ -1542,8 +1542,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12072,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12074,
+    "snapshot_date": "2026-11-30",
     "long_code": "CMX-2",
     "zoninggroup": "Commercial/Commercial Mixed-Use",
     "area_sqft": 44743.61
@@ -1753,8 +1753,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12084,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12086,
+    "snapshot_date": "2026-11-30",
     "long_code": "SP-PO-A",
     "zoninggroup": "Special Purpose",
     "area_sqft": 51886.3
@@ -1964,8 +1964,8 @@
    "properties": {
     "file_number": "260711",
     "city_flag": "260711",
-    "objectid": 12085,
-    "snapshot_date": "2026-11-23",
+    "objectid": 12087,
+    "snapshot_date": "2026-11-30",
     "long_code": "SP-PO-A",
     "zoninggroup": "Special Purpose",
     "area_sqft": 20822.9

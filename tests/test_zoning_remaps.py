@@ -157,6 +157,28 @@ class Build(Base):
         self.refused("refusing to drop")
         self.assertTrue(os.path.exists(os.path.join(self.out, "260001.geojson")))
 
+    def test_a_published_bill_reissued_as_an_amendment_is_renamed_not_refused(self):
+        self.inputs([prow("260462", "2026-11-16", 3)], [srow("260462", "2026-11-09", "2026-11-16")], ["260462"])
+        self.build()
+        shutil.rmtree(self.bills)  # bills/ now has the re-issued record only
+        self.inputs([prow("260462", "2026-11-16", 3)], [srow("260462", "2026-11-09", "2026-11-16")], ["260462-A"])
+        self.build()
+        self.assertFalse(os.path.exists(os.path.join(self.out, "260462.geojson")))
+        d = self.doc("260462-A.geojson")
+        self.assertEqual((d["file_number"], d["city_flag"]), ("260462-A", "260462"))
+        snap = self.doc("snapshots/2026-11-16.geojson")
+        self.assertEqual({f["properties"]["file_number"] for f in snap["features"]}, {"260462-A"})
+        self.assertEqual(self.problems(), [])
+
+    def test_an_unrelated_published_bill_still_blocks_a_rename(self):
+        self.inputs([prow("260462", "2026-11-16", 3), prow("260001", "2026-11-16", 4)],
+                    [srow("260462", "2026-11-09", "2026-11-16"), srow("260001", "2026-11-09", "2026-11-16")],
+                    ["260462", "260001"])
+        self.build()
+        self.inputs([prow("260462", "2026-11-16", 3)], [srow("260462", "2026-11-09", "2026-11-16")], ["260462-A"])
+        self.refused("260001: published before but missing")
+        self.assertTrue(os.path.exists(os.path.join(self.out, "260462.geojson")))
+
     def test_the_build_is_byte_for_byte_repeatable(self):
         self.basic()
         self.build()
