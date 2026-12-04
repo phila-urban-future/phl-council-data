@@ -1,6 +1,6 @@
 committee = "Committee on Rules"
 file_created = "2026-05-07"
-file_number = "260462"
+file_number = "260462-A"
 file_year = "2026"
 index_terms = ["Zoning Maps"]
 outcome = "pending"
@@ -13,44 +13,49 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+body = "CITY COUNCIL"
+date = "2026-11-19"
+seq = 0
+
+[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37745390&GUID=C1BDCC49-5FCF-4D5E-BF83-8921E9700BFC"
-seq = 0
+seq = 1
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822429&GUID=CEDC2107-A8C9-4FA8-8992-F6A05EACAED5"
-seq = 1
+seq = 2
 
 [[actions]]
 action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-01"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37822430&GUID=1513D458-5F8E-47D9-AA9D-CC82FB43CC89"
-seq = 2
+seq = 3
 
 [[actions]]
 action = "AMENDED"
 body = "Committee on Rules"
 date = "2026-09-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37577128&GUID=9FBA8696-45A6-43FD-A814-824752305BA1"
-seq = 3
+seq = 4
 
 [[actions]]
 action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Rules"
 date = "2026-09-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37793699&GUID=BA4EB7BA-A822-414D-8B4D-E7A7E5477348"
-seq = 4
+seq = 5
 
 [[actions]]
 body = "CITY COUNCIL"
 date = "2026-05-07"
-seq = 5
+seq = 6
 
 [[code_sections]]
 section_ref = "14-500 - Industrial Districts, 14-529 - /VDO Fifth District Overlay District"

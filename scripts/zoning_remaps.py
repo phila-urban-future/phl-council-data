@@ -20,7 +20,7 @@ Two traps this script exists to avoid:
 
 * The City flags a bill by the number it used, which can be the base number (260344) after the bill was
   re-issued as an amendment (260344-A). file_number is always the Legistar record in bills/; city_flag
-  keeps what the City wrote.
+  keeps what the City wrote. A bill already published under the base number moves to the new one.
 * "The flag cleared" is not "the bill passed". It can lag a passage by weeks, and a bill can also die or be
   amended. The data says only that the flag is set or cleared; the outcome is in the bill's record.
 
@@ -177,8 +177,11 @@ def build(processed: str, out: str = OUT, legislation: str | None = None) -> lis
     mapping, more = resolve_file_numbers(set(status), known)
     problems += more
     published = {os.path.basename(p)[:-len(".geojson")] for p in glob.glob(os.path.join(out, "*.geojson"))}
+    # A bill published under the City's label that Legistar has since re-issued (260462 -> 260462-A) moves to
+    # its new file number. That is a rename, not a drop: the same City flag, the same polygons.
+    renamed = {city: fn for city, fn in mapping.items() if city != fn and city in published}
     problems += [f"{b}: published before but missing from this input; refusing to drop it"
-                 for b in sorted(published - set(mapping.values()))]
+                 for b in sorted(published - set(mapping.values()) - set(renamed))]
     if problems:
         raise SystemExit("zoning_remaps build refused:\n  " + "\n  ".join(problems))
 
@@ -213,6 +216,9 @@ def build(processed: str, out: str = OUT, legislation: str | None = None) -> lis
         w = csv.DictWriter(fh, fieldnames=INDEX_COLS)
         w.writeheader()
         w.writerows(index)
+    for city, fn in sorted(renamed.items()):
+        os.remove(os.path.join(out, f"{city}.geojson"))
+        print(f"{city}: re-issued as {fn}; renamed {city}.geojson -> {fn}.geojson")
     return index
 
 
