@@ -101,17 +101,17 @@ date = "2026-05-04"
 seq = 14
 
 [[actions]]
-action = "RECESSED"
-body = "Committee of the Whole"
-date = "2026-04-29"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36641913&GUID=3DE85610-522F-410D-9BF6-110C11C5AACD"
-seq = 15
-
-[[actions]]
 action = "HEARING HELD"
 body = "Committee of the Whole"
 date = "2026-04-29"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36522903&GUID=40587351-FB25-46FE-B418-D1BE72578F79"
+seq = 15
+
+[[actions]]
+action = "RECESSED"
+body = "Committee of the Whole"
+date = "2026-04-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36641913&GUID=3DE85610-522F-410D-9BF6-110C11C5AACD"
 seq = 16
 
 [[actions]]

@@ -14,23 +14,33 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062815&GUID=821D3900-6415-4338-A4CB-AB2B3AB2A903"
+result = "Pass"
 seq = 0
+tally = "17:0"
 
 [[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019387&GUID=EF90C25A-1C60-4262-9A99-6AD4E388325A"
 seq = 1
 
 [[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026943&GUID=997E77AE-A533-4F4D-99F9-F1E978CE7859"
 seq = 2
 
 [[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026944&GUID=5B41DCEF-B309-444C-9B85-14CEACB7EA91"
 seq = 3
 
 [[actions]]

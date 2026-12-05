@@ -14,28 +14,40 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141513&GUID=F9F2DBC5-9BD5-4B87-A002-C7B180AF42D0"
+result = "Pass"
 seq = 0
+tally = "15:0"
 
 [[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38105991&GUID=E2493928-8DA6-48F0-845C-257124C71506"
 seq = 1
 
 [[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140635&GUID=71D8EA59-CEC3-42EE-A4D2-849544A71707"
 seq = 2
 
 [[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140636&GUID=3195A2A3-17FB-44DF-B62C-B0D1D14A7A97"
 seq = 3
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 body = "Committee on Streets and Services"
 date = "2026-11-09"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38045710&GUID=F72CFBE3-89A3-4ADA-A738-8A5D02B8BDA2"
 seq = 4
 
 [[actions]]
@@ -44,6 +56,49 @@ body = "CITY COUNCIL"
 date = "2026-09-24"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37739440&GUID=54765106-0BD0-463E-8422-8746F463EE5E"
 seq = 5
+
+[[roll_calls]]
+date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141513&GUID=F9F2DBC5-9BD5-4B87-A002-C7B180AF42D0"
+tally = "15:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+squilla = "Councilmember Squilla"
+thomas = "Councilmember Thomas"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Absent"
+o_neill = "Absent"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Gauthier"

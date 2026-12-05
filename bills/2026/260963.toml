@@ -3,9 +3,9 @@ file_created = "2026-11-12"
 file_number = "260963"
 file_year = "2026"
 index_terms = ["ZONING AND PLANNING", "Zoning Maps"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "phillips"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "To amend the Philadelphia Zoning Maps by changing the zoning designations of certain areas of land located within an area bounded by Thouron Avenue, Mohican Street, Rugby Street, and Washington Lane."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8317915&GUID=7950FF5B-82FB-44B0-B4A5-2DF0F941299A&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132996&GUID=862D2D7C-A73B-41FA-996A-621143078B2F"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140575&GUID=F2CCBFA1-86D4-456D-8375-868DC0E84422"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

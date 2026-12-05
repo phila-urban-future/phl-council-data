@@ -14,23 +14,33 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062809&GUID=654BB044-C557-4342-B0D9-0D4E1809D2DC"
+result = "Pass"
 seq = 0
+tally = "17:0"
 
 [[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019392&GUID=AC5CD633-0CF3-40D3-B623-A1BE2BA77CE4"
 seq = 1
 
 [[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026953&GUID=D94A667A-D14A-4132-8B07-134A6957B59C"
 seq = 2
 
 [[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026954&GUID=1C6D756F-B6A4-4150-A47F-A923E58648EE"
 seq = 3
 
 [[actions]]
@@ -49,6 +59,49 @@ seq = 5
 section_ref = "21-3800 - SOUND AMPLIFICATION DEVICES ON PUBLIC BODIES OF WATER"
 src = "legistar"
 title_num = "21"
+
+[[roll_calls]]
+date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062809&GUID=654BB044-C557-4342-B0D9-0D4E1809D2DC"
+tally = "17:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+squilla = "Councilmember Squilla"
+thomas = "Councilmember Thomas"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Driscoll"

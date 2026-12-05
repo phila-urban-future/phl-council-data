@@ -1,0 +1,48 @@
+committee = "CITY COUNCIL"
+file_created = "2026-12-03"
+file_number = "261051"
+file_year = "2026"
+index_terms = ["DUMPING"]
+outcome = "pending"
+prime_sponsor = "gauthier"
+status = "IN COUNCIL"
+title = "Amending Section 10-700 of The Philadelphia Code, entitled “Penalties,” to include costs incurred by a registered community organization or similar community organization for cleanup where a violation has occurred, all under certain terms and conditions."
+type = "Bill"
+url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8337956&GUID=BA9E6223-CD04-444E-93BE-A4BB43582D5F&Options=Advanced&Search="
+work_kind = "code_amendment"
+year = 2026
+
+[[code_sections]]
+section_ref = "10-700 - Refuse and Littering"
+src = "legistar"
+title_num = "10"
+
+[[sponsors]]
+legistar_name = "Councilmember Gauthier"
+member_id = "gauthier"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+legistar_name = "Councilmember Lozada"
+member_id = "lozada"
+role = "co"
+seq = 1
+
+[[sponsors]]
+legistar_name = "Councilmember Brooks"
+member_id = "brooks"
+role = "co"
+seq = 2
+
+[[sponsors]]
+legistar_name = "Councilmember O'Rourke"
+member_id = "o_rourke"
+role = "co"
+seq = 3
+
+[[sponsors]]
+legistar_name = "Councilmember Driscoll"
+member_id = "driscoll"
+role = "co"
+seq = 4

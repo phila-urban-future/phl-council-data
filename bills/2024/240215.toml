@@ -30,24 +30,24 @@ seq = 1
 tally = "16:0"
 
 [[actions]]
-action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
-body = "CITY COUNCIL"
-date = "2024-05-02"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31314816&GUID=E0DA0CB8-A82C-4EA8-ADEE-CB812DF4A861"
-seq = 2
-
-[[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2024-05-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30402841&GUID=217C5F23-219D-48AE-BB0C-CE7C0AF28DDB"
-seq = 3
+seq = 2
 
 [[actions]]
 action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2024-05-02"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30403172&GUID=43AF5945-E3E8-41D7-A116-AB8BFA7BE917"
+seq = 3
+
+[[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
+body = "CITY COUNCIL"
+date = "2024-05-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=31314816&GUID=E0DA0CB8-A82C-4EA8-ADEE-CB812DF4A861"
 seq = 4
 
 [[actions]]

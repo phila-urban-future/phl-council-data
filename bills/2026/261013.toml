@@ -1,10 +1,10 @@
-committee = "CITY COUNCIL"
+committee = "Committee on Licenses and Inspections"
 file_created = "2026-11-19"
 file_number = "261013"
 file_year = "2026"
-outcome = "pending"
+outcome = "in-or-held-committee"
 prime_sponsor = "gilmore_richardson"
-status = "IN COUNCIL"
+status = "IN COMMITTEE"
 title = "Amending Section 1-112 of The Philadelphia Code, entitled “Notices of Violation,” to revise the remittance amount for, the required information on, and available the methods of service for notices, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326154&GUID=891175E4-E05F-4EC1-A51E-FE57B9D0BF4A&Options=Advanced&Search="
@@ -12,8 +12,10 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179698&GUID=C387777C-05A5-4EDE-9693-D0134D22029E"
 seq = 0
 
 [[code_sections]]

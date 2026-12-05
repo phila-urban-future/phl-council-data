@@ -3,9 +3,9 @@ file_created = "2026-11-12"
 file_number = "260966"
 file_year = "2026"
 index_terms = ["BONDS", "WATER AND SEWER"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Constituting the Twenty-Ninth Supplemental Ordinance to the Restated General Water and Wastewater Revenue Bond Ordinance of 1989, as supplemented; authorizing the Bond Committee to issue and sell one or more series or subseries of tax-exempt or taxable water and wastewater revenue bonds and revenue refunding bonds; authorizing agreements to provide credit enhancement or payment or liquidity sources (or any combination of the foregoing) for such Bonds; providing that such Bonds shall bear interest at fixed or variable rates; determining the sufficiency of pledged Project Revenues; authorizing t"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8318993&GUID=4442AAF7-FBF1-432D-B61B-CCA3CA2A4476&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178647&GUID=FDC8B070-03D9-4C71-8FB3-6D51E59E4852"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140578&GUID=59D91694-69B8-4F62-BDA9-2EC2A23D1A87"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261029"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["LAND BANK"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "gauthier"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Authorizing the Philadelphia Land Bank to dispose of 1716 N 42nd St; 4145, 4163, 4187, 4189, 4245, and 4273 Leidy Ave located in the 3rd Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326257&GUID=CB38E80B-E36B-47A7-AB5F-85BF92A58F5A&Options=Advanced&Search="
@@ -14,8 +15,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-19"
+date = "2026-12-03"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179714&GUID=6BD68C38-2B86-4CA7-8CFF-D1F3643A71E2"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 16 (inferred from title)"

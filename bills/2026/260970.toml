@@ -5,7 +5,7 @@ file_year = "2026"
 index_terms = ["ZONING AND PLANNING", "Zoning Maps"]
 outcome = "in-or-held-committee"
 prime_sponsor = "jones"
-status = "IN COMMITTEE"
+status = "HELD IN COMMITTEE"
 title = "Amending the Philadelphia Zoning Maps by changing the zoning designation of certain areas of land located within an area bounded by Parkside Avenue, 49th Street, Jefferson Street, and 48th Street (extended)."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8319060&GUID=82A09FAE-EE9E-4F1C-B558-5F5CF34AC3F0&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "zoning_map"
 year = 2026
 
 [[actions]]
+action = "RECESSED"
+body = "Committee on Rules"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132997&GUID=E802BC39-9E41-434B-BD07-0E6D5B2AE2A5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140582&GUID=E08FCD70-B59D-45E9-8E92-39A51FB9349A"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 14 (inferred from title)"

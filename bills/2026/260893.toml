@@ -2,9 +2,9 @@ committee = "Committee on Public Property and Public Works"
 file_created = "2026-10-22"
 file_number = "260893"
 file_year = "2026"
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "driscoll"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City, to acquire fee simple title or a lesser interest, by purchase, dedication, donation, condemnation, agreement in lieu of condemnation or otherwise, in certain parcels of land along the Delaware River in the Tacony-Holmesburg area, together with all improvements thereon and all associated easements and appurtenances for public recreational purposes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296987&GUID=550B068D-1F0D-4978-859F-DF177FCF0071&Options=Advanced&Search="
@@ -12,11 +12,18 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Property and Public Works"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178180&GUID=F57EDDC2-80DE-405B-8F01-D2B5BB73465D"
+seq = 0
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999505&GUID=7D94C38D-043E-4A79-9B7A-9598C6E76A18"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Driscoll"

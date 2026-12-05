@@ -13,18 +13,25 @@ work_kind = "hearing_authorization"
 year = 2026
 
 [[actions]]
+action = "RECESSED"
 body = "Committee of the Whole"
 date = "2026-11-20"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38143917&GUID=AE7E5E99-01F1-4952-B264-8C2481CD6CB1"
 seq = 0
 
 [[actions]]
+action = "ADOPTED & REFERRED"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38130657&GUID=2DB3955D-74D0-4584-B642-44EE01632FBD"
+result = "Pass"
 seq = 1
 
 [[actions]]
+action = "Introduced and Ordered Placed on This Week's Final Passage Calendar"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140607&GUID=404F07BF-5E8D-463A-9D82-BD1B5452553C"
 seq = 2
 
 [[sponsors]]

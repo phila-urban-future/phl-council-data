@@ -3,9 +3,9 @@ file_created = "2026-11-12"
 file_number = "260967"
 file_year = "2026"
 index_terms = ["BONDS"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Ordinance (Bill No. 190935) of the Council of The City of Philadelphia, approved by the Mayor on December 18, 2019, as previously amended, to authorize the refunding of additional series of outstanding general obligation bonds; authorizing the purchase by The City of Philadelphia, from time to time, of additional series of its outstanding general obligation debt; further amending said Ordinance (Bill No. 190935), as previously amended, to authorize the payment by The City of Philadelphia from proceeds of general obligation refunding bonds of any required settlement payments and relate"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8318994&GUID=45131DFF-CB66-47D6-95F7-349328CCDD65&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178648&GUID=E75344A7-B466-4875-9974-9118BFF38BD5"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-12"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38140579&GUID=811173AF-A118-4A1F-8F74-626DDE7B6E67"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Council President Johnson"

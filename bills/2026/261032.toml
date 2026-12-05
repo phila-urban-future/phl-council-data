@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261032"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["LAND BANK"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "young"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Authorizing the Commissioner of Public Property to execute and deliver to the Philadelphia Redevelopment Authority deeds conveying fee simple title to 1118 N. 4th Street in the 5th Councilmanic District of the City of Philadelphia and further authorizing the Philadelphia Redevelopment Authority to transfer to the Philadelphia Land Bank fee simple title to such properties pursuant to Section 16-405 of The Philadelphia Code."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326273&GUID=8DC5E31D-EC0D-4161-B3FB-141E93AB6147&Options=Advanced&Search="
@@ -14,8 +15,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-19"
+date = "2026-12-03"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179717&GUID=36128AEF-E4A8-4491-B2FE-5F0322B3F7E0"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 16 (inferred from title)"

@@ -3,9 +3,9 @@ file_created = "2026-10-29"
 file_number = "260927"
 file_year = "2026"
 index_terms = ["TAXES"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "harrity"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes and Collections,” by adding a new Chapter 19-4800, entitled “Automated Services Displacement Tax,” to impose a tax upon certain services performed within the City of Philadelphia by automated devices in place of services formerly performed by human beings, including delivery services and transportation services; all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303627&GUID=B0FEBA85-6985-4707-B3E8-6A75A0490F75&Options=Advanced&Search="
@@ -13,9 +13,25 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178652&GUID=07538A1D-831B-45F9-8E6C-DF1D0047F23B"
+seq = 0
+
+[[actions]]
+action = "AMENDED"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38232070&GUID=19CB2A1B-8C5A-4CE1-9B75-11ABD266A37C"
+seq = 1
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030590&GUID=F4A37416-9CE3-4437-B97C-4165C0C999CD"
+seq = 2
 
 [[code_sections]]
 section_ref = "Title 19 - FINANCE, TAXES AND COLLECTIONS"

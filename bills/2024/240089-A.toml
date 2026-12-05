@@ -30,17 +30,17 @@ seq = 1
 tally = "17:0"
 
 [[actions]]
-action = "AMENDED"
-body = "CITY COUNCIL"
-date = "2024-03-14"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30057587&GUID=E0EE2FEA-A1BB-421E-BDCD-25B9509216DF"
-seq = 2
-
-[[actions]]
 action = "READ"
 body = "CITY COUNCIL"
 date = "2024-03-14"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=29982589&GUID=B2A231D9-E793-4469-8013-15B0510D0DF4"
+seq = 2
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2024-03-14"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=30057587&GUID=E0EE2FEA-A1BB-421E-BDCD-25B9509216DF"
 seq = 3
 
 [[actions]]

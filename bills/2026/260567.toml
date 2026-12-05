@@ -21,9 +21,13 @@ history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38142248&GUID=45
 seq = 0
 
 [[actions]]
+action = "READ AND PASSED"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38001802&GUID=D4E2A8D3-C112-4849-B84A-1F5EF0A28C3B"
+result = "Pass"
 seq = 1
+tally = "17:0"
 
 [[actions]]
 action = "SUSPEND THE RULES OF THE COUNCIL"
@@ -59,6 +63,49 @@ body = "CITY COUNCIL"
 date = "2026-05-28"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=36870346&GUID=403E4469-3302-4242-A380-B33169D0B56C"
 seq = 6
+
+[[roll_calls]]
+date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38001802&GUID=D4E2A8D3-C112-4849-B84A-1F5EF0A28C3B"
+tally = "17:0"
+
+[roll_calls.legistar_names]
+ahmad = "Councilmember Ahmad"
+bass = "Councilmember Bass"
+brooks = "Councilmember Brooks"
+driscoll = "Councilmember Driscoll"
+gauthier = "Councilmember Gauthier"
+gilmore_richardson = "Councilmember Gilmore Richardson"
+harrity = "Councilmember Harrity"
+johnson_kenyatta = "Council President Johnson"
+jones = "Councilmember Jones"
+landau = "Councilmember Landau"
+lozada = "Councilmember Lozada"
+o_neill = "Councilmember O'Neill"
+o_rourke = "Councilmember O'Rourke"
+phillips = "Councilmember Phillips"
+squilla = "Councilmember Squilla"
+thomas = "Councilmember Thomas"
+young = "Councilmember Young"
+
+[roll_calls.votes]
+ahmad = "Ayes"
+bass = "Ayes"
+brooks = "Ayes"
+driscoll = "Ayes"
+gauthier = "Ayes"
+gilmore_richardson = "Ayes"
+harrity = "Ayes"
+johnson_kenyatta = "Ayes"
+jones = "Ayes"
+landau = "Ayes"
+lozada = "Ayes"
+o_neill = "Ayes"
+o_rourke = "Ayes"
+phillips = "Ayes"
+squilla = "Ayes"
+thomas = "Ayes"
+young = "Ayes"
 
 [[sponsors]]
 legistar_name = "Councilmember Squilla"

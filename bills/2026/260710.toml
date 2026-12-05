@@ -13,23 +13,33 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "Passed on Consent"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38062813&GUID=95368E76-E47A-4C0A-9457-B7A7DC57F473"
+result = "Pass"
 seq = 0
+tally = "17:0"
 
 [[actions]]
+action = "SUSPEND THE RULES OF THE COUNCIL"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38019385&GUID=ACA1DC27-BDF3-46CE-9578-E4469E29A407"
 seq = 1
 
 [[actions]]
+action = "ORDERED PLACED ON THIS DAY`S FIRST READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026939&GUID=59069508-6FAD-4B2A-AC1B-AD7AF7B563F0"
 seq = 2
 
 [[actions]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 body = "CITY COUNCIL"
 date = "2026-10-29"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38026940&GUID=86F5B914-CF66-44DC-A507-4D6EB71175F9"
 seq = 3
 
 [[actions]]

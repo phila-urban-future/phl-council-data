@@ -13,17 +13,17 @@ work_kind = "code_amendment"
 year = 2019
 
 [[actions]]
-action = "AMENDED"
-body = "CITY COUNCIL"
-date = "2019-06-13"
-history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983445&GUID=D6E28832-F8EE-49A4-A91F-78BF7F8ED0A2"
-seq = 0
-
-[[actions]]
 action = "READ"
 body = "CITY COUNCIL"
 date = "2019-06-13"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17935432&GUID=2E76A96B-4460-4445-A16D-56CF95900503"
+seq = 0
+
+[[actions]]
+action = "AMENDED"
+body = "CITY COUNCIL"
+date = "2019-06-13"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=17983445&GUID=D6E28832-F8EE-49A4-A91F-78BF7F8ED0A2"
 seq = 1
 
 [[actions]]

@@ -3,9 +3,9 @@ file_created = "2026-10-29"
 file_number = "260926"
 file_year = "2026"
 index_terms = ["LEASE AGREEMENT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "young"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into an amendment to a sublease agreement with the Philadelphia Municipal Authority, for use by the City of a portion of the premises located at 1600-26 John F Kennedy Boulevard, Philadelphia, Pennsylvania, under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303617&GUID=FF92879B-00D7-4184-981A-4713FD8A5E5F&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Property and Public Works"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178183&GUID=F1C68E03-5B4A-42E5-B0FD-5750D9EA6F18"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030589&GUID=A6C8553E-4C82-4F37-A58C-6AE827219F5C"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Young"

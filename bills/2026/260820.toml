@@ -14,18 +14,25 @@ work_kind = "appointment"
 year = 2026
 
 [[actions]]
+action = "ADOPTED"
 body = "CITY COUNCIL"
 date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38141508&GUID=F1CEBE58-1851-4D45-B5CC-7465D3B6F519"
+result = "Pass"
 seq = 0
 
 [[actions]]
+action = "FAVORABLY RECOMMENDED; CONSIDERATION AT NEXT STATED COUNCIL MEETING"
 body = "CITY COUNCIL"
 date = "2026-11-12"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38103770&GUID=55292DAA-ED97-4449-B1C8-44F7C711D73B"
 seq = 1
 
 [[actions]]
+action = "REPORTED FAVORABLY"
 body = "Committee of the Whole"
 date = "2026-11-10"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38046429&GUID=C333EBD1-FF8E-46BA-A991-050A579CB5BC"
 seq = 2
 
 [[actions]]

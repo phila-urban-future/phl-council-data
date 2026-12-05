@@ -3,9 +3,9 @@ file_created = "2026-10-29"
 file_number = "260921"
 file_year = "2026"
 index_terms = ["OVERLAY ZONING DISTRICT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "phillips"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Zoning Districts” by amending Section 14-520, entitled “/NDO, Ninth District Overlay District,” by making technical changes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8303612&GUID=613DA591-29D0-4405-ABA8-0516CA21FA2D&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Rules"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38132994&GUID=883D4ED2-EED0-4D5F-845E-E6D4CBE39B63"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-29"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38030583&GUID=86B2FFF9-52DD-4865-AE50-3AB690FF0F54"
+seq = 1
 
 [[code_sections]]
 section_ref = "14-520 - /NDO, NINTH DISTRICT OVERLAY DISTRICT"

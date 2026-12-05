@@ -2,9 +2,9 @@ committee = "Committee on Finance"
 file_created = "2026-11-19"
 file_number = "261019"
 file_year = "2026"
-outcome = "in-or-held-committee"
+outcome = "died"
 prime_sponsor = "johnson_kenyatta"
-status = "IN COMMITTEE"
+status = "WITHDRAWN"
 title = "Amending Chapter 19-3400 of The Philadelphia Code, entitled “Excise Tax On Outdoor Advertising Transactions,” to expand the excise tax to apply to all forms of advertising purchased so that it may be seen, read or heard in Philadelphia, through any medium, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326181&GUID=6F501B6B-774B-4C34-BF37-99E0CF9A89CC&Options=Advanced&Search="
@@ -12,9 +12,18 @@ work_kind = "code_amendment"
 year = 2026
 
 [[actions]]
+action = "WITHDRAWN WHILE IN COMMITTEE"
+body = "Committee on Finance"
+date = "2026-12-02"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178651&GUID=263953C2-389B-4EDB-B13B-E019DD941B9B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-19"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179704&GUID=717A9735-EA9D-40C2-9362-728F14458B1F"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 19 (inferred from title)"

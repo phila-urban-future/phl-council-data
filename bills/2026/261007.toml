@@ -3,9 +3,9 @@ file_created = "2026-11-19"
 file_number = "261007"
 file_year = "2026"
 index_terms = ["LEASE AGREEMENT"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "lozada"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Amending Bill No. 250486 (approved June 13, 2025), entitled “Authorizing the Commissioner of Health and the Commissioner of Public Property, on behalf of the City of Philadelphia, to enter into agreements with the Philadelphia Authority for Industrial Development for the development of a mixed-use condominium and Health Center facility on premises located on Frankford Avenue in the vicinity of Pratt Street and Dyre Street; owned by FCDC Development Properties I LLC or an affiliated entity, and authorizing the Commissioner of Public Property to enter into a long-term lease or sublease agreement"
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8327412&GUID=7EE8B2F1-BA50-45EE-9035-F47A2632DA05&Options=Advanced&Search="
@@ -13,9 +13,18 @@ work_kind = "other_substantive"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Property and Public Works"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178188&GUID=48BC4248-0ED3-40CB-B683-61A727C9654B"
+seq = 0
+
+[[actions]]
+action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-11-19"
-seq = 0
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179692&GUID=DAC8AC49-6234-4C91-917A-99C5FA205BC3"
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Lozada"

@@ -2,10 +2,11 @@ committee = "CITY COUNCIL"
 file_created = "2026-11-19"
 file_number = "261033"
 file_year = "2026"
+final_action = "2026-12-03"
 index_terms = ["LAND BANK"]
-outcome = "pending"
+outcome = "passed"
 prime_sponsor = "young"
-status = "IN COUNCIL - FINAL PASSAGE"
+status = "ADOPTED"
 title = "Authorizing the Philadelphia Land Bank to dispose of 1333 N. 27th Street located in the 5th Councilmanic District in accordance with the terms of Chapter 16-700 of The Philadelphia Code."
 type = "Resolution"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8326274&GUID=DACA2B0D-1321-4EF3-8D8E-6019CEFF09D0&Options=Advanced&Search="
@@ -14,8 +15,15 @@ year = 2026
 
 [[actions]]
 body = "CITY COUNCIL"
-date = "2026-11-19"
+date = "2026-12-03"
 seq = 0
+
+[[actions]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
+body = "CITY COUNCIL"
+date = "2026-11-19"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38179718&GUID=FB18E71E-73B4-447B-AD63-AF552EA08C59"
+seq = 1
 
 [[code_sections]]
 section_ref = "Title 16 (inferred from title)"

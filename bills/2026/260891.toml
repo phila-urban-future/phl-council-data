@@ -3,9 +3,9 @@ file_created = "2026-10-22"
 file_number = "260891"
 file_year = "2026"
 index_terms = ["LAND ACQUISITION"]
-outcome = "in-or-held-committee"
+outcome = "other"
 prime_sponsor = "jones"
-status = "IN COMMITTEE"
+status = "REPORTED FAVORABLY, SUSPENSION"
 title = "Authorizing the Commissioner of Public Property, on behalf of the City, to acquire fee simple title or a lesser interest in real estate, by purchase, dedication, donation, condemnation, agreement in lieu of condemnation, or otherwise, in certain parcels of land along the Schuylkill River and the Wissahickon Creek, together with all improvements thereon and all associated easements and appurtenances, for public recreational purposes, all under certain terms and conditions."
 type = "Bill"
 url = "https://phila.legistar.com/LegislationDetail.aspx?ID=8296985&GUID=B30BCDE2-9F17-4F8B-9686-9B13ED57B8AD&Options=Advanced&Search="
@@ -13,11 +13,18 @@ work_kind = "contract"
 year = 2026
 
 [[actions]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
+body = "Committee on Public Property and Public Works"
+date = "2026-12-01"
+history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=38178179&GUID=68254356-8409-4809-993E-9DF89F6A8F54"
+seq = 0
+
+[[actions]]
 action = "Introduced and Referred"
 body = "CITY COUNCIL"
 date = "2026-10-22"
 history_url = "https://phila.legistar.com/HistoryDetail.aspx?ID=37999503&GUID=CC443BF2-42E8-4134-B98F-3C07D9FCEB1A"
-seq = 0
+seq = 1
 
 [[sponsors]]
 legistar_name = "Councilmember Jones"
