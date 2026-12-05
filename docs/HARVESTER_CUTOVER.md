@@ -1,5 +1,11 @@
 # Cutover: the scheduled harvest moves into this repository
 
+**Status (2026-12-05): switched.** The old repository's weekly harvest, daily pending refresh and agenda watch are
+disabled, and the schedules below are on here. Dry runs passed first: agenda watch (run 47423905067), weekly harvest
+(run 47464771364) and daily refresh (run 47433474294, which stopped only at the since-fixed `HELD` mapping). The
+daily refresh's first restore uses `harvest-2026-11-30-46523457882`, copied from the old repository (raw scrape only,
+no SQLite). Still to do: step 4 below (the IE project), and archiving the old repositories after a good week.
+
 The collection code (`collect/`), the build (`pipeline/`) and the records (`bills/`, `members/` and the rest) are
 all here. What is still elsewhere is the **schedule**: the weekly harvest, the daily pending refresh and the hourly
 agenda watch run from the private repository `jongeeting/phl_council_legistar`, and the published data here is a

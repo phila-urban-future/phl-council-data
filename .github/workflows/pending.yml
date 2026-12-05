@@ -1,8 +1,8 @@
 name: Daily pending refresh
 
-# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
-# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
-# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+# LIVE since the cutover on 2026-12-05 (docs/HARVESTER_CUTOVER.md): scheduled runs publish. The same job in
+# jongeeting/phl_council_legistar is disabled; never re-enable it while this schedule is on, as two schedulers double
+# the load on Legistar. A hand-started run still does not push unless dry_run is set to false.
 #
 # Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
 # root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
@@ -15,11 +15,11 @@ name: Daily pending refresh
 # week. See pending_refresh.py for how the restored scrape is cleared.
 
 on:
-  # schedule:
+  schedule:
     # Tue-Fri 10:30 UTC (5:30-6:30am Philadelphia). Monday is the weekly harvest.
-  #   - cron: "30 10 * * 2-5"
+    - cron: "30 10 * * 2-5"
     # Thursday session night, 01:30 UTC Friday (8:30-9:30pm Thursday Philadelphia).
-  #   - cron: "30 1 * * 5"
+    - cron: "30 1 * * 5"
   workflow_dispatch:
     inputs:
       dry_run:

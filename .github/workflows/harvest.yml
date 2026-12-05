@@ -1,15 +1,15 @@
 name: Weekly Legistar harvest
 
-# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
-# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
-# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+# LIVE since the cutover on 2026-12-05 (docs/HARVESTER_CUTOVER.md): scheduled runs publish. The same job in
+# jongeeting/phl_council_legistar is disabled; never re-enable it while this schedule is on, as two schedulers double
+# the load on Legistar. A hand-started run still does not push unless dry_run is set to false.
 #
 # Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
 # root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
 # bypass), after the same checks the repository's own `check` job runs.
 
 on:
-  # schedule:
+  schedule:
     # Mondays 09:00 UTC (~4-5am Philadelphia, depending on DST). Council is in
     # session roughly September-June; the harvest is cheap enough to just run
     # year-round rather than special-case recess.
@@ -18,7 +18,7 @@ on:
     # 35497612722, event=schedule) to confirm a genuine scheduled trigger
     # takes the same code path as workflow_dispatch through "Resolve and
     # validate the years scope" — it does. Reverted here now that's confirmed.
-  #   - cron: "0 9 * * 1"
+    - cron: "0 9 * * 1"
   workflow_dispatch:
     inputs:
       dry_run:
