@@ -1,8 +1,8 @@
 name: Agenda watch
 
-# INERT UNTIL THE CUTOVER: the schedule is commented out, so this runs only when started by hand, and a
-# hand-started run does not push (dry_run defaults to true). See docs/HARVESTER_CUTOVER.md. Never enable a schedule
-# here while the same job still runs in jongeeting/phl_council_legistar: two schedulers double the load on Legistar.
+# LIVE since the cutover on 2026-12-05 (docs/HARVESTER_CUTOVER.md): scheduled runs publish. The same job in
+# jongeeting/phl_council_legistar is disabled; never re-enable it while this schedule is on, as two schedulers double
+# the load on Legistar. A hand-started run still does not push unless dry_run is set to false.
 #
 # Ported from that repository. The fetch code is collect/, the build is pipeline/; they run from the repository
 # root. Pushes to main are made with the cpuf-publish-bot App token (main is protected; the App is the only
@@ -17,10 +17,10 @@ name: Agenda watch
 # around the windows that log shows.
 
 on:
-  # schedule:
+  schedule:
     # 07:15–22:15 Eastern during daylight time (06:15–21:15 in winter), Mon–Fri.
-  #   - cron: "15 11-23 * * 1-5"
-  #   - cron: "15 0-2 * * 2-6"
+    - cron: "15 11-23 * * 1-5"
+    - cron: "15 0-2 * * 2-6"
   workflow_dispatch:
     inputs:
       dry_run:
