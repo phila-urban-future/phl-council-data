@@ -60,6 +60,13 @@ releases are untouched until the end of the first good week.
 Archive `phl-council-collector` and `jongeeting/phl_council_legistar` (archive, do not delete), keeping the old
 repository's analysis scripts on the personal account.
 
+## Not part of the cutover
+
+- **The weekly committee-transcript refresh** (`committees.yml`) is live already. It reads transcriptroom.org, not
+  Legistar, and never had a schedule in the old repository, so nothing is doubled. It publishes with
+  `scripts/publish.sh committee`; the `record` kind treats its two `data/processed/committee_*` files as foreign, so a
+  harvest or daily refresh cannot roll them back.
+
 ## Not ported, on purpose or not yet
 
 - **The monthly code-refresh worklist** (`code_refresh.yml`) feeds BuildPhillyNow's own code refresh, so it is not an
