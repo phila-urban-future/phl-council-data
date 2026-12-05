@@ -50,7 +50,9 @@ for attempt in 1 2 3 4 5; do
   if [ "$kind" = committee ]; then
     # The records are built from the whole working tree (import_legistar.py reads data/ and export/), and this
     # run's checkout of everything but its own files may be older than main by now. Take all of it from main.
-    mapfile -t foreign < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
+    foreign=()
+    while IFS= read -r f; do foreign+=("$f"); done \
+      < <(git ls-tree -r --name-only origin/main -- data export | grep -vxF -f <(printf '%s\n' "$@"))
   fi
   for f in "${foreign[@]}" data/processed/events.csv; do
     if git cat-file -e "origin/main:$f" 2>/dev/null; then
