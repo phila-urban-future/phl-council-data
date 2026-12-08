@@ -1,0 +1,82 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { KIND_GROUPS, type Member, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, kindLabel, outGroup, statusLabel } from "../../lib/data";
+import { stackedBars } from "../../lib/charts";
+
+export function getStaticPaths() {
+  return [...getStore().members.values()].map((member) => ({ params: { id: member.member_id }, props: { member } }));
+}
+interface Props { member: Member }
+const { member } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { sponsoredBy, votesBy } = getStore();
+const items = sponsoredBy.get(member.member_id) ?? [];
+const prime = items.filter((x) => x.role === "prime");
+const co = items.filter((x) => x.role === "co");
+const primeSub = prime.filter((x) => kindGroup(x.bill.work_kind) === "sub");
+const passedSub = primeSub.filter((x) => x.bill.outcome === "passed").length;
+
+// Items sponsored each year, prime and co-sponsor, as in PHL-viz's member profile.
+const last = Number(asOf().slice(0, 4));
+const first = Math.max(2000, Math.min(last, ...items.map((x) => filedYear(x.bill))));
+const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
+const series = years.map((y) => ({ label: y, partial: y === last, parts: [0, 0, 0] }));
+for (const x of items) {
+  const d = series[filedYear(x.bill) - first];
+  if (!d) continue;
+  if (x.role === "prime") d.parts[kindGroup(x.bill.work_kind) === "sub" ? 0 : 1]++; else d.parts[2]++;
+}
+const keys = [
+  { name: "Prime sponsor, substantive", color: "var(--k-sub)" },
+  { name: "Prime sponsor, other", color: "var(--k-oth)" },
+  { name: "Co-sponsor", color: "var(--k-com)" },
+];
+const chart = items.length ? stackedBars(series, keys, { label: `Items ${member.full_name} sponsored each year`, height: 200 }) : "";
+const recent = primeSub.slice(0, 40);
+const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" }[outGroup(o)]);
+---
+<Layout title={member.full_name} description={`${member.full_name}'s record in Philadelphia City Council: items sponsored and roll calls.`}>
+  <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
+  <h1>{member.full_name}</h1>
+  <p class="how">
+    {member.council_terms}{member.president_terms && <><br />Council President: {member.president_terms}</>}
+    <br />In this record from {fmtDate(member.first_seen)}{isCurrent(member) ? "" : ` to ${fmtDate(member.last_seen)}`}.
+    {member.source && <> <a href={member.source}>Source for term dates</a></>}
+  </p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{prime.length.toLocaleString()}</div><div class="stat__l">items as prime sponsor</div></div>
+    <div class="stat"><div class="stat__n">{primeSub.length.toLocaleString()}</div><div class="stat__l">substantive, {primeSub.length ? Math.round((passedSub / primeSub.length) * 100) : 0}% passed</div></div>
+    <div class="stat"><div class="stat__n">{co.length.toLocaleString()}</div><div class="stat__l">as co-sponsor</div></div>
+    <div class="stat"><div class="stat__n">{(votesBy.get(member.member_id) ?? 0).toLocaleString()}</div><div class="stat__l">recorded roll-call votes</div></div>
+  </div>
+
+  {chart && <>
+    <h2>Sponsored each year</h2>
+    <p class="how">Most of a district member&rsquo;s substantive bills are district business (zoning, land, street names), which councilmanic prerogative leaves to them alone.</p>
+    <div class="chart" set:html={chart} />
+    <div class="legend">{keys.map((k) => <span><i class="sw" style={`background:${k.color}`}></i>{k.name}</span>)}<span>* year so far</span></div>
+  </>}
+
+  <h2>Recent substantive items as prime sponsor</h2>
+  {recent.length === 0 ? <p class="muted small">None in the record.</p> : <>
+    <div class="table-scroll">
+      <table class="list">
+        <thead><tr><th>Filed</th><th>File #</th><th>Title</th><th>Status</th></tr></thead>
+        <tbody>
+          {recent.map(({ bill: b }) => (
+            <tr>
+              <td style="white-space:nowrap">{b.file_created}</td>
+              <td><a href={`${base}/bills/${b.file_number}/`}><b>{b.file_number}</b></a><br /><span class="muted small">{kindLabel(b.work_kind)}</span></td>
+              <td class="small"><div class="clamp">{b.title}</div></td>
+              <td><span class={`chip tone-${tone(b.outcome)}`}>{statusLabel(b.status)}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="small"><a href={`${base}/bills/?sponsor=${member.member_id}&prime=1`}>All {prime.length.toLocaleString()} items as prime sponsor →</a> · <a href={`${base}/bills/?sponsor=${member.member_id}`}>everything they signed →</a></p>
+  </>}
+
+  <p class="note small">Coming next: how often {member.first_name ?? member.full_name} votes No on divided roll calls, and who they vote with most, from the record&rsquo;s <code>analysis/divided.py</code>.</p>
+</Layout>

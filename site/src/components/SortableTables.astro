@@ -1,0 +1,42 @@
+---
+// Makes every <table class="sortable"> sortable by clicking a column header.
+// Headers hold a <button>; cells may carry data-v with the value to sort by
+// (numbers sort as numbers). Included once, in the layout.
+---
+<script>
+  function sortBy(table: HTMLTableElement, col: number, th: HTMLElement) {
+    const dir = th.getAttribute("aria-sort") === "ascending" ? -1 : 1;
+    table.querySelectorAll("th").forEach((h) => h.removeAttribute("aria-sort"));
+    th.setAttribute("aria-sort", dir === 1 ? "ascending" : "descending");
+    const body = table.tBodies[0];
+    const key = (tr: HTMLTableRowElement) => {
+      const td = tr.cells[col];
+      return td?.dataset.v ?? td?.textContent?.trim() ?? "";
+    };
+    const rows = [...body.rows];
+    rows.sort((a, b) => {
+      const x = key(a), y = key(b);
+      const nx = Number(x), ny = Number(y);
+      const c = x !== "" && y !== "" && !isNaN(nx) && !isNaN(ny) ? nx - ny : x.localeCompare(y, "en", { numeric: true });
+      // Ties keep a stable, readable order: by name (column marked data-name).
+      if (c !== 0) return c * dir;
+      const n = table.querySelector<HTMLElement>("th[data-name]");
+      const i = n ? [...n.parentElement!.children].indexOf(n) : 0;
+      const nm = (tr: HTMLTableRowElement) => tr.cells[i]?.dataset.v ?? tr.cells[i]?.textContent ?? "";
+      return nm(a).localeCompare(nm(b));
+    });
+    body.append(...rows);
+  }
+  document.querySelectorAll<HTMLTableElement>("table.sortable").forEach((table) => {
+    table.querySelectorAll<HTMLElement>("thead th").forEach((th, col) => {
+      th.querySelector("button")?.addEventListener("click", () => sortBy(table, col, th));
+    });
+  });
+</script>
+<style is:global>
+  table.sortable th button { all: unset; cursor: pointer; font: inherit; text-transform: inherit; letter-spacing: inherit; color: inherit; }
+  table.sortable th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  table.sortable th button::after { content: " ↕"; opacity: 0.35; }
+  table.sortable th[aria-sort="ascending"] button::after { content: " ↑"; opacity: 1; }
+  table.sortable th[aria-sort="descending"] button::after { content: " ↓"; opacity: 1; }
+</style>

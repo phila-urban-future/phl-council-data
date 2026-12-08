@@ -1,0 +1,167 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { KIND_GROUPS, KIND_LABELS, OUT_GROUPS, asOf, getStore } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills } = getStore();
+const lastYear = Number(asOf().slice(0, 4));
+const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
+---
+<Layout title="Bills" description="Search and filter every bill, resolution and communication filed in Philadelphia City Council since 2000.">
+  <h1>Bills, resolutions and communications</h1>
+  <p class="how">Every item filed since 2000. Search the title, file number, sponsor or the Clerk&rsquo;s subject tags, narrow with the filters, and open any item for its sponsors, history and roll calls. The address bar keeps your filters, so you can share a search.</p>
+
+  <form class="filters" id="filters" onsubmit="return false">
+    <div class="wide"><label for="f-q">Search</label><input type="search" id="f-q" name="q" placeholder="e.g. rent, stormwater, 250574, Gauthier" /></div>
+    <div><label for="f-type">Type</label><select id="f-type" name="type">
+      <option value="">All types</option><option value="Bill">Bills</option><option value="Resolution">Resolutions</option>
+      <option value="Privileged Resolution">Privileged resolutions</option><option value="COMMUNICATION">Communications</option>
+    </select></div>
+    <div><label for="f-kind">Kind of item</label><select id="f-kind" name="kind">
+      <option value="">All kinds</option>
+      {KIND_GROUPS.map(([g, name]) => <option value={`g:${g}`}>{name.split(" (")[0]}, all</option>)}
+      <optgroup label="Or one kind">{Object.entries(KIND_LABELS).map(([k, l]) => <option value={k}>{l}</option>)}</optgroup>
+    </select></div>
+    <div><label for="f-outcome">Outcome</label><select id="f-outcome" name="outcome">
+      <option value="">Any outcome</option>{OUT_GROUPS.map(([k, n]) => <option value={k}>{n}</option>)}
+    </select></div>
+    <div><label for="f-area">Subject area</label><select id="f-area" name="area"><option value="">Any subject</option></select></div>
+    <div><label for="f-sponsor">Sponsor</label><select id="f-sponsor" name="sponsor"><option value="">Anyone</option></select></div>
+    <div><label for="f-committee">Committee</label><select id="f-committee" name="committee"><option value="">Any committee</option></select></div>
+    <div><label for="f-from">Filed from</label><select id="f-from" name="from"><option value="">2000</option>{years.map((y) => <option value={y}>{y}</option>)}</select></div>
+    <div><label for="f-to">Filed to</label><select id="f-to" name="to"><option value="">{lastYear}</option>{years.map((y) => <option value={y}>{y}</option>)}</select></div>
+    <div><label for="f-sort">Sort</label><select id="f-sort" name="sort"><option value="">Newest first</option><option value="old">Oldest first</option></select></div>
+    <div class="checks">
+      <label class="chk"><input type="checkbox" name="prime" value="1" /> Prime sponsor only</label>
+      <label class="chk"><input type="checkbox" name="rc" value="1" /> Has a roll call</label>
+    </div>
+    <div class="checks"><button type="button" id="f-reset">Clear filters</button></div>
+  </form>
+
+  <p id="sum" class="small">Loading {bills.length.toLocaleString()} items…</p>
+  <div class="chart" id="chart"></div>
+  <div class="legend">{OUT_GROUPS.map(([, n, c]) => <span><i class="sw" style={`background:${c}`}></i>{n}</span>)}</div>
+
+  <div class="table-scroll">
+    <table class="list" id="bills">
+      <thead><tr><th>Filed</th><th>File #</th><th>Title</th><th>Prime sponsor</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="pager" id="pager"></div>
+
+  <script is:inline define:vars={{ base, years, lastYear, outGroups: OUT_GROUPS, kindGroups: KIND_GROUPS.map(([g]) => g) }}>
+    const PAGE = 50;
+    const SUB = new Set(["code_amendment", "zoning_map", "fiscal", "land_disposition", "contract", "other_substantive", "appointment"]);
+    const groupOf = (k) => SUB.has(k) ? "sub" : k === "communication" ? "com" : k === "ceremonial" ? "cer" : "oth";
+    const outOf = (o) => o === "passed" ? "passed" : o === "died" ? "died" : "pending";
+    const form = document.getElementById("filters");
+    const tbody = document.querySelector("#bills tbody");
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const fmt = (n) => n.toLocaleString("en-US");
+    const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9-]+/g, " ").trim();
+    const sentence = (s) => { if (!s) return ""; const t = s.toLowerCase().replace(/ - /g, ", ").replace(/\bcouncil\b/g, "Council"); return t[0].toUpperCase() + t.slice(1); };
+    let D = null, rows = [], page = 0;
+
+    function niceMax(v) { if (v <= 0) return 4; const q = v / 4, p = Math.pow(10, Math.floor(Math.log10(q))); for (const m of [1, 2, 5, 10]) if (m * p >= q) return 4 * m * p; return v; }
+    function chart(series) {
+      const W = 940, H = 160, L = 46, B = 24, T = 6, R = 6, ph = H - T - B;
+      const tot = series.map((d) => d.parts.reduce((a, b) => a + b, 0)), max = niceMax(Math.max(0, ...tot)), bw = (W - L - R) / Math.max(1, series.length);
+      let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Matching items by year filed">`;
+      for (let k = 0; k <= 4; k += 2) { const y = T + ph - ph * k / 4; s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${L - 6}" y="${y + 4}" text-anchor="end">${fmt(Math.round(max * k / 4))}</text>`; }
+      const every = series.length > 24 ? 2 : 1;
+      series.forEach((d, i) => {
+        const x = L + i * bw + bw * 0.12, w = bw * 0.76; let acc = 0, g = "";
+        d.parts.forEach((v, j) => { if (!v) return; const h = v / max * ph; acc += h; g += `<rect x="${x}" y="${T + ph - acc}" width="${w}" height="${h}" fill="${outGroups[j][2]}"/>`; });
+        const tip = `${d.label}: ${fmt(tot[i])}\n` + outGroups.map(([, n], j) => `${n}: ${fmt(d.parts[j])}`).join("\n");
+        s += `<g><title>${esc(tip)}</title>${g}<rect x="${L + i * bw}" y="${T}" width="${bw}" height="${ph}" fill="transparent"/></g>`;
+        if (i % every === 0) s += `<text x="${x + w / 2}" y="${H - 7}" text-anchor="middle">${d.label}${d.label === lastYear ? "*" : ""}</text>`;
+      });
+      document.getElementById("chart").innerHTML = s + "</svg>";
+    }
+
+    function filtered() {
+      const f = Object.fromEntries(new FormData(form));
+      // Each word must start a word in the item ("rent" finds "rental", not "parental").
+      const toks = norm(f.q || "").split(" ").filter(Boolean);
+      const sp = f.sponsor === "" || f.sponsor == null ? -1 : D.memberIx.get(f.sponsor) ?? -2;
+      const from = f.from ? +f.from : 0, to = f.to ? +f.to : 9999;
+      const r = rows.filter((b) =>
+        (!f.type || b.type === f.type) &&
+        (!f.kind || (f.kind.startsWith("g:") ? groupOf(b.kind) === f.kind.slice(2) : b.kind === f.kind)) &&
+        (!f.outcome || outOf(b.outcome) === f.outcome) &&
+        (!f.area || b.area === f.area) &&
+        (!f.committee || D.committees[b.committee] === f.committee) &&
+        (b.y >= from && b.y <= to) &&
+        (sp === -1 || (f.prime ? b.sp[0] === sp : b.sp.includes(sp))) &&
+        (!f.rc || b.rc > 0) &&
+        toks.every((t) => b.hay.includes(" " + t)));
+      r.sort((a, b) => (f.sort === "old" ? 1 : -1) * (a.filed.localeCompare(b.filed) || a.fn.localeCompare(b.fn)));
+      return { r, f };
+    }
+
+    function render() {
+      const { r, f } = filtered();
+      const pages = Math.max(1, Math.ceil(r.length / PAGE)); page = Math.min(page, pages - 1);
+      const passed = r.filter((b) => b.outcome === "passed").length;
+      document.getElementById("sum").innerHTML = `<b>${fmt(r.length)}</b> of ${fmt(rows.length)} items` +
+        (r.length ? ` · ${Math.round(passed / r.length * 100)}% passed or adopted` : "");
+      const lo = f.from ? +f.from : 2000, hi = f.to ? +f.to : lastYear;
+      const series = years.filter((y) => y >= lo && y <= hi).map((y) => ({ label: y, parts: outGroups.map(() => 0) }));
+      for (const b of r) { const d = series[b.y - lo]; if (d) d.parts[outGroups.findIndex(([k]) => k === outOf(b.outcome))]++; }
+      chart(series);
+      tbody.innerHTML = r.slice(page * PAGE, page * PAGE + PAGE).map((b) => {
+        const prime = b.sp.length ? D.members[b.sp[0]][1] : "";
+        const tone = b.outcome === "passed" ? "law" : b.outcome === "died" ? "dead" : "pending";
+        return `<tr>
+          <td style="white-space:nowrap">${b.filed}</td>
+          <td style="white-space:nowrap"><a href="${base}/bills/${b.fn}/"><b>${esc(b.fn)}</b></a><br><span class="muted small">${esc(b.type === "COMMUNICATION" ? "Communication" : b.type)}</span></td>
+          <td class="small"><div class="clamp">${esc(b.title || "(no title in Legistar)")}</div></td>
+          <td class="small">${esc(prime)}${b.sp.length > 1 ? `<br><span class="muted">+${b.sp.length - 1}</span>` : ""}</td>
+          <td><span class="chip tone-${tone}">${esc(sentence(b.status) || b.outcome)}</span>${b.rc ? `<br><span class="muted small">${b.rc} roll call${b.rc > 1 ? "s" : ""}</span>` : ""}</td></tr>`;
+      }).join("") || `<tr><td colspan="5" class="muted" style="padding:20px">Nothing matches. Try fewer filters.</td></tr>`;
+      document.getElementById("pager").innerHTML = pages > 1
+        ? `<button type="button" data-p="-1" ${page === 0 ? "disabled" : ""}>← Previous</button><span class="small">Page ${page + 1} of ${fmt(pages)}</span><button type="button" data-p="1" ${page >= pages - 1 ? "disabled" : ""}>Next →</button>` : "";
+      const p = new URLSearchParams();
+      for (const [k, v] of Object.entries(f)) if (v) p.set(k, v);
+      history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+    }
+
+    function fill(sel, opts) { sel.insertAdjacentHTML("beforeend", opts.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")); }
+
+    fetch(`${base}/bills/index.json`).then((r) => r.json()).then((d) => {
+      D = d; D.memberIx = new Map(d.members.map(([id], i) => [id, i]));
+      rows = d.rows.map((r) => {
+        const b = Object.fromEntries(d.fields.map((f, i) => [f, r[i]]));
+        b.y = +b.filed.slice(0, 4);
+        b.hay = " " + norm([b.fn, b.title, b.terms, ...b.sp.map((i) => d.members[i][1])].join(" "));
+        return b;
+      });
+      fill(form.elements.area, d.areas);
+      fill(form.elements.sponsor, d.members.map(([id, name]) => [id, name]));
+      fill(form.elements.committee, d.committees.map((c) => [c, c.replace(/^Committee on (the )?/, "")]));
+      for (const [k, v] of new URLSearchParams(location.search)) {
+        const el = form.elements[k]; if (!el) continue;
+        if (el.type === "checkbox") el.checked = v === "1"; else el.value = v;
+      }
+      render();
+    });
+    let timer;
+    form.addEventListener("input", (e) => { page = 0; clearTimeout(timer); timer = setTimeout(render, e.target.type === "search" ? 160 : 0); });
+    document.getElementById("f-reset").addEventListener("click", () => { form.reset(); page = 0; render(); });
+    document.getElementById("pager").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-p]"); if (!b) return; page += +b.dataset.p; render(); window.scrollTo({ top: document.getElementById("bills").offsetTop - 80 });
+    });
+  </script>
+</Layout>
+<style>
+  .filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 12px; margin: 12px 0 16px; }
+  .filters .wide { grid-column: 1 / -1; }
+  .filters label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+  .filters input[type="search"], .filters select { width: 100%; padding: 6px 8px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+  .filters .checks { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; }
+  .filters label.chk { text-transform: none; letter-spacing: 0; font-size: 0.875rem; color: var(--ink); margin: 0; }
+  button { padding: 6px 14px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  #chart { margin: 4px 0 0; }
+  .pager { display: flex; align-items: center; gap: 14px; margin-top: 12px; }
+</style>

@@ -1,0 +1,127 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import {
+  type Bill, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
+  bodyLabel, outGroup, sortName, statusLabel, typeLabel,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  return getStore().bills.map((bill) => ({ params: { fn: bill.file_number }, props: { bill } }));
+}
+interface Props { bill: Bill }
+const { bill } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members, agendaFor } = getStore();
+const name = (id: string) => members.get(id)?.full_name ?? id;
+
+const tone = { passed: "law", pending: "pending", died: "dead" }[outGroup(bill.outcome)];
+const sponsors = [...(bill.sponsors ?? [])].sort((a, b) => a.seq - b.seq);
+// Legistar lists the newest action first (seq 0); the timeline reads oldest to newest.
+const actions = [...(bill.actions ?? [])].sort((a, b) => b.seq - a.seq);
+const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) => b.date.localeCompare(a.date));
+const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b.meeting.meeting_date.localeCompare(a.meeting.meeting_date));
+const area = areaOf(bill);
+const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
+const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
+---
+<Layout title={`${typeLabel(bill.type)} ${bill.file_number}`} description={bill.title}>
+  <p class="small muted"><a href={`${base}/bills/`}>Bills</a> › {typeLabel(bill.type)} filed {fmtDate(bill.file_created)}</p>
+  <div class="bill-head">
+    <h1>{typeLabel(bill.type)} {bill.file_number}</h1>
+    <span class={`chip tone-${tone}`}>{statusLabel(bill.status) || bill.outcome}</span>
+    <span class="chip">{kindLabel(bill.work_kind)}</span>
+  </div>
+  <p class="bill-title">{bill.title ?? <span class="muted">Legistar lists this item with no title.</span>}</p>
+
+  <div class="status">
+    <div><div class="status__l">Where it stands</div><div class="status__v">{statusLabel(bill.status) || "Unknown"}</div></div>
+    {bill.final_action && <div><div class="status__l">Final action</div><div class="status__v">{fmtDate(bill.final_action)}</div></div>}
+    {bill.committee && <div><div class="status__l">Committee</div><div class="status__v">{bill.committee.replace(/^Committee on (the )?/, "")}</div></div>}
+    <div><div class="status__l">Prime sponsor</div><div class="status__v">{bill.prime_sponsor ? <a href={`${base}/members/${bill.prime_sponsor}/`}>{name(bill.prime_sponsor)}</a> : "None recorded"}</div></div>
+  </div>
+
+  <dl class="facts small">
+    <dt>Filed</dt><dd>{fmtDate(bill.file_created)}{bill.year !== Number(bill.file_year) && <span class="muted"> · listed under {bill.year}</span>}</dd>
+    {area && <><dt>Subject</dt><dd><a href={`${base}/bills/?area=${area}`}>{areaName(area)}</a> <span class="muted">· assigned by rule</span></dd></>}
+    {(bill.index_terms?.length ?? 0) > 0 && <><dt>Clerk&rsquo;s tags</dt><dd>{bill.index_terms!.map((t, i) => <>{i > 0 && ", "}<a href={`${base}/bills/?q=${encodeURIComponent(t.toLowerCase())}`}>{t.toLowerCase()}</a></>)}</dd></>}
+    {sections.length > 0 && <><dt>Code sections</dt><dd>{sections.map((c) => c.section_ref ?? `Title ${c.title_num}`).join(", ")}</dd></>}
+    <dt>Official record</dt><dd><a href={bill.url}>Legistar file {bill.file_number}</a></dd>
+  </dl>
+
+  {agendas.length > 0 && <>
+    <h2>On agendas</h2>
+    <ul class="agendas small">
+      {agendas.map(({ meeting: m, item }) => (
+        <li><b>{fmtDate(m.meeting_date)}</b> · {m.body === "CITY COUNCIL" ? "Council session" : m.body}
+          {item.section && <span class="muted"> · {item.section}</span>}
+          {item.action && <> · {statusLabel(item.action)}{item.result && ` (${item.result})`}</>}
+          {m.status === "canceled" && <span class="chip tone-dead">Canceled</span>}
+          {m.agenda_url && <> · <a href={m.agenda_url}>agenda</a></>}</li>
+      ))}
+    </ul>
+  </>}
+
+  <h2>Sponsors</h2>
+  {sponsors.length === 0 ? <p class="muted small">No sponsors on record. Communications usually come from the Mayor or a City office.</p> : (
+    <p class="sponsors">
+      {sponsors.map((s, i) => <>{i > 0 && ", "}<a href={`${base}/members/${s.member_id}/`} class={s.role === "prime" ? "prime" : ""}>{name(s.member_id)}</a></>)}
+      {sponsors.length > 1 && <span class="muted small"> · {sponsors.length} sponsors, prime first</span>}
+    </p>
+  )}
+
+  <h2>Roll calls</h2>
+  {rollCalls.length === 0
+    ? <p class="muted small">No recorded roll call. Most Council business passes on a vote Legistar records only as a tally, if at all; committee votes are usually voice votes.</p>
+    : rollCalls.map((rc) => {
+      const c = countVotes(rc);
+      const byVote = Object.entries(rc.votes).sort((a, b) => VOTE_ORDER[a[1]] - VOTE_ORDER[b[1]] || sortName(name(a[0])).localeCompare(sortName(name(b[0]))));
+      const divided = (c.Ayes ?? 0) > 0 && (c.Nays ?? 0) > 0;
+      return (
+        <section class="rc">
+          <header class="rc__head">
+            <h3>{fmtDate(rc.date)}</h3>
+            <span class="rc__tally"><b style="color:var(--ayes)">{c.Ayes ?? 0}</b>–<b style="color:var(--nays)">{c.Nays ?? 0}</b></span>
+            {divided && <span class="chip tone-pending">Divided vote</span>}
+            <a class="small" href={rc.history_url}>Legistar</a>
+          </header>
+          <ul class="votes">
+            {byVote.map(([id, v]) => <li><i class="sw" style={`background:${VOTE_COLORS[v]}`}></i><a href={`${base}/members/${id}/`}>{name(id)}</a> <span class="muted">{v}</span></li>)}
+          </ul>
+        </section>);
+    })}
+
+  <h2>History</h2>
+  <p class="how">Oldest first, as Legistar records it. Committee hearings often appear with no action text.</p>
+  <ol class="timeline">
+    {actions.map((a) => (
+      <li>
+        <span class="timeline__date">{fmtDate(a.date)}</span>
+        <span><b>{bodyLabel(a.body)}</b>{a.action ? <> · {statusLabel(a.action)}</> : <span class="muted"> · committee meeting</span>}
+        {a.tally && <b> {a.tally}</b>}{a.result && <span class="muted"> ({a.result})</span>}</span>
+      </li>
+    ))}
+  </ol>
+
+  <p class="small muted" style="margin-top:32px">
+    Record: <a href={`${REPO}/blob/main/${record}`}>{record}</a> · <a href={`${REPO}/commits/main/${record}`}>history</a>
+  </p>
+</Layout>
+<style>
+  .bill-head { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; }
+  .bill-title { font-size: 1.05rem; margin: 4px 0 0; max-width: 820px; }
+  .status { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 16px 0; padding: 14px 16px; border: 1px solid var(--line); border-left: 5px solid var(--accent); border-radius: 8px; background: var(--card); }
+  .status__l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .status__v { font-weight: 600; }
+  .agendas { padding-left: 18px; }
+  .agendas .chip { margin-left: 6px; }
+  .sponsors .prime { font-weight: 700; }
+  .rc { border-top: 1px solid var(--line); padding-top: 4px; margin-top: 12px; }
+  .rc__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .rc__head h3 { margin: 8px 0 0; }
+  .rc__tally { font-size: 1.15rem; }
+  .votes { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2px 12px; font-size: 0.875rem; }
+  .timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); }
+  .timeline li { display: grid; grid-template-columns: 7.5em 1fr; gap: 12px; padding: 4px 0 4px 14px; font-size: 0.9rem; position: relative; }
+  .timeline li::before { content: ""; position: absolute; left: -6px; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); }
+  .timeline__date { color: var(--muted); white-space: nowrap; }
+</style>

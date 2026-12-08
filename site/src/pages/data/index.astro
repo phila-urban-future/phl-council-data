@@ -1,0 +1,16 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { REPO, asOf, fmtDate, getStore } from "../../lib/data";
+const { bills, members, meetings } = getStore();
+---
+<Layout title="Data" description="Download the Philadelphia City Council record and read how it was built.">
+  <h1>The data</h1>
+  <p class="how">Everything on this site is built from plain-text records in <a href={REPO}>phila-urban-future/phl-council-data</a>, refreshed from Legistar every week, with Council and committee agendas checked hourly on weekdays. Data through {fmtDate(asOf())}.</p>
+  <ul>
+    <li><b>{bills.length.toLocaleString()} items</b> in <code>bills/</code>, one TOML file per Legistar file number, with sponsors, actions and roll calls. <code>git log</code> on a file is that item&rsquo;s history.</li>
+    <li><b>{members.size} members</b> in <code>members/</code>.</li>
+    <li><b>{meetings.length} meetings</b> with their agendas in <code>meetings/</code>.</li>
+    <li>Subject areas in <code>taxonomy/</code>, shared with the <a href="https://phila-urban-future.github.io/pa-legislature-data/">Pennsylvania General Assembly record</a>.</li>
+  </ul>
+  <p>Read <a href={`${REPO}/blob/main/docs/DATA_NOTES.md`}>the data notes</a> before drawing conclusions. The records are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cite them with <a href={`${REPO}/blob/main/CITATION.cff`}>CITATION.cff</a>.</p>
+</Layout>

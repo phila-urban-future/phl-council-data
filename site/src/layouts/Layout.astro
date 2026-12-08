@@ -1,0 +1,155 @@
+---
+import SortableTables from "../components/SortableTables.astro";
+interface Props { title: string; description?: string }
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const path = Astro.url.pathname.slice(base.length);
+const nav = [
+  ["/", "Overview"],
+  ["/bills/", "Bills"],
+  ["/members/", "Members"],
+  ["/data/", "Data"],
+];
+const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
+// Two looks for the board to compare, picked at build time: SITE_THEME=mulberry (default) or newsprint.
+const theme = process.env.SITE_THEME === "newsprint" ? "newsprint" : "mulberry";
+const logo = theme === "newsprint"
+  ? { header: "cpuf-logo-horizontal-black.svg", footer: "cpuf-logo-horizontal-blackline.svg" }
+  : { header: "cpuf-logo-horizontal-white.svg", footer: "cpuf-logo-horizontal-whiteline.svg" };
+const fonts = theme === "newsprint"
+  ? "https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap"
+  : "https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap";
+---
+<!doctype html>
+<html lang="en" data-theme={theme}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · Philadelphia City Council record</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href={fonts} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href={`${base}/`}>
+          <img class="brand__logo" src={`${base}/${logo.header}`} alt="Center for Philadelphia's Urban Future" width="134" height="48" />
+          <span class="brand__title">Philadelphia City<br />Council record</span>
+        </a>
+        <nav class="site-nav">
+          {nav.map(([p, label]) => <a href={`${base}${p}`} aria-current={active(p) ? "page" : undefined}>{label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <a class="site-footer__logo" href="https://cpuf.org/">
+          <img src={`${base}/${logo.footer}`} alt="Center for Philadelphia's Urban Future" width="125" height="45" />
+        </a>
+        <p class="site-footer__text">
+        A product of the Center for Philadelphia&rsquo;s Urban Future. <a href="https://cpuf.org/">cpuf.org</a><br />
+        Built from the records in
+        <a href="https://github.com/phila-urban-future/phl-council-data">phila-urban-future/phl-council-data</a>.
+        Source: <a href="https://phila.legistar.com/">phila.legistar.com</a>. Data licensed
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        Read the <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.
+        </p>
+      </div>
+    </footer>
+    <SortableTables />
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    /* CPUF palette (phila-urban-future/brand): mulberry with a warm paper background. */
+    --ink: #1c1419; --muted: #6e6168; --line: #e3d9ce; --bg: #f7f2ec; --panel: #efe8e0; --card: #fbf8f4;
+    --accent: #6a1a49; --link: #6a1a49; --heading: "Unbounded", system-ui, sans-serif;
+    --law: #047857; --active: #1b9e77; --warm: #b45309; --stalled: #6b7280; --dead: #9ca3af;
+    --ayes: #1b9e77; --nays: #d95f02; --other: #9ca3af; --prime: #6d28d9; --co: #a78bfa;
+    --dem: #1d4ed8; --rep: #b91c1c;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink); background: var(--bg); line-height: 1.5;
+  }
+  /* Newsprint: white page, black rules, serif headings, the black-and-white logo. */
+  :root[data-theme="newsprint"] {
+    --ink: #231f20; --muted: #5c5557; --line: #dedad2; --bg: #ffffff; --panel: #f6f5f1; --card: #ffffff;
+    --heading: "Source Serif 4", Georgia, serif;
+    font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-theme="newsprint"] .site-header { background: #fff; color: var(--ink); border-bottom: 2px solid var(--ink); }
+  [data-theme="newsprint"] .brand { color: var(--ink); }
+  [data-theme="newsprint"] .brand__title { border-left-color: var(--line); }
+  [data-theme="newsprint"] .site-nav a { color: var(--ink); }
+  [data-theme="newsprint"] .site-footer { background: #fff; color: var(--muted); border-top: 2px solid var(--ink); }
+  [data-theme="newsprint"] .site-footer a { color: var(--ink); }
+  [data-theme="newsprint"] h1 { font-size: 2rem; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  main.wrap { padding-top: 24px; padding-bottom: 48px; min-height: 70vh; }
+  h1, h2, h3, .brand__title, .stat__n { font-family: var(--heading); font-weight: 600; letter-spacing: 0; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 12px; }
+  h3 { font-size: 0.95rem; margin: 20px 0 8px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 0.875rem; }
+  .site-header { background: var(--accent); color: #fff; }
+  .site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 12px; padding-bottom: 12px; }
+  .brand { color: #fff; display: flex; align-items: center; gap: 14px; }
+  .brand:hover { text-decoration: none; }
+  .brand__logo { height: 48px; width: auto; display: block; }
+  .brand__title { font-size: 0.95rem; line-height: 1.3; padding-left: 14px; border-left: 1px solid rgba(255,255,255,0.4); }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .site-nav a { color: #fff; opacity: 0.85; font-size: 0.95rem; }
+  .site-nav a[aria-current="page"] { opacity: 1; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+  .site-footer { background: var(--accent); color: rgba(255,255,255,0.85); padding: 24px 0 32px; font-size: 0.85rem; }
+  .site-footer__inner { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }
+  .site-footer__logo img { height: 45px; width: auto; display: block; }
+  .site-footer__text { margin: 0; flex: 1 1 320px; }
+  .site-footer a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+
+  .chip { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
+  .tone-law { background: #d1fae5; border-color: #6ee7b7; color: #065f46; }
+  .tone-active { background: #ecfdf5; border-color: #a7f3d0; color: #047857; }
+  .tone-warm { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+  .tone-stalled { background: #ece5dc; border-color: #ddd2c6; color: #4a3f45; }
+  .tone-dead { background: #f3ede6; border-color: #e3d9ce; color: #7a6d73; }
+  .party-D { color: var(--dem); } .party-R { color: var(--rep); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+  .stat { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--panel); }
+  .stat__n { font-size: 1.45rem; }
+  .stat__l { color: var(--muted); font-size: 0.85rem; }
+
+  table.list { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  table.list th, table.list td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.list th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .table-scroll { overflow-x: auto; }
+  .clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .note { background: #fff4cc; border: 1px solid #ebd67a; border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  dl.facts { display: grid; grid-template-columns: minmax(7em, max-content) minmax(0, 1fr); gap: 4px 16px; margin: 0; }
+  dl.facts dd { overflow-wrap: anywhere; }
+  dl.facts dt { color: var(--muted); }
+  dl.facts dd { margin: 0; }
+  /* "How to read this" notes under a heading, as in PHL-viz. */
+  .how { color: var(--muted); font-size: 0.9rem; max-width: 760px; margin: -4px 0 12px; }
+  /* Charts drawn as SVG at build time (src/lib/charts.ts) or in the browser. */
+  .chart svg { width: 100%; height: auto; display: block; }
+  .chart text { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.8rem; color: var(--muted); margin: 4px 0 0; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  :root {
+    /* Kinds of item and outcomes, used by every chart. */
+    --k-sub: #6a1a49; --k-oth: #b0789a; --k-com: #d8c3b2; --k-cer: #ebe1d6;
+    --o-passed: #1b7a5a; --o-pending: #d08a1e; --o-died: #a99ca3;
+  }
+  .tone-pending { background: #fffbeb; border-color: #fcd34d; color: #92400e; }
+</style>

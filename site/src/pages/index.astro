@@ -1,0 +1,78 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { KIND_GROUPS, OUT_GROUPS, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, outGroup } from "../lib/data";
+import { stackedBars } from "../lib/charts";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills, members, meetings } = getStore();
+const through = asOf();
+const lastYear = Number(through.slice(0, 4));
+const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
+
+const byKind = years.map((y) => ({ label: y, partial: y === lastYear, parts: KIND_GROUPS.map(() => 0) }));
+const byOut = years.map((y) => ({ label: y, partial: y === lastYear, parts: OUT_GROUPS.map(() => 0) }));
+for (const b of bills) {
+  const i = filedYear(b) - 2000;
+  if (i < 0 || i >= years.length) continue;
+  byKind[i].parts[KIND_GROUPS.findIndex(([k]) => k === kindGroup(b.work_kind))]++;
+  byOut[i].parts[OUT_GROUPS.findIndex(([k]) => k === outGroup(b.outcome))]++;
+}
+const kindChart = stackedBars(byKind, KIND_GROUPS.map(([, name, color]) => ({ name, color })), { label: "Items filed each year, by kind" });
+const outChart = stackedBars(byOut, OUT_GROUPS.map(([, name, color]) => ({ name, color })), { label: "What happened to items filed each year" });
+
+const passed = bills.filter((b) => b.outcome === "passed").length;
+const substantive = bills.filter((b) => kindGroup(b.work_kind) === "sub").length;
+const rollCalls = bills.reduce((n, b) => n + (b.roll_calls?.length ?? 0), 0);
+const divided = bills.reduce((n, b) => n + (b.roll_calls ?? []).filter((rc) => {
+  const v = Object.values(rc.votes); return v.includes("Ayes") && v.includes("Nays");
+}).length, 0);
+const current = [...members.values()].filter(isCurrent).length;
+const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGroup(b.work_kind) !== "cer").length;
+---
+<Layout title="Overview" description="Every bill, resolution and communication filed in Philadelphia City Council since 2000, with sponsors, action histories and roll calls.">
+  <h1>Philadelphia City Council record</h1>
+  <p class="lede">Every bill, resolution and communication filed in City Council since 2000: who sponsored it, what happened to it and how each member voted. Data through {fmtDate(through)}.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{bills.length.toLocaleString()}</div><div class="stat__l">items filed since 2000</div></div>
+    <div class="stat"><div class="stat__n">{substantive.toLocaleString()}</div><div class="stat__l">substantive: laws, zoning, land, money</div></div>
+    <div class="stat"><div class="stat__n">{passed.toLocaleString()}</div><div class="stat__l">passed or adopted</div></div>
+    <div class="stat"><div class="stat__n">{rollCalls.toLocaleString()}</div><div class="stat__l">roll calls, {divided.toLocaleString()} with a No vote</div></div>
+    <div class="stat"><div class="stat__n">{members.size}</div><div class="stat__l">members since 2000, {current} serving now</div></div>
+  </div>
+
+  <div class="go">
+    <a href={`${base}/bills/`}><b>Find a bill →</b><span>Search and filter all {bills.length.toLocaleString()} items.</span></a>
+    <a href={`${base}/bills/?outcome=pending`}><b>Still pending →</b><span>{pending.toLocaleString()} items Council hasn&rsquo;t finished with.</span></a>
+    <a href={`${base}/members/`}><b>Members →</b><span>What each member sponsored and how they voted.</span></a>
+    <a href={`${base}/data/`}><b>The data →</b><span>Download it, cite it, read the caveats.</span></a>
+  </div>
+
+  <h2>What gets filed each year?</h2>
+  <p class="how">By the year each item was filed. Ceremonial resolutions and communications are shown apart so they don&rsquo;t pad the picture of substantive work. Hover a bar for the numbers.</p>
+  <div class="chart" set:html={kindChart} />
+  <div class="legend">{KIND_GROUPS.map(([, n, c]) => <span><i class="sw" style={`background:${c}`}></i>{n}</span>)}<span>* year so far</span></div>
+
+  <h2>What happens to what gets filed?</h2>
+  <p class="how">An item still alive when a four-year Council term ends lapses. Recent years look less finished because their items haven&rsquo;t had time to move. Communications are &ldquo;placed on file,&rdquo; which counts here with items that didn&rsquo;t pass.</p>
+  <div class="chart" set:html={outChart} />
+  <div class="legend">{OUT_GROUPS.map(([, n, c]) => <span><i class="sw" style={`background:${c}`}></i>{n}</span>)}<span>* year so far</span></div>
+
+  <h2>Read this before drawing conclusions</h2>
+  <ul class="how caveats">
+    <li>Nearly every Council vote is unanimous: about 1.4% of member votes are No. Counting &ldquo;votes with&rdquo; across all roll calls mostly measures attendance.</li>
+    <li>Councilmanic prerogative means most district bills have one sponsor, and ceremonial resolutions are signed by nearly everyone. Sponsorship counts mean little without separating the two.</li>
+    <li>Legistar publishes almost no committee roll calls. Committee votes are usually voice votes.</li>
+    <li>Kinds of item (&ldquo;substantive,&rdquo; &ldquo;ceremonial&rdquo;) and subject areas are assigned by published rules, not by hand. Each can be traced to one rule.</li>
+  </ul>
+  <p class="small"><a href={`https://github.com/phila-urban-future/phl-council-data/blob/main/docs/DATA_NOTES.md`}>Full data notes</a> · {meetings.length} Council and committee meetings with agendas on record since October 2026</p>
+</Layout>
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; margin: 0 0 8px; }
+  .go { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 8px 0 8px; }
+  .go a { display: block; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--card); color: var(--ink); }
+  .go a:hover { border-color: var(--accent); text-decoration: none; }
+  .go b { display: block; color: var(--accent); }
+  .go span { font-size: 0.875rem; color: var(--muted); }
+  .caveats { padding-left: 20px; margin-top: 0; }
+  .caveats li { margin-bottom: 6px; }
+</style>
