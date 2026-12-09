@@ -29,7 +29,8 @@ const current = [...members.values()].filter(isCurrent).length;
 const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGroup(b.work_kind) !== "cer").length;
 ---
 <Layout title="Overview" description="Every bill, resolution and communication filed in Philadelphia City Council since 2000, with sponsors, action histories and roll calls.">
-  <h1>Philadelphia City Council record</h1>
+  <p class="eyebrow">The legislative record</p>
+  <h1 class="hero">Philadelphia City Council</h1>
   <p class="lede">Every bill, resolution and communication filed in City Council since 2000: who sponsored it, what happened to it and how each member voted. Data through {fmtDate(through)}.</p>
 
   <div class="stats">
@@ -67,12 +68,14 @@ const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGro
   <p class="small"><a href={`https://github.com/phila-urban-future/phl-council-data/blob/main/docs/DATA_NOTES.md`}>Full data notes</a> · {meetings.length} Council and committee meetings with agendas on record since October 2026</p>
 </Layout>
 <style>
-  .lede { font-size: 1.05rem; max-width: 760px; margin: 0 0 8px; }
+  .hero { font-size: 3.1rem; line-height: 1.05; color: var(--mulberry); margin-top: 6px; }
+  .lede { font-size: 1.1rem; max-width: 780px; margin: 0 0 8px; }
+  @media (max-width: 640px) { .hero { font-size: 2.2rem; } }
   .go { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 8px 0 8px; }
-  .go a { display: block; border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--card); color: var(--ink); }
+  .go a { display: block; border: 1px solid var(--ink); border-radius: 8px; padding: 12px 14px; background: var(--card); color: var(--ink); }
   .go a:hover { border-color: var(--accent); text-decoration: none; }
-  .go b { display: block; color: var(--accent); }
-  .go span { font-size: 0.875rem; color: var(--muted); }
+  .go b { display: block; color: var(--accent); font-family: var(--heading); font-size: 1.05rem; }
+  .go span { font-size: 0.875rem; color: var(--ink); }
   .caveats { padding-left: 20px; margin-top: 0; }
   .caveats li { margin-bottom: 6px; }
 </style>

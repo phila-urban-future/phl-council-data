@@ -6,8 +6,13 @@ communication and member. It is published to GitHub Pages by
 `.github/workflows/site.yml` on every push to `main` that changes the
 records or the site.
 
-It shares its look and layout with the Pennsylvania General Assembly site in
+It shares its layout with the Pennsylvania General Assembly site in
 [`phila-urban-future/pa-legislature-data`](https://github.com/phila-urban-future/pa-legislature-data/tree/main/site).
+Its look follows CPUF's brand kit, [`phila-urban-future/brand`](https://github.com/phila-urban-future/brand):
+the full-color logo on a white masthead, a mulberry rule and footer with the
+white logomark, Bricolage Grotesque headings and Inter body text, and only
+brand colors in the charts. The logo files in `public/` are copied from the
+kit unchanged. The site's name is `SITE_NAME` in `src/lib/data.ts`.
 The overview charts, the bill filters and the "how to read this" notes follow
 Bob Murken's [PHL-viz](https://github.com/rmurken/PHL-viz).
 

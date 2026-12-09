@@ -34,6 +34,9 @@ export interface Meeting {
   status: "scheduled" | "canceled"; detail_url?: string; agenda_url?: string; items?: AgendaItem[];
 }
 
+/** The site's name, in the masthead and every page title. Placeholder until the crew picks one. */
+export const SITE_NAME = "Philadelphia City Council record";
+
 export const DATA_DIR = path.resolve(process.env.PHL_DATA_DIR ?? path.join(process.cwd(), ".."));
 export const REPO = "https://github.com/phila-urban-future/phl-council-data";
 
@@ -158,7 +161,8 @@ export function sortName(full: string): string {
   return `${parts[i]}, ${parts.slice(0, i).join(" ")}`.toLowerCase();
 }
 export const VOTE_ORDER: Record<string, number> = { Ayes: 0, Nays: 1, Abstain: 2, Present: 3, Absent: 4, Excused: 5 };
-export const VOTE_COLORS: Record<string, string> = { Ayes: "#1b9e77", Nays: "#d95f02", Abstain: "#7570b3", Present: "#7570b3", Absent: "#9ca3af", Excused: "#9ca3af" };
+// CPUF green and orange for Aye and Nay; the rest are no vote either way.
+export const VOTE_COLORS: Record<string, string> = { Ayes: "#528F6C", Nays: "#D77A32", Abstain: "#6A1A49", Present: "#6A1A49", Absent: "#BDBDBD", Excused: "#BDBDBD" };
 
 /** Votes counted from the per-member record. */
 export function countVotes(rc: RollCall): Record<string, number> {
