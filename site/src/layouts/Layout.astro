@@ -3,9 +3,14 @@
 // logo (allowed on white only), mulberry rule and footer, Bricolage Grotesque headings,
 // Inter body. The footer uses the white logomark alone: the name is spelled out beside it.
 import SortableTables from "../components/SortableTables.astro";
-import { SITE_NAME } from "../lib/data";
-interface Props { title: string; description?: string }
-const { title, description } = Astro.props;
+import { PLACE, SITE_NAME, TAGLINE } from "../lib/data";
+// Page titles lead with what a searcher typed and end with the brand:
+// "Bill 250001: Authorizing the Procurement Commissioner… | Philadelphia City Council | Second Reading".
+// The home page leads with the brand and its plain description.
+interface Props { title: string; description?: string; home?: boolean }
+const { title, description, home = false } = Astro.props;
+const fullTitle = home ? `${SITE_NAME}: ${TAGLINE}` : `${title} | ${PLACE} | ${SITE_NAME}`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const path = Astro.url.pathname.slice(base.length);
 const nav = [
@@ -21,8 +26,15 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · {SITE_NAME}</title>
+    <title>{fullTitle}</title>
     {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content={`${SITE_NAME}: ${TAGLINE}`} />
+    <meta property="og:title" content={home ? fullTitle : title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <link rel="sitemap" href={`${base}/sitemap-index.xml`} />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,7 +46,7 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
       <div class="wrap site-header__inner">
         <a class="brand" href={`${base}/`}>
           <img class="brand__logo" src={`${base}/cpuf-horizontal-color.svg`} alt="Center for Philadelphia's Urban Future" width="146" height="52" />
-          <span class="brand__title">{SITE_NAME}</span>
+          <span class="brand__title">{SITE_NAME}<span class="brand__tag">{TAGLINE}</span></span>
         </a>
         <nav class="site-nav">
           {nav.map(([p, label]) => <a href={`${base}${p}`} aria-current={active(p) ? "page" : undefined}>{label}</a>)}
@@ -96,7 +108,8 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
   .brand { color: var(--ink); display: flex; align-items: center; gap: 16px; }
   .brand:hover { text-decoration: none; }
   .brand__logo { height: 52px; width: auto; display: block; }
-  .brand__title { font-size: 1.05rem; line-height: 1.2; padding-left: 16px; border-left: 1px solid var(--line); max-width: 12em; }
+  .brand__title { font-size: 1.35rem; line-height: 1.1; padding-left: 16px; border-left: 1px solid var(--line); color: var(--mulberry); }
+  .brand__tag { display: block; font-family: "Inter", system-ui, sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0; color: var(--ink); margin-top: 3px; }
   .site-nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
   .site-nav a { color: var(--ink); font-weight: 500; padding: 4px 0; }
   .site-nav a:hover { color: var(--mulberry); text-decoration: none; }

@@ -14,7 +14,7 @@ const rows = [...members.values()].map((m) => {
 }).sort((a, b) => Number(b.current) - Number(a.current) || sortName(a.m.full_name).localeCompare(sortName(b.m.full_name)));
 const table = (list: typeof rows) => list;
 ---
-<Layout title="Members" description="Every member of Philadelphia City Council since 2000, with what they sponsored and how they voted.">
+<Layout title="Members, sponsorships and votes" description="Every member of Philadelphia City Council since 2000, with what they sponsored and how they voted.">
   <h1>Members</h1>
   <p class="how">Everyone who has sponsored an item or cast a recorded vote since 2000. &ldquo;Substantive&rdquo; leaves out ceremonial resolutions, hearing resolutions and other items that cost a member nothing to file. Click a column to sort.</p>
   {[["Serving now", rows.filter((r) => r.current)], ["Former members", rows.filter((r) => !r.current)]].map(([label, list]) => <>

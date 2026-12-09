@@ -28,7 +28,7 @@ const divided = bills.reduce((n, b) => n + (b.roll_calls ?? []).filter((rc) => {
 const current = [...members.values()].filter(isCurrent).length;
 const pending = bills.filter((b) => outGroup(b.outcome) === "pending" && kindGroup(b.work_kind) !== "cer").length;
 ---
-<Layout title="Overview" description="Every bill, resolution and communication filed in Philadelphia City Council since 2000, with sponsors, action histories and roll calls.">
+<Layout home title="Overview" description="Every bill, resolution and communication filed in Philadelphia City Council since 2000: who sponsored it, what happened to it and how each member voted. Search 27,000+ items, roll calls and member records.">
   <p class="eyebrow">The legislative record</p>
   <h1 class="hero">Philadelphia City Council</h1>
   <p class="lede">Every bill, resolution and communication filed in City Council since 2000: who sponsored it, what happened to it and how each member voted. Data through {fmtDate(through)}.</p>

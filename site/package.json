@@ -9,6 +9,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "5.16.0",
     "smol-toml": "1.4.2"
   }

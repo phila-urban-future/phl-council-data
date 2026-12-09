@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import { REPO, asOf, fmtDate, getStore } from "../../lib/data";
 const { bills, members, meetings } = getStore();
 ---
-<Layout title="Data" description="Download the Philadelphia City Council record and read how it was built.">
+<Layout title="Download the data" description="Download the Philadelphia City Council record and read how it was built.">
   <h1>The data</h1>
   <p class="how">Everything on this site is built from plain-text records in <a href={REPO}>phila-urban-future/phl-council-data</a>, refreshed from Legistar every week, with Council and committee agendas checked hourly on weekdays. Data through {fmtDate(asOf())}.</p>
   <ul>

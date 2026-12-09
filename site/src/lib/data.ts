@@ -34,8 +34,23 @@ export interface Meeting {
   status: "scheduled" | "canceled"; detail_url?: string; agenda_url?: string; items?: AgendaItem[];
 }
 
-/** The site's name, in the masthead and every page title. Placeholder until the crew picks one. */
-export const SITE_NAME = "Philadelphia City Council record";
+/** The site's name and the plain words that go with it in the masthead and page titles,
+ *  so search engines and readers see what it is: "Second Reading: the Philadelphia City Council record". */
+export const SITE_NAME = "Second Reading";
+export const TAGLINE = "the Philadelphia City Council record";
+export const PLACE = "Philadelphia City Council";
+
+/** A bill's title cut to fit a page title: boilerplate tails dropped, then cut at a word near `max`. */
+export function shortTitle(t: string | undefined, max = 72): string {
+  if (!t) return "";
+  let s = t.replace(/\s+/g, " ").trim()
+    .replace(/[,;]?\s*(all )?under certain terms and conditions\.?$/i, "")
+    .replace(/[,;]?\s*and making certain technical changes\.?$/i, "")
+    .replace(/\.$/, "");
+  if (s.length <= max) return s;
+  s = s.slice(0, max);
+  return s.slice(0, Math.max(s.lastIndexOf(" "), max - 15)).replace(/[,;:\s]+$/, "") + "…";
+}
 
 export const DATA_DIR = path.resolve(process.env.PHL_DATA_DIR ?? path.join(process.cwd(), ".."));
 export const REPO = "https://github.com/phila-urban-future/phl-council-data";

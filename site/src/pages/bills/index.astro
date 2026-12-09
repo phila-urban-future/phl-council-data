@@ -6,7 +6,7 @@ const { bills } = getStore();
 const lastYear = Number(asOf().slice(0, 4));
 const years = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => 2000 + i);
 ---
-<Layout title="Bills" description="Search and filter every bill, resolution and communication filed in Philadelphia City Council since 2000.">
+<Layout title="Search bills and resolutions" description="Search and filter every bill, resolution and communication filed in Philadelphia City Council since 2000, by topic, sponsor, committee, outcome and year.">
   <h1>Bills, resolutions and communications</h1>
   <p class="how">Every item filed since 2000. Search the title, file number, sponsor or the Clerk&rsquo;s subject tags, narrow with the filters, and open any item for its sponsors, history and roll calls. The address bar keeps your filters, so you can share a search.</p>
 

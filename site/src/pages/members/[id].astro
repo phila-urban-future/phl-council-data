@@ -35,7 +35,7 @@ const chart = items.length ? stackedBars(series, keys, { label: `Items ${member.
 const recent = primeSub.slice(0, 40);
 const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" }[outGroup(o)]);
 ---
-<Layout title={member.full_name} description={`${member.full_name}'s record in Philadelphia City Council: items sponsored and roll calls.`}>
+<Layout title={`${member.full_name}: bills sponsored and voting record`} description={`${member.full_name}${member.council_terms ? ` (${member.council_terms.split(";")[0]})` : ""}: ${prime.length.toLocaleString()} bills and resolutions as prime sponsor, ${primeSub.length.toLocaleString()} of them substantive, and ${(votesBy.get(member.member_id) ?? 0).toLocaleString()} recorded roll-call votes in Philadelphia City Council.`}>
   <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
   <h1>{member.full_name}</h1>
   <p class="how">

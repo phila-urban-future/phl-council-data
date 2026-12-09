@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import {
   type Bill, REPO, VOTE_COLORS, VOTE_ORDER, areaName, areaOf, countVotes, fmtDate, getStore, kindLabel,
-  bodyLabel, outGroup, sortName, statusLabel, typeLabel,
+  bodyLabel, outGroup, shortTitle, sortName, statusLabel, typeLabel,
 } from "../../lib/data";
 
 export function getStaticPaths() {
@@ -23,8 +23,14 @@ const agendas = (agendaFor.get(bill.file_number) ?? []).slice().sort((a, b) => b
 const area = areaOf(bill);
 const sections = (bill.code_sections ?? []).filter((c) => c.src === "legistar" || c.section_ref);
 const record = `bills/${bill.file_year}/${bill.file_number}.toml`;
+// Search snippet: the status and sponsor first, then as much of the title as fits.
+const description = [
+  `${typeLabel(bill.type)} ${bill.file_number}, ${statusLabel(bill.status).toLowerCase() || "status unknown"}`,
+  bill.prime_sponsor ? `sponsored by ${name(bill.prime_sponsor)}` : "",
+  bill.file_created ? `filed ${fmtDate(bill.file_created)}` : "",
+].filter(Boolean).join(", ") + (bill.title ? `. ${bill.title}` : ".");
 ---
-<Layout title={`${typeLabel(bill.type)} ${bill.file_number}`} description={bill.title}>
+<Layout title={`${typeLabel(bill.type)} ${bill.file_number}${bill.title ? `: ${shortTitle(bill.title)}` : ""}`} description={description}>
   <p class="small muted"><a href={`${base}/bills/`}>Bills</a> › {typeLabel(bill.type)} filed {fmtDate(bill.file_created)}</p>
   <div class="bill-head">
     <h1>{typeLabel(bill.type)} {bill.file_number}</h1>

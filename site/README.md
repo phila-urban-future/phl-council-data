@@ -12,7 +12,9 @@ Its look follows CPUF's brand kit, [`phila-urban-future/brand`](https://github.c
 the full-color logo on a white masthead, a mulberry rule and footer with the
 white logomark, Bricolage Grotesque headings and Inter body text, and only
 brand colors in the charts. The logo files in `public/` are copied from the
-kit unchanged. The site's name is `SITE_NAME` in `src/lib/data.ts`.
+kit unchanged. The site is called Second Reading; its name, tagline and the page-title pattern
+("Bill 250001: … | Philadelphia City Council | Second Reading") are set in
+`src/lib/data.ts` and `src/layouts/Layout.astro`. `sitemap-index.xml` lists every page.
 The overview charts, the bill filters and the "how to read this" notes follow
 Bob Murken's [PHL-viz](https://github.com/rmurken/PHL-viz).
 
