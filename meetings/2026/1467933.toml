@@ -1,11 +1,10 @@
 agenda_first_seen_utc = "2026-11-23T22:41:39Z"
-agenda_printed_on = "2026-11-23"
-agenda_sha256 = "5750ba206eb316e9773957f5d23261c8700b15383e99b3a7457371bac828527a"
+agenda_sha256 = "4bfcd02ed16dc2e70b56a40cc01e61a2a89eb6565a3869b502ba59341e1129b3"
 agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1467933&GUID=F44F1D7A-7605-45E8-9A1A-59F1B3E467BF"
 body = "Committee on Appropriations"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1467933&GUID=F44F1D7A-7605-45E8-9A1A-59F1B3E467BF&Options=info|&Search="
 first_seen_utc = "2026-11-23T22:41:39Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall PLEASE NOTE THIS WAS RESCHEDULED FROM 11-30-2026 to 12-1-2026"
 meeting_date = "2026-12-01"
 meeting_id = "1467933"
@@ -14,9 +13,10 @@ note = "Room 400, City Hall PLEASE NOTE THIS WAS RESCHEDULED FROM 11-30-2026 to 
 status = "scheduled"
 
 [[items]]
+action = "RECESSED"
 file_number = "261018"
 first_seen_utc = "2026-11-23T22:41:39Z"
 section = "Items for Discussion"
 seq = 1
-title = "An Ordinance Authorizing transfers in appropriations for Fiscal Year 2027 from: the Grants Revenue Fund, all from certain or all City offices, departments, boards and commissions; to: the General Fund, all to certain or all City offices, departments, boards and commissions."
+title = "An Ordinance authorizing transfers in appropriations for Fiscal Year 2027 from: the Grants Revenue Fund, all from certain or all City offices, departments, boards and commissions; to: the General Fund, all to certain or all City offices, departments, boards and commissions. Immediately following the public hearing, a meeting of the Committee on Appropriations, open to the public, will be held to consider the action to be taken on the above listed items. Copies of the foregoing items are available in the Office of the Chief Clerk of the Council, Room 402, City Hall."
 type = "Bill"

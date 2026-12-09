@@ -5,7 +5,7 @@ agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1464557&GUID=0423FCFE-
 body = "Committee on Parks, Recreation and Cultural Affairs"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1464557&GUID=0423FCFE-4ADD-4704-9C9A-ACD80805736B&Options=info|&Search="
 first_seen_utc = "2026-11-21T00:49:36Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall"
 meeting_date = "2026-12-01"
 meeting_id = "1464557"
@@ -13,6 +13,7 @@ meeting_time = "1:00 PM"
 status = "scheduled"
 
 [[items]]
+action = "RECESSED"
 file_number = "260570"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"

@@ -5,7 +5,7 @@ agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1464555&GUID=3F136EBF-
 body = "Committee on Public Property and Public Works"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1464555&GUID=3F136EBF-B8EE-484A-A24F-7985714D0EF4&Options=info|&Search="
 first_seen_utc = "2026-11-21T00:49:36Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall"
 meeting_date = "2026-12-01"
 meeting_id = "1464555"
@@ -13,6 +13,7 @@ meeting_time = "10:00 AM"
 status = "scheduled"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260890"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -21,6 +22,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260891"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -29,6 +31,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260893"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -37,6 +40,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260894"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -45,6 +49,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260923"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -53,6 +58,7 @@ title = "An Ordinance Naming and designating the 34th and Brandywine Street Park
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260926"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -61,6 +67,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260971"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -69,6 +76,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property to enter i
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260972"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -77,6 +85,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260973"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -85,6 +94,7 @@ title = "An Ordinance Authorizing the Commissioner of Public Property, on behalf
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "261007"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -93,6 +103,7 @@ title = "An Ordinance Amending Bill No. 250486 (approved June 13, 2025), entitle
 type = "Bill"
 
 [[items]]
+action = "RECESSED"
 file_number = "261015"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"

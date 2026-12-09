@@ -5,7 +5,7 @@ agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1464272&GUID=8F7A5A1F-
 body = "Committee on Rules"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1464272&GUID=8F7A5A1F-A60F-4FA6-BC1D-04D9EB168ACD&Options=info|&Search="
 first_seen_utc = "2026-11-13T18:33:59Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall"
 meeting_date = "2026-12-02"
 meeting_id = "1464272"
@@ -13,6 +13,7 @@ meeting_time = "1:00 PM"
 status = "scheduled"
 
 [[items]]
+action = "RECESSED"
 file_number = "241064"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -21,6 +22,7 @@ title = "An Ordinance Amending Title 14 of The Philadelphia Code, entitled “Zo
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "250042"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -29,6 +31,7 @@ title = "An Ordinance Amending Section 14-604 of The Philadelphia Code (“Acces
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260515"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -37,6 +40,7 @@ title = "An Ordinance To amend the Philadelphia Zoning Maps by changing the zoni
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260832"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -45,6 +49,7 @@ title = "An Ordinance Amending Section 14-505 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260919"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -53,6 +58,7 @@ title = "An Ordinance Amending Section 14-500 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260920"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -61,6 +67,7 @@ title = "An Ordinance Amending Section 14-500 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260921"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -69,6 +76,7 @@ title = "An Ordinance Amending Section 14-500 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260924"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -77,6 +85,7 @@ title = "An Ordinance To amend the Philadelphia Zoning Maps by changing the zoni
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260963"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"
@@ -85,6 +94,7 @@ title = "An Ordinance An ordinance amending the Philadelphia Zoning Maps by chan
 type = "Bill"
 
 [[items]]
+action = "RECESSED"
 file_number = "260970"
 first_seen_utc = "2026-11-13T18:33:59Z"
 section = "Items for Discussion"

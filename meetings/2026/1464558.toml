@@ -5,7 +5,7 @@ agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1464558&GUID=C18C2E25-
 body = "Committee on Finance"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1464558&GUID=C18C2E25-AB08-442B-A28F-C0C3DA4E6F1D&Options=info|&Search="
 first_seen_utc = "2026-11-21T00:49:36Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall"
 meeting_date = "2026-12-02"
 meeting_id = "1464558"
@@ -13,6 +13,7 @@ meeting_time = "10:00 AM"
 status = "scheduled"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260927"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -21,6 +22,7 @@ title = "An Ordinance Amending Title 19 of The Philadelphia Code, entitled “Fi
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260964"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -29,6 +31,7 @@ title = "An Ordinance Amending Chapter 19-1400 of The Philadelphia Code, entitle
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260965"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -37,6 +40,7 @@ title = "-Exhibit FY 2027 Amended Compliance Capital Budget with Financing Plan"
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260966"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -45,6 +49,7 @@ title = "An Ordinance Constituting the Twenty-Ninth Supplemental Ordinance to th
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260967"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -53,6 +58,7 @@ title = "An Ordinance Amending Ordinance (Bill No. 190935) of the Council of The
 type = "Bill"
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "260968"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -68,6 +74,7 @@ seq = 8
 title = "; and specifying applicability of sections of The First Class City Revenue Bond Act and the Restated General Water and Wastewater Revenue Bond Ordinance of 1989."
 
 [[items]]
+action = "REPORTED FAVORABLY, RULE SUSPENSION REQUESTED"
 file_number = "261012"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
@@ -76,6 +83,7 @@ title = "An Ordinance Amending Chapter 19-1400 of The Philadelphia Code, entitle
 type = "Bill"
 
 [[items]]
+action = "WITHDRAWN WHILE IN COMMITTEE"
 file_number = "261019"
 first_seen_utc = "2026-11-21T00:49:36Z"
 section = "Items for Discussion"
