@@ -27,7 +27,7 @@ outcomes the charts show (`src/lib/data.ts`).
 `/votes/` and the divided-vote numbers on member pages read the tables
 `analysis/divided.py` writes, so the site and the published analysis share
 one definition of a divided vote (`analysis/decisions.py`). CI runs
-`scripts/build_csv.py` and `analysis/divided.py` (which needs numpy) before
+`scripts/build_csv.py`, `analysis/divided.py` and `analysis/nullmodel.py --csv build/votes/pair_signals.csv` (numpy) before
 the site build. To see those parts locally, run both from the repository
 root first; without their output the page says the tables are missing.
 

@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { fmtDate, getStore, memberName, typeLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
-import { AGREE_BINS, MIN_SHARED, agreeBin, blocOrder, termLabel, votesData } from "../../lib/votes";
+import { AGREE_BINS, MIN_SHARED, Z_BINS, agreeBin, blocOrder, clusterOrder, termLabel, votesData, zBin } from "../../lib/votes";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const V = votesData();
@@ -19,31 +19,49 @@ const order = blocOrder(rows.map((r) => r.member).filter((m) => members.has(m)),
 const pairOf = new Map(pairs.flatMap((p) => [[`${p.a}|${p.b}`, p], [`${p.b}|${p.a}`, p]]));
 const jointNo = pairs.filter((p) => p.bothNo > 0).sort((a, b) => b.bothNo - a.bothNo || b.rate - a.rate).slice(0, 10);
 
-// Agreement grid, drawn at build time. Each cell's <title> gives the pair's numbers.
+// Pair grids, drawn at build time. Each cell's <title> gives the pair's numbers.
 const C = 36, LBL = 132, TOP = 104;
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
-let grid = "";
-if (order.length) {
+type Cell = { fill: string; text: string; label: string; tip: string } | null;
+function drawGrid(order: string[], aria: string, cell: (a: string, b: string) => Cell): string {
+  if (!order.length) return "";
   const W = LBL + C * order.length + 4, H = TOP + C * order.length + 4;
-  grid = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="How often each pair of members voted the same way on divided votes, ${termLabel(term)}">`;
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">`;
   order.forEach((m, i) => {
-    grid += `<text x="${LBL - 8}" y="${TOP + i * C + C / 2 + 4}" text-anchor="end">${esc(surname(m))}</text>`;
-    grid += `<text transform="translate(${LBL + i * C + C / 2 + 4},${TOP - 8}) rotate(-55)">${esc(surname(m))}</text>`;
+    g += `<text x="${LBL - 8}" y="${TOP + i * C + C / 2 + 4}" text-anchor="end">${esc(surname(m))}</text>`;
+    g += `<text transform="translate(${LBL + i * C + C / 2 + 4},${TOP - 8}) rotate(-55)">${esc(surname(m))}</text>`;
   });
   order.forEach((a, i) => order.forEach((b, j) => {
     const x = LBL + j * C, y = TOP + i * C;
-    if (a === b) { grid += `<rect x="${x + 1}" y="${y + 1}" width="${C - 2}" height="${C - 2}" fill="#FFFFFF" stroke="var(--line)"/>`; return; }
-    const p = pairOf.get(`${a}|${b}`);
-    if (!p || p.n < MIN_SHARED) {
-      grid += `<g><title>${esc(`${memberName(a)} and ${memberName(b)}: only ${p?.n ?? 0} divided votes together, too few to rate`)}</title><rect x="${x + 1}" y="${y + 1}" width="${C - 2}" height="${C - 2}" fill="#FFFFFF" stroke="var(--line)"/></g>`;
-      return;
-    }
-    const bin = agreeBin(p.rate);
-    const tip = `${memberName(a)} and ${memberName(b)}: same vote on ${p.same} of ${p.n} divided votes (${Math.round(p.rate * 100)}%), both No on ${p.bothNo}`;
-    grid += `<g><title>${esc(tip)}</title><rect x="${x + 1}" y="${y + 1}" width="${C - 2}" height="${C - 2}" fill="${bin.fill}"/><text x="${x + C / 2}" y="${y + C / 2 + 4}" text-anchor="middle" style="fill:${bin.text};font-size:10px">${Math.round(p.rate * 100)}</text></g>`;
+    const c = a === b ? null : cell(a, b);
+    const rect = `<rect x="${x + 1}" y="${y + 1}" width="${C - 2}" height="${C - 2}" fill="${c?.fill ?? "#FFFFFF"}"${!c || c.fill === "#FFFFFF" ? ' stroke="var(--line)"' : ""}/>`;
+    if (!c) { g += rect; return; }
+    g += `<g><title>${esc(c.tip)}</title>${rect}<text x="${x + C / 2}" y="${y + C / 2 + 4}" text-anchor="middle" style="fill:${c.text};font-size:10px">${esc(c.label)}</text></g>`;
   }));
-  grid += "</svg>";
+  return g + "</svg>";
 }
+const grid = drawGrid(order, `How often each pair of members voted the same way on divided votes, ${termLabel(term)}`, (a, b) => {
+  const p = pairOf.get(`${a}|${b}`);
+  if (!p || p.n < MIN_SHARED) return { fill: "#FFFFFF", text: "#4a4a4a", label: "", tip: `${memberName(a)} and ${memberName(b)}: only ${p?.n ?? 0} divided votes together, too few to rate` };
+  const bin = agreeBin(p.rate);
+  return { fill: bin.fill, text: bin.text, label: String(Math.round(p.rate * 100)),
+    tip: `${memberName(a)} and ${memberName(b)}: same vote on ${p.same} of ${p.n} divided votes (${Math.round(p.rate * 100)}%), both No on ${p.bothNo}` };
+});
+
+// Co-signing against chance (analysis/nullmodel.py, current Council).
+const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin);
+const cosOf = new Map(cos.flatMap((x) => [[`${x.a}|${x.b}`, x], [`${x.b}|${x.a}`, x]]));
+const cosOrder = clusterOrder([...new Set(cos.flatMap((x) => [x.a, x.b]))].filter((m) => members.has(m)), cos.map((x) => ({ a: x.a, b: x.b, v: x.z! })));
+const cosGrid = drawGrid(cosOrder, "How often each pair of current members co-signs substantive items, compared with chance", (a, b) => {
+  const x = cosOf.get(`${a}|${b}`);
+  if (!x) return null;
+  const bin = zBin(x.z!);
+  const sign = x.z! > 0 ? "+" : "−";
+  return { fill: bin.fill, text: bin.text, label: Math.abs(x.z!) >= 2 ? `${sign}${Math.abs(x.z!).toFixed(0)}` : "",
+    tip: `${memberName(a)} and ${memberName(b)}: both signed ${x.observed} substantive items; chance predicts ${Math.round(x.expected)} (z ${x.z!.toFixed(1)})` };
+});
+const cosMore = cos.filter((x) => x.z! > 2).sort((p, q) => q.z! - p.z!).slice(0, 8);
+const cosLess = cos.filter((x) => x.z! < -2).sort((p, q) => p.z! - q.z!).slice(0, 8);
 
 // Divided votes per year since 2000: the share of Council's work that splits it at all.
 const perYear = new Map<number, number>();
@@ -116,6 +134,23 @@ const billLabel = (fn: string) => { const b = billsByNumber.get(fn); return b ? 
     </div>
   </>}
 
+  {cosGrid && <>
+    <h2>Who signs on with whom</h2>
+    <p class="how">Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors, current Council. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>. Hover a square for the counts.</p>
+    <div class="chart grid-chart" set:html={cosGrid} />
+    <p class="legend">{Z_BINS.map((b) => <span><span class="sw" style={`background:${b.fill};${b.fill === "#FFFFFF" ? "border:1px solid var(--line)" : ""}`}></span>{b.label}</span>)}</p>
+    <div class="cols">
+      <div>
+        <h3>Sign on together more than chance</h3>
+        <ul class="small">{cosMore.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
+      </div>
+      <div>
+        <h3>Less than chance</h3>
+        <ul class="small">{cosLess.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
+      </div>
+    </div>
+  </>}
+
   <h2>Every divided vote this term</h2>
   <p class="how">Newest first, with who voted No. Follow a bill for its full roll call.</p>
   <div class="table-scroll">
@@ -166,4 +201,5 @@ const billLabel = (fn: string) => { const b = billsByNumber.get(fn); return b ? 
   .grid-chart { max-width: 820px; }
   .grid-chart text { font-size: 12px; }
   .stats .stat__n { font-size: 1.45rem; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 32px; }
 </style>

@@ -2,7 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { KIND_GROUPS, type Member, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, kindLabel, outGroup, statusLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
-import { memberTerm, termLabel, votesData } from "../../lib/votes";
+import { cosignPartners, memberTerm, termLabel, votesData } from "../../lib/votes";
 
 export function getStaticPaths() {
   return [...getStore().members.values()].map((member) => ({ params: { id: member.member_id }, props: { member } }));
@@ -19,6 +19,7 @@ const passedSub = primeSub.filter((x) => x.bill.outcome === "passed").length;
 // Divided votes, from analysis/divided.py: this term if they served in it, else their last term with any.
 const V = votesData();
 const mt = memberTerm(member.member_id);
+const cosign = cosignPartners(member.member_id);
 const names = (ids: string[]) => ids.map((id) => ({ id, name: getStore().members.get(id)?.full_name ?? id }));
 
 // Items sponsored each year, prime and co-sponsor, as in PHL-viz's member profile.
@@ -95,7 +96,7 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
       <dt>Votes most like</dt>
       <dd>{mt.partners.length ? <>{names(mt.partners).map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a></>)}{" "}<span class="muted">(same vote on {Math.round(mt.partnerRate * 100)}% of divided votes)</span></> : <span class="muted">too few shared divided votes to say</span>}</dd>
       <dt>Co-signs most with</dt>
-      <dd>{mt.cosigners.length ? <>{names(mt.cosigners).map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a></>)}{" "}<span class="muted">({mt.cosignerItems} substantive items together; raw counts, not adjusted for how freely each signs)</span></> : <span class="muted">none</span>}</dd>
+      {cosign.length ? <dd>{cosign.map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{getStore().members.get(p.id)?.full_name ?? p.id}</a>{" "}<span class="muted">({p.observed} items, {Math.round(p.expected)} expected by chance)</span></>)}</dd> : <dd>{mt.cosigners.length ? <>{names(mt.cosigners).map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a></>)}{" "}<span class="muted">({mt.cosignerItems} substantive items together; raw counts, not adjusted for how freely each signs)</span></> : <span class="muted">none</span>}</dd>}
     </dl>
   </>}
 </Layout>

@@ -43,6 +43,9 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy
       - run: python scripts/build_csv.py && python analysis/divided.py --out build/votes
+      # Every pair of current members against a chance model that holds each member's own
+      # volume fixed (co-sponsorship adjusted for how freely each member signs).
+      - run: python analysis/nullmodel.py --csv build/votes/pair_signals.csv
       - uses: actions/setup-node@v4
         with:
           node-version: 22
