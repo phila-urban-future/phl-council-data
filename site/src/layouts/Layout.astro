@@ -80,6 +80,11 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     --sage: #91CFA7; --lime: #DCE9A4; --yellow: #FFE587; --salmon: #FBB571; --orange: #D77A32;
     --ink: #000000; --muted: #4a4a4a; --line: #E6E1E4; --bg: #FFFFFF; --panel: #FFFFFF; --card: #FFFFFF;
     --accent: var(--mulberry); --link: var(--mulberry);
+    /* The place color. Each CPUF tracking site uses the same layout with its own brand color:
+       Philadelphia mulberry (the Pennsylvania site could use terracotta). --place fills the
+       top rule, the footer and the current-page underline; --place-text colors the site name,
+       headline and eyebrow, and must stay black, white or mulberry under the brand kit. */
+    --place: var(--mulberry); --place-text: var(--mulberry);
     --heading: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
     /* Votes: Aye green and Nay orange. */
     --ayes: var(--green); --nays: var(--orange);
@@ -102,19 +107,19 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
   .muted { color: var(--muted); }
   .small { font-size: 0.875rem; }
 
-  .site-rule { height: 8px; background: var(--mulberry); }
+  .site-rule { height: 8px; background: var(--place); }
   .site-header { background: #fff; border-bottom: 1px solid var(--line); }
   .site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 28px; padding-top: 16px; padding-bottom: 16px; }
   .brand { color: var(--ink); display: flex; align-items: center; gap: 16px; }
   .brand:hover { text-decoration: none; }
   .brand__logo { height: 52px; width: auto; display: block; }
-  .brand__title { font-size: 1.35rem; line-height: 1.1; padding-left: 16px; border-left: 1px solid var(--line); color: var(--mulberry); }
+  .brand__title { font-size: 1.35rem; line-height: 1.1; padding-left: 16px; border-left: 1px solid var(--line); color: var(--place-text); }
   .brand__tag { display: block; font-family: "Inter", system-ui, sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0; color: var(--ink); margin-top: 3px; }
   .site-nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
   .site-nav a { color: var(--ink); font-weight: 500; padding: 4px 0; }
   .site-nav a:hover { color: var(--mulberry); text-decoration: none; }
-  .site-nav a[aria-current="page"] { color: var(--mulberry); font-weight: 600; box-shadow: inset 0 -3px 0 var(--mulberry); }
-  .site-footer { background: var(--mulberry); color: #fff; padding: 28px 0 36px; font-size: 0.85rem; }
+  .site-nav a[aria-current="page"] { color: var(--place-text); font-weight: 600; box-shadow: inset 0 -3px 0 var(--place); }
+  .site-footer { background: var(--place); color: #fff; padding: 28px 0 36px; font-size: 0.85rem; }
   .site-footer__inner { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }
   .site-footer__logo img { height: 48px; width: auto; display: block; }
   .site-footer__text { margin: 0; flex: 1 1 320px; }
@@ -142,7 +147,7 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
   dl.facts dt { color: var(--muted); }
   /* "How to read this" notes under a heading, as in PHL-viz. */
   .how { color: var(--muted); font-size: 0.9rem; max-width: 760px; margin: -4px 0 12px; }
-  .eyebrow { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mulberry); margin: 0; }
+  .eyebrow { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--place-text); margin: 0; }
   /* Charts drawn as SVG at build time (src/lib/charts.ts) or in the browser. */
   .chart svg { width: 100%; height: auto; display: block; }
   .chart text { fill: var(--ink); font-size: 11px; }
