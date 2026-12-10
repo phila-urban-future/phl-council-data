@@ -191,7 +191,7 @@ export function countVotes(rc: RollCall): Record<string, number> {
 // shared with the Pennsylvania record. Built by published rules (taxonomy/README.md).
 export interface Area { id: string; name: string; about: string }
 
-function readCsv(file: string): Record<string, string>[] {
+export function readCsv(file: string): Record<string, string>[] {
   if (!fs.existsSync(file)) return [];
   const text = fs.readFileSync(file, "utf8");
   const rows: string[][] = [];

@@ -22,6 +22,15 @@ Everything on it comes from the sheets. The only values computed here are
 counts and the grouping of `work_kind` and `outcome` into the few kinds and
 outcomes the charts show (`src/lib/data.ts`).
 
+## Who votes together
+
+`/votes/` and the divided-vote numbers on member pages read the tables
+`analysis/divided.py` writes, so the site and the published analysis share
+one definition of a divided vote (`analysis/decisions.py`). CI runs
+`scripts/build_csv.py` and `analysis/divided.py` (which needs numpy) before
+the site build. To see those parts locally, run both from the repository
+root first; without their output the page says the tables are missing.
+
 ## Run it
 
 ```bash

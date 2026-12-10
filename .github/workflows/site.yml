@@ -11,10 +11,14 @@ on:
       - "members/**"
       - "meetings/**"
       - "taxonomy/**"
+      - "analysis/**"
+      - "scripts/build_csv.py"
       - "site/**"
       - ".github/workflows/site.yml"
   pull_request:
     paths:
+      - "analysis/**"
+      - "scripts/build_csv.py"
       - "site/**"
       - ".github/workflows/site.yml"
   workflow_dispatch:
@@ -32,6 +36,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      # The "Who votes together" page reads the same tables analysis/divided.py writes,
+      # so the site and the published analysis share one definition of a divided vote.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python scripts/build_csv.py && python analysis/divided.py --out build/votes
       - uses: actions/setup-node@v4
         with:
           node-version: 22

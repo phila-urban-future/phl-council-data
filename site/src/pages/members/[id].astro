@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import { KIND_GROUPS, type Member, asOf, filedYear, fmtDate, getStore, isCurrent, kindGroup, kindLabel, outGroup, statusLabel } from "../../lib/data";
 import { stackedBars } from "../../lib/charts";
+import { memberTerm, termLabel, votesData } from "../../lib/votes";
 
 export function getStaticPaths() {
   return [...getStore().members.values()].map((member) => ({ params: { id: member.member_id }, props: { member } }));
@@ -15,6 +16,10 @@ const prime = items.filter((x) => x.role === "prime");
 const co = items.filter((x) => x.role === "co");
 const primeSub = prime.filter((x) => kindGroup(x.bill.work_kind) === "sub");
 const passedSub = primeSub.filter((x) => x.bill.outcome === "passed").length;
+// Divided votes, from analysis/divided.py: this term if they served in it, else their last term with any.
+const V = votesData();
+const mt = memberTerm(member.member_id);
+const names = (ids: string[]) => ids.map((id) => ({ id, name: getStore().members.get(id)?.full_name ?? id }));
 
 // Items sponsored each year, prime and co-sponsor, as in PHL-viz's member profile.
 const last = Number(asOf().slice(0, 4));
@@ -78,5 +83,19 @@ const tone = (o?: string) => ({ passed: "law", pending: "pending", died: "dead" 
     <p class="small"><a href={`${base}/bills/?sponsor=${member.member_id}&prime=1`}>All {prime.length.toLocaleString()} items as prime sponsor →</a> · <a href={`${base}/bills/?sponsor=${member.member_id}`}>everything they signed →</a></p>
   </>}
 
-  <p class="note small">Coming next: how often {member.first_name ?? member.full_name} votes No on divided roll calls, and who they vote with most, from the record&rsquo;s <code>analysis/divided.py</code>.</p>
+  {mt && <>
+    <h2>On divided votes{mt.term === V.currentTerm ? " this term" : `, ${termLabel(mt.term)}`}</h2>
+    <p class="how">Divided votes are full-Council roll calls with at least one Yes and one No; nearly every other vote is unanimous. <a href={`${base}/votes/`}>How Council splits →</a></p>
+    <div class="stats">
+      <div class="stat"><div class="stat__n">{mt.cast}</div><div class="stat__l">divided votes cast</div></div>
+      <div class="stat"><div class="stat__n">{mt.no}</div><div class="stat__l">voted No ({Math.round(mt.noRate * 100)}%)</div></div>
+      <div class="stat"><div class="stat__n">{mt.losing}</div><div class="stat__l">on the losing side</div></div>
+    </div>
+    <dl class="facts">
+      <dt>Votes most like</dt>
+      <dd>{mt.partners.length ? <>{names(mt.partners).map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a></>)}{" "}<span class="muted">(same vote on {Math.round(mt.partnerRate * 100)}% of divided votes)</span></> : <span class="muted">too few shared divided votes to say</span>}</dd>
+      <dt>Co-signs most with</dt>
+      <dd>{mt.cosigners.length ? <>{names(mt.cosigners).map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a></>)}{" "}<span class="muted">({mt.cosignerItems} substantive items together; raw counts, not adjusted for how freely each signs)</span></> : <span class="muted">none</span>}</dd>
+    </dl>
+  </>}
 </Layout>
