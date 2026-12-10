@@ -4,7 +4,7 @@ agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1457595&GUID=328C7C51-
 body = "CITY COUNCIL"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1457595&GUID=328C7C51-64EB-4A3E-A7C0-C5E257EC9CD3&Options=info|&Search="
 first_seen_utc = "2026-12-01T00:08:06Z"
-has_minutes = false
+has_minutes = true
 location = "Room 400, City Hall PLEASE USE THE AGENDA PDF to select an item for PUBLIC COMMENT, not the MEETING DETAILS."
 meeting_date = "2026-12-03"
 meeting_id = "1457595"
@@ -13,8 +13,10 @@ note = "Room 400, City Hall PLEASE USE THE AGENDA PDF to select an item for PUBL
 status = "scheduled"
 
 [[items]]
+action = "ADOPTED"
 file_number = "260845"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 1
 sponsor = "Councilmember Gilmore Richardson for Council President Johnson"
@@ -22,6 +24,7 @@ title = "Resolution proposing an amendment to the Philadelphia Home Rule Charter
 type = "Resolution"
 
 [[items]]
+action = "HELD"
 file_number = "260908"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Resolutions On Final Passage"
@@ -31,8 +34,10 @@ title = "Resolution authorizing the Philadelphia Land Bank to dispose of 1936, 1
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261029"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 3
 sponsor = "Councilmember Gauthier"
@@ -40,8 +45,10 @@ title = "Resolution authorizing the Philadelphia Land Bank to dispose of 1716 N 
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261030"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 4
 sponsor = "Councilmember Gauthier"
@@ -49,8 +56,10 @@ title = "Resolution authorizing the Commissioner of Public Property to execute a
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261032"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 5
 sponsor = "Councilmember Young"
@@ -58,8 +67,10 @@ title = "Resolution authorizing the Commissioner of Public Property to execute a
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261033"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 6
 sponsor = "Councilmember Young"
@@ -67,8 +78,10 @@ title = "Resolution authorizing the Philadelphia Land Bank to dispose of 1333 N.
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261034"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 7
 sponsor = "Councilmember Bass"
@@ -76,8 +89,10 @@ title = "Resolution authorizing the Commissioner of Public Property to execute a
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261035"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 8
 sponsor = "Councilmember Bass"
@@ -85,8 +100,10 @@ title = "Resolution authorizing the Commissioner of Public Property to execute a
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261036"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 9
 sponsor = "Councilmember Bass"
@@ -94,8 +111,10 @@ title = "Resolution authorizing the Commissioner of Public Property to execute a
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261037"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 10
 sponsor = "Councilmember Bass"
@@ -103,8 +122,10 @@ title = "Resolution authorizing the Philadelphia Land Bank to dispose of 19 E. B
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261038"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Resolutions On Final Passage"
 seq = 11
 sponsor = "Councilmember Bass"
@@ -112,6 +133,7 @@ title = "Resolution authorizing the Philadelphia Land Bank to dispose of 416 E. 
 type = "Resolution"
 
 [[items]]
+action = "HELD"
 file_number = "250768"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Bills On Second Reading And Final Passage"
@@ -121,6 +143,7 @@ title = "An Ordinance amending Title 17 of The Philadelphia Code, entitled “Co
 type = "Bill"
 
 [[items]]
+action = "HELD"
 file_number = "250807"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Bills On Second Reading And Final Passage"
@@ -130,6 +153,7 @@ title = "An Ordinance authorizing the Commissioner of Public Property to acquire
 type = "Bill"
 
 [[items]]
+action = "HELD"
 file_number = "260076"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Bills On Second Reading And Final Passage"
@@ -139,8 +163,10 @@ title = "An Ordinance providing for the submission to the qualified electors of 
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260462-A"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 15
 sponsor = "Councilmember Young"
@@ -148,6 +174,7 @@ title = "An Ordinance to amend the Philadelphia Zoning Maps by changing the zoni
 type = "Bill"
 
 [[items]]
+action = "HELD"
 file_number = "260516"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Bills On Second Reading And Final Passage"
@@ -157,8 +184,10 @@ title = "An Ordinance amending Title 14 of The Philadelphia Code, entitled “Zo
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260688"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 17
 sponsor = "Councilmember Gilmore Richardson"
@@ -166,8 +195,10 @@ title = "An Ordinance amending Section 14-601 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260689"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 18
 sponsor = "Councilmember Gilmore Richardson"
@@ -175,8 +206,10 @@ title = "An Ordinance amending Section 14-705 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260704-A"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 19
 sponsor = "Councilmember O'Neill"
@@ -184,8 +217,10 @@ title = "An Ordinance amending Section 14-500 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260764"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 20
 sponsor = "Councilmember Young"
@@ -193,8 +228,10 @@ title = "An Ordinance amending Section 14-529 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260793"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 21
 sponsor = "Councilmember Gauthier for Council President Johnson"
@@ -202,8 +239,10 @@ title = "An Ordinance authorizing the Sanitation Commissioner and Procurement Co
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260794"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 22
 sponsor = "Councilmember Gauthier for Council President Johnson"
@@ -211,8 +250,10 @@ title = "An Ordinance authorizing the Sanitation Commissioner and Procurement Co
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260829"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 23
 sponsor = "Councilmember Gilmore Richardson for Council President Johnson"
@@ -220,8 +261,10 @@ title = "An Ordinance providing for the submission to the qualified electors of 
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260851"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 24
 sponsor = "Councilmember Gilmore Richardson"
@@ -229,8 +272,10 @@ title = "An Ordinance amending Section 14-601 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260855"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 25
 sponsor = "Councilmember Bass"
@@ -238,8 +283,10 @@ title = "An Ordinance to amend the Philadelphia Zoning Maps by changing the zoni
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260892"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 26
 sponsor = "Councilmember O'Rourke"
@@ -247,8 +294,10 @@ title = "An Ordinance amending Title 21 of The Philadelphia Code, entitled “Mi
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260895"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 27
 sponsor = "Councilmember Squilla"
@@ -256,8 +305,10 @@ title = "An Ordinance approving a new plan, estimated costs and proposed method 
 type = "Bill"
 
 [[items]]
+action = "READ AND PASSED"
 file_number = "260896"
 first_seen_utc = "2026-12-01T00:08:06Z"
+result = "Pass"
 section = "Bills On Second Reading And Final Passage"
 seq = 28
 sponsor = "Councilmember Squilla"
@@ -265,6 +316,7 @@ title = "An Ordinance amending Section 14-502 of The Philadelphia Code, entitled
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "250042"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -272,6 +324,7 @@ title = "Amending Section 14-604 of The Philadelphia Code (“Accessory Uses and
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260515"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -286,6 +339,7 @@ title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Bu
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260639-A"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -293,6 +347,7 @@ title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Bu
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260640"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -300,6 +355,7 @@ title = "Amending Title 9 of The Philadelphia Code, entitled “Regulation of Bu
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260641"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -307,6 +363,7 @@ title = "Adding a new Chapter 12-1800 to The Philadelphia Code, entitled “Temp
 type = "Bill"
 
 [[items]]
+action = "WITHDRAWN"
 file_number = "260699"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -321,6 +378,7 @@ title = 'To authorize a plan for evaluation and potential restructuring of the C
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260708-A"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -328,6 +386,7 @@ title = 'To authorize a plan for evaluation and potential restructuring of the C
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260832"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -335,6 +394,7 @@ title = "Amending Section 14-505 of The Philadelphia Code, entitled “/ENV, Env
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260890"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -342,6 +402,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City,
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260891"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -349,6 +410,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City,
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260893"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -356,6 +418,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City,
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260894"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -363,6 +426,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260919"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -370,6 +434,7 @@ title = "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Z
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260920"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -377,6 +442,7 @@ title = "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Z
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260921"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -384,6 +450,7 @@ title = "Amending Section 14-500 of The Philadelphia Code, entitled “Overlay Z
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260922"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -391,6 +458,7 @@ title = "Authorizing encroachments in the nature of a sidewalk café in the vici
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260923"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -398,6 +466,7 @@ title = "Naming and designating the 34th and Brandywine Street Park, located at 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260924"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -405,6 +474,7 @@ title = "To amend the Philadelphia Zoning Maps by changing the zoning designatio
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260926"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -412,6 +482,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260927"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -419,6 +490,7 @@ title = "Amending Title 19 of The Philadelphia Code, entitled “Finance, Taxes 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260963"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -426,6 +498,7 @@ title = "To amend the Philadelphia Zoning Maps by changing the zoning designatio
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260964"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -433,6 +506,7 @@ title = "Amending Chapter 19-1400 of The Philadelphia Code, entitled “Realty T
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260965"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -440,6 +514,7 @@ title = "Approving the amendment of the Fiscal Year 2027 Capital Budget providin
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260966"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -447,6 +522,7 @@ title = "Constituting the Twenty-Ninth Supplemental Ordinance to the Restated Ge
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260967"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -454,6 +530,7 @@ title = "Amending Ordinance (Bill No. 190935) of the Council of The City of Phil
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260968"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -461,6 +538,7 @@ title = "Constituting the Twenty-Eighth Supplemental Ordinance to the Restated G
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260969"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -468,6 +546,7 @@ title = "Amending Section 9-206 of The Philadelphia Code, entitled “Sidewalk V
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260971"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -475,6 +554,7 @@ title = "Authorizing the Commissioner of Public Property to enter into a lease a
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260972"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -482,6 +562,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260973"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -489,6 +570,7 @@ title = "Authorizing the Commissioner of Public Property, on behalf of the City 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260976"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -496,6 +578,7 @@ title = "Amending Section 12-923 of The Philadelphia Code, entitled “Smart Loa
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260978"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -503,6 +586,7 @@ title = "Authorizing the Director of the Department of Aviation to acquire, on b
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "260979"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -510,6 +594,7 @@ title = "Authorizing an agreement between the City and the Philadelphia Parking 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261007"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -517,6 +602,7 @@ title = "Amending Bill No. 250486 (approved June 13, 2025), entitled “Authoriz
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261008"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -524,6 +610,7 @@ title = "Amending a no truck parking regulation on 49th Street, both sides from 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261009"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -531,6 +618,7 @@ title = "Authorizing the revision of lines and grades on a portion of City Plan 
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261010"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -538,6 +626,7 @@ title = "Authorizing encroachments in the nature of a sidewalk café in the vici
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261011"
 first_seen_utc = "2026-12-01T00:08:06Z"
 section = "Other session business"
@@ -545,6 +634,7 @@ title = "Amending Title 10 of The Philadelphia Code, entitled “Refuse and Litt
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261012"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -552,6 +642,7 @@ title = "Amending Chapter 19-1400 of The Philadelphia Code, entitled “Realty T
 type = "Bill"
 
 [[items]]
+action = "READ AND ORDERED PLACED ON NEXT WEEK'S SECOND READING CALENDAR"
 file_number = "261018"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -573,6 +664,7 @@ title = "Designating Eid al-Fitr and Eid al-Adha as official holidays within the
 type = "Bill"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261053"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -580,6 +672,7 @@ title = "Recognizing, honoring, and congratulating Zeta Phi Beta Sorority, Incor
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261054"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -587,6 +680,7 @@ title = "Recognizing, honoring, and congratulating Phi Beta Sigma Fraternity, In
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261055"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -594,6 +688,7 @@ title = "Declaring each Friday in December 2026 as “Shop Black Business Friday
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261056"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -601,6 +696,7 @@ title = "Recognizing and celebrating the 25th anniversary of the Honorable Judge
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261057"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -608,6 +704,7 @@ title = "Honoring and congratulating St. Joseph’s Preparatory High School on t
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261058"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -615,6 +712,7 @@ title = "Authorizing Councilmember O’Neill’s appeal, on behalf of and as rep
 type = "Resolution"
 
 [[items]]
+action = "ADOPTED"
 file_number = "261059"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -622,55 +720,63 @@ title = "Recognizing December 1, 2026, as World AIDS Day in the City of Philadel
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261060"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Calling on the Pennsylvania General Assembly to pass the Save Mansfield Act to keep open the Mansfield campus of Commonwealth University and protect its students, employees, and campus assets, while ensuring future closures of State System campuses are properly informed by communities and stakeholders."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261061"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Urging Mayor Cherelle Parker and the Administration to enter into contract negotiations with applicable municipal labor unions to establish paid time off for City employees in observance of Eid al-Fitr and Eid al-Adha."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261062"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Appointing Patricia Ehrensal to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261063"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Appointing Matthew Paneth to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261064"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Appointing Nicholas Fanelli to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261065"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Appointing Shanna Dunlap to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
 [[items]]
+action = "Introduced and Ordered Placed On Next Week's Final Passage Calendar"
 file_number = "261066"
 first_seen_utc = "2026-12-09T07:42:38Z"
-section = "Other session business"
+section = "Introduced at session"
 title = "Calling upon the Pennsylvania Department of Human Services to provide the Philadelphia Department of Human Services with comprehensive, secure access to the Pennsylvania Resource Family Registry to strengthen foster care screening, placement decisions, child safety, and oversight, and urging the Pennsylvania General Assembly to enact legislation clarifying and expanding access to the Registry for county children and youth agencies."
 type = "Resolution"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261067"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -678,6 +784,7 @@ title = "December 3, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261068"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -685,6 +792,7 @@ title = "December 3, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261069"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -692,6 +800,7 @@ title = "December 3, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261070"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -699,6 +808,7 @@ title = "December 3, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261071"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -706,6 +816,7 @@ title = "December 3, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261072"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -713,6 +824,7 @@ title = "December 2, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261073"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -720,6 +832,7 @@ title = "December 1, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261074"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"
@@ -727,6 +840,7 @@ title = "December 2, 2026 TO THE PRESIDENT AND MEMBERS OF THE COUNCIL OF THE CIT
 type = "COMMUNICATION"
 
 [[items]]
+action = "READ AND FILED"
 file_number = "261075"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Other session business"

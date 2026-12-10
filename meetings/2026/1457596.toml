@@ -1,5 +1,5 @@
 agenda_first_seen_utc = "2026-12-09T07:42:38Z"
-agenda_sha256 = "b985dd65e05aadca5df227c41992ccb626d3eb6b50d31a9a70d9e90b62668048"
+agenda_sha256 = "21e2ad6c9e2ca02e8d7f4ca2c2c9e8d8be12da4a2312fe75b7853a19db65978d"
 agenda_url = "https://phila.legistar.com/View.ashx?M=A&ID=1457596&GUID=705CD356-8812-40F1-917A-3539DD9603CF"
 body = "CITY COUNCIL"
 detail_url = "https://phila.legistar.com/MeetingDetail.aspx?ID=1457596&GUID=705CD356-8812-40F1-917A-3539DD9603CF&Options=info|&Search="
@@ -44,7 +44,7 @@ file_number = "261062"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Resolutions On Final Passage"
 seq = 4
-sponsor = "Councilmember Driscoll"
+sponsor = "Councilmember Driscoll for Council President Johnson"
 title = "Resolution appointing Patricia Ehrensal to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
@@ -53,7 +53,7 @@ file_number = "261063"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Resolutions On Final Passage"
 seq = 5
-sponsor = "Councilmember Driscoll"
+sponsor = "Councilmember Driscoll for Council President Johnson"
 title = "Resolution appointing Matthew Paneth to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
@@ -62,7 +62,7 @@ file_number = "261064"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Resolutions On Final Passage"
 seq = 6
-sponsor = "Councilmember Driscoll"
+sponsor = "Councilmember Driscoll for Council President Johnson"
 title = "Resolution appointing Nicholas Fanelli to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
@@ -71,7 +71,7 @@ file_number = "261065"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Resolutions On Final Passage"
 seq = 7
-sponsor = "Councilmember Driscoll for Councilmember"
+sponsor = "Councilmember Driscoll for Council President Johnson"
 title = "Resolution appointing Shanna Dunlap to the Board of Directors of the South Street Headhouse District."
 type = "Resolution"
 
@@ -251,7 +251,7 @@ file_number = "260922"
 first_seen_utc = "2026-12-09T07:42:38Z"
 section = "Bills On Second Reading And Final Passage"
 seq = 27
-sponsor = "Councilmember Gilmore Richardson for Councilmember Phillips"
+sponsor = "Councilmember Gilmore Richardson for Council President Johnson"
 title = "An Ordinance authorizing encroachments in the nature of a sidewalk café in the vicinity of 1638 West Porter Street, under certain terms and conditions."
 type = "Bill"
 
@@ -477,3 +477,66 @@ seq = 52
 sponsor = "Councilmember Squilla for Council President Johnson"
 title = "An Ordinance authorizing transfers in appropriations for Fiscal Year 2027 from: the Grants Revenue Fund, all from certain or all City offices, departments, boards and commissions; to: the General Fund, all to certain or all City offices, departments, boards and commissions."
 type = "Bill"
+
+[[items]]
+file_number = "260940"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Reappointing Jay S. Feldstein, D.O., to the Board of Directors of the City Avenue Special Services District of Philadelphia and Lower Merion."
+type = "Resolution"
+
+[[items]]
+file_number = "260981"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Amending Section 14-513 of The Philadelphia Code, entitled “/TOC, Transit-Oriented Communities Overlay District” to designate additional Transit-Oriented Communities Transit Stations and make technical changes to clarify designation criteria, all under certain terms and conditions."
+type = "Bill"
+
+[[items]]
+file_number = "261000"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Appointing Maria Grasso, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261001"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Reappointing Valerija Beares, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261002"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Reappointing Drew Murray, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261003"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Reappointing Jeff DeVuono, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261004"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Appointing Deborah Buhles, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261005"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Appointing Audra Pratt, to the Board of Directors of the Center City District."
+type = "Resolution"
+
+[[items]]
+file_number = "261006"
+first_seen_utc = "2026-12-10T01:31:47Z"
+section = "Other session business"
+title = "Reappointing John Connors, to the Board of Directors of the Center City District."
+type = "Resolution"
