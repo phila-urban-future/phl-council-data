@@ -220,3 +220,39 @@ export function areas() {
 }
 export const areaOf = (b: Bill) => areas().byBill.get(b.file_number);
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
+
+// ---------------------------------------------------------------- what a member's output is made of
+// Four groups for comparing members' prime-sponsored items (members/compare). Built from the kind of
+// act (taxonomy/bill_acts.csv, the same `work_kind` on each record), the subject area, and a few title
+// patterns for district business the kind of act doesn't separate out. Communications come from the
+// administration, not members, and are left out.
+export type OutputGroup = "policy" | "routine" | "hearing" | "ceremonial";
+export const OUTPUT_GROUPS: [OutputGroup, string, string, string][] = [
+  ["policy", "Policy bills", "Changes to the Code or Charter, budgets, taxes and other ordinances that set policy", "var(--mulberry)"],
+  ["routine", "Routine & district business", "Zoning map changes, land sales, sidewalk cafés and other encroachments, parking and traffic rules for a block, contracts, appointments", "var(--orange)"],
+  ["hearing", "Hearings & positions", "Resolutions that call a hearing, urge action or state Council's position", "var(--green)"],
+  ["ceremonial", "Ceremonial", "Resolutions that honor or recognize someone, and honorary street names", "var(--terracotta)"],
+];
+const ROUTINE_KINDS = new Set(["zoning_map", "land_disposition", "contract", "appointment"]);
+const POLICY_KINDS = new Set(["code_amendment", "charter_amendment", "fiscal", "other_substantive"]);
+// Ordinances and resolutions that apply settled rules to one place: an encroachment, a block's parking
+// or traffic, a city purchase, a lot sold through the Land Bank or Redevelopment Authority.
+const ROUTINE_TITLE = new RegExp([
+  "^(authorizing|granting permission)\\b.{0,200}\\bencroachments?\\b",
+  "^(establishing|amending)\\b.{0,40}\\bparking regulations? (on|in the vicinity)",
+  "^regulating the direction of (movement of )?traffic",
+  "^authorizing the commissioner of public property\\b",
+  "^authorizing the (philadelphia )?(land bank|redevelopment authority)\\b",
+  "^approving the redevelopment (contract|proposal)",
+].join("|"), "i");
+export function outputGroup(b: Bill): OutputGroup | null {
+  const k = b.work_kind, t = (b.title ?? "").replace(/\s+/g, " ").trim();
+  if (k === "communication") return null;
+  if (k === "ceremonial" || areaOf(b) === "ceremonial") return "ceremonial";
+  if (ROUTINE_KINDS.has(k) || ROUTINE_TITLE.test(t)) return "routine";
+  if (POLICY_KINDS.has(k)) return "policy";
+  return "hearing";
+}
+
+/** The Council term an item was filed in: "2024-2027" (terms start in years divisible by 4). */
+export const termOfYear = (y: number) => { const s = y - (y % 4); return `${s}-${s + 3}`; };

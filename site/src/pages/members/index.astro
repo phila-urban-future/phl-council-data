@@ -17,6 +17,7 @@ const table = (list: typeof rows) => list;
 <Layout title="Members, sponsorships and votes" description="Every member of Philadelphia City Council since 2000, with what they sponsored and how they voted.">
   <h1>Members</h1>
   <p class="how">Everyone who has sponsored an item or cast a recorded vote since 2000. &ldquo;Substantive&rdquo; leaves out ceremonial resolutions, hearing resolutions and other items that cost a member nothing to file. Click a column to sort.</p>
+  <p><a href={`${base}/members/compare/`}><b>What members file, side by side →</b></a> <span class="muted small">policy bills, routine business, hearings and ceremonial resolutions, and the subjects each member works on</span></p>
   {[["Serving now", rows.filter((r) => r.current)], ["Former members", rows.filter((r) => !r.current)]].map(([label, list]) => <>
     <h2>{label as string}</h2>
     <div class="table-scroll">
