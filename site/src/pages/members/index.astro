@@ -1,0 +1,47 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { fmtDate, getStore, isCurrent, kindGroup, sortName } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members, sponsoredBy, votesBy } = getStore();
+const rows = [...members.values()].map((m) => {
+  const s = sponsoredBy.get(m.member_id) ?? [];
+  return {
+    m, current: isCurrent(m),
+    prime: s.filter((x) => x.role === "prime").length,
+    primeSub: s.filter((x) => x.role === "prime" && kindGroup(x.bill.work_kind) === "sub").length,
+    votes: votesBy.get(m.member_id) ?? 0,
+  };
+}).sort((a, b) => Number(b.current) - Number(a.current) || sortName(a.m.full_name).localeCompare(sortName(b.m.full_name)));
+const table = (list: typeof rows) => list;
+---
+<Layout title="Members, sponsorships and votes" description="Every member of Philadelphia City Council since 2000, with what they sponsored and how they voted.">
+  <h1>Members</h1>
+  <p class="how">Everyone who has sponsored an item or cast a recorded vote since 2000. &ldquo;Substantive&rdquo; leaves out ceremonial resolutions, hearing resolutions and other items that cost a member nothing to file. Click a column to sort.</p>
+  {[["Serving now", rows.filter((r) => r.current)], ["Former members", rows.filter((r) => !r.current)]].map(([label, list]) => <>
+    <h2>{label as string}</h2>
+    <div class="table-scroll">
+      <table class="list sortable">
+        <thead><tr>
+          <th data-name><button type="button">Member</button></th>
+          <th><button type="button">Seats held</button></th>
+          <th><button type="button">Prime sponsor</button></th>
+          <th><button type="button">Substantive</button></th>
+          <th><button type="button">Roll calls</button></th>
+          <th><button type="button">In the record</button></th>
+        </tr></thead>
+        <tbody>
+          {table(list as typeof rows).map((r) => (
+            <tr>
+              <td data-v={sortName(r.m.full_name)}><a href={`${base}/members/${r.m.member_id}/`}><b>{r.m.full_name}</b></a></td>
+              <td class="small">{r.m.council_terms ?? ""}</td>
+              <td data-v={r.prime}>{r.prime.toLocaleString()}</td>
+              <td data-v={r.primeSub}>{r.primeSub.toLocaleString()}</td>
+              <td data-v={r.votes}>{r.votes.toLocaleString()}</td>
+              <td class="small" data-v={r.m.first_seen ?? ""} style="white-space:nowrap">{r.m.first_seen?.slice(0, 4)}–{r.current ? "" : r.m.last_seen?.slice(0, 4)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </>)}
+</Layout>

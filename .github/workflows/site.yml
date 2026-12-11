@@ -1,0 +1,75 @@
+name: site
+
+# Builds the static site in site/ from the records in this repository and
+# publishes it to GitHub Pages. Runs when records or the site change on main.
+# Same setup as phila-urban-future/pa-legislature-data.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bills/**"
+      - "members/**"
+      - "meetings/**"
+      - "taxonomy/**"
+      - "analysis/**"
+      - "scripts/build_csv.py"
+      - "site/**"
+      - ".github/workflows/site.yml"
+  pull_request:
+    paths:
+      - "analysis/**"
+      - "scripts/build_csv.py"
+      - "site/**"
+      - ".github/workflows/site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      # The "Who votes together" page reads the same tables analysis/divided.py writes,
+      # so the site and the published analysis share one definition of a divided vote.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - run: python scripts/build_csv.py && python analysis/divided.py --out build/votes
+      # Every pair of current members against a chance model that holds each member's own
+      # volume fixed (co-sponsorship adjusted for how freely each member signs).
+      - run: python analysis/nullmodel.py --csv build/votes/pair_signals.csv
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: site/dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

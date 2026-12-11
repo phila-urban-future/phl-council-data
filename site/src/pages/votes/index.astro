@@ -1,0 +1,205 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { fmtDate, getStore, memberName, typeLabel } from "../../lib/data";
+import { stackedBars } from "../../lib/charts";
+import { AGREE_BINS, MIN_SHARED, Z_BINS, agreeBin, blocOrder, clusterOrder, termLabel, votesData, zBin } from "../../lib/votes";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const V = votesData();
+const { billsByNumber, members } = getStore();
+const term = V.currentTerm;
+const surname = (id: string) => { const n = memberName(id).replace(/,? (Jr\.|Sr\.|III|II)$/, ""); return n.split(" ").at(-1) ?? id; };
+const link = (id: string) => `${base}/members/${id}/`;
+
+// This term
+const decs = V.decisions.filter((d) => d.term === term).sort((a, b) => b.date.localeCompare(a.date));
+const rows = V.terms.filter((t) => t.term === term && t.cast > 0).sort((a, b) => b.no - a.no || a.member.localeCompare(b.member));
+const pairs = V.pairs.filter((p) => p.term === term);
+const order = blocOrder(rows.map((r) => r.member).filter((m) => members.has(m)), pairs);
+const pairOf = new Map(pairs.flatMap((p) => [[`${p.a}|${p.b}`, p], [`${p.b}|${p.a}`, p]]));
+const jointNo = pairs.filter((p) => p.bothNo > 0).sort((a, b) => b.bothNo - a.bothNo || b.rate - a.rate).slice(0, 10);
+
+// Pair grids, drawn at build time. Each cell's <title> gives the pair's numbers.
+const C = 36, LBL = 132, TOP = 104;
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
+type Cell = { fill: string; text: string; label: string; tip: string } | null;
+function drawGrid(order: string[], aria: string, cell: (a: string, b: string) => Cell): string {
+  if (!order.length) return "";
+  const W = LBL + C * order.length + 4, H = TOP + C * order.length + 4;
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(aria)}">`;
+  order.forEach((m, i) => {
+    g += `<text x="${LBL - 8}" y="${TOP + i * C + C / 2 + 4}" text-anchor="end">${esc(surname(m))}</text>`;
+    g += `<text transform="translate(${LBL + i * C + C / 2 + 4},${TOP - 8}) rotate(-55)">${esc(surname(m))}</text>`;
+  });
+  order.forEach((a, i) => order.forEach((b, j) => {
+    const x = LBL + j * C, y = TOP + i * C;
+    const c = a === b ? null : cell(a, b);
+    const rect = `<rect x="${x + 1}" y="${y + 1}" width="${C - 2}" height="${C - 2}" fill="${c?.fill ?? "#FFFFFF"}"${!c || c.fill === "#FFFFFF" ? ' stroke="var(--line)"' : ""}/>`;
+    if (!c) { g += rect; return; }
+    g += `<g><title>${esc(c.tip)}</title>${rect}<text x="${x + C / 2}" y="${y + C / 2 + 4}" text-anchor="middle" style="fill:${c.text};font-size:10px">${esc(c.label)}</text></g>`;
+  }));
+  return g + "</svg>";
+}
+const grid = drawGrid(order, `How often each pair of members voted the same way on divided votes, ${termLabel(term)}`, (a, b) => {
+  const p = pairOf.get(`${a}|${b}`);
+  if (!p || p.n < MIN_SHARED) return { fill: "#FFFFFF", text: "#4a4a4a", label: "", tip: `${memberName(a)} and ${memberName(b)}: only ${p?.n ?? 0} divided votes together, too few to rate` };
+  const bin = agreeBin(p.rate);
+  return { fill: bin.fill, text: bin.text, label: String(Math.round(p.rate * 100)),
+    tip: `${memberName(a)} and ${memberName(b)}: same vote on ${p.same} of ${p.n} divided votes (${Math.round(p.rate * 100)}%), both No on ${p.bothNo}` };
+});
+
+// Co-signing against chance (analysis/nullmodel.py, current Council).
+const cos = V.signals.filter((x) => x.signal === "cosponsor" && x.z !== null && !x.thin);
+const cosOf = new Map(cos.flatMap((x) => [[`${x.a}|${x.b}`, x], [`${x.b}|${x.a}`, x]]));
+const cosOrder = clusterOrder([...new Set(cos.flatMap((x) => [x.a, x.b]))].filter((m) => members.has(m)), cos.map((x) => ({ a: x.a, b: x.b, v: x.z! })));
+const cosGrid = drawGrid(cosOrder, "How often each pair of current members co-signs substantive items, compared with chance", (a, b) => {
+  const x = cosOf.get(`${a}|${b}`);
+  if (!x) return null;
+  const bin = zBin(x.z!);
+  const sign = x.z! > 0 ? "+" : "−";
+  return { fill: bin.fill, text: bin.text, label: Math.abs(x.z!) >= 2 ? `${sign}${Math.abs(x.z!).toFixed(0)}` : "",
+    tip: `${memberName(a)} and ${memberName(b)}: both signed ${x.observed} substantive items; chance predicts ${Math.round(x.expected)} (z ${x.z!.toFixed(1)})` };
+});
+const cosMore = cos.filter((x) => x.z! > 2).sort((p, q) => q.z! - p.z!).slice(0, 8);
+const cosLess = cos.filter((x) => x.z! < -2).sort((p, q) => p.z! - q.z!).slice(0, 8);
+
+// Divided votes per year since 2000: the share of Council's work that splits it at all.
+const perYear = new Map<number, number>();
+for (const d of V.decisions) perYear.set(Number(d.date.slice(0, 4)), (perYear.get(Number(d.date.slice(0, 4))) ?? 0) + 1);
+const lastYear = Number((V.asOf || "2026").slice(0, 4));
+const yearSeries = Array.from({ length: lastYear - 2000 + 1 }, (_, i) => ({ label: 2000 + i, partial: 2000 + i === lastYear, parts: [perYear.get(2000 + i) ?? 0] }));
+const trend = stackedBars(yearSeries, [{ name: "Divided votes", color: "var(--mulberry)" }], { label: "Divided full-Council votes per year since 2000", height: 200 });
+
+// Each earlier term, newest first: how many divided votes, the most frequent No votes and the pair most often No together.
+const history = [...V.termList].reverse().map((t) => {
+  const ts = V.terms.filter((x) => x.term === t && x.cast > 0).sort((a, b) => b.no - a.no);
+  const pr = V.pairs.filter((p) => p.term === t && p.bothNo > 0).sort((a, b) => b.bothNo - a.bothNo)[0];
+  return { t, n: V.decisions.filter((d) => d.term === t).length, top: ts.slice(0, 3), pr };
+});
+
+const billLabel = (fn: string) => { const b = billsByNumber.get(fn); return b ? `${typeLabel(b.type)} ${fn}` : fn; };
+---
+<Layout title="Who votes together: factions on divided votes" description={`Which Philadelphia City Council members vote together when Council splits: agreement between every pair of members, who votes No most, and every divided vote of the ${termLabel(term)} term.`}>
+  <p class="eyebrow">Factions and trends</p>
+  <h1>Who votes together</h1>
+  {!V.available ? (
+    <p class="note">The tables this page reads are not in this build. Run <code>python scripts/build_csv.py</code> and <code>python analysis/divided.py</code> from the repository root, then build again.</p>
+  ) : <>
+  <p class="lede">Nearly every Council vote is unanimous, and a unanimous vote says nothing about who sides with whom. This page looks only at the <b>divided votes</b>: full-Council roll calls with at least one Yes and one No. There have been {decs.length} so far in the {termLabel(term)} term and {V.decisions.length} since 2000.</p>
+  <p class="how">A package of bills voted together, or one bill voted on twice the same way, counts once. Ceremonial resolutions are left out. Absent members are not counted for or against anyone. The numbers are small, so a single vote moves a percentage a lot. The counts come from the record&rsquo;s own <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/divided.py">analysis/divided.py</a>, as of {fmtDate(V.asOf)}.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{decs.length}</div><div class="stat__l">divided votes this term</div></div>
+    <div class="stat"><div class="stat__n">{rows[0] ? surname(rows[0].member) : "—"}</div><div class="stat__l">most No votes this term ({rows[0]?.no ?? 0})</div></div>
+    <div class="stat"><div class="stat__n">{jointNo[0] ? `${surname(jointNo[0].a)} & ${surname(jointNo[0].b)}` : "—"}</div><div class="stat__l">most often No together ({jointNo[0]?.bothNo ?? 0} times)</div></div>
+    <div class="stat"><div class="stat__n">{V.decisions.length}</div><div class="stat__l">divided votes since 2000</div></div>
+  </div>
+
+  <h2>Factions this term</h2>
+  <p class="how">Each square is a pair of members: the share of divided votes on which both voted and voted the same way. Members are ordered so those who vote alike sit together, and blocs show up as dark blocks along the diagonal. Most pairs agree most of the time, so compare squares with each other, not with 50%. Blank squares shared fewer than {MIN_SHARED} divided votes. Hover a square for the counts.</p>
+  <div class="chart grid-chart" set:html={grid} />
+  <p class="legend">{AGREE_BINS.map((b) => <span><span class="sw" style={`background:${b.fill}`}></span>{b.label}</span>)}</p>
+
+  <h2>Who breaks from the pack</h2>
+  <p class="how">Divided votes each member cast a Yes or No on this term, how many were No, and how many were on the losing side (the side with fewer votes). Click a column to sort.</p>
+  <div class="table-scroll">
+    <table class="list sortable">
+      <thead><tr><th data-name><button type="button">Member</button></th><th data-num><button type="button">Divided votes cast</button></th><th data-num><button type="button">Voted No</button></th><th data-num><button type="button">On the losing side</button></th><th>Votes most like</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><a href={link(r.member)}>{memberName(r.member)}</a></td>
+            <td>{r.cast}</td>
+            <td>{r.no}</td>
+            <td>{r.losing}</td>
+            <td>{r.partners.length ? <>{r.partners.map((p, i) => <>{i > 0 && ", "}<a href={link(p)}>{memberName(p)}</a></>)}{" "}<span class="muted small">({Math.round(r.partnerRate * 100)}%)</span></> : <span class="muted">too few shared votes</span>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  {jointNo.length > 0 && <>
+    <h2>Who votes No together</h2>
+    <p class="how">Agreement is mostly members voting Yes with the majority. Voting No together is rarer and says more about a shared position.</p>
+    <div class="table-scroll">
+      <table class="list">
+        <thead><tr><th>Pair</th><th>Both voted No</th><th>Same vote, of divided votes both cast</th></tr></thead>
+        <tbody>
+          {jointNo.map((p) => (
+            <tr><td><a href={link(p.a)}>{memberName(p.a)}</a> and <a href={link(p.b)}>{memberName(p.b)}</a></td><td>{p.bothNo}</td><td>{p.same} of {p.n} ({Math.round(p.rate * 100)}%)</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </>}
+
+  {cosGrid && <>
+    <h2>Who signs on with whom</h2>
+    <p class="how">Co-sponsorship on substantive items (laws, zoning, land, money) with at least two sponsors, current Council. Raw counts mislead: some members sign nearly everything. So each pair is compared with a chance model that keeps every member&rsquo;s own number of signatures fixed, and only counts items filed while both were in office. A positive number means the pair signs on together more often than chance would give, a negative one less often; within ±2 is about chance. From the record&rsquo;s <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/analysis/nullmodel.py">analysis/nullmodel.py</a>. Hover a square for the counts.</p>
+    <div class="chart grid-chart" set:html={cosGrid} />
+    <p class="legend">{Z_BINS.map((b) => <span><span class="sw" style={`background:${b.fill};${b.fill === "#FFFFFF" ? "border:1px solid var(--line)" : ""}`}></span>{b.label}</span>)}</p>
+    <div class="cols">
+      <div>
+        <h3>Sign on together more than chance</h3>
+        <ul class="small">{cosMore.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
+      </div>
+      <div>
+        <h3>Less than chance</h3>
+        <ul class="small">{cosLess.map((x) => <li><a href={link(x.a)}>{memberName(x.a)}</a> and <a href={link(x.b)}>{memberName(x.b)}</a>: {x.observed} items, {Math.round(x.expected)} expected</li>)}</ul>
+      </div>
+    </div>
+  </>}
+
+  <h2>Every divided vote this term</h2>
+  <p class="how">Newest first, with who voted No. Follow a bill for its full roll call.</p>
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Date</th><th>Item</th><th>Yes–No</th><th>Voted No</th></tr></thead>
+      <tbody>
+        {decs.map((d) => {
+          const no = [...d.votes].filter(([, v]) => v === "Nays").map(([m]) => m);
+          const b = billsByNumber.get(d.files[0]);
+          return (
+            <tr>
+              <td style="white-space:nowrap">{fmtDate(d.date)}</td>
+              <td>{d.files.map((f, i) => <>{i > 0 && ", "}<a href={`${base}/bills/${f}/`}><b>{billLabel(f)}</b></a></>)}{d.files.length > 1 && <span class="muted small"> (voted together)</span>}{b?.title && <div class="small clamp">{b.title}</div>}</td>
+              <td style="white-space:nowrap">{d.ayes}–{d.nays}</td>
+              <td class="small">{no.map((m, i) => <>{i > 0 && ", "}<a href={link(m)}>{surname(m)}</a></>)}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Over time</h2>
+  <p class="how">Divided votes per year. Council splits less often than it used to: the counts for each term are below, with that term&rsquo;s most frequent No votes and the pair most often voting No together.</p>
+  <div class="chart" set:html={trend} />
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Term</th><th>Divided votes</th><th>Most No votes</th><th>Most often No together</th></tr></thead>
+      <tbody>
+        {history.map((h) => (
+          <tr>
+            <td style="white-space:nowrap">{termLabel(h.t)}{h.t === term && <span class="muted small"> (so far)</span>}</td>
+            <td>{h.n}</td>
+            <td class="small">{h.top.map((x, i) => <>{i > 0 && ", "}<a href={link(x.member)}>{memberName(x.member)}</a> {x.no}</>)}</td>
+            <td class="small">{h.pr ? <><a href={link(h.pr.a)}>{memberName(h.pr.a)}</a> and <a href={link(h.pr.b)}>{memberName(h.pr.b)}</a>, {h.pr.bothNo}</> : "—"}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="note small">Coming next: factions by subject, from each divided vote&rsquo;s subject area, once the taxonomy is final. Download the tables behind this page by running <code>analysis/divided.py</code>; see the <a href={`${base}/data/`}>data page</a>.</p>
+  </>}
+</Layout>
+
+<style>
+  .lede { font-size: 1.1rem; max-width: 780px; }
+  .grid-chart { max-width: 820px; }
+  .grid-chart text { font-size: 12px; }
+  .stats .stat__n { font-size: 1.45rem; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 32px; }
+</style>
