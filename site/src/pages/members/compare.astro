@@ -1,0 +1,187 @@
+---
+// Members side by side: what their prime-sponsored items are made of, and which subjects they work on.
+// One section per Council term; a select switches between them (all are in the page, so it works without JS
+// as a long page).
+import Layout from "../../layouts/Layout.astro";
+import { OUTPUT_GROUPS, type OutputGroup, areaOf, areas, getStore, isCurrent, outputGroup, termOfYear, filedYear } from "../../lib/data";
+import { termLabel } from "../../lib/votes";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills, members } = getStore();
+const G = OUTPUT_GROUPS.map(([g]) => g);
+const subjectAreas = areas().areas.filter((a) => a.id !== "ceremonial" && a.id !== "other");
+
+interface Row { id: string; name: string; counts: Record<OutputGroup, number>; total: number; byArea: Map<string, number>; areaTotal: number }
+const terms = new Map<string, Map<string, Row>>();
+for (const b of bills) {
+  const g = outputGroup(b);
+  if (!g) continue;
+  const term = termOfYear(filedYear(b));
+  for (const s of b.sponsors ?? []) {
+    if (s.role !== "prime") continue;
+    if (!terms.has(term)) terms.set(term, new Map());
+    const t = terms.get(term)!;
+    if (!t.has(s.member_id)) t.set(s.member_id, {
+      id: s.member_id, name: members.get(s.member_id)?.full_name ?? s.member_id,
+      counts: { policy: 0, routine: 0, hearing: 0, ceremonial: 0 }, total: 0, byArea: new Map(), areaTotal: 0,
+    });
+    const r = t.get(s.member_id)!;
+    r.counts[g]++; r.total++;
+    // Subjects: everything but ceremonies and position resolutions, so the map shows where lawmaking goes.
+    const a = areaOf(b);
+    if ((g === "policy" || g === "routine") && a && a !== "ceremonial" && a !== "other") {
+      r.byArea.set(a, (r.byArea.get(a) ?? 0) + 1); r.areaTotal++;
+    }
+  }
+}
+const termList = [...terms.keys()].filter((t) => Number(t.slice(0, 4)) >= 2000).sort().reverse();
+const current = termList[0];
+// Members with at least 10 items in a term, so a few stray filings don't make a row of 100% bars.
+const rowsFor = (t: string) => [...terms.get(t)!.values()].filter((r) => r.total >= 10)
+  .sort((a, b) => b.counts.policy / b.total - a.counts.policy / a.total);
+const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
+const yearsOf = (t: string) => t.split("-");
+const color = Object.fromEntries(OUTPUT_GROUPS.map(([g, , , c]) => [g, c]));
+const label = Object.fromEntries(OUTPUT_GROUPS.map(([g, l]) => [g, l]));
+const currentIds = new Set([...members.values()].filter(isCurrent).map((m) => m.member_id));
+---
+<Layout title="What members file, side by side" description="Each Philadelphia City Council member's prime-sponsored bills and resolutions, split into policy bills, routine district business, hearings and ceremonial resolutions, and the subjects their bills cover, compared term by term.">
+  <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
+  <h1>What members file, side by side</h1>
+  <p class="how">Every item a member introduced as prime sponsor, sorted into four groups. A high count can mean a lot of lawmaking, or a lot of sidewalk cafés and birthday resolutions; this page tells them apart. Groups are set by rules, from the kind of act and the title; see <a href="#how">how items are grouped</a>.</p>
+
+  <div class="controls">
+    <label for="term">Council term</label>
+    <select id="term">{termList.map((t) => <option value={t} selected={t === current}>{termLabel(t)}{t === current ? " (now)" : ""}</option>)}</select>
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="policy">Share that is policy bills</option>
+      <option value="total">Most items</option>
+      {G.slice(1).map((g) => <option value={g}>Share that is {label[g].toLowerCase()}</option>)}
+      <option value="name">Name</option>
+    </select>
+    <span class="seg" role="group" aria-label="Bar length">
+      <button type="button" data-mode="share" aria-pressed="true">Share</button><button type="button" data-mode="count" aria-pressed="false">Count</button>
+    </span>
+  </div>
+  <div class="legend">{OUTPUT_GROUPS.map(([g, l, about, c]) => <span title={about}><i class="sw" style={`background:${c}`}></i>{l}</span>)}</div>
+
+  {termList.map((t) => {
+    const rows = rowsFor(t);
+    const max = Math.max(1, ...rows.map((r) => r.total));
+    const [from, to] = yearsOf(t);
+    const sum = Object.fromEntries(G.map((g) => [g, rows.reduce((a, r) => a + r.counts[g], 0)]));
+    const all = rows.reduce((a, r) => a + r.total, 0);
+    const areaMax = Math.max(1, ...rows.flatMap((r) => [...r.byArea.values()]));
+    return (
+    <section class="term" data-term={t} hidden={t !== current}>
+      <h2>What they file{t === current ? " this term" : `, ${termLabel(t)}`}</h2>
+      <p class="how">{all.toLocaleString()} items from {rows.length} members. Across all of them, {G.map((g, i) => <>{i ? (i === G.length - 1 ? " and " : ", ") : ""}{pct(sum[g], all)}% {label[g].toLowerCase()}</>)}. Hover a bar for the numbers; click a name for the member&rsquo;s page.</p>
+      <div class="mix" data-max={max}>
+        {rows.map((r) => (
+          <div class="mix__row" data-name={r.name} data-total={r.total} {...Object.fromEntries(G.map((g) => [`data-${g}`, r.counts[g]]))}>
+            <a class="mix__name" href={`${base}/members/${r.id}/`}>{r.name}{t === current && !currentIds.has(r.id) ? <span class="muted"> (left)</span> : ""}</a>
+            <div class="mix__bar">
+              {G.map((g) => r.counts[g] ? (
+                <a class="mix__seg" href={`${base}/bills/?sponsor=${r.id}&prime=1&from=${from}&to=${to}`} style={`background:${color[g]};width:${(r.counts[g] / r.total) * 100}%`}
+                   data-n={r.counts[g]} title={`${r.name}, ${label[g].toLowerCase()}: ${r.counts[g]} of ${r.total} (${pct(r.counts[g], r.total)}%)`}>
+                  <span>{pct(r.counts[g], r.total) >= 12 ? `${pct(r.counts[g], r.total)}%` : ""}</span>
+                </a>) : null)}
+            </div>
+            <span class="mix__n">{r.total}</span>
+          </div>
+        ))}
+      </div>
+
+      <h2>Which subjects their bills cover{t === current ? " this term" : ""}</h2>
+      <p class="how">Policy bills and routine business only, by subject area. Each cell is how many of the member&rsquo;s bills fall in that subject; the darker the cell, the more of that member&rsquo;s work it is. Click a number for the list.</p>
+      <div class="table-scroll">
+        <table class="heat">
+          <thead><tr><th>Member</th>{subjectAreas.map((a) => <th title={a.about}><span>{a.name}</span></th>)}<th>Bills</th></tr></thead>
+          <tbody>
+            {[...rows].filter((r) => r.areaTotal).sort((a, b) => a.name.localeCompare(b.name)).map((r) => (
+              <tr>
+                <th><a href={`${base}/members/${r.id}/`}>{r.name}</a></th>
+                {subjectAreas.map((a) => {
+                  const n = r.byArea.get(a.id) ?? 0, s = n / r.areaTotal;
+                  return <td style={n ? `background:rgba(106,26,73,${(0.08 + 0.92 * s).toFixed(2)});color:${s > 0.35 ? "#fff" : "inherit"}` : ""}
+                             title={n ? `${r.name}, ${a.name}: ${n} bills, ${pct(n, r.areaTotal)}% of theirs` : ""}>
+                    {n ? <a href={`${base}/bills/?sponsor=${r.id}&prime=1&area=${a.id}&from=${from}&to=${to}`}>{n}</a> : ""}
+                  </td>;
+                })}
+                <td class="heat__n">{r.areaTotal}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>);
+  })}
+
+  <h2 id="how">How items are grouped</h2>
+  <dl class="facts">
+    {OUTPUT_GROUPS.map(([g, l, about]) => <><dt>{l}</dt><dd>{about}.</dd></>)}
+  </dl>
+  <p class="small">The kind of act comes from <a href="https://github.com/phila-urban-future/phl-council-data/blob/main/taxonomy/README.md">the published taxonomy</a> (<code>bill_acts.csv</code>), and subjects from <code>bill_areas.csv</code>. On top of that, ordinances and resolutions that apply settled rules to one place (an encroachment such as a sidewalk café, one block&rsquo;s parking or traffic, a lot sold through the Land Bank or Redevelopment Authority, a city purchase of property) count as routine business, by their titles. Code amendments always count as policy, even small ones such as a permit-parking boundary.</p>
+  <p class="small">Read the counts with care. The Council President introduces the administration&rsquo;s budget and many of its bills, and district members file their district&rsquo;s zoning and land bills because councilmanic prerogative leaves those to them. Only prime sponsorship counts here; co-sponsoring is on each member&rsquo;s page. Members with fewer than 10 items in a term are left out.</p>
+
+  <style>
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 18px 0 8px; }
+    .controls label { font-weight: 600; font-size: 0.9rem; }
+    .controls select { font: inherit; padding: 4px 6px; }
+    .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin-left: auto; }
+    .seg button { font: inherit; font-size: 0.85rem; border: 0; background: #fff; padding: 4px 12px; cursor: pointer; }
+    .seg button[aria-pressed="true"] { background: var(--mulberry); color: #fff; }
+    .mix { display: grid; gap: 5px; margin: 12px 0 8px; }
+    .mix__row { display: grid; grid-template-columns: 13rem 1fr 3rem; align-items: center; gap: 10px; }
+    .mix__name { font-weight: 600; font-size: 0.9rem; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mix__bar { display: flex; height: 22px; background: #F6F3F5; border-radius: 3px; overflow: hidden; }
+    .mix__seg { display: flex; align-items: center; justify-content: center; color: #fff; font-size: 0.72rem; font-weight: 600; min-width: 0; transition: width 0.25s; }
+    .mix__seg:hover { filter: brightness(1.15); text-decoration: none; }
+    .mix__seg span { overflow: hidden; white-space: nowrap; }
+    .mix__n { font-variant-numeric: tabular-nums; font-size: 0.85rem; text-align: right; }
+    .mix.count .mix__seg span { visibility: hidden; }
+    .legend span { cursor: help; }
+    table.heat { border-collapse: collapse; font-size: 0.85rem; margin: 10px 0; }
+    table.heat th, table.heat td { border: 1px solid #fff; padding: 5px 7px; }
+    table.heat thead th { vertical-align: bottom; font-weight: 600; font-size: 0.75rem; text-align: left; min-width: 4.2rem; max-width: 6rem; line-height: 1.2; }
+    table.heat tbody th { text-align: left; white-space: nowrap; font-weight: 600; }
+    table.heat tbody th a { color: var(--ink); }
+    table.heat td { text-align: center; font-variant-numeric: tabular-nums; background: #F6F3F5; }
+    table.heat td a { color: inherit; display: block; }
+    .heat__n { font-weight: 600; background: #fff !important; }
+    @media (max-width: 640px) { .mix__row { grid-template-columns: 8.5rem 1fr 2.4rem; } .seg { margin-left: 0; } }
+  </style>
+  <script is:inline>
+    (() => {
+      const termSel = document.getElementById("term"), sortSel = document.getElementById("sort");
+      const groups = ["policy", "routine", "hearing", "ceremonial"];
+      let mode = "share";
+      const sections = () => document.querySelectorAll("section.term");
+      function draw() {
+        for (const sec of sections()) {
+          sec.hidden = sec.dataset.term !== termSel.value;
+          const mix = sec.querySelector(".mix"), max = +mix.dataset.max;
+          mix.classList.toggle("count", mode === "count");
+          const rows = [...mix.querySelectorAll(".mix__row")];
+          const key = sortSel.value;
+          const val = (r) => key === "total" ? +r.dataset.total : key === "name" ? 0 : +r.dataset[key] / +r.dataset.total;
+          rows.sort((a, b) => key === "name" ? a.dataset.name.localeCompare(b.dataset.name) : val(b) - val(a) || +b.dataset.total - +a.dataset.total);
+          for (const r of rows) {
+            mix.appendChild(r);
+            const bar = r.querySelector(".mix__bar"), total = +r.dataset.total;
+            bar.style.width = mode === "count" ? `${(total / max) * 100}%` : "100%";
+          }
+        }
+      }
+      termSel.addEventListener("change", draw);
+      sortSel.addEventListener("change", draw);
+      for (const b of document.querySelectorAll(".seg button")) b.addEventListener("click", () => {
+        mode = b.dataset.mode;
+        for (const x of document.querySelectorAll(".seg button")) x.setAttribute("aria-pressed", String(x === b));
+        draw();
+      });
+      draw();
+    })();
+  </script>
+</Layout>
